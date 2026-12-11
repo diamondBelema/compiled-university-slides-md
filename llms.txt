@@ -1,0 +1,16 @@
+# University Slides — Anatomy Notes
+
+> Text-only Markdown notes extracted from 119 anatomy lecture PDFs (anatomy, histology, embryology, genetics, neuroanatomy), with page markers kept and text-in-image pages OCR'd.
+
+## Start here
+- [MANIFEST.md](https://raw.githubusercontent.com/diamondBelema/university-slides-md/main/MANIFEST.md): index of every file with area, region, level, semester, pages, token estimate and topics.
+- [manifest.json](https://raw.githubusercontent.com/diamondBelema/university-slides-md/main/manifest.json): the same index as machine-readable JSON.
+
+## Files
+- One Markdown file per lecture, named `<lecture title>.md`, with `## Page N` sections that match the source slides.
+- [ALL-NOTES.md](https://raw.githubusercontent.com/diamondBelema/university-slides-md/main/ALL-NOTES.md): every lecture in one file with a table of contents. Large; use only when the whole corpus is needed.
+
+## Notes
+- Images are intentionally omitted; this corpus is for AI context, search, retrieval and question generation.
+- OCR text from image-only slides may contain errors, especially on handwritten pages.
+- Slides are the lecturers' work. See NOTICE.md.
