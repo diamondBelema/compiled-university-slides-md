@@ -1,4 +1,4 @@
-# The Overview of Mediastinum - middle mediastinum heart and pericardium 
+# The Overview of Mediastinum - middle mediastinum heart and pericardium
 
 > Source: `The Overview of Mediastinum - middle mediastinum heart and pericardium .pdf` · 85 pages · text 76 · OCR 9
 

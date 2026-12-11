@@ -1,4 +1,4 @@
-# The hand and the wrist joint 
+# The hand and the wrist joint
 
 > Source: `The hand and the wrist joint .pdf` · 98 pages · text 73 · OCR 25
 

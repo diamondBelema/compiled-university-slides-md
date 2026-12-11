@@ -1,4 +1,4 @@
-# .trashed-1727887158-Pelvis, Pelvic Walls & Joints
+# Pelvis, Pelvic Walls & Joints
 
 > Source: `.trashed-1727887158-Pelvis, Pelvic Walls & Joints.pdf` · 72 pages · text 62 · OCR 10
 

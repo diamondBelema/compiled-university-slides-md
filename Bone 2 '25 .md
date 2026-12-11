@@ -1,4 +1,4 @@
-# Bone 2 '25 
+# Bone 2 '25
 
 > Source: `Bone 2 '25 .pdf` · 42 pages · text 35 · OCR 7
 
