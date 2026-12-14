@@ -34,7 +34,8 @@ Other files:
 2. Pick the smallest set of files whose `course` / `topics` / `region` match the question.
 3. Fetch raw text: `https://raw.githubusercontent.com/diamondBelema/compiled-university-slides-md/main/<path>`
 4. Cite as `<title>, page N` (`## Page N` marks the source slide; Word sources use `## Section N`).
-5. Or query by MCP server (token-light search + single-page fetch): see `mcp-server/`.
+5. Or query by MCP server (token-light search + single-page fetch), publicly hosted at
+   `https://diamondbelema-slides-mcp.hf.space/mcp` — see `mcp-server/`.
 
 Near-duplicates are not deleted; `near_duplicate_of` points at the more complete copy.
 

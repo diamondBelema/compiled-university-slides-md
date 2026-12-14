@@ -34,13 +34,13 @@ relevant snippets and single pages — typically a few hundred tokens per query.
 **Claude Code**
 
 ```bash
-claude mcp add --transport http slides-search https://<user>-<space>.hf.space/mcp
+claude mcp add --transport http slides-search https://diamondbelema-slides-mcp.hf.space/mcp
 ```
 
 **claude.ai** — Settings → Connectors → *Add custom connector*, paste the
 same `https://…/mcp` URL.
 
-**Any MCP client** — Streamable HTTP endpoint: `https://<user>-<space>.hf.space/mcp`
+**Any MCP client** — Streamable HTTP endpoint: `https://diamondbelema-slides-mcp.hf.space/mcp`
 (no auth; the corpus is public). Health check: `GET /`.
 
 ## Deploy on Hugging Face Spaces (free)
