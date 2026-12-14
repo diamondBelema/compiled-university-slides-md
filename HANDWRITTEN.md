@@ -8,7 +8,7 @@ projected slides, so their text in the corpus would be noise. They are kept outs
 | Document | Pages | Why it is staged | Mean OCR confidence |
 |---|---:|---|---:|
 | Kidney and ureter note | 12 | Handwritten note | 35% |
-| Anatomy lecturer note | 15 | Handwritten/annotated note | 40% |
+| Anatomy lecturer note | 14 | Handwritten/annotated note | 40% |
 
 Three documents have been transcribed by hand and are back in the corpus, marked
 `human-verified` in the manifest:
