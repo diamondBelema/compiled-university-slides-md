@@ -1,6 +1,6 @@
 # Manifest
 
-307 lecture documents across 6 courses: text-only, page-aligned to the sources.
+308 lecture documents across 6 courses: text-only, page-aligned to the sources.
 
 ## How an agent should use this
 
@@ -37,12 +37,12 @@
 | Course | Files | Pages | ~Tokens |
 |---|---:|---:|---:|
 | Anatomy | 122 | 6,767 | 605,689 |
-| Biochemistry | 56 | 2,377 | 281,954 |
+| Biochemistry | 57 | 2,425 | 287,451 |
 | Community Medicine | 19 | 677 | 81,723 |
 | Exam Questions | 43 | 321 | 95,616 |
 | Misc | 2 | 67 | 5,896 |
 | Physiology | 65 | 2,186 | 288,542 |
-| **All** | **307** | **12,395** | **1,359,420** |
+| **All** | **308** | **12,443** | **1,364,917** |
 
 ## Anatomy (122 files)
 
@@ -171,7 +171,7 @@
 | `anatomy/The Auditory Pathway.md` | Neuroanatomy |  | 300 |  | 13 | 994 | 46% | neuroanatomy, special senses |
 | `anatomy/1 osteology of the skull.md` | Neuroanatomy | Head & Neck | 300 |  | 129 | 8,258 | 63% | head & neck, musculoskeletal, neuroanatomy |
 
-## Biochemistry (56 files)
+## Biochemistry (57 files)
 
 | Path | Area | Region / Topic | Level | Sem | Pages | ~Tokens | OCR conf | Topics |
 |---|---|---|---:|---:|---:|---:|---:|---|
@@ -230,6 +230,7 @@
 | `biochemistry/cell-buffer-and-ph/Water, hydrogen bonding.md` |  | Cell Buffer And Ph | 200 |  | 22 | 1,832 | — | general |
 | `biochemistry/lipid-biochemistry/fqtty acid oxidation.md` |  | Lipid Biochemistry | 200 |  | 64 | 5,591 | — | lipid metabolism |
 | `biochemistry/lipid-biochemistry/BCH 239 Lipid Metabolism PAMO new.md` |  | Lipid Biochemistry | 200 |  | 101 | 11,507 | — | lipid metabolism |
+| `biochemistry/nucliec-acid/DNA RNA conformations and modifications (handwritten notes).md` |  | Nucliec Acid |  |  | 48 | 5,497 | human | genetics |
 | `biochemistry/nucliec-acid/BCH 202 [Autosaved].md` |  | Nucliec Acid | 200 |  | 34 | 2,519 | — | genetics |
 
 ## Community Medicine (19 files)
@@ -400,7 +401,7 @@ Canonical file first (most complete by page count).
 - **`exam-questions/mb-300/1000307823.md`**
   - `exam-questions/mb-300/1000307802.md` (64% vocabulary overlap)
 - **`exam-questions/mb-300/IMG-20251123-WA0006.md`**
-  - `exam-questions/mb-300/1000307826.md` (52% vocabulary overlap)
+  - `exam-questions/mb-300/1000307826.md` (51% vocabulary overlap)
 
 ## OCR quality
 

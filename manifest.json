@@ -4454,6 +4454,30 @@
   "verified_transcription": false
  },
  {
+  "path": "biochemistry/nucliec-acid/DNA RNA conformations and modifications (handwritten notes).md",
+  "file": "DNA RNA conformations and modifications (handwritten notes).md",
+  "title": "DNA/RNA Conformations, Hydrolysis, Synthesis and Modification",
+  "course": "Biochemistry",
+  "area": "Biochemistry",
+  "region": "Nucliec Acid",
+  "level": null,
+  "semester": null,
+  "course_code": null,
+  "pages": 48,
+  "text_pages": 48,
+  "ocr_pages": 0,
+  "tokens_est": 5497,
+  "topics": [
+   "genetics"
+  ],
+  "source_file": "DNA_RNA_by_DVC.docx",
+  "source_root": "anatomy-handwritten",
+  "split_part": null,
+  "ocr_confidence": null,
+  "low_confidence_pages": 0,
+  "verified_transcription": true
+ },
+ {
   "path": "community-medicine/COM308_Introduction to General_Epidemiology_300L-3rd class.md",
   "file": "COM308_Introduction to General_Epidemiology_300L-3rd class.md",
   "title": "Introduction to General Epidemiology Dr Nera Kadiri-Eneh",
@@ -5328,7 +5352,7 @@
   "low_confidence_pages": 0,
   "verified_transcription": false,
   "near_duplicate_of": "exam-questions/mb-300/IMG-20251123-WA0006.md",
-  "similarity": 0.52
+  "similarity": 0.51
  },
  {
   "path": "exam-questions/mb-300/1000307829.md",
