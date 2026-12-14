@@ -126,7 +126,7 @@ mcp = FastMCP(
     "compiled-university-slides-md",
     instructions=(
         "Search lecture notes (anatomy, biochemistry, physiology, community "
-        "medicine, past exam papers). Use search_notes to find relevant "
+        "medicine, 100-level basic sciences, past exam papers). Use search_notes to find relevant "
         "passages, then get_page for the full text of a specific page. "
         "Cite findings as '<title>, page N'."
     ),

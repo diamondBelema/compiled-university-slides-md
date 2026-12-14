@@ -420,7 +420,7 @@ pages = sum(e['pages'] for e in entries)
 tokens = sum(e['tokens_est'] for e in entries)
 open(os.path.join(ROOT, 'llms.txt'), 'w').write(f"""# University Slides — Markdown Notes
 
-> Text-only Markdown notes from {tot} lecture documents ({pages:,} slides/pages, about {tokens:,} tokens) covering anatomy, biochemistry and physiology at 200/300 level.
+> Text-only Markdown notes from {tot} lecture documents ({pages:,} slides/pages, about {tokens:,} tokens) covering anatomy, biochemistry, physiology and community medicine at 100-300 level, plus past exam papers.
 
 ## Start here
 - MANIFEST.md: every document with course, area, region, level, pages, OCR confidence and topics.

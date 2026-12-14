@@ -1,8 +1,9 @@
 # University Slides — Markdown Notes
 
-Text-only Markdown notes from **309 lecture documents** (12,471 slides/pages, about 1.37M tokens)
-for a Nigerian medical degree: anatomy, biochemistry, physiology, community medicine, plus a bank
-of past exam questions. Page markers are kept, and text baked into slide images was OCR'd.
+Text-only Markdown notes from **572 lecture documents** (17,414 slides/pages, about 2.01M tokens)
+for a Nigerian medical degree (100–300 level): anatomy, biochemistry, physiology, community
+medicine, 100-level basic sciences, plus a bank of past exam questions. Page markers are kept,
+and text baked into slide images was OCR'd.
 
 **Start here:** [`MANIFEST.md`](MANIFEST.md) (human-readable index) or [`manifest.json`](manifest.json)
 (machine-readable). Agents can read [`llms.txt`](llms.txt) first.
@@ -11,11 +12,12 @@ of past exam questions. Page markers are kept, and text baked into slide images 
 
 | Folder | Documents | Contents |
 |---|---:|---|
-| `anatomy/` | 122 | Gross anatomy, histology, embryology, genetics, neuroanatomy (200 and 300 level) |
-| `biochemistry/` | 56 | Amino acids, carbohydrates, lipids, nucleic acids, nutrition, 300-level special topics |
-| `physiology/` | 67 | Blood, cardiovascular, respiratory, renal, GIT, neuro, endocrine, pathophysiology |
+| `anatomy/` | 124 | Gross anatomy, histology, embryology, genetics, neuroanatomy (200 and 300 level) |
+| `biochemistry/` | 58 | Amino acids, carbohydrates, lipids, nucleic acids, nutrition, 300-level special topics |
+| `physiology/` | 65 | Blood, cardiovascular, respiratory, renal, GIT, neuro, endocrine, pathophysiology |
 | `community-medicine/` | 19 | Epidemiology, demography, environmental health, research methods |
 | `exam-questions/` | 43 | Past papers (photos, OCR'd) and MCQ collections |
+| `100-level/` | 261 | BIO, CHM, PHY, MTH, COS, GST, MED, LSI — lecture slides, handouts, past questions |
 | `misc/` | 2 | Mixed 300-level talks that fit no course folder |
 
 Other files:
@@ -24,7 +26,7 @@ Other files:
 |---|---|
 | `MANIFEST.md` / `manifest.json` | Index: course, area, region, level, pages, ~tokens, topics, OCR confidence, duplicates |
 | `llms.txt` | Short agent entry point with layout and raw URLs |
-| `ALL-NOTES.md` | Everything in one file with a table of contents (5.7 MB; single-upload use) |
+| `ALL-NOTES.md` | Everything in one file with a table of contents (large; single-upload use) |
 | `ocr-report.md` | OCR pages ranked by confidence, for spot-checking |
 | `HANDWRITTEN.md` | Handwritten/scanned sources staged outside the repo |
 
@@ -46,14 +48,16 @@ Every OCR page was scored with Tesseract confidence. `manifest.json` carries `oc
 the worst pages. Low confidence usually means a figure-heavy typed slide, not a broken page;
 handwriting was removed instead of guessed at (see [`HANDWRITTEN.md`](HANDWRITTEN.md)).
 
-`Cervical vertebrae` was transcribed by hand and is marked `verified_transcription` in the manifest.
+Thirty documents are human-verified transcriptions (handwritten notes and vision-transcribed
+photos), marked `verified_transcription` in the manifest.
 
 ## Reproducing
 
 | Tool | Job |
 |---|---|
-| `tools/office2md.py` | PPTX/PPTX/PPT/DOCX/PDF → page-marked Markdown, renders + OCRs image-only slides |
-| `tools/pdf2md.py` | PDF-only extraction and OCR |
+| `tools/office2md.py` | PPTX/PPT/DOCX/PDF → page-marked Markdown with LaTeX equations; renders + OCRs image-only slides |
+| `tools/render_pages.py` | Render source pages to images for vision review |
+| `tools/reocr_empty.py` | Second-pass OCR for blank/near-empty pages |
 | `tools/ocr_conf.py` | Tesseract confidence for every OCR page (resumable) |
 | `tools/build_phs.py` | Course routing, cache, batch conversion for the non-anatomy tree |
 | `tools/build_manifest.py` | Rebuilds `manifest.json`, `MANIFEST.md`, `llms.txt` |
@@ -61,8 +65,9 @@ handwriting was removed instead of guessed at (see [`HANDWRITTEN.md`](HANDWRITTE
 | `tools/ocr_report.py` | Rebuilds `ocr-report.md` |
 | `tools/patch_md.py` | Applies page-level corrections from JSONL |
 
-Sources live in `~/Documents/anatomy-needom-pdfs` (anatomy originals) and
-`~/Documents/PHS-and-BCH` (the rest). `source_file` in the manifest points at one of them.
+Sources live in `~/Documents/anatomy-needom-pdfs` (anatomy originals), `~/Documents/PHS-and-BCH`
+(physio/biochem originals) and `~/Documents/Slidraa/100 Level` (100-level originals).
+`source_file` in the manifest points at one of them.
 
 ## Caveats
 

@@ -13,10 +13,11 @@ pinned: false
 
 A token-light [MCP](https://modelcontextprotocol.io) server over the
 [lecture-notes corpus](https://github.com/diamondBelema/compiled-university-slides-md)
-(anatomy, biochemistry, physiology, community medicine, past exam papers —
-311 documents, ~12,500 pages).
+(anatomy, biochemistry, physiology, community medicine, 100-level basic
+sciences, past exam papers — 572 documents, ~17,400 pages and growing;
+query `corpus_stats` for live counts).
 
-Instead of an agent cloning the whole repo (~1.37M tokens, GitHub rate
+Instead of an agent cloning the whole repo (~2M tokens, GitHub rate
 limits), the server holds one indexed copy (SQLite FTS5) and returns only
 relevant snippets and single pages — typically a few hundred tokens per query.
 

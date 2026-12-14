@@ -4,7 +4,7 @@ import os, re, json, subprocess, tempfile
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
 SRC = os.path.expanduser('~/Documents/anatomy-pdfs')
-MD = os.path.expanduser('~/Documents/anatomy-notes-md')
+MD = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 WORK = '/tmp/opencode/confwork'
 OUT = os.path.join(MD, '.ocr-scores.jsonl')
 DPI, MAXDIM, TEXT_MIN = 150, 2000, 40
