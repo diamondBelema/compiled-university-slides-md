@@ -1,6 +1,6 @@
 # Manifest
 
-309 lecture documents across 6 courses: text-only, page-aligned to the sources.
+310 lecture documents across 6 courses: text-only, page-aligned to the sources.
 
 ## How an agent should use this
 
@@ -36,15 +36,15 @@
 
 | Course | Files | Pages | ~Tokens |
 |---|---:|---:|---:|
-| Anatomy | 123 | 6,770 | 608,774 |
+| Anatomy | 124 | 6,774 | 612,319 |
 | Biochemistry | 57 | 2,425 | 287,451 |
 | Community Medicine | 19 | 677 | 81,723 |
 | Exam Questions | 43 | 321 | 95,616 |
 | Misc | 2 | 67 | 5,896 |
 | Physiology | 65 | 2,186 | 288,542 |
-| **All** | **309** | **12,446** | **1,368,002** |
+| **All** | **310** | **12,450** | **1,371,547** |
 
-## Anatomy (123 files)
+## Anatomy (124 files)
 
 | Path | Area | Region / Topic | Level | Sem | Pages | ~Tokens | OCR conf | Topics |
 |---|---|---|---:|---:|---:|---:|---:|---|
@@ -53,6 +53,7 @@
 | `anatomy/Kidney, Ureter and Suprarenal Glands (handwritten notes).md` |  |  |  |  | 3 | 3,085 | human | abdomen, anatomy, renal/urinary |
 | `anatomy/ANATOMY OF THE MANDIBULE.md` |  |  | 300 |  | 24 | 2,516 | — | anatomy |
 | `anatomy/CRANIAL FOSSA.md` |  | Head & Neck | 300 |  | 53 | 2,231 | — | anatomy, head & neck |
+| `anatomy/Surface Anatomy of the Neck (handwritten notes).md` |  | Head & Neck |  |  | 4 | 3,545 | human | anatomy, head & neck |
 | `anatomy/THE SKULL.md` |  | Head & Neck | 300 |  | 90 | 4,304 | — | anatomy, head & neck |
 | `anatomy/5. OVERVIEW OF MALE & FEMALE REPRODUCTIVE SYSTEM - Copy.md` | Embryology |  | 200 | 1 | 50 | 4,841 | 47% | embryology, reproductive |
 | `anatomy/8. THIRD WEEK OF DEVELOPMENT.md` | Embryology |  | 200 | 1 | 9 | 1,079 | 63% | embryology |
@@ -394,7 +395,7 @@ Canonical file first (most complete by page count).
 - **`anatomy/Urinary System.md`**
   - `anatomy/URINARY SYSTEM '25.md` (65% vocabulary overlap)
 - **`exam-questions/mb-300/1000307307.md`**
-  - `exam-questions/mb-300/1000307095.md` (48% vocabulary overlap)
+  - `exam-questions/mb-300/1000307095.md` (46% vocabulary overlap)
 - **`exam-questions/mb-300/1000307820.md`**
   - `exam-questions/mb-300/1000307799.md` (60% vocabulary overlap)
   - `exam-questions/mb-300/1000307805.md` (60% vocabulary overlap)

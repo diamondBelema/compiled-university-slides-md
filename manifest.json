@@ -2661,6 +2661,31 @@
   "verified_transcription": false
  },
  {
+  "path": "anatomy/Surface Anatomy of the Neck (handwritten notes).md",
+  "file": "Surface Anatomy of the Neck (handwritten notes).md",
+  "title": "Surface Marking & Surface Anatomy of the Neck \u2014 handwritten notes",
+  "course": "Anatomy",
+  "area": "Anatomy",
+  "region": "Head & Neck",
+  "level": null,
+  "semester": null,
+  "course_code": null,
+  "pages": 4,
+  "text_pages": 4,
+  "ocr_pages": 0,
+  "tokens_est": 3545,
+  "topics": [
+   "anatomy",
+   "head & neck"
+  ],
+  "source_file": "Anatomy lecturer note.pdf",
+  "source_root": "anatomy-handwritten",
+  "split_part": null,
+  "ocr_confidence": null,
+  "low_confidence_pages": 0,
+  "verified_transcription": true
+ },
+ {
   "path": "anatomy/TEMPORAL INFRA TEM.md",
   "file": "TEMPORAL INFRA TEM.md",
   "title": "TEMPORAL INFRA TEM",
@@ -5106,7 +5131,7 @@
   "low_confidence_pages": 0,
   "verified_transcription": false,
   "near_duplicate_of": "exam-questions/mb-300/1000307307.md",
-  "similarity": 0.48
+  "similarity": 0.46
  },
  {
   "path": "exam-questions/mb-300/1000307307.md",
