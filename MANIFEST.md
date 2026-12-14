@@ -6,7 +6,7 @@
 
 1. Read this file or `manifest.json` first — do not load `ALL-NOTES.md` unless you need everything.
 2. Pick the smallest set of files by `course` / `area` / `topics` / `region` that answers the question.
-3. Fetch raw Markdown from `https://raw.githubusercontent.com/diamondBelema/university-slides-md/main/<path>`.
+3. Fetch raw Markdown from `https://raw.githubusercontent.com/diamondBelema/compiled-university-slides-md/main/<path>`.
 4. Cite findings as `<title>, page N` using the `## Page N` markers (Word sources use `## Section N`).
 
 ## Fields (manifest.json)
