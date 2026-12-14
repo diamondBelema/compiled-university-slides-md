@@ -468,25 +468,11 @@ Cerebellar cortex
 
 ## Page 29
 
+Cerebellar cortex cont'd
 
-Cerebellar cortex
-cont’d
+Layers: molecular layer; Purkinje layer; granular layer. Underlying white matter.
 
-Paral'e=l hhrey
-
-rl = i e &
-Molecutar laser y 7 Basketoedl
-s - lellale ewl
-
-Puskinge call
-Cimbing ffhrex
-
-Granule c2li
-ol oell
-Py Blkres
-
-EEEKTMEDCE. (DN
-
+Cells and fibres: parallel fibres; basket cell; stellate cell; Purkinje cell; climbing fibres; granule cell; Golgi cell; mossy fibres.
 
 ## Page 30
 

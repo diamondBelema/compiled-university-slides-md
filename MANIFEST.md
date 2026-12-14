@@ -36,13 +36,13 @@
 
 | Course | Files | Pages | ~Tokens |
 |---|---:|---:|---:|
-| Anatomy | 122 | 6,767 | 604,209 |
-| Biochemistry | 56 | 2,406 | 282,059 |
+| Anatomy | 122 | 6,767 | 604,383 |
+| Biochemistry | 56 | 2,377 | 281,954 |
 | Community Medicine | 19 | 677 | 81,723 |
 | Exam Questions | 43 | 321 | 92,527 |
 | Misc | 2 | 67 | 5,896 |
 | Physiology | 67 | 2,233 | 298,734 |
-| **All** | **309** | **12,471** | **1,365,148** |
+| **All** | **309** | **12,442** | **1,365,217** |
 
 ## Anatomy (122 files)
 
@@ -70,7 +70,7 @@
 | `anatomy/PHARYNGEAL APPARATUS LECTURE.md` | Embryology |  | 300 |  | 10 | 1,564 | 0% | embryology, head & neck |
 | `anatomy/SECOND WEEK OF HUMAN DEVELOPMENT.md` | Embryology |  | 200 | 1 | 13 | 1,173 | 70% | embryology |
 | `anatomy/DEVELOPMENT OF THE FACE '26.md` | Embryology | Head & Neck | 300 |  | 67 | 4,887 | 71% | embryology, head & neck, musculoskeletal |
-| `anatomy/ANA 310 CYTOGENETICS AND CHROMOSOMAL ABBERATION.md` | Genetics | ANA 310 | 300 |  | 96 | 7,556 | 61% | genetics |
+| `anatomy/ANA 310 CYTOGENETICS AND CHROMOSOMAL ABBERATION.md` | Genetics | ANA 310 | 300 |  | 96 | 7,586 | 61% | genetics |
 | `anatomy/INTRODUCTION ,HISTORICAL AND MEDICAL IMPORTANCE OF GENETICS IJEOMA.md` | Genetics |  | 300 |  | 48 | 5,445 | 53% | genetics |
 | `anatomy/ANATOMY OF D TRACHEA.md` | Gross Anatomy |  | 300 |  | 23 | 2,643 | 0% | gross anatomy, head & neck, respiratory |
 | `anatomy/INFRATEMPORAL FOSSA 2.md` | Gross Anatomy |  | 300 |  | 28 | 2,398 | 42% | gross anatomy, head & neck |
@@ -99,7 +99,7 @@
 | `anatomy/NEW Male and Female Pelvic Viscera.md` | Gross Anatomy | PELVIS AND PERINEUM | 200 |  | 66 | 4,930 | 71% | gross anatomy, pelvis & perineum |
 | `anatomy/Pelvis, Pelvic Walls & Joints.md` | Gross Anatomy | PELVIS AND PERINEUM | 200 |  | 72 | 6,771 | — | gross anatomy, musculoskeletal, pelvis & perineum |
 | `anatomy/PERINEUM PPT.md` | Gross Anatomy | PELVIS AND PERINEUM | 200 |  | 35 | 2,256 | 76% | gross anatomy, pelvis & perineum |
-| `anatomy/PHALLUS ANATOMY_080956.md` | Gross Anatomy | PELVIS AND PERINEUM | 200 |  | 33 | 2,977 | 33% | gross anatomy, pelvis & perineum, reproductive |
+| `anatomy/PHALLUS ANATOMY_080956.md` | Gross Anatomy | PELVIS AND PERINEUM | 200 |  | 33 | 3,022 | 33% | gross anatomy, pelvis & perineum, reproductive |
 | `anatomy/PROSTATE GLAND AND SEMINAL VESSICLES_081028.md` | Gross Anatomy | PELVIS AND PERINEUM | 200 |  | 37 | 3,212 | 43% | gross anatomy, pelvis & perineum, reproductive |
 | `anatomy/RECTUM NEW.md` | Gross Anatomy | PELVIS AND PERINEUM | 200 |  | 70 | 4,912 | 81% | gross anatomy, pelvis & perineum |
 | `anatomy/SCROTUM_081031.md` | Gross Anatomy | PELVIS AND PERINEUM | 200 |  | 22 | 1,451 | 71% | gross anatomy, pelvis & perineum |
@@ -126,11 +126,11 @@
 | `anatomy/The Pectoral Region and Mammary gland.md` | Gross Anatomy | UPPER LIMB | 200 |  | 87 | 7,251 | 73% | gross anatomy, musculoskeletal, upper limb |
 | `anatomy/Cervical and Thoracic Osteology (7).md` | Gross Anatomy | Vertebral Column | 300 |  | 22 | 2,410 | 75% | gross anatomy, musculoskeletal, thorax |
 | `anatomy/Cervical vertebrae.md` | Gross Anatomy | Vertebral Column | 300 |  | 5 | 1,264 | human | gross anatomy, head & neck, musculoskeletal |
-| `anatomy/VERTEBRAL COLUMN-CURRENT ;UPDATED - part1of2.md` | Gross Anatomy | Vertebral Column (part 1/2) | 300 |  | 62 | 4,712 | 62% | gross anatomy, musculoskeletal |
+| `anatomy/VERTEBRAL COLUMN-CURRENT ;UPDATED - part1of2.md` | Gross Anatomy | Vertebral Column (part 1/2) | 300 |  | 62 | 4,710 | 62% | gross anatomy, musculoskeletal |
 | `anatomy/VERTEBRAL COLUMN-CURRENT ;UPDATED - part2of2.md` | Gross Anatomy | Vertebral Column (part 2/2) | 300 |  | 62 | 6,589 | 64% | gross anatomy, musculoskeletal |
 | `anatomy/4. Respiratory 1.md` | Histology |  | 200 | 2 | 45 | 3,365 | 71% | histology, respiratory, respiratory physiology |
 | `anatomy/4. Respiratory 2.md` | Histology |  | 200 | 2 | 61 | 4,350 | 52% | histology, respiratory, respiratory physiology |
-| `anatomy/Bone 1 '25 .md` | Histology |  | 200 | 1 | 47 | 3,429 | 56% | histology, musculoskeletal |
+| `anatomy/Bone 1 '25 .md` | Histology |  | 200 | 1 | 47 | 3,398 | 56% | histology, musculoskeletal |
 | `anatomy/Bone 2 '25 .md` | Histology |  | 200 | 1 | 42 | 3,315 | 65% | histology, musculoskeletal |
 | `anatomy/Cartilage '23.md` | Histology |  | 200 | 1 | 36 | 1,931 | 66% | histology, histology basics |
 | `anatomy/CELL I.md` | Histology |  | 200 | 1 | 44 | 3,778 | 44% | histology, histology basics |
@@ -149,19 +149,19 @@
 | `anatomy/INTEGUMENTARY SYSTEM.md` | Histology |  | 200 | 2 | 63 | 7,398 | 70% | histology, integumentary |
 | `anatomy/INTRODUCTION TO EPITHELIAL TISSUES '23.md` | Histology |  | 200 | 1 | 78 | 5,027 | 81% | histology, histology basics |
 | `anatomy/Male Reproductive System '24.md` | Histology |  | 200 | 2 | 46 | 3,506 | 57% | histology, reproductive |
-| `anatomy/Muscle 1 skeletal.md` | Histology |  | 200 | 1 | 71 | 5,443 | 57% | histology, musculoskeletal |
+| `anatomy/Muscle 1 skeletal.md` | Histology |  | 200 | 1 | 71 | 5,490 | 57% | histology, musculoskeletal |
 | `anatomy/Muscle 2 cardiac and smooth.md` | Histology |  | 200 | 1 | 48 | 4,095 | 53% | cardiovascular, histology, musculoskeletal |
 | `anatomy/Nervous Tissue (CNS).md` | Histology |  | 200 | 1 | 64 | 6,768 | 74% | histology, histology basics, neuroanatomy |
 | `anatomy/Nervous Tissue (PNS).md` | Histology |  | 200 | 1 | 47 | 4,052 | 72% | histology, histology basics |
-| `anatomy/Overview of the Histology of the CNS.md` | Histology |  | 300 |  | 30 | 2,246 | 52% | histology, neuroanatomy |
+| `anatomy/Overview of the Histology of the CNS.md` | Histology |  | 300 |  | 30 | 2,262 | 52% | histology, neuroanatomy |
 | `anatomy/The Lymphoid tissue.md` | Histology |  | 200 | 2 | 70 | 6,616 | 74% | histology, histology basics |
 | `anatomy/Urinary System.md` | Histology |  | 200 | 2 | 94 | 7,955 | 68% | histology, renal/urinary |
 | `anatomy/URINARY SYSTEM '25.md` | Histology |  | 300 |  | 93 | 7,894 | 64% | histology, renal/urinary ⧉ `anatomy/Urinary System.md` |
-| `anatomy/ASC_DESC PATHWAYS.md` | Neuroanatomy |  | 300 |  | 152 | 15,342 | 73% | neuroanatomy |
+| `anatomy/ASC_DESC PATHWAYS.md` | Neuroanatomy |  | 300 |  | 152 | 15,404 | 73% | neuroanatomy |
 | `anatomy/Autonomic Nervous System.md` | Neuroanatomy |  | 300 |  | 43 | 5,619 | 47% | neuroanatomy, neurophysiology |
 | `anatomy/Blood Supply of the Brain. 2526.md` | Neuroanatomy |  | 300 |  | 33 | 3,048 | 56% | blood physiology, cardiovascular, neuroanatomy |
 | `anatomy/Cerebellum.md` | Neuroanatomy |  | 300 |  | 42 | 3,536 | 44% | neuroanatomy |
-| `anatomy/CEREBRUM1 ED.md` | Neuroanatomy |  | 300 |  | 114 | 10,773 | 69% | neuroanatomy ⧉ `anatomy/ASC_DESC PATHWAYS.md` |
+| `anatomy/CEREBRUM1 ED.md` | Neuroanatomy |  | 300 |  | 114 | 10,777 | 69% | neuroanatomy ⧉ `anatomy/ASC_DESC PATHWAYS.md` |
 | `anatomy/CRANIAL NERVES '22.md` | Neuroanatomy |  | 300 |  | 141 | 13,960 | 71% | neuroanatomy |
 | `anatomy/INTRO. TO NERVOUS SYSTEM Real.md` | Neuroanatomy |  | 300 |  | 46 | 5,043 | 62% | neuroanatomy |
 | `anatomy/LIMBIC SYSTEM AND OLFACTORY.md` | Neuroanatomy |  | 300 |  | 41 | 4,088 | 63% | neuroanatomy |
@@ -169,7 +169,7 @@
 | `anatomy/Spinal Cord for 3rd year.md` | Neuroanatomy |  | 300 |  | 40 | 2,826 | 54% | neuroanatomy |
 | `anatomy/Thalamus 2026.md` | Neuroanatomy |  | 300 |  | 48 | 5,634 | 43% | neuroanatomy |
 | `anatomy/The Auditory Pathway.md` | Neuroanatomy |  | 300 |  | 13 | 994 | 46% | neuroanatomy, special senses |
-| `anatomy/1 osteology of the skull.md` | Neuroanatomy | Head & Neck | 300 |  | 129 | 8,235 | 63% | head & neck, musculoskeletal, neuroanatomy |
+| `anatomy/1 osteology of the skull.md` | Neuroanatomy | Head & Neck | 300 |  | 129 | 8,238 | 63% | head & neck, musculoskeletal, neuroanatomy |
 
 ## Biochemistry (56 files)
 
@@ -200,6 +200,7 @@
 | `biochemistry/300-level/BCH 319 Hargreaves2020 Skeletal muscle energy metabolism during exercise.md` |  | 300 Level | 300 |  | 12 | 22,676 | — | muscle physiology, musculoskeletal |
 | `biochemistry/300-level/BCH 339-BCH 319 Special Topics. Second Messenger. PAMO . November .2025.md` |  | 300 Level | 300 |  | 2 | 1,323 | — | general |
 | `biochemistry/300-level/BCH 319 PAMO Special Topics February 2020.md` |  | 300 Level | 300 |  | 28 | 5,350 | — | general |
+| `biochemistry/amino-acid-chemistry/Amino acid and nitrogen metabolism (handwritten notes).md` |  | Amino Acid Chemistry |  |  | 19 | 4,652 | human | amino acids & proteins |
 | `biochemistry/amino-acid-chemistry/BCH 235 AMINO ACID CHEMISTRY.md` |  | Amino Acid Chemistry | 200 |  | 16 | 1,120 | — | amino acids & proteins |
 | `biochemistry/amino-acid-chemistry/BCH 235 –MINO ACID CHEMISTRY MBBS-2023-34.md` |  | Amino Acid Chemistry | 200 |  | 41 | 4,450 | — | amino acids & proteins, gastrointestinal physiology |
 | `biochemistry/amino-acid-chemistry/BIOCHEMICAL BASIS OF INHERITED DISEASES AND MANAGEMENT BCH 228. 2022.md` |  | Amino Acid Chemistry | 200 |  | 60 | 5,973 | — | amino acids & proteins, molecular biology |
@@ -229,7 +230,6 @@
 | `biochemistry/cell-buffer-and-ph/Water, hydrogen bonding.md` |  | Cell Buffer And Ph | 200 |  | 22 | 1,832 | — | general |
 | `biochemistry/lipid-biochemistry/fqtty acid oxidation.md` |  | Lipid Biochemistry | 200 |  | 64 | 5,591 | — | lipid metabolism |
 | `biochemistry/lipid-biochemistry/BCH 239 Lipid Metabolism PAMO new.md` |  | Lipid Biochemistry | 200 |  | 101 | 11,507 | — | lipid metabolism |
-| `biochemistry/nucliec-acid/DNA RNA by DVC.md` |  | Nucliec Acid | 200 |  | 48 | 4,757 | — | genetics |
 | `biochemistry/nucliec-acid/BCH 202 [Autosaved].md` |  | Nucliec Acid | 200 |  | 34 | 2,519 | — | genetics |
 
 ## Community Medicine (19 files)
@@ -277,7 +277,7 @@
 | `exam-questions/mb-300/1000307817.md` |  | MB past papers (300L) | 300 |  | 1 | 328 | — | past questions |
 | `exam-questions/mb-300/1000307820.md` |  | MB past papers (300L) | 300 |  | 1 | 383 | — | past questions |
 | `exam-questions/mb-300/1000307823.md` |  | MB past papers (300L) | 300 |  | 1 | 358 | — | past questions |
-| `exam-questions/mb-300/1000307826.md` |  | MB past papers (300L) | 300 |  | 1 | 202 | — | past questions ⧉ `exam-questions/mb-300/IMG-20251123-WA0006.md` |
+| `exam-questions/mb-300/1000307826.md` |  | MB past papers (300L) | 300 |  | 1 | 202 | — | past questions |
 | `exam-questions/mb-300/1000307829.md` |  | MB past papers (300L) | 300 |  | 1 | 366 | — | past questions |
 | `exam-questions/mb-300/1000307832.md` |  | MB past papers (300L) | 300 |  | 1 | 107 | — | past questions |
 | `exam-questions/mb-300/1000307833.md` |  | MB past papers (300L) | 300 |  | 1 | 200 | — | past questions |
@@ -393,8 +393,6 @@ Canonical file first (most complete by page count).
   - `anatomy/CEREBRUM1 ED.md` (58% vocabulary overlap)
 - **`anatomy/Urinary System.md`**
   - `anatomy/URINARY SYSTEM '25.md` (66% vocabulary overlap)
-- **`exam-questions/mb-300/IMG-20251123-WA0006.md`**
-  - `exam-questions/mb-300/1000307826.md` (46% vocabulary overlap)
 - **`physiology/300-level/PHS 305 -pathophysiology I (MBBS 300L).md`**
   - `physiology/300-level/pathophysiology/PHS 305 -pathophysiology I (MBBS 300L).md` (69% vocabulary overlap)
 - **`physiology/300-level/PHS 311 Pathophs (MBBS 300L).md`**

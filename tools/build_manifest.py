@@ -246,8 +246,10 @@ for path in sorted(glob.glob(os.path.join(ROOT, '**', '*.md'), recursive=True)):
         'chars': chars,
         'tokens_est': round(chars / 4),
         'topics': topics(title, area if course == 'Anatomy' else None, region, course),
-        'source_file': os.path.relpath(src, ANAT_SRC if source_root == 'anatomy-needom-pdfs' else PHS_SRC) if src else None,
-        'source_root': source_root,
+        'source_file': (os.path.relpath(src, ANAT_SRC if source_root == 'anatomy-needom-pdfs' else PHS_SRC) if src
+                        else ('Biochemistry_Notes_Batch3.docx + Biochemistry_Notes_Final.docx'
+                              if 'handwritten notes' in name.lower() else None)),
+        'source_root': source_root or ('anatomy-handwritten' if 'handwritten notes' in name.lower() else None),
         'split_part': f'{split.group(1)}/{split.group(2)}' if split else None,
         'ocr_confidence': None if verified else (round(sum(x['conf'] for x in sc) / len(sc), 2) if sc else None),
         'low_confidence_pages': 0 if verified else sum(1 for x in sc if x['conf'] < 0.5),

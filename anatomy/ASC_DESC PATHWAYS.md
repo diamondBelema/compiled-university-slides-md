@@ -222,36 +222,11 @@ LOBES
 
 ## Page 13
 
-
 SURFACE ANATOMY
 
-+ Membry
+Cerebrum: memory, cognition, language, thought, judgement, reasoning, problem solving, attention, consciousness, hearing, vision, motor, touch.
 
-+ Cagnition s m g
-
-+ Language ' ; LA e
-oo N Suleus
-¢ Judpemaent
-
-¢ Aexsnning
-
-¢ Problem Soving
-
-+ Attantion
-
-¢ GOnsciniEnGns
-
-+ Hoaring
-
- Nisan
-
-¢ Mighor £y _ :
-
-Gyrus i \ Carpus Callosum
-Brainstem
-
-Cerabellum
-
+Labels: Sulcus; Gyrus; Brainstem; Cerebellum; Corpus callosum; Longitudinal fissure; L / R.
 
 ## Page 14
 
@@ -2611,27 +2586,17 @@ EXTRA PYRAMIDAL SYSTEM
 
 ## Page 139
 
+PYRAMIDAL vs EXTRAPYRAMIDAL TRACTS
 
-PYRAMIDAL EXTRAPMRAMIDAL
+**Pyramidal**
+1. Corticospinal tract — voluntary control, body. Lateral corticospinal; anterior corticospinal.
+2. Corticobulbar tract — voluntary control, face, head and neck.
 
-0('0 TRACT ; 7 ) EWSBOSr‘lNAL
-
-L‘A\’
-
-) RET FICUAWS PIvAL
-
-CO A LCUALOLPINAL
-
-o~
-
-— ATIOM
-QRO WATION
-
-.[ : . ;
-3) VL)] tuw.t)—'u\u\g
-Owinwmmz (RACT MANG o> PosrR
-VOLUNI AR (l)le oL “) rLC|O r’le\L/
-
+**Extrapyramidal**
+1. Rubrospinal — fine motor control.
+2. Reticulospinal — medial: contraction, increases tone; lateral: relaxation, decreases tone.
+3. Vestibulospinal — balance and posture.
+4. Tectospinal / colliculospinal — head co-ordination.
 
 ## Page 140
 

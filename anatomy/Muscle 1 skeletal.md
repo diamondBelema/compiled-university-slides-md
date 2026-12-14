@@ -599,30 +599,13 @@ Triad
 
 ## Page 44
 
+[diagram: levels of skeletal muscle organisation]
 
-L Muscie bundie
+Labels: Muscle bundle; Muscle fiber; Nucleus; Sarcolemma; Myofibril; Myofilament; Sarcomere.
 
-l R Chand dilead T
+Sarcomere bands: A band; H band; I band; M line; Z disc; Actin; Myosin; Titin; Nebulin; Myomesin; C protein; Tropomyosin; Troponin complex.
 
-e H Myofibril
-l oy e ™ fine
-° o
-m—
-o
-Myofilaments
-z disc M fine —
-
-\  Myosin / Actin
-
-i tindog ste
-Ught chains
-
-ATP binding skes
-
-Tropanin complex
-
-Actin
-
+Myosin molecule: head; tail; light chains; heavy chain; actin binding site; ATP binding site.
 
 ## Page 45
 

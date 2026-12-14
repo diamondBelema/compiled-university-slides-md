@@ -266,28 +266,8 @@ Active osteoclast with a ruffled border
 
 ## Page 20
 
-
--
-
-- e " a
-~ S —’ - - e -
-- o 1.’5\‘ CED e ey el
-n"z
-: MATR’X\ v 9
-IN LACUNAE y
-- # A °
-— - OSTEOBLASTS
-MARROW — ~ - 3\ —
-SPACE o g - -~
-OSTEOBLASTS 1 P —r.
-C B G TR
-e ey L e T
-L o gt o
-h b
-\\ . - S —
-- ‘ ;
-. o~ o .
-
+[histology micrograph]
+Labels: Bone matrix · Osteocytes in lacunae · Osteoblasts · Marrow space
 
 ## Page 21
 

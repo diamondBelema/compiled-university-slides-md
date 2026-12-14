@@ -1023,19 +1023,11 @@ line
 
 ## Page 66
 
+[photo: skull sutures and surface landmarks]
 
-r v e /Fronlal bone
+Left: Parietal foramen; Sagittal suture; Lambda; Lambdoid suture.
 
-& Parletal toramen '
-
-N .,\' 1‘1‘
-s - \ " o~
-e o == (oronal suture
-L Sagittal suture Y
-= _ p—— i I ek Sl suture
-' Lambdoid suture ‘,ﬂ.‘» ‘ |
-f*( (s e Parital bone
-
+Right: Frontal bone; Bregma; Coronal suture; Sagittal suture; Parietal bone; Vertex.
 
 ## Page 67
 

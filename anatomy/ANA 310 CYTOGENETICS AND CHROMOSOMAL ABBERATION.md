@@ -492,32 +492,11 @@ WHY DO YOU INHERIT HALF OF YOUR GENES FROM EACH
 
 ## Page 31
 
-
 SPERMATOGENESIS AND OOGENESIS
 
-e NV
+Spermatogenesis: primary spermatocyte → (Meiosis I) 2 secondary spermatocytes → (Meiosis II) 4 spermatids → 4 spermatozoa.
 
-Maososos &
-=
-
-'
-
-v
-
-v
-
-\ " L o ."mm M:
-
-e \ i ,..“ 2 ° v
-L A-,:-.‘\ -\ | .); y o
-oh '4¢~ Y
-
-31
-
-vqu&l,m
-; o R
-- e e
-
+Oogenesis: primary oocyte → (Meiosis I) secondary oocyte + first polar body → (Meiosis II) ovum + second polar body.
 
 ## Page 32
 

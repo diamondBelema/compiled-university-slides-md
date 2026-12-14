@@ -341,33 +341,11 @@ Trapezius ;'- :-'
 
 ## Page 22
 
+Superficial versus deep muscles
 
-b
+**Deep muscles:** Splenius capitis, Splenius cervicis, Levator scapulae, Rhomboid minor, Rhomboid major, Erector spinae, Serratus posterior inferior.
 
-Superficial versus deenmuscles
-
-Deep Muscles Superficial Muszles
-
-SpLens (aps —— = Teaputhis
-o --__—-
-
-Splenius CEMos ——— T it Al
-
-"
-
-Levaioe seapulae ——— E— |,
-Rhembeid minge ——— ——— hnfrazpinsgs
-Rhembeld majer =——" = Thed mine
-Erectal §jisae - _____"- TRIES majr
-DEf B podteior mlerio Bt 1111111 [T 1
-o8- Thracolumir fiscla
-
-— Extamal odlique
-
-- miemal ciliue
-
-(I Glirseus medes
-
+**Superficial muscles:** Trapezius, Spine of scapula, Deltoid, Infraspinatus, Teres minor, Teres major, Latissimus dorsi, Thoracolumbar fascia, External oblique, Internal oblique, Gluteus medius.
 
 ## Page 23
 

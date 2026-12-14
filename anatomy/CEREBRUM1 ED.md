@@ -227,36 +227,11 @@ LOBES
 
 ## Page 13
 
-
 SURFACE ANATOMY
 
-+ Membry
+Cerebrum: memory, cognition, language, thought, judgement, reasoning, problem solving, attention, consciousness, hearing, vision, motor, touch.
 
-+ Cagnition s m g
-
-+ Language ' ; LA e
-oo N Suleus
-¢ Judpemaent
-
-¢ Aexsnning
-
-¢ Problem Soving
-
-+ Attantion
-
-¢ GOnsciniEnGns
-
-+ Hoaring
-
- Nisan
-
-¢ Mighor £y _ :
-
-Gyrus i \ Carpus Callosum
-Brainstem
-
-Cerabellum
-
+Labels: Sulcus; Gyrus; Brainstem; Cerebellum; Corpus callosum; Longitudinal fissure; L / R.
 
 ## Page 14
 

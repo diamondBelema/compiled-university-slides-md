@@ -157,6 +157,7 @@
 - METABOLIC REGULATIONS Anthony Fidelis Uwah BSc MBBCh, MSc, PhD Associate Professor — `biochemistry/300-level/Integration of Metabolism BCM 313.md`
 - BCH 339/319 SPECIAL TOPICS Dr E. C. Kalu (Ph.D) — `biochemistry/300-level/MBBS 319.md`
 - INBORN ERRORS OF METABOLISM EKE, IJEOMA N — `biochemistry/amino-acid-chemistry/2. Inborn Errors of Metabolism.md`
+- Amino Acid & Nitrogen Metabolism — handwritten notes — `biochemistry/amino-acid-chemistry/Amino acid and nitrogen metabolism (handwritten notes).md`
 - INBORN ERROR OF METABOLISM BCH 228 ANTHONY FIDEL UWAH MBBCh, PhD — `biochemistry/amino-acid-chemistry/BCH 228 PUMS Inborn error of metab.md`
 - AMINO ACID CHEMISTRYBCH 235 Dr. I.N. EKE — `biochemistry/amino-acid-chemistry/BCH 235 AMINO ACID CHEMISTRY.md`
 - BCH 235 –MBBS Amino Acid Chemistry -2C DIGESTION AND ABSORPTION OF PROTEINS AND PEPTIDES. ABSORPTION AND TRANSPORT OF AM — `biochemistry/amino-acid-chemistry/BCH 235 –MINO ACID CHEMISTRY MBBS-2023-34.md`
@@ -186,7 +187,6 @@
 - PAMO UNIVERSITY OF MEDICAL SCIENCES COURSE TITLE: LIPID METABOLISM COURSE CODE: BCH 239 — `biochemistry/lipid-biochemistry/BCH 239 Lipid Metabolism PAMO new.md`
 - ACYLGLYCEROL Oxidation — `biochemistry/lipid-biochemistry/fqtty acid oxidation.md`
 - STRUCTURE OF DNA and RNA By Dr. Beauty Nwakaku — `biochemistry/nucliec-acid/BCH 202 [Autosaved].md`
-- DNA RNA by DVC — `biochemistry/nucliec-acid/DNA RNA by DVC.md`
 
 ### Community Medicine (19)
 
@@ -1360,19 +1360,11 @@ line
 
 ## Page 66
 
+[photo: skull sutures and surface landmarks]
 
-r v e /Fronlal bone
+Left: Parietal foramen; Sagittal suture; Lambda; Lambdoid suture.
 
-& Parletal toramen '
-
-N .,\' 1‘1‘
-s - \ " o~
-e o == (oronal suture
-L Sagittal suture Y
-= _ p—— i I ek Sl suture
-' Lambdoid suture ‘,ﬂ.‘» ‘ |
-f*( (s e Parital bone
-
+Right: Frontal bone; Bregma; Coronal suture; Sagittal suture; Parietal bone; Vertex.
 
 ## Page 67
 
@@ -17378,32 +17370,11 @@ WHY DO YOU INHERIT HALF OF YOUR GENES FROM EACH
 
 ## Page 31
 
-
 SPERMATOGENESIS AND OOGENESIS
 
-e NV
+Spermatogenesis: primary spermatocyte → (Meiosis I) 2 secondary spermatocytes → (Meiosis II) 4 spermatids → 4 spermatozoa.
 
-Maososos &
-=
-
-'
-
-v
-
-v
-
-\ " L o ."mm M:
-
-e \ i ,..“ 2 ° v
-L A-,:-.‘\ -\ | .); y o
-oh '4¢~ Y
-
-31
-
-vqu&l,m
-; o R
-- e e
-
+Oogenesis: primary oocyte → (Meiosis I) secondary oocyte + first polar body → (Meiosis II) ovum + second polar body.
 
 ## Page 32
 
@@ -24802,36 +24773,11 @@ LOBES
 
 ## Page 13
 
-
 SURFACE ANATOMY
 
-+ Membry
+Cerebrum: memory, cognition, language, thought, judgement, reasoning, problem solving, attention, consciousness, hearing, vision, motor, touch.
 
-+ Cagnition s m g
-
-+ Language ' ; LA e
-oo N Suleus
-¢ Judpemaent
-
-¢ Aexsnning
-
-¢ Problem Soving
-
-+ Attantion
-
-¢ GOnsciniEnGns
-
-+ Hoaring
-
- Nisan
-
-¢ Mighor £y _ :
-
-Gyrus i \ Carpus Callosum
-Brainstem
-
-Cerabellum
-
+Labels: Sulcus; Gyrus; Brainstem; Cerebellum; Corpus callosum; Longitudinal fissure; L / R.
 
 ## Page 14
 
@@ -27191,27 +27137,17 @@ EXTRA PYRAMIDAL SYSTEM
 
 ## Page 139
 
+PYRAMIDAL vs EXTRAPYRAMIDAL TRACTS
 
-PYRAMIDAL EXTRAPMRAMIDAL
+**Pyramidal**
+1. Corticospinal tract — voluntary control, body. Lateral corticospinal; anterior corticospinal.
+2. Corticobulbar tract — voluntary control, face, head and neck.
 
-0('0 TRACT ; 7 ) EWSBOSr‘lNAL
-
-L‘A\’
-
-) RET FICUAWS PIvAL
-
-CO A LCUALOLPINAL
-
-o~
-
-— ATIOM
-QRO WATION
-
-.[ : . ;
-3) VL)] tuw.t)—'u\u\g
-Owinwmmz (RACT MANG o> PosrR
-VOLUNI AR (l)le oL “) rLC|O r’le\L/
-
+**Extrapyramidal**
+1. Rubrospinal — fine motor control.
+2. Reticulospinal — medial: contraction, increases tone; lateral: relaxation, decreases tone.
+3. Vestibulospinal — balance and posture.
+4. Tectospinal / colliculospinal — head co-ordination.
 
 ## Page 140
 
@@ -30777,28 +30713,8 @@ Active osteoclast with a ruffled border
 
 ## Page 20
 
-
--
-
-- e " a
-~ S —’ - - e -
-- o 1.’5\‘ CED e ey el
-n"z
-: MATR’X\ v 9
-IN LACUNAE y
-- # A °
-— - OSTEOBLASTS
-MARROW — ~ - 3\ —
-SPACE o g - -~
-OSTEOBLASTS 1 P —r.
-C B G TR
-e ey L e T
-L o gt o
-h b
-\\ . - S —
-- ‘ ;
-. o~ o .
-
+[histology micrograph]
+Labels: Bone matrix · Osteocytes in lacunae · Osteoblasts · Marrow space
 
 ## Page 21
 
@@ -34870,36 +34786,11 @@ LOBES
 
 ## Page 13
 
-
 SURFACE ANATOMY
 
-+ Membry
+Cerebrum: memory, cognition, language, thought, judgement, reasoning, problem solving, attention, consciousness, hearing, vision, motor, touch.
 
-+ Cagnition s m g
-
-+ Language ' ; LA e
-oo N Suleus
-¢ Judpemaent
-
-¢ Aexsnning
-
-¢ Problem Soving
-
-+ Attantion
-
-¢ GOnsciniEnGns
-
-+ Hoaring
-
- Nisan
-
-¢ Mighor £y _ :
-
-Gyrus i \ Carpus Callosum
-Brainstem
-
-Cerabellum
-
+Labels: Sulcus; Gyrus; Brainstem; Cerebellum; Corpus callosum; Longitudinal fissure; L / R.
 
 ## Page 14
 
@@ -73626,30 +73517,13 @@ Triad
 
 ## Page 44
 
+[diagram: levels of skeletal muscle organisation]
 
-L Muscie bundie
+Labels: Muscle bundle; Muscle fiber; Nucleus; Sarcolemma; Myofibril; Myofilament; Sarcomere.
 
-l R Chand dilead T
+Sarcomere bands: A band; H band; I band; M line; Z disc; Actin; Myosin; Titin; Nebulin; Myomesin; C protein; Tropomyosin; Troponin complex.
 
-e H Myofibril
-l oy e ™ fine
-° o
-m—
-o
-Myofilaments
-z disc M fine —
-
-\  Myosin / Actin
-
-i tindog ste
-Ught chains
-
-ATP binding skes
-
-Tropanin complex
-
-Actin
-
+Myosin molecule: head; tail; light chains; heavy chain; actin binding site; ATP binding site.
 
 ## Page 45
 
@@ -82988,25 +82862,11 @@ Cerebellar cortex
 
 ## Page 29
 
+Cerebellar cortex cont'd
 
-Cerebellar cortex
-cont’d
+Layers: molecular layer; Purkinje layer; granular layer. Underlying white matter.
 
-Paral'e=l hhrey
-
-rl = i e &
-Molecutar laser y 7 Basketoedl
-s - lellale ewl
-
-Puskinge call
-Cimbing ffhrex
-
-Granule c2li
-ol oell
-Py Blkres
-
-EEEKTMEDCE. (DN
-
+Cells and fibres: parallel fibres; basket cell; stellate cell; Purkinje cell; climbing fibres; granule cell; Golgi cell; mossy fibres.
 
 ## Page 30
 
@@ -89278,45 +89138,8 @@ ligament
 
 ## Page 21
 
-
-A ey Sprirmrst
-T fam
-ortaal woarivet O Saredl gl e vl rris & peeels
-
-B R S TR
-
-£ ot e
-F ]
-e
-e
-FENrT S e e
-s i s
-
-;
-I
-.
-.
-i
-
-rrermed
-iy el
-
-e e
-raE Sl O
-
-R iar s
-
-e o el
-
-mrewd T
-gl permdE
-
-ey ar
-Brvraslard  wara
-
-s By i 8
-T ]
-
+[anatomical figure: superficial dissection of the penis and scrotum]
+Labels: dorsal artery of penis; dorsal nerve of penis; spermatic cord; fundiform ligament of penis; dorsal vein of penis; external inguinal ring; ilio-inguinal nerve; external spermatic vessels; external pudic vessels; pampiniform venous plexus; testicular artery; fascia of penis; anterior scrotal vessels; subcutaneous vein of penis.
 
 ## Page 22
 
@@ -112167,33 +111990,11 @@ Trapezius ;'- :-'
 
 ## Page 22
 
+Superficial versus deep muscles
 
-b
+**Deep muscles:** Splenius capitis, Splenius cervicis, Levator scapulae, Rhomboid minor, Rhomboid major, Erector spinae, Serratus posterior inferior.
 
-Superficial versus deenmuscles
-
-Deep Muscles Superficial Muszles
-
-SpLens (aps —— = Teaputhis
-o --__—-
-
-Splenius CEMos ——— T it Al
-
-"
-
-Levaioe seapulae ——— E— |,
-Rhembeid minge ——— ——— hnfrazpinsgs
-Rhembeld majer =——" = Thed mine
-Erectal §jisae - _____"- TRIES majr
-DEf B podteior mlerio Bt 1111111 [T 1
-o8- Thracolumir fiscla
-
-— Extamal odlique
-
-- miemal ciliue
-
-(I Glirseus medes
-
+**Superficial muscles:** Trapezius, Spine of scapula, Deltoid, Infraspinatus, Teres minor, Teres major, Latissimus dorsi, Thoracolumbar fascia, External oblique, Internal oblique, Gluteus medius.
 
 ## Page 23
 
@@ -127157,6 +126958,505 @@ Which are all excreted in the urine
 ## Page 15
 
 [image-only slide — 0 image(s), no extractable text]
+
+---
+
+<!-- biochemistry/amino-acid-chemistry/Amino acid and nitrogen metabolism (handwritten notes).md -->
+## Amino Acid & Nitrogen Metabolism — handwritten notes
+
+> Source: `Biochemistry_Notes_Batch3.docx` + `Biochemistry_Notes_Final.docx` · 19 sections · text 19 · OCR 0 · human-verified transcription
+
+> Transcribed from the handwritten amino-acid metabolism notes. Section breaks follow the
+> gaps in the original pages (31 scanned pages); the scans themselves are staged outside the repo.
+
+
+## Section 1
+
+The function of the liver to detoxify is not carried out. Hence NH₃ can not be effectively converted to urea. Hence hyperammonemia
+
+Search up → Central Dogma
+
+In phenylketonuria there is deficiency in PAH hydroxylase. Hence phenylalanine can't be converted to tyrosine. There will be an accumulation of phenylalanine. But there won't be deficiency of tyrosine because it's an essential amino acid. Hence, either way, it's gotten from diet
+
+Melanin is not an amino acid. Hence can't be gotten from food. It can only be gotten from tyrosine via the action of tyrosinase. The problem with albinism isn't lack of melanocytes. So an albino and a normal person have the same amount of melanin
+
+In alkaptonuria, the homogentisic acid on exposure to air is oxidized to form dark coloured substance
+
+7th July 2026
+
+ASPARTATE FAMILY
+
+It includes 4 essential amino acids: methionine, threonine, lysine and isoleucine and 2 non-essential amino acids - aspartic acid and asparagine. While the essential amino acids are synthesised via a branched pathway from aspartate and are commonly known as aspartate-derived amino acids. Most plants, bacteria and fungi have enzymes for their biosynthesis. If the essential amino acids [page edge]
+
+a. Aspartate Biosynthesis
+
+The transamination of [illegible] by aspartate transaminase ([illegible])
+
+
+## Section 2
+
+Precursors of histidine: PRPP → 5 carbon; ATP → 1 carbon atom [illegible]; glutamine → 2 nitrogen atom
+PRPP isomerase → PRPP
+
+5-phospho[struck][illegible] 5-aminoimidazole-4-carboxamide ribonucleotide (AICAR)
+glutamate + glutamine → glutamine amidotransferase
+→ connection to purine biosynthesis
+Imidazole glycerol phosphate
+→ imidazole phosphate dehydratase
+Imidazoleacetal-3-phosphate
+glutamate → phosphate snu[?]transferase
+L-histidinol phosphate
+→ histidinol phosphatase
+Histidinol
+NAD⁺ → histidinol dehydrogenase
+Histidine
+
+things to note
+In purine synthesis: PRPP + glutamine —→ 5-phosphoribosylamine
+In the 3rd reaction, the N1 of AIR will condense with C4 of [illegible]
+The rate limiting step?
+At point of AICAR is where AICAR is formed
+To get AICAR - glutamine has donated another nitrogen atom / catalyzed by glutamine amidotransferase
+Histidinol ———> Histidine
+→ the AICAR is of the point where imidazole is formed
+Thus pathway is pro[d]ominant in plant, fungi, bacteria
+So it's largest essential [illegible]
+
+
+## Section 3
+
+PRFAR isomerase —→ PRFAR — glutamine amidotransferase → AIRCAR
+SAICAR — SAICAR transferase → AIRCAR (formate) → connection with purine synthesis
+SAICAR = 5-aminoimidazole carboxamide ribonucleotide [5'-[illegible]]
+
+The CHORISMATE FAMILY → shikimic pathway
+
+Phosphoenol pyruvate condenses with erythrose-4-phosphate
+Phosphoenol pyruvate + erythrose-4-phosphate
+→ 2K3DDA synthase
+2-keto-3-deoxy-D-arabinose heptulosonate-7-phosphate
+NADP⁺ Pi → dehydrogenase synthase
+3-dehydroquinate
+H₂O → 3-dehydroquinate dehydratase
+→ 3-dehydroshikimate
+NADPH H⁺ → shikimate dehydrogenase
+→ Shikimate
+→ shikimate kinase
+→ Shikimate-3-phosphate
+PSP → 5-phosphoenol pyruvate shikimate-3-phosphate / phosphate synthase
+→ 5-enol pyruvate + shikimate-3-phosphate
+→ Chorismate
+
+[marginal note, partially cut off]
+
+
+## Section 4
+
+Anecdote for amino acid nitrogen metabolism
+
+If I eat a large plate of chicken and beans, my body uses some amino acids to build proteins but here's what happens to all the nitrogen the body cannot store?
+
+- Revision
+- Lysine, threonine and proline are not transaminated
+- AST, ALT are induced by glucocorticoids which favour gluconeogenesis
+
+Oxidative deamination occurs in the liver mitochondria contain glutamate dehydrogenase that deaminates glutamate to α-ketoglutarate. Hence, all amino acids are transaminated to glutamate
+
+Read up the nitrogenase complex
+
+Nitrification: Ammonia to nitrates
+Step 1: Oxidation of ammonium to nitrite
+Nitrosomonas & Nitrosococcus
+
+Nitrogenase
+Dinitrogenase and dinitrogenase reductase
+Dinitrogenase reductase picks up electrons and gives the electrons to dinitrogenase one at a time
+The electrons come to the reductase via flavododin or [illegible]
+[illegible] + H will be replaced. If their bonds is ATP. The [illegible]
+ATP job is to [illegible] binding energy to lower the [illegible]
+When dinitrogenase reductase gives off the electrons, the enzyme is [illegible] but to its original state. ATP is [illegible]
+
+
+## Section 5
+
+c. Arginine biosynthesis: Glutamate is condensed with acetyl-CoA to yield N-acetylglutamate. It's catalyzed by acetylglutamate synthase
+
+Glutamate + acetyl CoA
+↓ acetylglutamate synthase
+H-acetylglutamate
+ATP → ADP ↓ H-acetylglutamate kinase
+N-acetyl-γ-glutamyl phospate
+↓ H-acetylglutamate dehydrogenase
+N-acetylglutamate-γ-semialdehyde
+↓ aminotransferase
+H-acetylornithine
+↓ H-acetylornithine [illegible] (removes the acetyl group)
+
+[Part of Urea cycle]
+Ornithine + Carbonyl phosphate
+→ OTC - ornithine transcarbamylase
+Citrulline
++ Aspartate
+ATP → [arginino]succinate synthetase
+Argininosuccinate
+→ fumarate
+→ Arginine
+
+Proline
+(structure: H2C—CH2 / >HC>—C-COOH / H)
+
+PYRUVATE FAMILY
+
+a. Alanine biosynthesis: It is produced from the transamination
+of pyruvate.
+Read up glucose-alanine cycle
+
+
+## Section 6
+
+Aspartate semialdehyde / Aspartate precursors [illegible] referring to the [illegible]
+
+d. Threonine biosynthesis
+
+A: Aspartate β-semialdehyde
+NADPH → Homoserine dehydrogenase → Homoserine (NADP)
+ATP → Homoserine kinase → O-phospho-L-serine
+↓ Threonine synthetase
+Threonine
+
+Read up on isoleucine and methionine
+
+A Schiff base is a chemical link between nitrogen and carbon formed by reacting an amine with an aldehyde or ketone. It allows enzymes to hold molecules in place while driving chemical change
+
+PLP is a cofactor
+
+Almost all PLP-dependent reactions begin when PLP's aldehyde group forms a Schiff base with an enzyme's lysine amino acid. This starting bridge is called the internal aldimine
+
+[Research more]
+
+
+## Section 7
+
+22nd June, 2026
+
+Biosynthesis of amino acids
+
+The two main nitrogen donors → glutamate and glutamine
+Plants and microorganisms can synthesize all 20 amino acids while animals and humans can only synthesize some and obtain via diet
+However the carbon backbones of these molecules are derived from core metabolic pathways especially from glycolysis, pentose phosphate pathway and citric acid cycle
+The amino group is usually introduced via transamination and ammonium reactions utilizing compounds such as glutamate and glutamine → amino group donors
+
+Precursor families
+The 20 standard amino acids are grouped into 6 biosynthetic families based on the central metabolite that provides their carbon skeleton
+These major precursor groups and their derived amino acids are
+1. 3-phosphoglycerate family: This glycolytic intermediate is oxidized and transaminated to form serine, which is converted to glycine and cysteine
+2. α-ketoglutarate family: Glutamate is synthesized directly from α-ketoglutarate and ammonium by reductive amination From glutamate, glutamine can be produced (by catalytic [illegible]). It will also produce purine and arginine. Arginine is conditionally essential in children but in adults it's nonessential. [in] sickness is [especially in sick]
+3. Aspartate family: Oxaloacetate is transaminated to form aspartate. This serves as a precursor for lysine, methionine, asparagine, threonine
+4. Pyruvate family: Pyruvate is the direct precursor for alanine. It also undergoes a complex pathway to give branched-chain amino acids i.e. isoleucine, leucine and valine
+5. Phosphoenolpyruvate phosphate family: Phosphoenolpyruvate and erythrose phosphate combine to form chorismate which branches into aromatic amino acids i.e. phenylalanine, tyrosine and tryptophan
+
+
+## Section 8
+
+8th July 2026
+
+Urea Cycle
+Ornithine leaves the mitochondria of simple diffusion (or [illegible])
+In reality, there's a transport [illegible]
+
+Functions of urea cycle
+- To detoxify ammonium produced during amino acid metabolism
+- To convert ammonium into urea for self-excretion
+- To maintain nitrogen balance
+- To prevent hyperammonemia
+- To link amino acid metabolism and TCA cycle
+Glutamate is the only amine that can undergo oxidative deamination
+
+Sources of NH₃
+- Oxidative deamination of glutamate
+- Deamination of other amino acids
+- Catabolism of purines and pyrimidine (from nitrogenous bases)
+- Intestinal bacterial metabolism
+- Renal metabolism of glutamate ([struck: renal medulla])
+
+Site for urea cycle: liver
+Subsite: mitochondria and cytoplasm
+
+This CO₂ and NH₃ co
+Carbonyl phosphate synthetase I is only active when the need arises. It's activated by N-acetylglutamate - generated by metabolism of proteins.
+
+Overall urea cycle reaction
+NH₃ + CO₂ + Aspartate + 2H₂O + 3ATP → Urea + Fumarate
+
+Regulation of urea cycle
+It occurs in two levels ... look at the slide.
+
+Why is there hyperammonemia in liver failure?
+- Protein turnover: When the liver fails, there is failure of breakdown of [struck]ammonia. Hence, the protein which [is?] the system is ... (check this up)
+
+
+## Section 9
+
+Metabolism of Aromatic Amino Acids
+Personal Study
+
+Arginine
+Arginine is glucogenic. In the urea cycle, arginine splits into urea and ornithine. Ornithine is then transaminated to glutamate semialdehyde and then to glutamate
+
+Arginine — arginase → Urea
+Ornithine
+→ glutamate semialdehyde (glutamate dehydrogenase)
+→ Glutamate
+
+Glycine cleavage system
+Glycine → glycine decarboxylase (PLP)
+CO₂
+Amino methyl group
+THF / lipoamide
+→ Ammonomethyltransferase / Methylene THF synthetase
+→ Reduced lipoamide
+NAD⁺H → lipoamide dehydrogenase → NAD⁺
+
+Serine → serine dehydratase → pyruvic acid
+→ H₂O + NH₃ → Pyruvate
+
+Alanine is considered as the glucogenic amino acid
+→ Talk on glucose alanine cycle
+
+
+## Section 10
+
+Write on the defect of PLP on amino acid metabolism
+[Pyridoxine deficiency]
+
+Cysteine is glucogenic - why?
+
+Cysteine — PLP / transamination → Beta-mercapto pyruvate → Pyruvate
+
+Aspartate [β/γ]-semialdehyde
+H₂O → [DPP] synthase
+2,3-di[thiol]-di-picolinate
+NADPH → DHP reductase
+Tetra-phospho-[?]
+Glutamate + α-ketoglutarate → diaminopimelate carboxy[transferase]
+Di-aminopimelate
+↓ diaminopimelate isomerase
+Meso-diaminopimelate
+CO₂ ↓ diaminopimelate decarboxylase
+Lysine
+
+
+## Section 11
+
+[Intro/inborn errors of metabolism]
+
+F: Phenylalanine
+[BH4] → phenylalanine hydroxylase / tyrosinase
+Tyrosine
+BH4 → tyrosine hydroxylase
+Read up on catecholamines
+L-DOPA
+Melanin / Tyrosinase
+Vit B6 → L-DOPA decarboxylase
+Dopamine
+Vit C → DOPA B - decarboxylase
+Norepinephrine
+SAM → N-methyl transferase
+Epinephrine
+
+
+## Section 12
+
+Chorismate — Prephenate synthase → Prephenate
+
+Left: NADH → prephenate dehydrogenase → phenylpyruvic acid → glutamate / α-ketoglutarate → tyrosine (aminotransferase)
+Right: prephenate dehydratase → phenol pyruvate → glutamate (struck through) phenylalanine
+
+Synthesis of Tryptophan from chorismate
+
+Chorismate
+Glutamine / Glutamate → Anthranilate synthase → Anthranilate
+PRPP / PPi → Anthranilate phosphoribosyltransferase → 5′-phosphoribosyl anthranilate (PPA)
+→ phosphoribosyl anthranilate isomerase → 1-(o-carbox [illegible])-1-deoxy [ribose]-5-phosphate (CDFP)
+→ Indole-3-glycerol phosphate synthase → Indole-3-glycerol phosphate (IGP)
+Glutamate / glyceraldehyde-3-phosphate → Tryptophan synthase (α-subunit) → Indole
+Serine → H₂O → Tryptophan synthase (β-subunit) → Tryptophane
+
+
+## Section 13
+
+The process involves few
+
+Reductive amination: a reaction [involves?] the amine donor is [?] is catalyzed by the enzyme glutamate dehydrogenase
+
+α-ketoglutarate + NH₃ → glutamate dehydrogenase → glutamate
+
+Another reaction takes place in microorganisms that is catalyzed by glutamate synthetase. The amine donor is not ammonia but glutamine → catalytic ammoniation
+Whether it is formed by glutamate synthetase, glutamate dehydrogenase or transamination reaction. That glutamate can accept a α- [?] ammonium to form glutamine in this reaction, catalyzed by glutamine synthetase which requires manganese as a cofactor
+
+Glutamate + NH₄⁺ + ATP → [Mn²⁺, glutamine synthetase] → glutamine + ADP + Pi
+
+Asparagine synthetase catalyzes a reaction similar to that of glutamine synthetase but uses glutamine instead of NH₃ to get asparagine. Either NH₃ or glutamine
+
+Aspartate [?] Asparagine synthetase → Asparagine
+
+
+## Section 14
+
+Essential amino acids
+PVT TIM H? - Leucine
+[illegible]
+
+Questions
+- What is transsulfuration
+Transsulfuration is a chemical process in the body that moves sulfur from one amino acid (containing sulfur) to another. It converts homocysteine into cysteine
+Methionine produces homocysteine
+Cystathionine-B-synthase (?) — catalyzes the transfer of a sulfur group from homocysteine to serine to form cystathionine. This step needs vitamin B6
+Cystathionine-8-lyase splits cystathionine to create cysteine and homoserine
+
+Continuation of biosynthesis of amino acids — 24th June, 2026
+
+α-Ketoglutarate family
+9. Glutamate biosynthesis: Glutamate can be synthesized by 2 distinctly different reaction pathways. Glutamate can be synthesized by reductive amination of α-ketoglutarate catalyzed by glutamate dehydrogenase [in one reaction]. In the second reaction, glutamate is formed from α-ketoglutarate by aminotransferase reaction. Here, the amino nitrogen above is donated by a number of different amino acids than [illegible]. Glutamate is a general collector of amino nitrogen.
+
+b. Glutamine biosynthesis: Glutamine is synthesized from [continues past page edge]
+
+
+## Section 15
+
+Catabolism and Metabolism of Phenylalanine, Tyrosine
+
+Phenylalanine
+(BH4) / tetrahydrobiopterin — phenylalanine hydroxylase
+Tyrosine
+α-ketoglutarate — Tyrosine transaminase → 4-hydroxyphenylpyruvate
+→ O₂ → homogentisate → 2,2-homogentisate dioxygenase → 4-maleylacetoacetate (cis)
+→ maleylacetoacetate isomerase
+→ Fumarate
+→ Acetoacetate
+
+Breakdown of the reactions.]
+In step 1, OH group is added to phenylalanine at the p-position
+Tetrahydrobiopterin is a cofactor but not an [??] vitamin
+The phenylalanine hydroxylase can be considered as a mixed function monooxygenase. Thus it is because it uses 2 molecules of O₂. 1st molecule of O₂ is added to phenylalanine while the 2nd molecule is used to produce H₂O
+NADPH is acting to reduce [?] got back tetrahydrobioprotein
+Know the difference between mono-oxygenase and di-oxygenase
+Dioxygenase as in 3rd & 4th reaction uses 2 molecules of O₂ at once
+Vitamin C (Ascorbic acid) is used in the 4th reaction. It is [?]folfed to dihydroxyascorbate
+[2-homogentisate dioxygenate is dependent on copper, hence ascorbic acid keeps copper in the reduced form
+
+Phenylalanine is both from fumarate and acetoacetate family
+Hence both glucogenic and ketogenic
+
+
+## Section 16
+
+All these catabolism happens to the carbon skeleton
+what happens?
+The liver removes NH₃ from NH₃ reacts with α-ketoglutarate and forms glutamate. Glutamate now becomes amino carrier
+[Firstly, amino group is transaminated and then goes into the urea cycle]
+
+How end for further explanation
+
+A AA₁ + KA₁ ⇌ AA₂ + KA₂
+
+Acetyl CoA + Acetyl CoA → Acetoacetone
+
+14 amino acids are mostly glucogenic
+4 are both glucogenic and ketogenic
+2 are mostly ketogenic amino acids → Leucine and Lysine
+
+Glucogenic (search up the remaining)
+- Histidine
+- Glutamate
+- Glutamine
+- Arginine
+- Proline
+- Threonine
+- Aspartate
+- Asparagine
+- Alanine
+- Serine
+
+Both glucogenic & ketogenic
+- Tryptophan
+- Phenylalanine
+- Tyrosine
+- Isoleucine
+
+
+## Section 17
+
+Transamination reaction. Transfer of an amino group from an amino α-keto acid to form another amine acid and α-keto acid. The enzymes are aminotransferases such as AST and ALT which are diagnostic enzymes.
+Oxidative deamination. It's the removal of an amino group in the form of ammonia from an amine acid.
+The ammonia produced is used as a buffer in the [?], then enters the urea cycle
+
+Research for overview of nitrogen metabolism
+- Add referencing in slide.
+- Add importance of nitrogen to plants and animals — [?] general
+- Clinical relevance
+- Genetic relationship to nitrogen metabolism
+- Ways nitrogen is utilized and expelled (maintained in the atmosphere)
+
+Plants Introduction
+Nitrogen is a major element that is widely distributed in plant and animal physiology and metabolic processes.
+Functions:
+Plants:
+- Uptake of N in plants is associated with the inorganic N uptake with nitrate (NO₃⁻) and ammonium (NH₄⁺) from the soil.
+
+Nitrogen cycle
+From Chat GPT
+- Define nitrogen metabolism and its importance
+- Nitrogen cycle in plants and uptake by man/how is nitrogen taken into the body (Nitrogen fixation and cycle)
+- Removal of nitrogen from the body
+
+
+## Section 18
+
+All these process ensure nitrogen balance and equilibrium
+Nitrogen balance. Relationship between nitrogen intake and nitrogen loss
+- Positive nitrogen balance happens when nitrogen intake is greater than nitrogen loss. The body is building more protein than it breaks down. The body is in an anabolic state. Examples, in pregnancy, high protein intakes, children, adolescence, recovering from illness. High muscle tissue growth, repair and protein synthesis
+- Negative nitrogen balance. This happens when nitrogen loss is greater than nitrogen gain. The body is breaking down more protein than it is building. The body is in a catabolic state. It occurs in starvation, prolonged illness or protein deficiency(?). It can cause weight loss, muscle wasting and weak immunity
+- Nitrogen equilibrium occurs when nitrogen intake is equal to nitrogen loss
+
+Importance of nitrogen
+- Biosynthesis of nitrogen-containing components (nitrogen from amino acids is used to synthesize)
+- Nucleotides
+- Heme
+- [Neutrophillsters?]
+- Hormones
+- Creatine
+- Purine and pyrimidine
+
+[Cori's cycle
+In the muscle: When muscle breaks down amino acids for energy, they produce ammonia which is transferred to a carbon skeleton, pyruvate to produce alanine.
+Alanine is transported in the bloodstream to the liver
+In the liver, alanine is converted back to pyruvate. the nitrogen [?]
+
+
+## Section 19
+
+Threonine is an essential amino acid. It does not directly transaminate, but undergoes deamination forming α-ketobutyric acid
+
+Threonine — Threonine dehydratase (NH₃) → α-ketobutyric acid → (CO₂) → Propionyl CoA → Succinyl CoA
+
+Threonine is ketogenic and glucogenic
+
+Threonine — Glycine
+Threonine — aldolase → Acetaldehyde — acetoloyl dehydrogenase → Acetate
+(Ketogenic)
+
+Methionine — Methionine regeneration / Production of homocysteine
+Methionine → methionine adenosyltransferase (ATP, PPᵢ+Pi) → S-adenosylmethionine → methyltransferase → S-adenosyl homocysteine
+Homocysteine — homocysteine methyltransferase (with vitamin B₁₂ as coenzyme) → Methionine
+
+Methionine is glucogenic because of formation of propionyl CoA and cysteine from homocysteine
+
+Homocysteine + Serine
+→ PPi / Cystathionine beta synthase → H₂O
+Cystathionine — H₂O → Cystathionine γ lyase
+Homoserine → α-ketobutyric acid → CO₂ → Propionyl CoA
+Cysteine
 
 ---
 
@@ -142668,832 +142968,6 @@ t-RNA transfers activated amino acid, to the site of
 protein synthesis.
 r-RNA are mostly present in the ribosomes, and
 responsible for stability of m-RNA.
-
----
-
-<!-- biochemistry/nucliec-acid/DNA RNA by DVC.md -->
-## DNA RNA by DVC
-
-> Source: `DNA RNA by DVC.docx` · 48 pages · text 0 · OCR 48
-
-
-## Page 1
-
-R
-= 3
-,f i 1 torms which are double stranded helica| tructures. Character
-% | the three form S are depicted in the table below
-‘ ;
-| l ‘
--I \\
-' g
-’ -~ 9
-‘\c ) i “ PRI L S
-- ! CWE .l L5 » :
-
-## Page 2
-
-= s
-i
-4\
-/ -
-
-## Page 3
-
-’ i J — : . \.\ \\\ -
-y— - . - _ - . , < . \\ N
-e SRR >, .
-/ B
-3 )
-4 19
-348
-b o ® > vISNS |
-
-## Page 4
-
-: DNA/RNA ¢ ONFORMATIONS
-|
-3 Hoogs_telen Base Pairing, Rotation around the C1.y
-' glycosidic bond between the deoxyribose SUBar and base o !
-} | allows different orientations of AT and GC base pairs. The i 7‘
-| Normal "antj" orientation allows “Watson-Crick" (WC) ba "‘-‘- v*.'\“
-| Pairing between AT and GC base pairs, while the altered e ol
-| rotation allows "Hoogsteen" basa pairs. ’ R | \)
-4 ) ;;‘ * Hoogsteen base pairing is usually observed when DNA i } *‘\ "1
-o lik‘_'d distorted by interactions with bound proteins or by 1 |
--3 27 Intercalating drugs, 1 \
-\ I g L‘
-ks §i‘-‘ 0 G o b gy VS —
-A i
-
-## Page 5
-
-. o et ’_,"T. ,;”—’ '!"‘x\\
-| - - e
-| - /.’/4 ~
-g - - =
-— ,/4 , - r . : .
-Q TR o e "‘7-‘13‘ e > .
-i . & e iy _L 4 b |
-o _— <Ny -:N S . i, =t d
-L : 3 iy
-/ E— A -
-K .:v:-“"'-“ »“'ﬂ
-r = DNA <11
-le o= :‘ AL "‘Lﬁ‘ I
-| LS A LW § - AAA
-f F0Metimes + ‘ )
-5 et '“E\)_‘h\e 553;&"‘:*»—1’\,,‘\ R -
-_=\:],.“E”1T--~—~j» : == UIderp A nuclan & :vl'
-" -aliiu n rhilalsY gt ) .
-‘ Sl — oo idNAOm, 35 1S accr e d ¢ g L e
-. I0lecules. Thees St s =i e QAN g,
-i ¢ CHUCHorMmesS. mire WIVEI LA repeats that ! e,y
-L3 g2la E\ '\‘:, — ~ ‘ A l‘c\i ECAT ner | 1 "
-i WAPIEX UNA CoOniformations and di ; vpLINrame e
-3 e < . Ui, dnd direct repeats &
-CEsS HiSpaired structyres |
-RS s Rlirt £ "
-1 ) CRUCIFORM DNA. ‘
-. SRR 1 VI
-PalINArMmMIe Ar Sn e et < 3
-) 1 tNat reads the same frnn e e |
-) -aus UiTsdme imom the 5" to 3'in either o b
-aach cingol <iTa { thusf [ et
-<dlil Singie sifrana, thus formi NE TWO Ramrpin-like ¢
-. - N - i} } =
-) >—= Unpairea pases at their tips
-) |
-a4
--
-
-## Page 6
-
-A S
-[ — = 3
-:";‘\ ” \
-- . B R . N
-‘ y _‘ = .,—.;-"._- < 2 ~an
--~ S — T \ e -
-| ==
-! ) ™ atN \D RN 2 A 3 ; .
-, UNA SUPER( OIL CONFORMAT |ONC 4
-i ‘r DNA arms, and two relatively short hairpin armet '
-'OUr-way junction, where the nucleobases in an
-1 . : ‘ T
-[N i
-1
-Y *‘ :
-. |
-) Y
-g" ‘
-%
-‘.
-—
-o e — o
-
-## Page 7
-
-: — ' : . N
-\ <
-\‘\
-_— ‘\ .
-- // =
-- e .
-RS " -g4lalory feglons; \,q‘lm:h suggests that they
-* TRIPLEX DNA STRUCTURE. ‘
-N€ A-1 and G-C base Pairs in canonical B-form \ \ ’
->everal hydrogen bond donor and acceptor groups l}
-O Torm base triads that are unit blocks of tripl W
-H b, .
-t
-= |
-1|
-|
-|
-|
-o
-. —
-
-## Page 8
-
->
-DNA SUpE " \%\ N
-ERCO|L CONFORMAUONS O\
-R Nyd-type
-\ N Intramoleculyy iplax
-\\\_,.1' '-“'\Tw\\ ‘
-Y o, b |
-* Triplex DNA mMay be formed Intermolecularly, between a ! ‘
-duplex target and a third oligonucleotide strand. It may also (1 - l’ A
-form Intramolecularly in supercoiled DNA within a Pv-py & |
-. S€quence of mirror repeat symmetry. < ﬁ\
-
-## Page 9
-
-UNA Sup ERCOIL CONFORMAT IONS
-: Supercoi\ed DNA structures sych a5 cruciform and triple
-\QE\‘_CEtS ?t“m?w cz‘\stant Segments of the pNA double helix 1o
-€ \ntertwined,
-* This juxtaposition of different segments of the DNA i«
-believed tg enhance varigus gene functions such as
-replicatian, transcription and recombination where easier
-access to Participating RNA strands OF proteins are made
-possible
-* SUPPED-STRAND or MISPAIRED DNA STRUCTURES
-~f 1 41NsS a numhecr oof r("l“t'lr’!i
-* When a segment of DNA contains a numb r' el
-nucleotides that repeats many times, “'.jér'f. a v\\ ‘3\:’)"
-or “slipped” fashion.
-
-## Page 10
-
-}K\.
-1N
-ek AR i
-5 LR /
-/
-| \ A ‘
-
-## Page 11
-
-#‘ —o TN 4 1
-— \'i 77.» ;
-) i ( : il‘\\ - ,.-‘l .
-C 0 GOee ‘ -
-— L v =% v‘ ~ ﬁjv » '
-R Stiect~Fhnd_ it Al e Lie QIR
-p N m“““:‘;ﬁj‘;ﬁ;f - — R
-3 -.' .‘,"' \ % - & "
-' QLQJ‘M PO BB Virbe o —
-; v $ —
-
-## Page 12
-
-| \
-
-## Page 13
-
-_ —
-o ~ /__//4/_, . /
-- - - e > \‘ ~
-3 - »;’ / - \7‘\'~
-o ,;—-'7._ - \
-; | \ ~
-e qpﬂ\t\t[’“—ﬂj(\n 1@ doniki A A
-T § Il\.LlOﬂ H1IQ Thej COj POne ICSingle of
-‘ | st In \‘\“‘D‘"" AL, O u'"‘.:;‘\:‘:~ 1N ¢ |
-.
-, ‘ FETCNromicity of U€naturation, Denatured pa
-N ‘o A tircal o cnrl % {1 i |
-'<ased optica| absorbance by the disor, ! |l
-! LA™ | -\_ Ol ~.\_!1';,\- allon l I
-N
-~ by il
-= T '
-\
-
-## Page 14
-
-Vielting 1. N\ \\'
-{
-e
-g mperature (Tm) of DNA \\ N\
-* The two Strang
-S of any DNA | .
-‘ temperature fange ang the rmgzgl:rlwi ;er;:rattes R
-| the ‘melting temperature’ (v.) g N y
-mi- i
-! "[f)f;\leAvalue of Tm is depeedent On the hase COMposition of the
-| anei salt eoncentratuon of the Solution, DNA rich in GC -'
-' base Pairs hav!ng 3 H~b0nds, melts at 5 higher temperature |
-Fhan that rich N A-T pairs With 2 H-bongs. Also, a ten-folg '( .
-1 INCreasein Monovalent Cation concentratjop, Increases by ] B
-| | . 16.6°C. (see Fig. from Univ of Wyoming Website) :
-h I | * This is because the cation Neutralizes theinterchain repulsion . ‘
-V L4 = between the negatively-charged Phosphates of the P . " ~
-B il "‘V‘ A phosphodiester backbone of the strands, ’ ‘!
-| M oorsgeese
-
-## Page 15
-
--
-% -
-B » B =
-}.(’ t: § ;; \\_‘:\ |
-} i ; R - I — \ :
-| } ‘ E' | ¥ a . g \ |
-‘ T \
-. .‘ -’: ' ' ! F )
-
-## Page 16
-
-Ciling Ta
-g Te MPeratyra (T.) of .
-100
-0
-! 8 80 |
-i Q..) |
-I‘ :-517 40 . - ;\
-i 3’ 20 |- * )
-e A o % 1) |
-. Wy . ° Shes = 1 |
-
-## Page 17
-
-mI (T-) of DNA . +|
-Renaturation.
-> Separated Strands of DNA (or DNA~RNA), will automatica“y
-€Nature o rfassociate When 4PPropriata emperatyre or
-physiologic salt cONcentrations are achjeyeq. Such '&annealing
-Process js SOMmetimeg calleq: “hybridization"
-|
-AN
-\' I» : .
-1 1
-
-## Page 18
-
-e ’/. -
-= NUCLE| o ACIDS HYDROLYSIS
-= s Nuclem qcids @an he hydrolyzed by acigs and baseg or
-B P enzvmatlcally.
-‘ * For milg acid hydrolysis (pH 3), the . ycosidic bong of purine
-| ‘ gly
-‘ Ll | NUcleotige IS selectively Cleaveq tq yield an apurinjc
-polynucleotide.
-e T . Hydroiytic Productjon, ofapyrimidinic Polynucleotide however |
-& R " < requires the use ofhydrazine. \'
-g Bt S ; gherter ature (6 ‘ |
-b * For stropg| acidic solutions 3 alhlbfk”mp,erd Ry \
-: "'# ‘JOCII~ 175 gC\)( both RNA and DNA are hydrolyzeq Do ”““‘-'II!UW .
-. | COmponents, |, addition, cytosine * deaminated to urae J
-- ‘~"-',‘;
-% P ]
-3 ., N e
-v i~ IRy _— - \
-_VM_-“_V_’“
-f\
-
-## Page 19
-
--~ N\J\_.LU& ACIDS HYDROLYSIS
-i ] * For alkaline hvdro\ysis of nuclejc acids, DNA is More stable 1o
-o hydro\ytic cleavage of the phosphodiester bond between
-i 3 nuc\eotides, than RnA
-F | | " Thisis becayse of the presence of the 2-hydroxy| Broupin.
-| - | ribase SUSar of RNA which IS susceptible to bydrolytic attack i
-(| basic solution,
-= ] ‘ * The Product is 2',3'-cyclic Mmonophosphate derivative of H}},: '
-F3 | Nucleotide which is hydrolyzed to the 3’<m0n0phoipa‘e e \ k
-A A ? 2’-monophosphate derivatives respectively, as shown in the \‘,‘
-| 1 e | fisure (Univ. of Wyoming Website) - (
-I P 'S — \
-| 4 .’; i A
-N . 8 - ~—,’
-[ —
-
-## Page 20
-
-N i .‘:‘./_':){4 g
-—— e > > 1—"?::"\‘
-L = y
-:--'."r'/f
-e - | |~
-- _ g L S AN r\K” | \\ Hvnn
-| ; (SIS NG
-3 Y
-. “0=pmb
-i ¥ —Pun( | VPm
-i 0 i
-' ‘1 ; T dlgde o g
-‘ ‘l)“"/g W mb?:ph::;?\l" 'lm i’ (‘.»i/':\h" 1 .
-t/H N durtvutive ANk K oy \
-R\ 4 ! H \—[v { “\v .
-‘ “w H Q0 [\) | I Nt
-» - 8 ™\ \4’ 0 0 | T .
-R N ? - .Q:‘H “OM _or"\ - £ ‘I
-ALy [\) Q=p=m | - .
-;. e Ty o (£ 1 0 } |
-B R N | : \
-R 04 Sher TN
-b i - i._'jlfgr‘ "<‘| ‘\/‘] !{/H )\‘ " ‘\
-. 1 N/ W \NERYA
-I . 1) 0 oM 0 OH )
-| o ‘ D 7
-LW i ‘..1—'[ 20 ~0—pm0 |
-e ! !
-- ) N |
-%‘Ji «' by 3 - -
-|+ o ! = T T et T - T ey i
-# -.*.'V O M, ol W B
-
-## Page 21
-
-NUC
-CLEIC ACIDS HYDROLYS\S
-* Enzym; i i acide ; |
-Zymic hydro\ysns of nucleic acids js Catalyzed by Nucleases,
-s Exonuc\gases May be defined 3¢ 3'-and S'-specific,
-dependmg On Which eng of the Polynucleotide they gradually
-Cleave Mononucleotides from.
-| * Endonucleases cleave bonds at 3 Certain paint within the
-Polynucleotide chain,
-|
-,_ |j.?,, * Endonucleases are pentose specific, there are ribonucleases
-PR | (RNases) and deoxyribonucleases (DNases).
-| ,‘{'
-1
-
-## Page 22
-
-UCLEIC AQips HYDROLYss
-* "Restriction &ndonucleases” o« . |
-€ases” or “restricei )
-DNA at SPecific sites in the DNA idesr:p tst |g 'l‘) i
-sequences lled by unique DNA base
-> Restrictiqn ENZymes cleave pA only at unique, rotationally
-Symmetrical Sequence of bases on both strands. An example is
-Bam Hi from the bacterium Bacillus amyloliquefasciens with
-the restriction site as indicateg:
-—GJGATC C—
-—C CTAGAG—.
-T ia and function defensively
-* They were first isolated from bacteria an _
-in tt\(e host bacteria since they protect host DNA from foreign
-organisms’ DNA, especially infective Phages.
-
-## Page 23
-
-P
--~
-
-## Page 24
-
-S0Me ragtricr:
-Ictio
-5 N enzymeg and theyy Cleavage S€quences
-'!lniam s -
-¥y y
-* a
-Streptomyces albus G Sal | Gl CORas
-—C AGCT,G
-Brevibacteriym albidum Bal | Bl G C CAdE
-A CE GG
-—GYAATT c——
-| Escherichia coli RY13 Eca Rl A TS,
-\& ‘\!
-241 Haemophilys haemolyticus Hha | —oCec—
-7) ¥ —C, G CG—
-1l
-i & —G TPy*Py A C—
-F ’V 2 Haemophilus influenzae Rd Hin dli e
-
-## Page 25
-
-i R 9 .
-- v.'-Iv
-. Y "“r |
-' - CCA 4
-\ A\
-' A
-| \N¢ ' \
-\. i > 4 . . §
-v v( ~' ' — . — -
-
-## Page 26
-
-| ,
-- *SCLEIC ACIDS Hy DRy NG
-= * Restrictio :
-- Bk techn E;Wdonuc\easgs are the Major tool in Recombinant
-| e 5 B Nology (GeneFlC Engineering) for the exchange of
-| 7, S l‘ etween ce\.ls of different specjes €ven as distantly
-= ‘d related as bacteria ang animal cells, or bacteria ang plant cells
-i - | * This process offers unimaginable benefits in biotechnology and
-o | genetic intervention studies for the cure of diseases \
-i - wv | i
-‘ | B * The abbreviation for restriction enzyme’s name is obtained “\\
-| from the first letter of the Genus name ?O\\O\:Jed by‘th:; irs \
-\ | two letters of the Species name and any qualifying letters or
-» gesnbers
-[ ' ‘ | )] = |
-" A | L ‘\
-| B b ‘ A |
-
-## Page 27
-
-- -
-. P EMICAL SyNTHe BN
-NTH[SIS OF NUCLE|C ACIDS
-* Nuclejc ac| ;
-| vy a;?i?iiia? be Chemica|jy *YNthesized jn the laboratory
-e 4l Creation of *Pecified DN o RNA sequencec
-hz cu}r\rent s-ta.ndard p@cticg Utilizes solid-phasa
-| 255 sp bclJramldlte chgrmstry, Inan automateq, step-by-stepy
-€mbly of nucleotldes, forthe desired nucleic acid sequence
-* Usually, the Synthesis Produces oligonucleotides of betwean
-i | ten to 200 base pairs in length,
-’ r | * The Synthesis OCCUrs in the 37 to 5’ direction, Which is opposite ‘ |
-‘ ; to thatin biological synthesis. "‘ )
-\ [ e * There are various Methods employed tq accomplish the 3 i
-< . . synthesis, but we shall focus on the commonly preferred | ' N
-| = ;‘ 4 method involving 4, &-dimethoxytrity| (OMT), 252 protecting ’
-[_;“i : E group.
-' [* ~ <4 ' ‘
-v
-| ,
-It
-
-## Page 28
-
-T . - ,-/// ‘./
-- = — /
-a— : e o - — _:-7\"-‘;_-5_'"
-| py N P ©
-l: A | S— |
-. \ P
-J8r - b
-. «\ |ll b )
-
-## Page 29
-
-= g ,/,-“ w‘?“‘f"\\_‘. N
-| NCALSYNTHES)S o NUCLEIC ACDs
-. _— o " * Intheory th '
-; e 3 /) INEre are 3 reaction Steps required {0 complete gpe
-gy - =l Cycle of Synthesis: Detritylation, Coupling and Oxidation, The
-2 . 4th r€action step of Capping is Necessary in the Industry, to
-- l - facilitate Practical synthasis.
-‘ ' n * Detritylation .
-E ! < * This first - (€D In the synthesis is Initiated by ren v 3
-& : Fo DMT prote -UNg group of the first nucleotid €, Which is lir |
-- {7 2 through its 3 base to the solid Support st A [
-U
-phosphoramidite monor
-\
-- »" t : Q“'l ]
-
-## Page 30
-
-— = / CALSYNTHESIS oF NUCLEIC Acips
-e : ThehCOUp\'ing yields the desired prodycte ofa dinucleoside with %
-1 ) d Phosphite triester linkage ang 3 free diisopropylaming group,
-o i * Oxidation
-| | i * Oxidation converts the phosphite triester, which is unnatural
-\ & | : and unstable, to the stable phosphate triester. Oxidation of the
-| ' | - phosphite triester is achieved with 1odine in the presence of
-§ | R water and pyridine. The product is a normal phosphodiester
-/ '\ i DNA backbone with 3 B-cyanoethy] protecting group on the
-] 7 F B »; free oxygen.
-p i > | Q : \-?5\‘;‘ * The dinucleoside can then repeat the cycle of synthesis by
-"1\ f oY : e undergoing the first step of detrityliation to elongate the
-l af 7SI '32 sequence, as may be required.
-§ - ‘ €
-i 1o WY BeGeE
-
-## Page 31
-
-= A
-™ = — B
-- =M AN e
-‘ : \ “3pping N
-" | a | . NG
-| S IN Indyctria
-: dCClLImMmil—a S/ ldDPInNg is ra )
-. ? i f ~Mulation of short . I l.wz_‘) required {0 prevent +1-
-i * - >UOTL undesired ab: Prevent the
-! - ] l}, (“Opr‘l\-' o 1 Bl Ollgr’“f]':!“ |
-‘ By e olblocking nuglans: .
-y > 2ESE 1N the prodyct
-/ . 2 u“\*[[.;.’; LJ rodiira - d
-4
-a "
-§ ' p
-4
-‘ ’ £ -
-
-## Page 32
-
-PEMICA| SYNTHESIS oF NUCLEIC ACiDs
-* Chemica| Synthesis of RNA.
-L. * For RNA synthesis, there IS the need to protect the 2-hydroxy
-A group by using 2-O-protected ribonucleoside
-i phosphcramidites.
-‘ . Protectmg dBents usable include tbutyldimethylsily| TBDMS)
-\ BIOUp and others which are easily removable by treatment ‘
-‘T, with fluoride ion. \ 1 1‘ ,
-| ' * Applications of Synthetic Nucleic aci’dsl \is | \x‘ \
-- | * PCR Primers: These are short (from 10 ﬁ‘-l L g “ A ‘.lﬂ "
-""' \ : S, amplifying segments of DNA to multiple | :' ‘ |
-; é[ t = 1 “_‘ y ‘--\1 \Iw
-
-## Page 33
-
-‘\ ! : L‘
-~
-~ ? > g o
-L) /\‘ »
-} \
-T »;‘
-|
-. e |If
-s
-. Y O
-o B
-: b -w'g;':h" T B <) P [
-FoeRe v Mo <20 s 1
-1| L e
-i ‘_. : Lt ". .
-|
-|
-
-## Page 34
-
--\7;,3:“-:' ass
-| DNA/RNA CONFORMAT IONAL CHANGES
-}' * Examples of functional changes that may drive RNA '
-i conformational Variations include: i |
-\
-I - - -
-ll > RlbOSW\tchesz MRNA domains that change structure upon B \
-binding small molecules to turn BENe expression on or off ":;‘ xSl
-* Viral RNA Regulation: Vira| genomes switch between [ o B \
-40 A translation and replication modes through large structural ”n A
-| N AR )
-r . rearrangements. Vg
-e Al ei:‘.f * Protein Recognition: RNA often adjusts its conformation o \ \
-% 45 upon binding to proteins to form functional compl ‘ A \
-y \ J! : 3 : = \ [
-. Y including its activity as ribozymes.
-., g .‘-‘ l
-% —’c A
-
-## Page 35
-
-"ﬂ/,L) M..f{"(.\/';;t ,.l o "'- fe 4?“ ¥
-; I SV
-A~oAe i Mu‘”'[& Co ‘,\j”" < @ -
-| PAts, LU ALY
-/"' ‘-fc{“ ,Q ~ l\"n\,a ,
-3 ‘2,(A:,,__. N ’ = e
-(,_,»_‘[ ; ™ W DA/ 4
-ccu.’.. Fli SNV
-. ,.¢‘ -2 G d 1 - ﬁ” L("
-413 Pe g St £
-=t £ O o 4
-[ = P ——
-E L;},Lt ) el | :
-¥ " ~ ,Q” /lc\/e( L_{,;‘J["(ﬁ-f;- ’[~ — el
-| B Els % T aucl,
-— éi/\.c(uC/l’i[QC(\:ﬂenf'/) [
-AN
-
-## Page 36
-
-— —— ’/- - /‘,
-e - -«
-, : N
-e ™ YNA METHY \
-. 'LATION
-:’ ‘, % ile add '~"~\. e -NZymic Proce "
--8 w SENe eXpression, s
-— . Ne maot 3
-) 'S Methviation nrirew 1
-| ' ﬁ“ Sl ) on \_:l!l.iz‘i(ll\"\‘)r:“g at r
-‘J - t
-‘ ' 4 i | |
-‘ Yy W y \
-A\ ! > ‘
-é |
-.-1;« V‘
-& j e e —— —
-& ‘ e O i GRS RS p T *
-
-## Page 37
-
-P “AMETHY AT o) \\"w
-" .
-! ) \-‘ 18
-| '\
-b
-#
-HX ; | W L . 28
-i wa BN 4 W
-
-## Page 38
-
-| == :
-, g MICA| ‘,\,’1(\,"‘,“‘_]( ATION C i \;\3"\\ A 4
-— _ M UIRCATION JF NUC| ICACIDS NN
-. |
-/ L * DNA METHYum()N_
-o d * The hv . : _
-= A HSMmethylateqd Cytosine residues are Usually \Mmediate)y |
-l 2 1 »ﬂ’i'«_mriert 03 BUanine n ucleotide (!«_myrp: CpG) rec Iting in two o
-: ""4 Mnethylated Cytosine residues Sitting diagonally to e ich other _
-: * DNA methylation is commonly found in Promoter reg
-. i -\ \ B | )
-5 gene prom dLers, thus sile ‘ \l
-‘ | . \ 5 LA 8 ‘
-N | ETEN
-
-## Page 39
-
-’ /’;7 :
-- - - . L~ < » >
-NCA| MODIFICAT \ON OF NUCLEIC ACIDS
-- - * DNA N\ETHYLAT\ON IN HEALTH AND DISEASE
-. e
-- DNA methylation is dn important factor IN nUMerous cellylar
-e ! 1 Processes such as embryanic development, X-chromosome
-Ve . Inactivation, and Preservation of chromosome stability.
-| * Abnormal patterns of methylation haye oeen linked to several
-Bl , numan diseases such as cancer, lupus, muscular d‘,’S‘U“"\;“'\‘\’;‘.am
-F % | r ; .l . X
-
-## Page 40
-
-| Mic '
-AL MOD\F\CAT\ON OF NUCLEIC ACIDS
-* NUCLEIC Aq)p PHOSPHORYLATIO, b
-| " Nucleic acig Phosphorylation s the enzymatic or chemjca)
-\ Process of adding 3 phosphate Broup (PO™), to a nucleic acid
-| Molecule, such as DNA or RNA.
-* Enzymes of Nucleic acid Phospharylation.
-* In nature, protein-based kinases are used to phosphorylate the
-S' ends of nucleic acids, while in the laboratory, T4
-polynucleotide kinase (T4 PNK) is the most widely utilized
-enzyme far this reaction. .
-| * T4 PNK efficiently transfers the terminal gamma y) phosphate |
-N from an adenosine triphosphate (ATP) donor mo\ec“:i\ﬂ ta the
-/' : ' 5-hydroxyl terminus of a DNA or RNA oligonucleotide
-\)Iv. " ‘ .
-A
-et |
-7y,
-
-## Page 41
-
-: MICAL Mop ;
-- CATION OF NUCLE|C ACIDS
-o * NUC 1
-— \ E LEIC ACiD PHOSPHQRYU\T\Ol\L N
-| \ tons of Nuclejc acid Phosphorylation.
-: ! , | * Laboratory functions.
-- ‘
-k. | 2 gupett(;cai;\glsneznng. DN\A fragments require a 5' phosphate
-i | a donor in ligatig ' ich i
-| A for molecular cloning. &Sl e I R
-i ¢ g‘ * Polymerase Chain Reaction (PCR) products lack this crucial 5"
-| phosphate and must undergo enzymatic phasphorylation
-v 1 ,‘ before they can be successfully ligated into a non-
-” / t phosphorylated plasmid vector.
-! e
-r E / ‘., B * Synthetic DNA catalysts bioengineered in the laboratory, have
-k 45 e been developed to successfully drive 3-phosphorylation for
-H i ‘ p L : subsequent use in other synthetic processes.
-| | | 4 4 ; !
-
-## Page 42
-
-MiCAL MOD|
-FICATION oF NUCLEIC ACips
-NUCLEIc ACID PHOSPHORYLATION.
-Functions i Nature,
-* DNA damage repair.
-2 lonclizmg radiatipn Or Oxidative stress often leayes broken DNA
-ends SUCh_as single strand or double strang breaks. Cellylar
-€nzymes like Polynucleotide kinase rapidly Phosphorylate
-these broken 5'-OH ends.
-* Without this largeted phosphorylation, DNA ligase IV cannot
-recognize the break, to initiate the DNA repair Process, leaving A
-the gene unrepaired, which triggers mutations ang apoptosis, . PRl
-* Epitranscriptomics, | ‘ '
-* Reversible phosphorylation of mature RNA molecules serves ! 3
-as a sophisticated layer of gene regulation, known as
-epitranscriptomics. An example is provided in next slide.
-
-## Page 43
-
-’ )\
-: NUCLEIC Acip PHOSPHORYLATION
-= ‘ * TRNA Stabilization \ »
-A4 Y !
-
-## Page 44
-
-- . > ’ /
--
-- ; - \\x.
-DNA/RNA ( ()i\lH)I\"i\d/\‘\()Nm CHANGE:
-p * DNA/RNA conformational Structures are gene ted by
-' bonds between the strands involved
-'- * Some €Xamples are Provided be|gw JSING the structure of - \
-"8 short oligomer of double-stranded ONA for secondan , \
-a and tertiary (3-D) fepresentations, as found in p; \ ’
-I‘." . g 5 ) | ' -
-
-## Page 45
-
-. §
-.‘/’
-| . \ AL AIVJINAL uls
-¥ «.‘ 7
-| .
-’ Al \.
-| |
-| | '1
-1
-|
-
-## Page 46
-
-= e o - 7
-// ’ “
-- »;4 ,. - _p‘_l;-_,.f‘-
-_,- L :
-| ONA/RNA CONFORMATIONA CHANGES
-‘ 1_h9 third figure (right) is for model of a pseudoknot in RNA 5 ’t.,m
-: \ The pseudoknot CONSIStS of two stems which § orm a "he ‘
-‘ { and two loops 2
-E i * Knots are NaIrpins in the nucleic acid structure an In thi |
-B - 1 €xample, the loop between the helices are paire i
-& 4 |0 another part of the nucleic acid. |
-k | - P lj
-
-## Page 47
-
-—— — -
-.' RNA CONFORMAT\ONS
-,: 4 S Ft\NA conformations arise from the molecules flexibnlity due
-o Presence of toe extra.-OH group, a\lowing itto adopt
-N dlvor~se Shapes Vital for jts functiona| roles in Mediating gene
-activity. Such conformations are expressed through:
-4 . Secondary Structures: Formed through internal base
-Bt E Pairing, resulting in stem-loops, hairpins, and helicas.
-X :
-- 18 * Tertiary Structures: Complex 3-p shapes such as .\
--9 Alp Pseudoknots and riboswitches that allow RNA to bind ‘l ‘
-V it ligands or act as an enzyme, !ﬁ o~ \
-1 .f * Non-canonical Structures: RNAs can form oltemate ‘ s
-a0 " conformers, such as G~quadrupl®e$ and triplexes, often ‘
-E Invalved in gene regulation and disease.
-& P “ ’-.’
-
-## Page 48
-
-RN i ! \,'
-'Onding ;),}11“\35 U"liiL exist and are : -
-‘ '€1C acid base Pairings such as:
-i Reverse Watson-Crick bond. Here, AT (AU) aj ‘
->Ometimes be found at the end of DNA strands
-I N€ pyrimidine can rotate 180°in its plane to al ‘\ :
-\Wdrogen bond donors with acceptors, The g i\ B
-) G-1{U) Dase pairs from Ketc | LN 1 |
-v -~ \ 1 :
-| alrs rrom amii 1mino
-s -
 
 ---
 

@@ -277,45 +277,8 @@ ligament
 
 ## Page 21
 
-
-A ey Sprirmrst
-T fam
-ortaal woarivet O Saredl gl e vl rris & peeels
-
-B R S TR
-
-£ ot e
-F ]
-e
-e
-FENrT S e e
-s i s
-
-;
-I
-.
-.
-i
-
-rrermed
-iy el
-
-e e
-raE Sl O
-
-R iar s
-
-e o el
-
-mrewd T
-gl permdE
-
-ey ar
-Brvraslard  wara
-
-s By i 8
-T ]
-
+[anatomical figure: superficial dissection of the penis and scrotum]
+Labels: dorsal artery of penis; dorsal nerve of penis; spermatic cord; fundiform ligament of penis; dorsal vein of penis; external inguinal ring; ilio-inguinal nerve; external spermatic vessels; external pudic vessels; pampiniform venous plexus; testicular artery; fascia of penis; anterior scrotal vessels; subcutaneous vein of penis.
 
 ## Page 22
 
