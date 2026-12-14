@@ -1,0 +1,212 @@
+#!/usr/bin/env python3
+"""Token-light MCP server over the compiled-university-slides-md corpus.
+
+Instead of an agent cloning/downloading the whole corpus (1.37M tokens and
+GitHub rate limits), this server holds one indexed copy and returns only:
+
+* search_notes  -- ranked snippets with document + page citations
+* get_page      -- the text of a single page/section
+* list_documents -- manifest-style listing with filters
+* corpus_stats  -- counts by course
+
+Corpus resolution order:
+1. $CORPUS_DIR (local dev inside a clone of the corpus repo)
+2. parent dir of this file, if it contains manifest.json
+3. download the public repo tarball from GitHub (deployed server)
+"""
+import io
+import json
+import os
+import re
+import sqlite3
+import tarfile
+import tempfile
+import urllib.request
+from pathlib import Path
+
+from mcp.server.fastmcp import FastMCP
+from starlette.responses import JSONResponse
+
+REPO_TARBALL = os.environ.get(
+    "CORPUS_TARBALL_URL",
+    "https://codeload.github.com/diamondBelema/"
+    "compiled-university-slides-md/tar.gz/refs/heads/main",
+)
+HOST = os.environ.get("HOST", "0.0.0.0")
+PORT = int(os.environ.get("PORT", "7860"))
+
+
+def download_corpus() -> Path:
+    dest = Path(tempfile.gettempdir()) / "slides-mcp-corpus"
+    if (dest / "manifest.json").exists():
+        return dest
+    print("Downloading corpus tarball...", flush=True)
+    with urllib.request.urlopen(REPO_TARBALL, timeout=120) as r:
+        data = r.read()
+    dest.mkdir(parents=True, exist_ok=True)
+    with tarfile.open(fileobj=io.BytesIO(data), mode="r:gz") as tf:
+        for member in tf.getmembers():
+            parts = member.name.split("/", 1)
+            if len(parts) < 2 or not parts[1]:
+                continue
+            member.name = parts[1]
+            tf.extract(member, dest, filter="data")
+    return dest
+
+
+def find_corpus() -> Path:
+    env = os.environ.get("CORPUS_DIR")
+    if env and (Path(env) / "manifest.json").exists():
+        return Path(env)
+    parent = Path(__file__).resolve().parent.parent
+    if (parent / "manifest.json").exists():
+        return parent
+    return download_corpus()
+
+
+CORPUS = find_corpus()
+DOCS = json.loads((CORPUS / "manifest.json").read_text(encoding="utf-8"))
+
+PAGE_RE = re.compile(r"^## (Page|Section) (\d+)\s*$", re.M)
+
+db = sqlite3.connect(":memory:")
+db.execute(
+    "CREATE VIRTUAL TABLE pages USING fts5("
+    "title, course, path, text, kind UNINDEXED, number UNINDEXED, "
+    "tokenize='porter unicode61')"
+)
+
+PAGE_TEXT = {}  # (path, kind, number) -> (title, text)
+INDEXED = 0
+for entry in DOCS:
+    md_path = CORPUS / entry["path"]
+    if not md_path.exists():
+        print(f"missing file, skipping: {entry['path']}", flush=True)
+        continue
+    raw = md_path.read_text(encoding="utf-8", errors="replace")
+    matches = list(PAGE_RE.finditer(raw))
+    for i, m in enumerate(matches):
+        end = matches[i + 1].start() if i + 1 < len(matches) else len(raw)
+        text = raw[m.end():end].strip()
+        kind, number = m.group(1), int(m.group(2))
+        db.execute(
+            "INSERT INTO pages VALUES (?, ?, ?, ?, ?, ?)",
+            (entry["title"], entry["course"], entry["path"], text, kind, number),
+        )
+        PAGE_TEXT[(entry["path"], kind, number)] = (entry["title"], text)
+        INDEXED += 1
+db.commit()
+print(f"Indexed {INDEXED} pages from {len(DOCS)} documents", flush=True)
+
+mcp = FastMCP(
+    "compiled-university-slides-md",
+    instructions=(
+        "Search lecture notes (anatomy, biochemistry, physiology, community "
+        "medicine, past exam papers). Use search_notes to find relevant "
+        "passages, then get_page for the full text of a specific page. "
+        "Cite findings as '<title>, page N'."
+    ),
+    host=HOST,
+    port=PORT,
+    stateless_http=True,
+    json_response=True,
+)
+
+
+@mcp.custom_route("/", methods=["GET"])
+async def health(request):
+    return JSONResponse(
+        {"status": "ok", "documents": len(DOCS), "pages_indexed": INDEXED}
+    )
+
+
+@mcp.tool()
+def search_notes(query: str, course: str | None = None, limit: int = 8) -> list[dict]:
+    """Search the notes by keywords. Returns ranked snippets (not full pages)."""
+    tokens = re.findall(r"[a-z0-9]+", query.lower())
+    if not tokens:
+        return []
+    match = " OR ".join(f'"{t}"' for t in tokens)
+    limit = max(1, min(limit, 20))
+    course_l = course.lower() if course else None
+    rows = db.execute(
+        "SELECT title, course, path, kind, number, "
+        "snippet(pages, 3, '**', '**', '...', 24) AS snip, "
+        "bm25(pages, 5.0, 2.0, 2.0, 1.0, 0.0, 0.0) AS rank "
+        "FROM pages WHERE pages MATCH ? ORDER BY rank LIMIT ?",
+        (match, 60 if course_l else limit),
+    ).fetchall()
+    out = []
+    for title, crs, path, kind, number, snip, _rank in rows:
+        if course_l and crs.lower() != course_l:
+            continue
+        out.append(
+            {
+                "title": title,
+                "path": path,
+                "course": crs,
+                "page": f"{kind} {number}",
+                "snippet": snip,
+            }
+        )
+        if len(out) >= limit:
+            break
+    return out
+
+
+@mcp.tool()
+def get_page(path: str, page: int, kind: str = "Page") -> str:
+    """Return the full text of one page (kind='Page') or section (kind='Section')."""
+    hit = PAGE_TEXT.get((path, kind, int(page)))
+    if hit is None:
+        return f"No {kind} {page} found in {path}. Check the path/page via search_notes or list_documents."
+    title, text = hit
+    if not text:
+        return f"# {title}\n\n{kind} {page}: (no extractable text on this page — figure/diagram slide)"
+    return f"# {title}\n\n{kind} {page} of {path}\n\n" + text[:8000]
+
+
+@mcp.tool()
+def list_documents(
+    course: str | None = None, topic: str | None = None, limit: int = 30
+) -> list[dict]:
+    """List documents, optionally filtered by course or topic."""
+    limit = max(1, min(limit, 100))
+    out = []
+    for e in DOCS:
+        if course and e["course"].lower() != course.lower():
+            continue
+        if topic and not any(topic.lower() in t.lower() for t in e.get("topics", [])):
+            continue
+        out.append(
+            {
+                "title": e["title"],
+                "path": e["path"],
+                "course": e["course"],
+                "pages": e["pages"],
+                "topics": e.get("topics", []),
+            }
+        )
+        if len(out) >= limit:
+            break
+    return out
+
+
+@mcp.tool()
+def corpus_stats() -> dict:
+    """Corpus size and document counts per course."""
+    by_course = {}
+    for e in DOCS:
+        by_course[e["course"]] = by_course.get(e["course"], 0) + 1
+    return {
+        "documents": len(DOCS),
+        "pages_indexed": INDEXED,
+        "by_course": by_course,
+        "human_verified_documents": sum(
+            1 for e in DOCS if e.get("verified_transcription")
+        ),
+    }
+
+
+if __name__ == "__main__":
+    mcp.run(transport="streamable-http")
