@@ -1653,49 +1653,23 @@ OTHER CELLS OF THE LIVER
 
 ## Page 93
 
+LIVER LOBULE (diagram)
 
-1
-Yy QY
-%34
-0
-O
-R
-m,”., 9 8
-w‘.g w,,w
-S o
-)
+Hepatocytes (about 80% of the lobule, liver parenchyma); bile canaliculi; space of Disse; sinusoids; central vein.
 
-e e
-hﬂnv.lv\h‘.‘(
+Portal triad at the corner: hepatic arteriole, portal venule, bile duct, lymphatic vessel.
 
-O_\
-0 mm
-
-v
-
-R A AN
-WONG
-e o..%w [
-
+Portal tract lymphatics drain to the coeliac lymph nodes; hepatic veins drain the central vein.
 
 ## Page 94
 
+HEPATIC SINUSOID (diagram)
 
-wllate calls ( TTo-ctuts)
+Hepatic arteriole and portal venule → sinusoidal capillary → central vein.
+Kupffer cells line the sinusoid; stellate cells (Ito cells) lie in the space of Disse.
+Bile canaliculi between hepatocytes drain to bile ducts.
 
-cznvs o=
-¢ ATty
-t LT VEAR
-spuEEn
-
-|
-- A0 RpwE
-ALt o
-
-ST
-o=
-Dzg =
-
+Sinusoidal blood is supplied from the liver, spleen and red bone marrow.
 
 ## Page 95
 

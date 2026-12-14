@@ -138,6 +138,24 @@ Auriculotemporal nerve
 
 ## Page 9
 
+Ophthalmic
+Trigeminal branch (V1)
+nerve
+4
+! N é Maxillary
+N === branch (V2)
+7N sa"»‘m
+alveolar
+Mandibular /’/
+L a;’tq_‘\x_..‘
+nerve
+branch (V3) [ _“’
+Inferior
+> _,
+alveolar
+, -
+- \%
+nerve \
 
 ## Page 10
 

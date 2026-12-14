@@ -1,6 +1,6 @@
 # Manifest
 
-309 lecture documents across 6 courses: text-only, page-aligned to the sources.
+307 lecture documents across 6 courses: text-only, page-aligned to the sources.
 
 ## How an agent should use this
 
@@ -36,13 +36,13 @@
 
 | Course | Files | Pages | ~Tokens |
 |---|---:|---:|---:|
-| Anatomy | 122 | 6,767 | 604,383 |
+| Anatomy | 122 | 6,767 | 605,689 |
 | Biochemistry | 56 | 2,377 | 281,954 |
 | Community Medicine | 19 | 677 | 81,723 |
-| Exam Questions | 43 | 321 | 92,527 |
+| Exam Questions | 43 | 321 | 95,616 |
 | Misc | 2 | 67 | 5,896 |
-| Physiology | 67 | 2,233 | 298,734 |
-| **All** | **309** | **12,442** | **1,365,217** |
+| Physiology | 65 | 2,186 | 288,542 |
+| **All** | **307** | **12,395** | **1,359,420** |
 
 ## Anatomy (122 files)
 
@@ -73,7 +73,7 @@
 | `anatomy/ANA 310 CYTOGENETICS AND CHROMOSOMAL ABBERATION.md` | Genetics | ANA 310 | 300 |  | 96 | 7,586 | 61% | genetics |
 | `anatomy/INTRODUCTION ,HISTORICAL AND MEDICAL IMPORTANCE OF GENETICS IJEOMA.md` | Genetics |  | 300 |  | 48 | 5,445 | 53% | genetics |
 | `anatomy/ANATOMY OF D TRACHEA.md` | Gross Anatomy |  | 300 |  | 23 | 2,643 | 0% | gross anatomy, head & neck, respiratory |
-| `anatomy/INFRATEMPORAL FOSSA 2.md` | Gross Anatomy |  | 300 |  | 28 | 2,398 | 42% | gross anatomy, head & neck |
+| `anatomy/INFRATEMPORAL FOSSA 2.md` | Gross Anatomy |  | 300 |  | 28 | 2,444 | 42% | gross anatomy, head & neck |
 | `anatomy/ANA 311 ORAL CAVITY [Autosaved].md` | Gross Anatomy | Head & Neck | 300 |  | 65 | 7,286 | 75% | digestive, gross anatomy, head & neck |
 | `anatomy/ANATOMY OF THE HYOID BONE  (1).md` | Gross Anatomy | Head & Neck | 300 |  | 32 | 2,376 | 69% | gross anatomy, head & neck, musculoskeletal |
 | `anatomy/ANTERIOR TRIANGLE OF THE NECK.md` | Gross Anatomy | Head & Neck | 300 |  | 27 | 3,267 | 27% | gross anatomy, head & neck |
@@ -82,17 +82,17 @@
 | `anatomy/NEW  LARYNX  UNIVERSITY OF MEDICAL SCIENCES-2026.md` | Gross Anatomy | Head & Neck | 300 |  | 121 | 10,340 | 80% | gross anatomy, head & neck, respiratory |
 | `anatomy/POSTERIOR TRIANGLE OF NECK.md` | Gross Anatomy | Head & Neck | 300 |  | 20 | 1,875 | 36% | gross anatomy, head & neck |
 | `anatomy/Scalp and the face.md` | Gross Anatomy | Head & Neck | 300 |  | 52 | 4,088 | 58% | gross anatomy, head & neck, musculoskeletal |
-| `anatomy/TEMPORAL INFRA TEM.md` | Gross Anatomy | Head & Neck | 300 |  | 37 | 2,248 | 42% | gross anatomy, head & neck |
+| `anatomy/TEMPORAL INFRA TEM.md` | Gross Anatomy | Head & Neck | 300 |  | 37 | 2,314 | 42% | gross anatomy, head & neck |
 | `anatomy/The Orbit and Eye.md` | Gross Anatomy | Head & Neck | 300 |  | 32 | 2,765 | 47% | gross anatomy, head & neck, special senses |
 | `anatomy/14. Anatomy of the Leg and ankle.md` | Gross Anatomy | LOWER LIMB | 200 |  | 94 | 7,103 | — | gross anatomy, lower limb, musculoskeletal |
 | `anatomy/ANTERIOR AND MEDIAL COMPARTMENTS OF THE THIGH.md` | Gross Anatomy | LOWER LIMB | 200 |  | 16 | 1,676 | 0% | gross anatomy, lower limb, musculoskeletal |
 | `anatomy/FOOT & ITS ARCHES 211.md` | Gross Anatomy | LOWER LIMB | 200 |  | 32 | 2,710 | 65% | gross anatomy, lower limb, musculoskeletal |
-| `anatomy/FOOT AND ITS MUSCLES.md` | Gross Anatomy | LOWER LIMB | 200 |  | 101 | 6,272 | 58% | gross anatomy, lower limb, musculoskeletal |
+| `anatomy/FOOT AND ITS MUSCLES.md` | Gross Anatomy | LOWER LIMB | 200 |  | 101 | 6,311 | 58% | gross anatomy, lower limb, musculoskeletal |
 | `anatomy/GLUTEAL REGION.md` | Gross Anatomy | LOWER LIMB | 200 |  | 115 | 8,749 | 81% | gross anatomy, lower limb, musculoskeletal |
 | `anatomy/Hip Joint '26.md` | Gross Anatomy | LOWER LIMB | 200 |  | 45 | 3,150 | 77% | gross anatomy, lower limb, musculoskeletal |
-| `anatomy/LUMBOSACRAL PLEXUS_044701.md` | Gross Anatomy | LOWER LIMB | 200 |  | 35 | 4,140 | 46% | gross anatomy, lower limb, musculoskeletal |
+| `anatomy/LUMBOSACRAL PLEXUS_044701.md` | Gross Anatomy | LOWER LIMB | 200 |  | 35 | 4,156 | 46% | gross anatomy, lower limb, musculoskeletal |
 | `anatomy/PAMO  KNEE UNIVERSITY OF MEDICAL SCIENCES UPDATED.md` | Gross Anatomy | LOWER LIMB | 200 |  | 95 | 9,308 | 72% | gross anatomy, lower limb, musculoskeletal |
-| `anatomy/PAMO UNIVERSITY OF MEDICAL SCIENCES THIGH CURRENT ED.md` | Gross Anatomy | LOWER LIMB | 200 |  | 140 | 11,020 | 64% | gross anatomy, lower limb, musculoskeletal |
+| `anatomy/PAMO UNIVERSITY OF MEDICAL SCIENCES THIGH CURRENT ED.md` | Gross Anatomy | LOWER LIMB | 200 |  | 140 | 11,065 | 64% | gross anatomy, lower limb, musculoskeletal |
 | `anatomy/The Anterior and Medial Thigh regions &.md` | Gross Anatomy | LOWER LIMB | 200 |  | 53 | 4,156 | 68% | gross anatomy, lower limb, musculoskeletal |
 | `anatomy/THE POPLITEAL FOSSA UPDATED 2.md` | Gross Anatomy | LOWER LIMB | 200 |  | 22 | 2,274 | 58% | gross anatomy, lower limb, musculoskeletal |
 | `anatomy/16 PERINEUM PPT.md` | Gross Anatomy | PELVIS AND PERINEUM | 200 |  | 27 | 2,014 | 63% | gross anatomy, pelvis & perineum |
@@ -114,42 +114,42 @@
 | `anatomy/ANATOMY OF THE  POSTERIOR ABDOMINAL WALL.md` | Gross Anatomy | THORAX AND ABDOMEN | 200 |  | 44 | 7,595 | 45% | abdomen, gross anatomy |
 | `anatomy/ANTEROLATERAL ABDOMINAL WALL PPT.md` | Gross Anatomy | THORAX AND ABDOMEN | 200 |  | 40 | 3,331 | 49% | abdomen, gross anatomy |
 | `anatomy/NEW PUMS- MEDIASTINUM. NEW.md` | Gross Anatomy | THORAX AND ABDOMEN | 200 |  | 80 | 5,316 | 80% | gross anatomy, respiratory, thorax |
-| `anatomy/Plueral and Lungs New 200L.md` | Gross Anatomy | THORAX AND ABDOMEN | 200 |  | 126 | 11,847 | 66% | gross anatomy, respiratory, thorax |
+| `anatomy/Plueral and Lungs New 200L.md` | Gross Anatomy | THORAX AND ABDOMEN | 200 |  | 126 | 11,926 | 66% | gross anatomy, respiratory, thorax |
 | `anatomy/The Overview of Mediastinum - middle mediastinum heart and pericardium .md` | Gross Anatomy | THORAX AND ABDOMEN | 200 |  | 85 | 7,645 | 58% | cardiovascular, gross anatomy, respiratory, thorax |
 | `anatomy/The Peritoneum, Peritoneal cavity, Mesentery and abdominal blood vessels,.md` | Gross Anatomy | THORAX AND ABDOMEN | 200 |  | 101 | 7,500 | 62% | abdomen, blood physiology, digestive, gross anatomy |
 | `anatomy/ARM, CUBITAL FOSSA & ELBOW JOINT 2.md` | Gross Anatomy | UPPER LIMB | 200 |  | 42 | 4,951 | 76% | gross anatomy, musculoskeletal, upper limb |
-| `anatomy/ARM, CUBITAL FOSSA AND AXILLA 1.md` | Gross Anatomy | UPPER LIMB | 200 |  | 43 | 3,296 | 42% | gross anatomy, musculoskeletal, upper limb |
-| `anatomy/AXILLA.md` | Gross Anatomy | UPPER LIMB | 200 |  | 97 | 9,484 | 57% | gross anatomy, musculoskeletal, upper limb |
+| `anatomy/ARM, CUBITAL FOSSA AND AXILLA 1.md` | Gross Anatomy | UPPER LIMB | 200 |  | 43 | 3,499 | 42% | gross anatomy, musculoskeletal, upper limb |
+| `anatomy/AXILLA.md` | Gross Anatomy | UPPER LIMB | 200 |  | 97 | 9,499 | 57% | gross anatomy, musculoskeletal, upper limb |
 | `anatomy/Forearm.md` | Gross Anatomy | UPPER LIMB | 200 |  | 58 | 5,378 | 73% | gross anatomy, musculoskeletal, upper limb |
 | `anatomy/THE ARM.md` | Gross Anatomy | UPPER LIMB | 200 |  | 17 | 1,826 | 73% | gross anatomy, musculoskeletal, upper limb |
-| `anatomy/The hand and the wrist joint .md` | Gross Anatomy | UPPER LIMB | 200 |  | 98 | 6,298 | 63% | gross anatomy, musculoskeletal, upper limb |
+| `anatomy/The hand and the wrist joint .md` | Gross Anatomy | UPPER LIMB | 200 |  | 98 | 6,402 | 63% | gross anatomy, musculoskeletal, upper limb |
 | `anatomy/The Pectoral Region and Mammary gland.md` | Gross Anatomy | UPPER LIMB | 200 |  | 87 | 7,251 | 73% | gross anatomy, musculoskeletal, upper limb |
 | `anatomy/Cervical and Thoracic Osteology (7).md` | Gross Anatomy | Vertebral Column | 300 |  | 22 | 2,410 | 75% | gross anatomy, musculoskeletal, thorax |
 | `anatomy/Cervical vertebrae.md` | Gross Anatomy | Vertebral Column | 300 |  | 5 | 1,264 | human | gross anatomy, head & neck, musculoskeletal |
-| `anatomy/VERTEBRAL COLUMN-CURRENT ;UPDATED - part1of2.md` | Gross Anatomy | Vertebral Column (part 1/2) | 300 |  | 62 | 4,710 | 62% | gross anatomy, musculoskeletal |
-| `anatomy/VERTEBRAL COLUMN-CURRENT ;UPDATED - part2of2.md` | Gross Anatomy | Vertebral Column (part 2/2) | 300 |  | 62 | 6,589 | 64% | gross anatomy, musculoskeletal |
+| `anatomy/VERTEBRAL COLUMN-CURRENT ;UPDATED - part1of2.md` | Gross Anatomy | Vertebral Column (part 1/2) | 300 |  | 62 | 4,745 | 62% | gross anatomy, musculoskeletal |
+| `anatomy/VERTEBRAL COLUMN-CURRENT ;UPDATED - part2of2.md` | Gross Anatomy | Vertebral Column (part 2/2) | 300 |  | 62 | 6,682 | 64% | gross anatomy, musculoskeletal |
 | `anatomy/4. Respiratory 1.md` | Histology |  | 200 | 2 | 45 | 3,365 | 71% | histology, respiratory, respiratory physiology |
 | `anatomy/4. Respiratory 2.md` | Histology |  | 200 | 2 | 61 | 4,350 | 52% | histology, respiratory, respiratory physiology |
 | `anatomy/Bone 1 '25 .md` | Histology |  | 200 | 1 | 47 | 3,398 | 56% | histology, musculoskeletal |
 | `anatomy/Bone 2 '25 .md` | Histology |  | 200 | 1 | 42 | 3,315 | 65% | histology, musculoskeletal |
 | `anatomy/Cartilage '23.md` | Histology |  | 200 | 1 | 36 | 1,931 | 66% | histology, histology basics |
 | `anatomy/CELL I.md` | Histology |  | 200 | 1 | 44 | 3,778 | 44% | histology, histology basics |
-| `anatomy/CELL II - IJEOMA - Copy.md` | Histology |  | 200 | 1 | 59 | 4,986 | 58% | histology, histology basics |
+| `anatomy/CELL II - IJEOMA - Copy.md` | Histology |  | 200 | 1 | 59 | 5,016 | 58% | histology, histology basics |
 | `anatomy/CONNECTIVE TISSUE '23.md` | Histology |  | 200 | 1 | 82 | 7,567 | 76% | histology, histology basics |
 | `anatomy/CVS '26 1_101721.md` | Histology |  | 200 | 2 | 35 | 3,107 | 71% | cardiovascular, histology |
-| `anatomy/CVS '26 2_101919.md` | Histology |  | 200 | 2 | 60 | 5,748 | 73% | cardiovascular, histology |
-| `anatomy/DIGESTIVE SYSTEM II S and L intestine NEW IJEOMA.md` | Histology |  | 200 | 2 | 115 | 13,950 | 44% | abdomen, digestive, histology |
+| `anatomy/CVS '26 2_101919.md` | Histology |  | 200 | 2 | 60 | 5,760 | 73% | cardiovascular, histology |
+| `anatomy/DIGESTIVE SYSTEM II S and L intestine NEW IJEOMA.md` | Histology |  | 200 | 2 | 115 | 14,063 | 44% | abdomen, digestive, histology |
 | `anatomy/Endocrine System 1 '25.md` | Histology |  | 300 |  | 55 | 3,862 | 55% | endocrine, histology |
 | `anatomy/Endocrine System 2.md` | Histology |  | 300 |  | 55 | 4,605 | 62% | endocrine, histology |
 | `anatomy/EPITHELIAL GLANDS '23.md` | Histology |  | 200 | 1 | 70 | 3,144 | 47% | histology, histology basics |
-| `anatomy/Female Reproductive System '24.md` | Histology |  | 200 | 2 | 57 | 4,985 | 52% | histology, reproductive |
+| `anatomy/Female Reproductive System '24.md` | Histology |  | 200 | 2 | 57 | 5,020 | 52% | histology, reproductive |
 | `anatomy/Histology of Blood 22 23.md` | Histology |  | 200 | 1 | 99 | 11,234 | 0% | blood physiology, histology, histology basics |
 | `anatomy/Histology of the ear.md` | Histology |  | 300 |  | 34 | 4,089 | 46% | histology, special senses |
 | `anatomy/Histology of Trachea and Lungs.md` | Histology |  | 200 | 2 | 45 | 3,764 | 23% | head & neck, histology, respiratory, thorax |
 | `anatomy/INTEGUMENTARY SYSTEM.md` | Histology |  | 200 | 2 | 63 | 7,398 | 70% | histology, integumentary |
 | `anatomy/INTRODUCTION TO EPITHELIAL TISSUES '23.md` | Histology |  | 200 | 1 | 78 | 5,027 | 81% | histology, histology basics |
-| `anatomy/Male Reproductive System '24.md` | Histology |  | 200 | 2 | 46 | 3,506 | 57% | histology, reproductive |
-| `anatomy/Muscle 1 skeletal.md` | Histology |  | 200 | 1 | 71 | 5,490 | 57% | histology, musculoskeletal |
+| `anatomy/Male Reproductive System '24.md` | Histology |  | 200 | 2 | 46 | 3,561 | 57% | histology, reproductive |
+| `anatomy/Muscle 1 skeletal.md` | Histology |  | 200 | 1 | 71 | 5,525 | 57% | histology, musculoskeletal |
 | `anatomy/Muscle 2 cardiac and smooth.md` | Histology |  | 200 | 1 | 48 | 4,095 | 53% | cardiovascular, histology, musculoskeletal |
 | `anatomy/Nervous Tissue (CNS).md` | Histology |  | 200 | 1 | 64 | 6,768 | 74% | histology, histology basics, neuroanatomy |
 | `anatomy/Nervous Tissue (PNS).md` | Histology |  | 200 | 1 | 47 | 4,052 | 72% | histology, histology basics |
@@ -162,14 +162,14 @@
 | `anatomy/Blood Supply of the Brain. 2526.md` | Neuroanatomy |  | 300 |  | 33 | 3,048 | 56% | blood physiology, cardiovascular, neuroanatomy |
 | `anatomy/Cerebellum.md` | Neuroanatomy |  | 300 |  | 42 | 3,536 | 44% | neuroanatomy |
 | `anatomy/CEREBRUM1 ED.md` | Neuroanatomy |  | 300 |  | 114 | 10,777 | 69% | neuroanatomy ⧉ `anatomy/ASC_DESC PATHWAYS.md` |
-| `anatomy/CRANIAL NERVES '22.md` | Neuroanatomy |  | 300 |  | 141 | 13,960 | 71% | neuroanatomy |
+| `anatomy/CRANIAL NERVES '22.md` | Neuroanatomy |  | 300 |  | 141 | 14,225 | 71% | neuroanatomy |
 | `anatomy/INTRO. TO NERVOUS SYSTEM Real.md` | Neuroanatomy |  | 300 |  | 46 | 5,043 | 62% | neuroanatomy |
 | `anatomy/LIMBIC SYSTEM AND OLFACTORY.md` | Neuroanatomy |  | 300 |  | 41 | 4,088 | 63% | neuroanatomy |
 | `anatomy/MENINGES AND BLOOD SUPPLY TO THE BRAIN '25.md` | Neuroanatomy |  | 300 |  | 75 | 5,858 | 64% | blood physiology, cardiovascular, neuroanatomy |
 | `anatomy/Spinal Cord for 3rd year.md` | Neuroanatomy |  | 300 |  | 40 | 2,826 | 54% | neuroanatomy |
 | `anatomy/Thalamus 2026.md` | Neuroanatomy |  | 300 |  | 48 | 5,634 | 43% | neuroanatomy |
 | `anatomy/The Auditory Pathway.md` | Neuroanatomy |  | 300 |  | 13 | 994 | 46% | neuroanatomy, special senses |
-| `anatomy/1 osteology of the skull.md` | Neuroanatomy | Head & Neck | 300 |  | 129 | 8,238 | 63% | head & neck, musculoskeletal, neuroanatomy |
+| `anatomy/1 osteology of the skull.md` | Neuroanatomy | Head & Neck | 300 |  | 129 | 8,258 | 63% | head & neck, musculoskeletal, neuroanatomy |
 
 ## Biochemistry (56 files)
 
@@ -264,44 +264,44 @@
 | `exam-questions/300-level/anatomy-mcq.md` |  | 300 Level | 300 |  | 63 | 32,789 | — | past questions |
 | `exam-questions/300-level/Anatomy-MCQ-ThoraxAbdomenandPelvis.md` |  | 300 Level | 300 |  | 146 | 45,016 | — | abdomen, past questions, pelvis & perineum, thorax |
 | `exam-questions/mb-300/mb_high_yield_topics_checklist.md` |  | MB past papers (300L) | 300 |  | 1 | 9 | — | past questions |
-| `exam-questions/mb-300/1000138511.md` |  | MB past papers (300L) | 300 |  | 1 | 334 | — | past questions |
-| `exam-questions/mb-300/1000306953.md` |  | MB past papers (300L) | 300 |  | 1 | 312 | — | past questions |
-| `exam-questions/mb-300/1000307095.md` |  | MB past papers (300L) | 300 |  | 1 | 229 | — | past questions |
-| `exam-questions/mb-300/1000307307.md` |  | MB past papers (300L) | 300 |  | 1 | 249 | — | past questions |
-| `exam-questions/mb-300/1000307799.md` |  | MB past papers (300L) | 300 |  | 1 | 355 | — | past questions |
-| `exam-questions/mb-300/1000307802.md` |  | MB past papers (300L) | 300 |  | 1 | 516 | — | past questions |
-| `exam-questions/mb-300/1000307805.md` |  | MB past papers (300L) | 300 |  | 1 | 374 | — | past questions |
-| `exam-questions/mb-300/1000307808.md` |  | MB past papers (300L) | 300 |  | 1 | 502 | — | past questions |
-| `exam-questions/mb-300/1000307811.md` |  | MB past papers (300L) | 300 |  | 1 | 389 | — | past questions |
-| `exam-questions/mb-300/1000307814.md` |  | MB past papers (300L) | 300 |  | 1 | 487 | — | past questions |
-| `exam-questions/mb-300/1000307817.md` |  | MB past papers (300L) | 300 |  | 1 | 328 | — | past questions |
-| `exam-questions/mb-300/1000307820.md` |  | MB past papers (300L) | 300 |  | 1 | 383 | — | past questions |
-| `exam-questions/mb-300/1000307823.md` |  | MB past papers (300L) | 300 |  | 1 | 358 | — | past questions |
-| `exam-questions/mb-300/1000307826.md` |  | MB past papers (300L) | 300 |  | 1 | 202 | — | past questions |
-| `exam-questions/mb-300/1000307829.md` |  | MB past papers (300L) | 300 |  | 1 | 366 | — | past questions |
-| `exam-questions/mb-300/1000307832.md` |  | MB past papers (300L) | 300 |  | 1 | 107 | — | past questions |
-| `exam-questions/mb-300/1000307833.md` |  | MB past papers (300L) | 300 |  | 1 | 200 | — | past questions |
-| `exam-questions/mb-300/1000307834.md` |  | MB past papers (300L) | 300 |  | 1 | 106 | — | past questions |
-| `exam-questions/mb-300/1000307835.md` |  | MB past papers (300L) | 300 |  | 1 | 168 | — | past questions |
-| `exam-questions/mb-300/1000307837.md` |  | MB past papers (300L) | 300 |  | 1 | 83 | — | past questions |
-| `exam-questions/mb-300/1000307838.md` |  | MB past papers (300L) | 300 |  | 1 | 133 | — | past questions |
-| `exam-questions/mb-300/1000307845.md` |  | MB past papers (300L) | 300 |  | 1 | 475 | — | past questions |
-| `exam-questions/mb-300/1000307846.md` |  | MB past papers (300L) | 300 |  | 1 | 402 | — | past questions |
-| `exam-questions/mb-300/1000307847.md` |  | MB past papers (300L) | 300 |  | 1 | 256 | — | past questions |
-| `exam-questions/mb-300/IMG-20251123-WA0005.md` |  | MB past papers (300L) | 300 |  | 1 | 527 | — | past questions |
-| `exam-questions/mb-300/IMG-20251123-WA0006.md` |  | MB past papers (300L) | 300 |  | 1 | 224 | — | past questions |
-| `exam-questions/mb-300/IMG-20251123-WA0007.md` |  | MB past papers (300L) | 300 |  | 1 | 383 | — | past questions |
-| `exam-questions/mb-300/IMG-20251123-WA0008.md` |  | MB past papers (300L) | 300 |  | 1 | 371 | — | past questions |
-| `exam-questions/mb-300/IMG-20251123-WA0020.md` |  | MB past papers (300L) | 300 |  | 1 | 125 | — | past questions |
-| `exam-questions/mb-300/IMG-20251123-WA0023.md` |  | MB past papers (300L) | 300 |  | 1 | 346 | — | past questions |
-| `exam-questions/mb-300/IMG-20251123-WA0032.md` |  | MB past papers (300L) | 300 |  | 1 | 553 | — | past questions |
-| `exam-questions/mb-300/IMG-20251123-WA0034.md` |  | MB past papers (300L) | 300 |  | 1 | 117 | — | past questions |
-| `exam-questions/mb-300/IMG-20251123-WA0038.md` |  | MB past papers (300L) | 300 |  | 1 | 403 | — | past questions |
-| `exam-questions/mb-300/IMG-20251123-WA0060.md` |  | MB past papers (300L) | 300 |  | 1 | 356 | — | past questions |
-| `exam-questions/mb-300/IMG-20251123-WA0076.md` |  | MB past papers (300L) | 300 |  | 1 | 163 | — | past questions |
-| `exam-questions/mb-300/IMG-20251123-WA0079.md` |  | MB past papers (300L) | 300 |  | 1 | 262 | — | past questions |
-| `exam-questions/mb-300/IMG-20251123-WA0082.md` |  | MB past papers (300L) | 300 |  | 1 | 2 | — | past questions |
-| `exam-questions/mb-300/IMG-20251123-WA0083.md` |  | MB past papers (300L) | 300 |  | 1 | 978 | — | past questions |
+| `exam-questions/mb-300/1000138511.md` |  | MB past papers (300L) | 300 |  | 1 | 338 | — | past questions |
+| `exam-questions/mb-300/1000306953.md` |  | MB past papers (300L) | 300 |  | 1 | 418 | — | past questions |
+| `exam-questions/mb-300/1000307095.md` |  | MB past papers (300L) | 300 |  | 1 | 248 | — | past questions ⧉ `exam-questions/mb-300/1000307307.md` |
+| `exam-questions/mb-300/1000307307.md` |  | MB past papers (300L) | 300 |  | 1 | 268 | — | past questions |
+| `exam-questions/mb-300/1000307799.md` |  | MB past papers (300L) | 300 |  | 1 | 378 | — | past questions ⧉ `exam-questions/mb-300/1000307820.md` |
+| `exam-questions/mb-300/1000307802.md` |  | MB past papers (300L) | 300 |  | 1 | 504 | — | past questions ⧉ `exam-questions/mb-300/1000307823.md` |
+| `exam-questions/mb-300/1000307805.md` |  | MB past papers (300L) | 300 |  | 1 | 404 | — | past questions ⧉ `exam-questions/mb-300/1000307820.md` |
+| `exam-questions/mb-300/1000307808.md` |  | MB past papers (300L) | 300 |  | 1 | 645 | — | past questions |
+| `exam-questions/mb-300/1000307811.md` |  | MB past papers (300L) | 300 |  | 1 | 485 | — | past questions |
+| `exam-questions/mb-300/1000307814.md` |  | MB past papers (300L) | 300 |  | 1 | 585 | — | past questions |
+| `exam-questions/mb-300/1000307817.md` |  | MB past papers (300L) | 300 |  | 1 | 598 | — | past questions |
+| `exam-questions/mb-300/1000307820.md` |  | MB past papers (300L) | 300 |  | 1 | 406 | — | past questions |
+| `exam-questions/mb-300/1000307823.md` |  | MB past papers (300L) | 300 |  | 1 | 527 | — | past questions |
+| `exam-questions/mb-300/1000307826.md` |  | MB past papers (300L) | 300 |  | 1 | 230 | — | past questions ⧉ `exam-questions/mb-300/IMG-20251123-WA0006.md` |
+| `exam-questions/mb-300/1000307829.md` |  | MB past papers (300L) | 300 |  | 1 | 340 | — | past questions |
+| `exam-questions/mb-300/1000307832.md` |  | MB past papers (300L) | 300 |  | 1 | 121 | — | past questions |
+| `exam-questions/mb-300/1000307833.md` |  | MB past papers (300L) | 300 |  | 1 | 226 | — | past questions |
+| `exam-questions/mb-300/1000307834.md` |  | MB past papers (300L) | 300 |  | 1 | 134 | — | past questions |
+| `exam-questions/mb-300/1000307835.md` |  | MB past papers (300L) | 300 |  | 1 | 224 | — | past questions |
+| `exam-questions/mb-300/1000307837.md` |  | MB past papers (300L) | 300 |  | 1 | 121 | — | past questions |
+| `exam-questions/mb-300/1000307838.md` |  | MB past papers (300L) | 300 |  | 1 | 191 | — | past questions |
+| `exam-questions/mb-300/1000307845.md` |  | MB past papers (300L) | 300 |  | 1 | 459 | — | past questions |
+| `exam-questions/mb-300/1000307846.md` |  | MB past papers (300L) | 300 |  | 1 | 348 | — | past questions |
+| `exam-questions/mb-300/1000307847.md` |  | MB past papers (300L) | 300 |  | 1 | 687 | — | past questions |
+| `exam-questions/mb-300/IMG-20251123-WA0005.md` |  | MB past papers (300L) | 300 |  | 1 | 578 | — | past questions |
+| `exam-questions/mb-300/IMG-20251123-WA0006.md` |  | MB past papers (300L) | 300 |  | 1 | 317 | — | past questions |
+| `exam-questions/mb-300/IMG-20251123-WA0007.md` |  | MB past papers (300L) | 300 |  | 1 | 402 | — | past questions ⧉ `exam-questions/mb-300/1000307820.md` |
+| `exam-questions/mb-300/IMG-20251123-WA0008.md` |  | MB past papers (300L) | 300 |  | 1 | 357 | — | past questions |
+| `exam-questions/mb-300/IMG-20251123-WA0020.md` |  | MB past papers (300L) | 300 |  | 1 | 233 | — | past questions |
+| `exam-questions/mb-300/IMG-20251123-WA0023.md` |  | MB past papers (300L) | 300 |  | 1 | 465 | — | past questions |
+| `exam-questions/mb-300/IMG-20251123-WA0032.md` |  | MB past papers (300L) | 300 |  | 1 | 560 | — | past questions |
+| `exam-questions/mb-300/IMG-20251123-WA0034.md` |  | MB past papers (300L) | 300 |  | 1 | 452 | — | past questions |
+| `exam-questions/mb-300/IMG-20251123-WA0038.md` |  | MB past papers (300L) | 300 |  | 1 | 468 | — | past questions |
+| `exam-questions/mb-300/IMG-20251123-WA0060.md` |  | MB past papers (300L) | 300 |  | 1 | 364 | — | past questions |
+| `exam-questions/mb-300/IMG-20251123-WA0076.md` |  | MB past papers (300L) | 300 |  | 1 | 199 | — | past questions |
+| `exam-questions/mb-300/IMG-20251123-WA0079.md` |  | MB past papers (300L) | 300 |  | 1 | 263 | — | past questions |
+| `exam-questions/mb-300/IMG-20251123-WA0082.md` |  | MB past papers (300L) | 300 |  | 1 | 732 | — | past questions |
+| `exam-questions/mb-300/IMG-20251123-WA0083.md` |  | MB past papers (300L) | 300 |  | 1 | 938 | — | past questions |
 | `exam-questions/mb-300/MB_High_Yield_Topics.md` |  | MB past papers (300L) | 300 |  | 2 | 771 | — | past questions |
 
 ## Misc (2 files)
@@ -311,7 +311,7 @@
 | `misc/300-level/DISORDERS.md` |  | 300 Level | 300 |  | 4 | 211 | — | general |
 | `misc/300-level/INTRODUCTION TO MLS 212 NEW.md` |  | 300 Level | 300 |  | 63 | 5,685 | — | general |
 
-## Physiology (67 files)
+## Physiology (65 files)
 
 | Path | Area | Region / Topic | Level | Sem | Pages | ~Tokens | OCR conf | Topics |
 |---|---|---|---:|---:|---:|---:|---:|---|
@@ -332,10 +332,8 @@
 | `physiology/300-level/OVARIAN PHYSIOLOGY AND OOGENESIS.md` |  | 300 Level | 300 |  | 13 | 894 | — | reproductive |
 | `physiology/300-level/git-physiology/GIT GROUP 11.md` |  | 300 Level | 300 |  | 41 | 4,648 | — | abdomen, digestive, gastrointestinal physiology |
 | `physiology/300-level/endocrinology/Parathyroid Gland and Calcium Metabolism (1).md` |  | 300 Level | 300 |  | 20 | 1,390 | — | general |
-| `physiology/300-level/PHS 305 -pathophysiology I (MBBS 300L).md` |  | 300 Level | 300 |  | 18 | 3,572 | — | general |
-| `physiology/300-level/pathophysiology/PHS 305 -pathophysiology I (MBBS 300L).md` |  | 300 Level | 300 |  | 18 | 3,572 | — | general ⧉ `physiology/300-level/PHS 305 -pathophysiology I (MBBS 300L).md` |
-| `physiology/300-level/PHS 311 Pathophs (MBBS 300L).md` |  | 300 Level | 300 |  | 29 | 6,620 | — | general |
-| `physiology/300-level/pathophysiology/PHS 311 Pathophs (MBBS 300L).md` |  | 300 Level | 300 |  | 29 | 6,620 | — | general ⧉ `physiology/300-level/PHS 311 Pathophs (MBBS 300L).md` |
+| `physiology/300-level/pathophysiology/PHS 305 -pathophysiology I (MBBS 300L).md` |  | 300 Level | 300 |  | 18 | 3,572 | — | general |
+| `physiology/300-level/pathophysiology/PHS 311 Pathophs (MBBS 300L).md` |  | 300 Level | 300 |  | 29 | 6,620 | — | general |
 | `physiology/300-level/endocrinology/Pregnancy, Parturition and Lactation.md` |  | 300 Level | 300 |  | 44 | 4,635 | — | general |
 | `physiology/300-level/git-physiology/GIT GROUP 5.md` |  | 300 Level | 300 |  | 30 | 2,244 | — | amino acids & proteins, gastrointestinal physiology |
 | `physiology/300-level/endocrinology/Endocrine system. Dr. Nwagwa.md` |  | 300 Level | 300 |  | 20 | 1,967 | — | general |
@@ -392,11 +390,17 @@ Canonical file first (most complete by page count).
 - **`anatomy/ASC_DESC PATHWAYS.md`**
   - `anatomy/CEREBRUM1 ED.md` (58% vocabulary overlap)
 - **`anatomy/Urinary System.md`**
-  - `anatomy/URINARY SYSTEM '25.md` (66% vocabulary overlap)
-- **`physiology/300-level/PHS 305 -pathophysiology I (MBBS 300L).md`**
-  - `physiology/300-level/pathophysiology/PHS 305 -pathophysiology I (MBBS 300L).md` (69% vocabulary overlap)
-- **`physiology/300-level/PHS 311 Pathophs (MBBS 300L).md`**
-  - `physiology/300-level/pathophysiology/PHS 311 Pathophs (MBBS 300L).md` (76% vocabulary overlap)
+  - `anatomy/URINARY SYSTEM '25.md` (65% vocabulary overlap)
+- **`exam-questions/mb-300/1000307307.md`**
+  - `exam-questions/mb-300/1000307095.md` (48% vocabulary overlap)
+- **`exam-questions/mb-300/1000307820.md`**
+  - `exam-questions/mb-300/1000307799.md` (60% vocabulary overlap)
+  - `exam-questions/mb-300/1000307805.md` (60% vocabulary overlap)
+  - `exam-questions/mb-300/IMG-20251123-WA0007.md` (60% vocabulary overlap)
+- **`exam-questions/mb-300/1000307823.md`**
+  - `exam-questions/mb-300/1000307802.md` (64% vocabulary overlap)
+- **`exam-questions/mb-300/IMG-20251123-WA0006.md`**
+  - `exam-questions/mb-300/1000307826.md` (52% vocabulary overlap)
 
 ## OCR quality
 

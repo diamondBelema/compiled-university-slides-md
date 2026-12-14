@@ -1711,6 +1711,22 @@ VEINS OF THE LOWER LIMB
 
 ## Page 104
 
+R 23
+_."(
+. P 20
+N - 26
+7 T | Xt 4
+/ 22
+%
+{ \7,!
+15
+\ ' X
+1 &
+-/ N
+- e B+ _” |
+X
+i
+]
 
 ## Page 105
 
@@ -2103,6 +2119,20 @@ and vein
 
 ## Page 123
 
+NERVES OF THE LOWER EXTREMITY
+10 2
+3
+11
+= \ h
+3 d - 5
+| ; &
+i - \ &
+[l
+& G | 7
+13 |
+9
+a ‘ &
+19
 
 ## Page 124
 

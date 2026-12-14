@@ -448,6 +448,15 @@ Cytokinesis
 
 ## Page 32
 
+G2 Phase Prophase Prometaphase Metaphase
+-
+@
+Anaphase Kinetochore Telophase Cytokinesis
+G1 Phase
+micrombules
+/ Lo
+2
+(a)
 
 ## Page 33
 

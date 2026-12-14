@@ -111,6 +111,8 @@ The hand: Features
 
 ## Page 8
 
+Finger Scssor Fingertip Pinch Power Grip Flat Finch
+Finger Spread Fingér Extension Finger Spread Full Grip
 
 ## Page 9
 
@@ -840,15 +842,11 @@ NOTE: Skin of thenar eminence is          54
 
 ## Page 55
 
-
 Carpal tunnel syndrome
 
-N
+Median nerve is compressed at the wrist, causing numbness or pain in its territory (thumb, index and middle fingers, lateral half of the ring finger).
 
-‘ Y = dedian e s compres
-LD sttt et
--: :I,;.:'ﬁ‘ i
-
+Cross-section: the transverse carpal ligament (flexor retinaculum) arches over the carpal bones; the median nerve and flexor tendons pass beneath it; the thenar muscles (opponens pollicis) form the lateral wall.
 
 ## Page 56
 

@@ -363,18 +363,9 @@ Graafian follicle
 
 ## Page 23
 
+Graafian follicle (higher magnification)
 
-AT L “ o~ ".:“v.: ,'.’%
-PR 28
-%
-
-3
-
-§
-
-follicle
-“antrum
-
+Labels: theca externa; theca interna; granulosa cells; oocyte (nucleus, cytoplasm); zona pellucida; follicle antrum; membrana granulosa; cumulus oophorus.
 
 ## Page 24
 

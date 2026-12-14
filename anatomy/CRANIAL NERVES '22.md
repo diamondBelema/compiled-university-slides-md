@@ -697,6 +697,44 @@ I                                                Telencephalon
 
 ## Page 36
 
+Frontal
+Brain
+Foramen cecum crest
+markings
+Cribriform foramina f
+ey Q/
+Anterior and posterior ‘,{Ii/
+iﬁi‘ﬁf,
+S &
+ethmoidal foramina //}‘_ %’\ § - ::\-‘5
+Optic canal ,/m‘
+= Ag/_v
+N
+: B = N .~.'.';
+Superior orbital G"f*r"
+B - Araa &)\
+fissure Vi e AN
+rotundum
+I\ iy =y Nme )
+(round foramen) I ¢ 788 *-\.:;.\\_\,v\§\.§_\
+il
+(spinous foramen) \\ ~
+e
+Foramen ovale O\
+/
+(oval foramen) ‘i\ 4
+Foramen lacerum (9 b7/
+(lacerated foramen)
+. :
+Internal acoustic
+meatus
+Jugular foramen
+Hypoglosseal canal
+Foramen magnum Cerebellar
+Groove or hiatus fossa
+of greater petrosal
+nerve
+_
 
 ## Page 37
 
@@ -1707,17 +1745,17 @@ Maxillary Nerve (CN V2)
 
 ## Page 93
 
+TRIGEMINAL NERVE (CN V) — lateral view
 
-(A) Lateral view
+Sensory root; motor root; trigeminal ganglion.
 
-/ 1‘«34- = 30
+Ophthalmic nerve (CN V1): frontal, lacrimal, nasociliary.
+Maxillary nerve (CN V2): zygomatic, infraorbital, anterior/middle/posterior superior alveolar nerves.
+Mandibular nerve (CN V3): auriculotemporal, buccal, lingual, inferior alveolar nerves.
 
-BEG
-S ey
-S
+Cutaneous territory: ophthalmic (red), maxillary (blue), mandibular (green).
 
-Ll Jd
-
+Nasal wall: pharyngeal nerve; lesser and greater palatine nerves; nasopalatine nerve; anterior ethmoidal nerve; CN V1 and CN V2.
 
 ## Page 94
 

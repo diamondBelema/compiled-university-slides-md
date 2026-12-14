@@ -338,6 +338,21 @@ Trapezius ;'- :-'
 
 ## Page 21
 
+,'////
+o Nuchal igament '
+: postenor
+i
+i
+_ Spinous
+or supan
+| [
+__- process, T1
+. A %_
+i Spinous
+3 .':-
+Process,
+M ey
+Z'_“:?f' t inferior
 
 ## Page 22
 

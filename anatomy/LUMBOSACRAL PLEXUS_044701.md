@@ -672,3 +672,14 @@ TIBIAL NERVE (L4, L5, S1, S2, S3) COT’D
 
 
 ## Page 35
+
+thanks for
+listening!
+e
+=
+_ o)
+,f
+)
+m
+Edit with WPS Cffice
+

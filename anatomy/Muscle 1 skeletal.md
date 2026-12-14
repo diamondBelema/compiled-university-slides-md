@@ -279,35 +279,13 @@ Endomysium |4 s (covers the muscle)
 
 ## Page 20
 
+Connective tissue layers of skeletal muscle
 
-EPIMYSIUM
+ENDOMYSIUM — separates individual muscle fibres.
+PERIMYSIUM — contains bundles of muscle fibres.
+EPIMYSIUM — covers the whole muscle.
 
-Y A ER000800 )
-b9000890001 ity QU
-Wu::z:z_z_:: «
-
-v aadetunte p
-
-e 2 4 af ‘o%
-PR 4 LA
-
-haidi
-
-WAL
-
-SRR R S NN
-
-=
-2
-2
-=
-14
-w
-P A
-i
-
-ENDOMYSIUM
-
+Labels: muscle fibre (contraction); capillary (nutrition); myofibrils (contraction); collagen fibres; capillaries.
 
 ## Page 21
 

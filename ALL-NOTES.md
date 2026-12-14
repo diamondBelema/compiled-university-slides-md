@@ -1,6 +1,6 @@
 # University Slides — All Notes
 
-309 documents, text-only, page markers preserved. Generated from the per-lecture files; edit those, not this.
+307 documents, text-only, page markers preserved. Generated from the per-lecture files; edit those, not this.
 
 ## Contents
 
@@ -261,7 +261,7 @@
 - DISORDERS — `misc/300-level/DISORDERS.md`
 - MLS 222: INTRODUCTION TO MEDICAL LABORATORY SCIENCES (3 credit units) — `misc/300-level/INTRODUCTION TO MLS 212 NEW.md`
 
-### Physiology (67)
+### Physiology (65)
 
 - SYSTEM PROF E.K. NWANGWA PROFESSOR OF PHYSIOLOGY AND — `physiology/300-level/endocrinology/Endocrine system. Dr. Nwagwa.md`
 - Parathyroid Gland and Calcium Metabolism (1) — `physiology/300-level/endocrinology/Parathyroid Gland and Calcium Metabolism (1).md`
@@ -291,8 +291,6 @@
 - OVARIAN PHYSIOLOGY AND OOGENESIS — `physiology/300-level/OVARIAN PHYSIOLOGY AND OOGENESIS.md`
 - PHS 305 Pathophysiology I Lecturers: — `physiology/300-level/pathophysiology/PHS 305 -pathophysiology I (MBBS 300L).md`
 - PHS 311 Pathophysiology II Lecturers: — `physiology/300-level/pathophysiology/PHS 311 Pathophs (MBBS 300L).md`
-- PHS 305 Pathophysiology I Lecturers: — `physiology/300-level/PHS 305 -pathophysiology I (MBBS 300L).md`
-- PHS 311 Pathophysiology II Lecturers: — `physiology/300-level/PHS 311 Pathophs (MBBS 300L).md`
 - AIDS and Other Immunodeficiencies — `physiology/blood-physiology/AIDS Note.md`
 - HEMATOPOIESIS — `physiology/blood-physiology/HEMATOPOIESIS AND RED BLOOD CELLS.md`
 - HEMOGLOBIN — `physiology/blood-physiology/HEMOGLOBIN.md`
@@ -2188,21 +2186,9 @@ Sagittal suture
 
 ## Page 110
 
+[diagram: bones forming the orbit]
 
-Supenior orbaal fissawe
-
-Greater wing E themoiciad 10 arminag
-- thenosd _t_)onn
-
-Fromal bone
-
-Lacrnimad Hone
-infersor orbnal Nssare Palatne bhone
-
-MNaxila
-
-| ——— e - C——
-
+Lesser wing of sphenoid; superior orbital fissure; greater wing of sphenoid; frontal bone; optic canal; ethmoidal foramina; ethmoid bone; zygomatic bone; inferior orbital fissure; maxilla; palatine bone; lacrimal bone.
 
 ## Page 111
 
@@ -24311,6 +24297,65 @@ Branches of Brachial Artery Cont’d
 
 ## Page 28
 
+F
+—— Cords of brachial h
+plexus:
+N\ ‘
+e
+_ Lateral cord
+Medial cord
+/
+; Posterior cord
+'
+= /
+Ulnar nerve
+Humerus f <0 7/
+Radial nerve
+Radial nerve and
+————— -
+profunda brachii artery ?
+f / A
+2 ! in radial groove T = usculocutaneous
+/ [
+. nerve
+Brachial fascia i m Tl? Median nerve
+enclosing posterior | >)
+compartment of , r
+| ( Brachial artery
+arm ‘ 2
+| | - Ulnar nerve
+il
+Lateral - !
+1]
+- Brachial fascia enclosing
+intermuscular
+: ;l
+i ‘
+anterior compartment
+septum of arm ’
+‘ \! 'T L
+Medial intermuscular
+W septum of arm
+Radial nerve ' F \| }
+Brachioradialis
+Y z Brachialis
+)"
+L o Biceps brachii
+&y —
+Brachial fascia
+Brachioradialis = —
+Brachialis = Median nerve
+Lateral
+A 4 \
+Medial epicondyle
+cutaneous nerve ‘l
+= of humerus
+of forearm <
+{ IR Brachial artery A
+L
+k & Biceps tendon
+Radial nerve .
+Ulnar nerve
 
 ## Page 29
 
@@ -29712,6 +29757,17 @@ APPLIED ANATOMY
 
 ## Page 90
 
+LESIONS OF THE
+BRACHIAL PLEXUS
+-
+T
+) 9
+N\
+) v
+X ) i
+A,
+4
+W
 
 ## Page 91
 
@@ -33410,6 +33466,15 @@ Cytokinesis
 
 ## Page 32
 
+G2 Phase Prophase Prometaphase Metaphase
+-
+@
+Anaphase Kinetochore Telophase Cytokinesis
+G1 Phase
+micrombules
+/ Lo
+2
+(a)
 
 ## Page 33
 
@@ -39593,6 +39658,44 @@ I                                                Telencephalon
 
 ## Page 36
 
+Frontal
+Brain
+Foramen cecum crest
+markings
+Cribriform foramina f
+ey Q/
+Anterior and posterior ‘,{Ii/
+iﬁi‘ﬁf,
+S &
+ethmoidal foramina //}‘_ %’\ § - ::\-‘5
+Optic canal ,/m‘
+= Ag/_v
+N
+: B = N .~.'.';
+Superior orbital G"f*r"
+B - Araa &)\
+fissure Vi e AN
+rotundum
+I\ iy =y Nme )
+(round foramen) I ¢ 788 *-\.:;.\\_\,v\§\.§_\
+il
+(spinous foramen) \\ ~
+e
+Foramen ovale O\
+/
+(oval foramen) ‘i\ 4
+Foramen lacerum (9 b7/
+(lacerated foramen)
+. :
+Internal acoustic
+meatus
+Jugular foramen
+Hypoglosseal canal
+Foramen magnum Cerebellar
+Groove or hiatus fossa
+of greater petrosal
+nerve
+_
 
 ## Page 37
 
@@ -40603,17 +40706,17 @@ Maxillary Nerve (CN V2)
 
 ## Page 93
 
+TRIGEMINAL NERVE (CN V) — lateral view
 
-(A) Lateral view
+Sensory root; motor root; trigeminal ganglion.
 
-/ 1‘«34- = 30
+Ophthalmic nerve (CN V1): frontal, lacrimal, nasociliary.
+Maxillary nerve (CN V2): zygomatic, infraorbital, anterior/middle/posterior superior alveolar nerves.
+Mandibular nerve (CN V3): auriculotemporal, buccal, lingual, inferior alveolar nerves.
 
-BEG
-S ey
-S
+Cutaneous territory: ophthalmic (red), maxillary (blue), mandibular (green).
 
-Ll Jd
-
+Nasal wall: pharyngeal nerve; lesser and greater palatine nerves; nasopalatine nerve; anterior ethmoidal nerve; CN V1 and CN V2.
 
 ## Page 94
 
@@ -42229,19 +42332,11 @@ Structure of vessels - General relationship between tunica of arterial and venou
 
 ## Page 13
 
+[figure: artery, vein and capillary wall]
 
-Basement .‘
-membrane ya)yve A%
+Layers: tunica intima (endothelium + basement membrane); tunica media; tunica adventitia.
 
-e othelium
-
-B —Tunica intima—e
-e basement |
-
-Membrane — .
-
-S Tunica media—e S
-
+The vein contains a valve.
 
 ## Page 14
 
@@ -47982,49 +48077,23 @@ OTHER CELLS OF THE LIVER
 
 ## Page 93
 
+LIVER LOBULE (diagram)
 
-1
-Yy QY
-%34
-0
-O
-R
-m,”., 9 8
-w‘.g w,,w
-S o
-)
+Hepatocytes (about 80% of the lobule, liver parenchyma); bile canaliculi; space of Disse; sinusoids; central vein.
 
-e e
-hﬂnv.lv\h‘.‘(
+Portal triad at the corner: hepatic arteriole, portal venule, bile duct, lymphatic vessel.
 
-O_\
-0 mm
-
-v
-
-R A AN
-WONG
-e o..%w [
-
+Portal tract lymphatics drain to the coeliac lymph nodes; hepatic veins drain the central vein.
 
 ## Page 94
 
+HEPATIC SINUSOID (diagram)
 
-wllate calls ( TTo-ctuts)
+Hepatic arteriole and portal venule → sinusoidal capillary → central vein.
+Kupffer cells line the sinusoid; stellate cells (Ito cells) lie in the space of Disse.
+Bile canaliculi between hepatocytes drain to bile ducts.
 
-cznvs o=
-¢ ATty
-t LT VEAR
-spuEEn
-
-|
-- A0 RpwE
-ALt o
-
-ST
-o=
-Dzg =
-
+Sinusoidal blood is supplied from the liver, spleen and red bone marrow.
 
 ## Page 95
 
@@ -52131,18 +52200,9 @@ Graafian follicle
 
 ## Page 23
 
+Graafian follicle (higher magnification)
 
-AT L “ o~ ".:“v.: ,'.’%
-PR 28
-%
-
-3
-
-§
-
-follicle
-“antrum
-
+Labels: theca externa; theca interna; granulosa cells; oocyte (nucleus, cytoplasm); zona pellucida; follicle antrum; membrana granulosa; cumulus oophorus.
 
 ## Page 24
 
@@ -54641,6 +54701,22 @@ Calcaneous
 
 ## Page 10
 
+Hallux
+‘ |
+Distal Phalanges
+Middie
+Proximal
+Metatarsals
+Medial
+cuneiform
+Intermediate
+Lateral
+cuneiform
+cuneiform
+Navicular Cuboid
+Tarsals
+Talus
+Calcaneus
 
 ## Page 11
 
@@ -64813,6 +64889,24 @@ Auriculotemporal nerve
 
 ## Page 9
 
+Ophthalmic
+Trigeminal branch (V1)
+nerve
+4
+! N é Maxillary
+N === branch (V2)
+7N sa"»‘m
+alveolar
+Mandibular /’/
+L a;’tq_‘\x_..‘
+nerve
+branch (V3) [ _“’
+Inferior
+> _,
+alveolar
+, -
+- \%
+nerve \
 
 ## Page 10
 
@@ -70979,6 +71073,16 @@ TIBIAL NERVE (L4, L5, S1, S2, S3) COT’D
 
 ## Page 35
 
+thanks for
+listening!
+e
+=
+_ o)
+,f
+)
+m
+Edit with WPS Cffice
+
 ---
 
 <!-- anatomy/Male Reproductive System '24.md -->
@@ -71667,6 +71771,25 @@ erectile tissues.
 
 ## Page 38
 
+‘7 ‘\l
+7 K i) g
+Prostate
+/
+; \ \\ ~*-"//,)
+Opening of
+k \‘\
+,“‘ f‘fﬂ/
+gland
+Opening of '\\\*a :i ” /
+m”___--""
+cavernosa ’(,. ]} \ h, '\\\.
+|
+Penile urethra g,
+\‘41‘ ;}"")
+\'\\_
+Glans T Propuce T
+Extemal urethral
+meatus
 
 ## Page 39
 
@@ -73197,35 +73320,13 @@ Endomysium |4 s (covers the muscle)
 
 ## Page 20
 
+Connective tissue layers of skeletal muscle
 
-EPIMYSIUM
+ENDOMYSIUM — separates individual muscle fibres.
+PERIMYSIUM — contains bundles of muscle fibres.
+EPIMYSIUM — covers the whole muscle.
 
-Y A ER000800 )
-b9000890001 ity QU
-Wu::z:z_z_:: «
-
-v aadetunte p
-
-e 2 4 af ‘o%
-PR 4 LA
-
-haidi
-
-WAL
-
-SRR R S NN
-
-=
-2
-2
-=
-14
-w
-P A
-i
-
-ENDOMYSIUM
-
+Labels: muscle fibre (contraction); capillary (nutrition); myofibrils (contraction); collagen fibres; capillaries.
 
 ## Page 21
 
@@ -86276,6 +86377,22 @@ VEINS OF THE LOWER LIMB
 
 ## Page 104
 
+R 23
+_."(
+. P 20
+N - 26
+7 T | Xt 4
+/ 22
+%
+{ \7,!
+15
+\ ' X
+1 &
+-/ N
+- e B+ _” |
+X
+i
+]
 
 ## Page 105
 
@@ -86668,6 +86785,20 @@ and vein
 
 ## Page 123
 
+NERVES OF THE LOWER EXTREMITY
+10 2
+3
+11
+= \ h
+3 d - 5
+| ; &
+i - \ &
+[l
+& G | 7
+13 |
+9
+a ‘ &
+19
 
 ## Page 124
 
@@ -91212,20 +91343,14 @@ A
 
 ## Page 92
 
+BRONCHOPULMONARY SEGMENTS
 
-Lingedla Tofers
+Right lung — upper lobe: 1 apical, 2 posterior, 3 anterior.
+Right lung — middle lobe: 4 lateral, 5 medial.
+Right lung — lower lobe: 6 superior, 7 medial basal, 8 anterior basal, 9 lateral basal, 10 posterior basal.
 
-Lt hasg (orwer bobe)c
-fi. Bupesior
-
-7. Medal basal
-
-& Anterics besal
-9. Lateral basal
-10. Paosterior basal
-
-92
-
+Left lung — upper lobe: 1 apical, 2 posterior, 3 anterior, 4 lingula superior, 5 lingula inferior.
+Left lung — lower lobe: 6 superior, 7 medial basal, 8 anterior basal, 9 lateral basal, 10 posterior basal.
 
 ## Page 93
 
@@ -96473,24 +96598,13 @@ ORIGIN
 
 ## Page 28
 
+[plate: muscles of the infratemporal fossa, medial view]
 
-Pars basilaris
-ftilin
-1)
+Left: pars basilaris ossis occipitalis (cut); vomer; fossa pterygoidea; cavum nasi; palatum durum; hamulus pterygoideus.
 
-Arvus wy g
+Right: os temporale (cut); arcus zygomaticus; processus condyloideus mandibulae; musculus pterygoideus externus; musculus masseter; ramus mandibulae.
 
-Vomer A
-vyl
-
-Yossa prevygoldes
-
-alatum durw
-
-Harealus plerygoldess
-
-rygpoldeus (nivrum
-
+Below: musculus pterygoideus internus; corpus mandibulae.
 
 ## Page 29
 
@@ -99211,6 +99325,8 @@ The hand: Features
 
 ## Page 8
 
+Finger Scssor Fingertip Pinch Power Grip Flat Finch
+Finger Spread Fingér Extension Finger Spread Full Grip
 
 ## Page 9
 
@@ -99940,15 +100056,11 @@ NOTE: Skin of thenar eminence is          54
 
 ## Page 55
 
-
 Carpal tunnel syndrome
 
-N
+Median nerve is compressed at the wrist, causing numbness or pain in its territory (thumb, index and middle fingers, lateral half of the ring finger).
 
-‘ Y = dedian e s compres
-LD sttt et
--: :I,;.:'ﬁ‘ i
-
+Cross-section: the transverse carpal ligament (flexor retinaculum) arches over the carpal bones; the median nerve and flexor tendons pass beneath it; the thenar muscles (opponens pollicis) form the lateral wall.
 
 ## Page 56
 
@@ -111987,6 +112099,21 @@ Trapezius ;'- :-'
 
 ## Page 21
 
+,'////
+o Nuchal igament '
+: postenor
+i
+i
+_ Spinous
+or supan
+| [
+__- process, T1
+. A %_
+i Spinous
+3 .':-
+Process,
+M ey
+Z'_“:?f' t inferior
 
 ## Page 22
 
@@ -114369,6 +114496,22 @@ Clinicals
 
 ## Page 59
 
+IINTERVERTEBERAL DISCS
+® Jocated
+between the bodies of the adjacent vertebrae
+C2 to the
+sacrum.
+|
+® Each forms
+a cartilaginous joint, acts as shock
+absorber and allow slight movement of the vertebrae,
+and acts as a ligament to hold the vertebrae together.
+® Each vertebral discs consist of:
+» an outer fibrous ring
+, annulus fibrosus.
+» and
+an inner
+one, nucleus pulposus
 
 ## Page 60
 
@@ -159599,1406 +159742,1436 @@ cuneiform
 <!-- exam-questions/mb-300/1000138511.md -->
 ## Exam questions — 1000138511
 
-> Source: `1000138511.jpg` · 1 pages · text 0 · OCR 1
+> Source: `1000138511.jpg` · 1 pages · text 1 · OCR 0 · vision-transcribed
 
 
 ## Page 1
 
-AMO UNIVERSITY OF MEDICAL SCIENCES
-P ACULTY OF 3ASIC MEDICAL SCIENCES
-@ 4 DEPARTMENT OF ANATOMY
-R PART I MBBS PROFESSIONAL EXAMINATION
-| ANATOMY PAPER I1: ESSAY
-DATE: on- 7" April, 2025 TIME: 3 hours
-/,VSTRUCTIONS 70 CANDIDATES
-. Attempt all questions.
-o Starteach number on a fresh leaflet of the answer booklet.
-3 Write your Matriculation Number ONLY on the answer hooklet. PLEASE DO NOT WRITE YOUR
-NAME.
-4 Do not write anything on the question paper.
-5 Do all rough on the answer sheet.
+PAMO UNIVERSITY OF MEDICAL SCIENCES
+FACULTY OF BASIC MEDICAL SCIENCES
+DEPARTMENT OF ANATOMY
+
+PART I MBBS PROFESSIONAL EXAMINATION
+ANATOMY PAPER II: ESSAY
+TIME: 3 hours
+
+DATE: Mon. 7th April, 2025
+
+INSTRUCTIONS TO CANDIDATES
+
+1. Attempt all questions.
+2. Start each number on a fresh leaflet of the answer booklet.
+3. Write your Matriculation Number ONLY on the answer booklet. PLEASE DO NOT WRITE YOUR NAME.
+4. Do not write anything on the question paper.
+5. Do all rough on the answer sheet.
 6. Use diagrams freely.
-1. a. Describe the gross anatomy of the inguinal canal. Relate it to the applied clinical
-correlates. (10 marks)
-b. Describe the blood supply to the brain. Add a clinical note on epidural haematoma. (10
-marks)
+
+1. a. Describe the gross anatomy of the inguinal canal. Relate it to the applied clinical correlates. (10 marks)
+   b. Describe the blood supply to the brain. Add a clinical note on epidural haematoma. (10 marks)
+
 2. a. Describe the olfactory pathway. Add a note on Kluver Bucy syndrome. (10 marks)
-b. Describe the brachial plexus. Add a clinical note on Klumpke’s paralysis. (10 marks)
-3. a With the aid of a diagram, describe the external features of the heart. Add a note On its
-venous drainage. (10 marks)
-h. Using an ilustrative diagram, describe the lumbar plexus. (10 marks)
-4 Write short notes on the:
-a. Popliteal fossa. (10 marks) :
-b. Recto-uterine pouch of Douglas (10 marks)
-5 Describe the gross and microscopic anatomy of the pancreas: Add a note on the
-development and clinical correlates. (20 marks)
-i - lﬁ ) Il
+   b. Describe the brachial plexus. Add a clinical note on Klumpke's paralysis. (10 marks)
+
+3. a. With the aid of a diagram, describe the external features of the heart. Add a note on its venous drainage. (10 marks)
+   b. Using an illustrative diagram, describe the lumbar plexus. (10 marks)
+
+4. Write short notes on the:
+   a. Popliteal fossa. (10 marks)
+   b. Recto-uterine pouch of Douglas. (10 marks)
+
+5. Describe the gross and microscopic anatomy of the pancreas. Add a note on the development and clinical correlates. (20 marks)
 
 ---
 
 <!-- exam-questions/mb-300/1000306953.md -->
 ## Exam questions — 1000306953
 
-> Source: `1000306953.jpg` · 1 pages · text 0 · OCR 1
+> Source: `1000306953.jpg` · 1 pages · text 1 · OCR 0 · vision-transcribed
 
 
 ## Page 1
 
-_ N ITeeS T, ,:.‘;,-_b’_ V}E{j,. Jh;k;{{’ft 7 ol
-v 34k § g Ny e n. K Sy B9% %,
-gt PRl g P ‘”‘?: ' LW S R g ,"}l""‘ “fy it
-Ly i A NN ,'ﬁ;,'b.ﬂl»'n\ N, "4 4 o 3 o e 4
-As e ¥ PP T P EFTID, £ G Cve TN B P /‘,‘g-(‘“;
-7 i AR it N g e i 8% e
-" A y 2 e o [ ' Y *(" :—5 !
-Wi ar TTiiisi: i I BOL e
-A A ~i.§§?e 3 _..é_'g . .‘._7"/&’)'"_.‘_5_..‘. Y
-y g coiEEC § F2EaE8 % a4 ATy
-’ &7 ?EEEL‘EE; 5% g?). 2 ‘uv"\‘ _{—.f(: vl il
-Btk 1 'és'i'.%;a_ai H i's é i e A 3
-L Al ixTphEoEe iiEciz > G v
-i’ BERRELE 222187 3 fE N S, AT
-e Y s E SE 35 iFEEz g2 o855 |8 Aty e 15
-SR A s S 2%35 8 ' g o L
-e el y E Ea;;ia a§g=§§ gsé qj P {)( "‘.l .”\, 2
-§74. 0 IR ifEric EE3p QE AR HE S o
-e R B BEppe 2izf =S BTV 2% 7] o
-S don 2 B P EEze dece SR Vst TG o %
-v Faid@escs H Seop FozZ 2nd 0 A AeT 4
-W b IREEEELE EEEEEE’ 1233 422 O @ Py o
--6’ i FE =22 g g* Z ,Esg gg, e ,.%":-,“ "_‘_'?Y-,-\:‘“.f,’f
-BF . = Fs =Gy » =g‘ = E g ?_E,L 2y s K o
-ool IR pii BSE EsES s
-e =§§§ SEE EREE uZoE 5 Eg A SEe TS
-R O izds £E8 E'f R 1 Z82 PR DN 3
-) &5 3 ""E g2 ¢ £8 g b G 85 L
-B §is ¢ & Z Bt 7o AN e W o
-:‘.{;,v ;E g\ g a :IE [ t .""'-Y »d_;:‘_
-oy E g z8 cdad e L
-e o ¥ EE‘ z z ] '3 ,.,j\"j-"f."l;'. ¥ 5
-C N e 2 2 A " e
-#.45 ¥ i = E S é '*,'»‘,.. NS i
-£ § £ E 5 g A & A Tgegly
-A r 18 L4 X e P F AR 2 iy ¥
-N R B red C"",x"f‘g",‘.f.., gty
+PAMO UNIVERSITY OF MEDICAL SCIENCES
+FACULTY OF BASIC MEDICAL SCIENCES
+DEPARTMENT OF ANATOMY
+
+FIRST SEMESTER EXAMINATION 2025/2026 ACADEMIC SESSION
+SECTION A: ANA 201 A (INTRODUCTORY ANATOMY AND GROSS ANATOMY OF THE UPPER LIMB) FOR 200L MBBS STUDENTS
+DATE: TUE, 3RD MARCH, 2026
+PAPER II: ESSAY
+TIME: 2 ½ hours
+
+INSTRUCTIONS: ATTEMPT ANY FOUR (4) QUESTIONS (25 marks each)
+
+1. Describe the gross and applied anatomy of the flexor retinaculum.
+2. Discuss in detail, the muscles of the superficial and intermediate layers of the anterior compartment of the forearm.
+3. Describe the gross anatomy of the cubital fossa. Add note on clinical significance.
+4. Provide a detailed description of the brachial plexus.
+5. Describe the muscle of the extensor compartment of the arm.
+
+SECTION B: ANA 201 B (INTRODUCTORY ANATOMY AND GROSS ANATOMY OF THE LOWER LIMB)
+INSTRUCTIONS: ATTEMPT ANY FOUR (4) QUESTIONS (25 marks each)
+
+1. Provide a detailed description of the femoral triangle. Add note on its relevance in hernia formation.
+2. With the aid of a diagram, discuss the sacral plexus.
+3. Write a note on the gluteus medius muscle. Add a note on clinical relevance.
+4. A boy sustained a stab wound to the thigh resulting in the rupture of the external iliac artery. The bleeding was controlled by ligation of the external iliac artery. However, blood flow to the lower limb was maintained despite the ligation. Explain the anatomical basis for the continued blood flow to the lower limb.
+5. Describe the gross anatomy of the popliteal fossa.
+
+[Handwritten on the sheet: matriculation number MED/04/0003 (partly legible); questions 2-5 of Section A and 2-4 of Section B are ticked.]
 
 ---
 
 <!-- exam-questions/mb-300/1000307095.md -->
 ## Exam questions — 1000307095
 
-> Source: `1000307095.jpg` · 1 pages · text 0 · OCR 1
+> Source: `1000307095.jpg` · 1 pages · text 1 · OCR 0 · vision-transcribed
 
 
 ## Page 1
 
-“ DEpP ARTM Oy
-. ARTMENT oF pHYSIOLOGY
-__FACULTY g ;; »’i\g:(.().\l"]{’lgll("/\]. SCIENCES
-PAMO UNIVERSITY gp o = Vo (CES. PORT. :
-TRST SEMESTER Ex MEDICAL SCIENCES, “RTHARCOURT
-FIRST § XAMINATION 2025/2026 ACADEM|C spcsion
-58{;"‘55 CODE: pHS 201 ZO(;LEYEL (MBBS) PAPER IT |
-SE TITTLE; INTRODUCTORY PRYS101,0Gy oNp THE AUTONOM:GSEE
-MONDAY 975 n; 4R CH, 2026 Eip. > ot | |
-MARKS
-1. The maintenance of the MilieuIntérieur is an importan physiological func ot aff
-the systems in the body. Discuss the physiology of the Milieu Intérieur with su
-examples. ' .
-: 2. Explain the mechanism of passive diffusion across the NAT‘E‘??M: atingfive the factors 4
-that affect the raleofdxﬁ'uslon. - = _
-f ) = i = E V |
-4. Briefly discuss the difference between the sympathetic andparasympathetic nervous sysiem |
-\
-5. Descn'gé'@l.i_iezs&ucture of a nerve tissue and explain the propgation of action potential m the \
-nerve lssue S
+DEPARTMENT OF PHYSIOLOGY
+FACULTY OF BASIC MEDICAL SCIENCES
+PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT
+
+FIRST SEMESTER EXAMINATION 2025/2026 ACADEMIC SESSION
+
+COURSE CODE: PHS 201    200 LEVEL (MBBS)    PAPER II
+COURSE TITTLE: INTRODUCTORY PHYSIOLOGY AND THE AUTONOMIC NERVOUS SYSTEM
+MONDAY 9TH MARCH, 2026    TIME: 2 HOURS
+
+INSTRUCTION: ATTEMPT ANY FOUR (4) QUESTIONS. EACH QUESTION CARRIES 25 MARKS
+
+1. The maintenance of the Milieu Intérieur is an important physiological function that affects all the systems in the body. Discuss the physiology of the Milieu Intérieur with suitable examples.
+
+2. Explain the mechanism of passive diffusion across the cell membrane, stating five the factors that affect the rate of diffusion.
+
+3. Discuss the physiology of cardiac muscle.
+
+4. Briefly discuss the difference between the sympathetic and parasympathetic nervous system.
+
+5. Describe the structure of a nerve tissue and explain the propagation of action potential in the nerve tissue.
 
 ---
 
 <!-- exam-questions/mb-300/1000307307.md -->
 ## Exam questions — 1000307307
 
-> Source: `1000307307.jpg` · 1 pages · text 0 · OCR 1
+> Source: `1000307307.jpg` · 1 pages · text 1 · OCR 0 · vision-transcribed
 
 
 ## Page 1
 
-DEPAR
-FA CULTY (:)I'MENT OF PHYSIOLOCY
-PAMO UNIVERg 1y OF M EDICAL SCieNcs
-IRST SEMESTER Eﬁ ATI%;L f(():zlgr;ces, PORT HARCOURT
-) 9] l 026 ACADEMIC SESSION
-COURSE CODE: pgs 59, (i 2 G @i )+ |
-Co 200 LEVEL (MBS 4. C
-SE TITTLE: INTRODUCTO Ry L TEBS) SEOR I
-MONDAY QTH MARCH, 2026 SIOLOCYAND THE AUTONOMIC NERVOUS SYSTEM
-ST TIME: 2 HOURS
-ucC S
-P TION: ATTEMPT ANY FOUR (4) QUESTIONS. EACH QUESTION CARRIES 25
-1. The mainteqance of the Milieu Intérieur is an important physiological function that affects all
-the systems in the body. Discuss the physiology of the Milieu Intérieur with suitable
-examples.
-2. Explain the mechanism of passive diffusion across the cell membrane. stating five the factors
-that affect the rate of diffusion
-3. Discuss the physiology of cardiac muscle
-4. Briefly discuss the difference between the sy mpathetic and parasympathetic nervous system o
-5. Describe the structure of a nerve tissue and explain the propagation of action potential in the 75‘\}5
-nerve ussue 3‘2‘%
+DEPARTMENT OF PHYSIOLOGY
+FACULTY OF BASIC MEDICAL SCIENCES
+PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT
+
+[FIRST] SEMESTER EXAMINATION 2025/2026 ACADEMIC SESSION
+
+COURSE CODE: PHS 201    200 LEVEL (MBBS)    PAPER II
+COURSE TITTLE: INTRODUCTORY PHYSIOLOGY AND THE AUTONOMIC NERVOUS SYSTEM
+MONDAY 9TH MARCH, 2026    TIME: 2 HOURS
+
+INSTRUCTION: ATTEMPT ANY FOUR (4) QUESTIONS. EACH QUESTION CARRIES 25 MARKS
+
+1. The maintenance of the Milieu Intérieur is an important physiological function that affects all the systems in the body. Discuss the physiology of the Milieu Intérieur with suitable examples.
+
+2. Explain the mechanism of passive diffusion across the cell membrane, stating five the factors that affect the rate of diffusion.
+
+3. Discuss the physiology of cardiac muscle.
+
+4. Briefly discuss the difference between the sympathetic and parasympathetic nervous system.
+
+5. Describe the structure of a nerve tissue and explain the propagation of action potential in the nerve tissue.
+
+[Handwritten across the header: MED/24/0001249. Page number 6 at the foot.]
 
 ---
 
 <!-- exam-questions/mb-300/1000307799.md -->
 ## Exam questions — 1000307799
 
-> Source: `1000307799.jpg` · 1 pages · text 0 · OCR 1
+> Source: `1000307799.jpg` · 1 pages · text 1 · OCR 0 · vision-transcribed
 
 
 ## Page 1
 
-y !
-H PAMO UNIVERSITY O 4’ DICAL SCIENCES !
-AV FACULTY OF BASIGQMEDICAL SCIENCES R/
-N , DEPARTMENEOF ANATOMY k
-STPR FESSIONAL MBBS EXAMINATION 2019/2020 ACADEMIC SESSION
-] ) DATE: MON. / #VEMBER, 2020 g I"O i
-PAPER 2 — PAPER 2 'y TIME: 3hrs 8 )
-INSTRUCTIONS: i. SECTION A ~ LONG ESSA' (ANSWER ANY THREE (3) QUESTIONSH20
-467 ) ii. SECI'ION,??-. SHOR ?SW‘ER ESSAY QUESTIONS: ANSWER _\;)
-A FOUR (4) QUESTIONS (10 marks each) .
-oAs iii. Read the questiongearefully. i -f‘\
-/ lg} ! I { ! 4 :': S 4 v
-) °TION A: | g ! | ) L4 4
-la. Desiiba e Basaligangliabaseaf e rdds lassificati e
-"b) Drawawelllabell ed schematic diaggm of Basal ganglia direct and indirect patiiWys- ° |
-c) List the differences between D ‘—"/ ind Ind -?.:LE."= lhwa)%&nneehyons of the' ganglia. 1
-E' ff{’i&uﬁ:. descrfbe ,r.ggme,fcéurse;and,vdi‘s‘tribmig he median
-- > d £ S / .
-3. A.With the aid of diagrammatic illustration, describe the Gross anatomy: of the Knee Joint.
-b. Comment on ‘locking and unlocking’ of the knee joint. 3 ¥
-\ 1
-4. A. Discuss the Anatomy of the Uterus. Comment on ‘Support of the Uterust
-< B.Add anote on the Applied Anatomy:. .
-5. Write short notes on the histology cfiany four (4) of the following. 5- app opriate diagrams
-where appropriate. \ \ A3
-a. Adrenal medulla LS
-| b. Simple cuboidal epithelium and transitional epithelium
-c. Artery Ii '
-d. Hyaline cartilage | i
-e. Steps in the healing of a fractured bone | N '&_-,.
-| :
+PAMO UNIVERSITY OF MEDICAL SCIENCES
+FACULTY OF BASIC MEDICAL SCIENCES
+DEPARTMENT OF ANATOMY
+
+1ST PROFESSIONAL MBBS EXAMINATION 2019/2020 ACADEMIC SESSION
+DATE: MON. 9TH NOVEMBER, 2020
+TIME: 3hrs
+
+PAPER 2 - ESSAY PAPER
+INSTRUCTIONS:
+i. SECTION A - LONG ESSAYS (ANSWER ANY THREE (3) QUESTIONS (20 marks each)
+ii. SECTION B - SHORT ANSWER ESSAY QUESTIONS: ANSWER ANY FOUR (4) QUESTIONS (10 marks each)
+iii. Read the questions carefully.
+
+SECTION A:
+
+1. A. Describe the Basal ganglia based on the traditional classification.
+   B. Draw a well labelled schematic diagram of Basal ganglia direct and indirect pathways.
+   C. List the differences between Direct and Indirect Pathway connections of the Basal ganglia.
+
+2. A. With illustrative diagram, describe the emergence, course and distribution of the median nerve from the brachial plexus.
+   B. Distinguish between 'carpal tunnel syndrome' and 'median nerve palsy'.
+
+3. A. With the aid of diagrammatic illustration, describe the Gross anatomy of the Knee Joint.
+   b. Comment on 'locking and unlocking' of the knee joint.
+
+4. A. Discuss the Anatomy of the Uterus. Comment on 'Support of the Uterus'.
+   B. Add a note on the Applied Anatomy.
+
+5. Write short notes on the histology of any four (4) of the following. Use appropriate diagrams where appropriate.
+   a. Adrenal medulla
+   b. Simple cuboidal epithelium and transitional epithelium
+   c. Artery
+   d. Hyaline cartilage
+   e. Steps in the healing of a fractured bone
+
+[Question 1 is ticked on the paper.]
 
 ---
 
 <!-- exam-questions/mb-300/1000307802.md -->
 ## Exam questions — 1000307802
 
-> Source: `1000307802.jpg` · 1 pages · text 0 · OCR 1
+> Source: `1000307802.jpg` · 1 pages · text 1 · OCR 0 · vision-transcribed
 
 
 ## Page 1
 
-}:
-Matric No. \
+Matric No. ____
+
 DEPARTMENT OF PHYSIOLOGY
 FACULTY OF BASIC MEDICAL SCIENCES,
 PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT
+
 SECOND MBBS MOCK EXAMINATION, 2019/2020 SESSION
-PHYSIOLOGY PAPER 2 FRIDAY 13™, NOVEMBER, 2020 TIME: 3HOURS
+
+PHYSIOLOGY PAPER 2    FRIDAY 13TH, NOVEMBER, 2020    TIME: 3HOURS
+
 INSTRUCTION: ANSWER ANY FIVE QUESTIONS
-{12, Hemostasis is 8 homeostasis mechanism. Discuss (8Marks)
-1b. Discuss the action potential in the ventricles of a hearl muscle (5Marks) A
-| The functioning of the kidneys may be likened 10 cleaning your room by throwing everything
-out the windows then going outside to retrieve what you wish 10 keep, such as jammies and
-slippers. Imagine the contents of a room. liken them 10 {he materialsiin the blood (you yourself
-are a kidney) and describe what happens 10 cach, and why. (7Marks)
-1 2a. State five functions of bile salts. Discuss the process of enterohepatic circulauon. (8Niarks)
-2b. Discuss ncuromuscularjunctinn. (5Marks)
-2c pescribe the spontancous cortical potential of the brain and factors affecting it. (7TMarks)
-3a. Explain the physiological functions of the pancreatic enzymes- (10Marks)
-3b, Discuss the most powerful mechanism for the regulation of acid and bas¢ palance in the body
-fluids. (l(l\]‘.lrlul
-/ 4a. While on holiday, John @ 17 year old university student div ed off the rocks into the sea- |
-. sl o3 i +diate esC sed hin 1o shore
-emerged motionless and face down in the water. His friends ;mmediately T ued him ]
-g vices were lati€ -alled and he was putt__
-and applied artificial resuscitation. The emergenc: services Wer Jatter call¢ S .d(
-e , yndenwent? complete neurolog €
-a neck brace and taken to the hnspil:\\. Atthe hu-\'[’”“' he un lerwen:5 ; od
-s . he MRI scan showed &
-~ < . resonance imaging (MRI). e
-asscss‘mcnl and was sent for magnetic resond -l ‘~ a1 cor |, His p rents arrive shortly
-2 - . 1 had 5€ ered the spi™ s c
-CO“‘P"‘“" fracture dislocation et o e (come of his situation.
-K e > 11 .]\.\uu‘\‘ s a?
-after and asked about his condition and the 1ike> f his situation condition ot this SWE€
-i Is it Pmm,w 1o give an accurat® outcome
-pg 18 A
-ks
+
+1a. Hemostasis is a homeostasis mechanism. Discuss (8Marks)
+1b. Discuss the action potential in the ventricles of a heart muscle (5Marks)
+1c. The functioning of the kidneys may be likened to cleaning your room by throwing everything out the window, then going outside to retrieve what you wish to keep, such as jammies and slippers. Imagine the contents of a room, liken them to the materials in the blood (you yourself are a kidney), and describe what happens to each, and why. (7Marks)
+
+2a. State five functions of bile salts. Discuss the process of enterohepatic circulation. (8Marks)
+2b. Discuss neuromuscular junction. (5Marks)
+2c. Describe the spontaneous cortical potential of the brain and factors affecting it. (7Marks)
+
+3a. Explain the physiological functions of the pancreatic enzymes. (10Marks)
+3b. Discuss the most powerful mechanism for the regulation of acid and base balance in the body fluids. (10Marks)
+
+4a. While on holiday, John a 17 year old university student dived off the rocks into the sea. He emerged motionless and face down in the water. His friends immediately rescued him to shore and applied artificial resuscitation. The emergency services were later called and he was put in a neck brace and taken to the hospital. At the hospital he underwent a complete neurological assessment and was sent for magnetic resonance imaging (MRI). The MRI scan showed a complete fracture dislocation at C4 which had severed the spinal cord. His parents arrive shortly after and asked about his condition and the likely outcome of his situation.
+
+   i. Is it possible to give an accurate outcome of his situation/condition at this stage?
+
+[Text continues below the bottom edge of the photograph. Page 18 of the paper.]
 
 ---
 
 <!-- exam-questions/mb-300/1000307805.md -->
 ## Exam questions — 1000307805
 
-> Source: `1000307805.jpg` · 1 pages · text 0 · OCR 1
+> Source: `1000307805.jpg` · 1 pages · text 1 · OCR 0 · vision-transcribed
 
 
 ## Page 1
 
-—
-\\“
-— e £
-@ ‘ PAMO UNIVERSITY OF MEDICAL SCIENCES
-e N 4 i FACULTY OF BASIC MEDICAL SCIENCES
-"ﬂf‘:‘?‘:f’. DEPARTM ENT OF AN ATOMY
-! 157 I"ROFFSSI()N AL MBBS EXAMINAT‘ON 2019/2020 ACADEM 1C SESSION
-DATE: MON. g™ NOVEMBER. 2020
-PAPER 2 — ESSAY PAPER TIME: 3hrs \
-\NSTRUC“().\'S: 1. SECTION A — LONG ESSAYS (:\NS\\"ER AN\'THREE 3) QUEST IONS (20
-marks each) ]
-ii. SECTION B — SHORT ANSWER ESSAY QUF.STIONS: ANSWER ANY
-FOUR (4) QUESTIONS o marks each)
+PAMO UNIVERSITY OF MEDICAL SCIENCES
+FACULTY OF BASIC MEDICAL SCIENCES
+DEPARTMENT OF ANATOMY
+
+1ST PROFESSIONAL MBBS EXAMINATION 2019/2020 ACADEMIC SESSION
+DATE: MON. 9TH NOVEMBER, 2020
+TIME: 3hrs
+
+PAPER 2 - ESSAY PAPER
+INSTRUCTIONS:
+i. SECTION A - LONG ESSAYS (ANSWER ANY THREE (3) QUESTIONS (20 marks each)
+ii. SECTION B - SHORT ANSWER ESSAY QUESTIONS: ANSWER ANY FOUR (4) QUESTIONS (10 marks each)
 iii. Read the questions carefully.
+
 SECTION A:
+
 1. A. Describe the Basal ganglia based on the traditional classification.
-) Drawa well labelled schematic diagram of Basal ganglia direct and indirect pathways.
-¢) Listthe differences between Direct and Indirect Pathway connections of the Basal ganglia.
-2. A.With illustrative diagram, describe the emergence, course and distribution of the median
-nerve from the brachial plexus.
-p. Distinguish between ‘carpal tunnel syndrome’ and ‘median nerve palsy’.
-3. A with the aid of diagrnmmatic illustration, describe the Gross anatomy of the Knee Joint.
-b. Comment on ‘locking and unlocking’ of the knee joint.
-4. A. Discuss the Anatomy of the Uterus. Comment on ‘Support of the Uterus’. |
-B. Add a note on the Applied Anatomy.
-5. Write short notes on the histology of any four (4) of the following. Use appropriate diagrams
-where appropriate.
-a. Adrenal medulla
-b. Simple cuboidal epithelium and transitional epithelium
-c. Artery
-d. Hyaline cartilage
-e. Steps in the healing of @ fractured bone
-|
-$
-A
-. 1
+   B. Draw a well labelled schematic diagram of Basal ganglia direct and indirect pathways.
+   C. List the differences between Direct and Indirect Pathway connections of the Basal ganglia.
+
+2. A. With illustrative diagram, describe the emergence, course and distribution of the median nerve from the brachial plexus.
+   B. Distinguish between 'carpal tunnel syndrome' and 'median nerve palsy'.
+
+3. A. With the aid of diagrammatic illustration, describe the Gross anatomy of the Knee Joint.
+   b. Comment on 'locking and unlocking' of the knee joint.
+
+4. A. Discuss the Anatomy of the Uterus. Comment on 'Support of the Uterus'.
+   B. Add a note on the Applied Anatomy.
+
+5. Write short notes on the histology of any four (4) of the following. Use appropriate diagrams where appropriate.
+   a. Adrenal medulla
+   b. Simple cuboidal epithelium and transitional epithelium
+   c. Artery
+   d. Hyaline cartilage
+   e. Steps in the healing of a fractured bone
+
+[Question 1 is ticked on the paper.]
+
+[Duplicate photo of the same 2019/2020 Anatomy Paper 2 sheet as IMG 1000307799; transcribed identically.]
 
 ---
 
 <!-- exam-questions/mb-300/1000307808.md -->
 ## Exam questions — 1000307808
 
-> Source: `1000307808.jpg` · 1 pages · text 0 · OCR 1
+> Source: `1000307808.jpg` · 1 pages · text 1 · OCR 0 · vision-transcribed
 
 
 ## Page 1
 
-:‘;l:‘muhh
--+ l-aromatic amino acid decarboxylase is high in
-&mﬂmhcmmmbwm‘:mhu b
-C. Tyrosine cannot be transported into the brain because i requires a carrier :
-~ D. Dopamine controls only emotion in the brain
+46. True or False
+A. L-aromatic amino acid decarboxylase is high in the brain
+B. Dopamine can cross the blood brain barrier
+C. Tyrosine cannot be transported into the brain because it requires a carrier
+D. Dopamine controls only emotion in the brain
 E. Dopamine is not metabolized through enzymatic action
-47. On Parkinson Discase
+
+47. On Parkinson Disease
 A. It is characterized by bradykinesia and postural balance
 B. There is no dementia in these group of patients
-C. Drug addicts can suffer from the discase
-D. Dysregulation is due to depletion of dopamine producing neurons in the substantia nigm
-E. The nigrostriatal pathway is affected in Parkinson Discase
+C. Drug addicts can suffer from the disease
+D. Dysregulation is due to depletion of dopamine producing neurons in the substantin nigra
+E. The nigrostriatal pathway is affected in Parkinson Disease
+
 48. Examine the following statements
-A. Gluconcogenesis and urea cycle reactions can occur in mitochondria
+A. Gluconeogenesis and urea cycle reactions can occur in mitochondria
 B. During apoptosis, mitochondrial membrane potential drops
 C. The inter membrane space is home for several lethal proteins like pro-death enzymes
-D. In arthritis and muscular dystrophy, lysosomal enzymes are released to cause uncontrolled destruction of
-surrounding tissues 5
+D. In arthritis and muscular dystrophy, lysosomal enzymes are released to cause uncontrolled destruction of surrounding tissues
 E. Starch is made of glucan
+
 49. True or False
 A. Polysaccharides is made of repeating units of monosaccharides attached together by glycosidic linkage
 B. Amylopectin can form an alpha-helical structure
 C. Because of the size of glycogen it does not diffuse out of the cell membrane
-D. Hyaluronic acid is a heteropolysaccharide '
-E. Amylase is sensitive to pH and is inhibited in the acidic environment of the stomach -‘
+D. Hyaluronic acid is a heteropolysaccharide
+E. Amylase is sensitive to pH and is inhibited in the acidic environment of the stomach
+
 50. True or false
-A. Disaccharidases are protected from proteolysis by glycosylation 2
-B. Humans born-full term have a full complement of disaccharidases at delivery r e
-! C. Lactase does not decrease with age - et
-D. Short chain fatty acids provide vital nutrition to colonocytes i
-E. Amylase is able to break a, 1—+6 bonds - =
-C. Taurocholic acid &
-I RS 3 f -
-J.d,‘-'l "';’/ . 3 . A ! . .
-52. Conditions that favour Gall stone formation o ¢
-A. Inborn error of metaboli ‘ Mﬁt'% g‘h amino acid
-i oty o o ooy odIGD)
-homogentisate dioxygenase leads to build up of ho ¢ acid in the bones, cartilage and urine
+A. Disaccharidases are protected from proteolysis by glycosylation
+B. Humans born-full term have a full complement of disaccharidases at delivery
+C. Lactase does not decrease with age
+D. Short chain fatty acids provide vital nutrition to colonocytes
+E. Amylase is able to break α, 1→6 bonds
+
+51. The following are bile salts
+A. Sodium glycocholate
+B. Sodium taurocholate
+C. Taurocholic acid
+D. Glycocholic acid
+E. Sodium hydroxyl butyrate
+
+52. Conditions that favour Gall stone formation
+A. Disturbances in Lecithin and lysolecithin ratio
+B. Defect in enterohepatic circulation
+C. Disease of terminal ileum
+D. Deconjugation of bile salts
+E. Obesity
+
+53. Examine the following statements
+A. Inborn error of metabolism is associated with amino acid
+B. Gene mutation can result in disorders of amino acid metabolism
+C. Maple syrup urine disease (MSUD) is an inborn error disease
+D. Alkatonuria is caused by lack of homogenisate dioxygenase (HGD)
+E. Lack of homogenisate dioxygenase leads to build up of homogenisic acid in the bones, cartilage and urine
+
+Footer: PUMB Biochemistry Part I MBBS Resit Examination    Page 7 of 13
 
 ---
 
 <!-- exam-questions/mb-300/1000307811.md -->
 ## Exam questions — 1000307811
 
-> Source: `1000307811.jpg` · 1 pages · text 0 · OCR 1
+> Source: `1000307811.jpg` · 1 pages · text 1 · OCR 0 · vision-transcribed
 
 
 ## Page 1
 
-)
-E} .
-T 0§ 38ed SmIpAY0gIe)
-STree ue : m m ‘a
-D em l’dﬂm ‘d
-" ot suvds anosjow Jo a4} G IUEIGUIL [[39 JO [IPON YESOLL PI
-] * sowIpkyoqea [[e 0§ 1531 [©22u33 © 81 159) §,101paug] :3
-sayupKyoqaed [[2 10§ 159) © §1 1591 S, [B1E '
-4]0 9501908 PUE SIS013Y 40J 1591 ¥ S 1521 S YOURMIIRS "D
-£]u0 25019ns puv $35019Y 40§ 153} © S1 1531 YISTON "€l
-0,
-SaIRIPAYOGIED SUIAJOAU] SUOPILAL [EI[IUIYD INOqE FULMOJI0] I} SIPISUOD 9
-upedag g
-\ ason23 'd
-yaums °D
-apuom(uiH ‘g
-uadoas[n 'y
-2A0QE ) JO JUON
-o) asouwssd sy uy st ;mo ‘ad
-03413 v £q s010v(ud JO [~ 01 paurof st 250N[FJO =D D
-Pocq opeed 41 pua Sutanpas ) 18 5T INPISAI SO “H
-J2WOUR-D 3N} §1 ANPISAL IS0IN[D) Y
-JEN) MO M (D (Fe—TD)[ED PUNOAIOd Iy} JO WU PI)IEIAMGGE ) WOALY
-2501004~ pue 25090(3-] 'H
-as0on|3-1- ¢f pue ssoani3-(- ‘A
-asoon|§-¢j-o pur asoaniS-q{ D
-2s01on-(] pur asoand-(] ‘g
-3s00n|3-7 puw as0an|F-(] 'Y
-(syed duawour auw/ue sy Jupmoyiop I L ¢
-stefins Suonpay g
-SONTN ‘d
-swdns oydung °D
-sprow Anu g ‘g
-SULIXA(] VY
-sapuegaesiiod v jo ssijorpsy 3y Jo s1npoud pua gy e AN T
-SANINOW LV 9F Swiduad uayy apaks squN 9
-awARL se 313483 5, qary a1 s g
-VLIpUOURONW 243 uiyum 20330 1]
-vopwy Goydsoyd sanjoaur s1sj0a<d jo sfus g g
-ss0on|8 woy paurmqo Apareusyn AR 21 Jo 94¢ saanpasd sisfjoadn 'y
-2s03n[d Jo HOPEPIXO INOQE Ity are dupmogop ayq g
-HROY € COAMOTIV AWIL SNOLLSANO TIV LdWaLLy INOLIDNMISNT
-£T0T'91 1SAOAV SALVQ SROTISANG A01010 T I TN | 93dvd
-NOISSES JIWAAVIY ST0UTIO HOA NOLLYNIINYXA LISTH SOUW | Auva
-AMUISINAHIOIM 40 INTWINYAAQ
-SAINTLOS TYOIAAN DISVE 40 ALTNOVA
-STONALS TVOIAAN 40 ALISHAAINN Onvd
-.//
+PAMO UNIVERSITY OF MEDICAL SCIENCES
+FACULTY OF BASIC MEDICAL SCIENCES
+DEPARTMENT OF BIOCHEMISTRY
+
+PART I MBBS RESIT EXAMINATION FOR 2022/2023 ACADEMIC SESSION
+PAPER 1 (MULTIPLE CHOICE QUESTIONS)    DATE: AUGUST 16, 2023
+TIME ALLOWED: 3 hours
+
+INSTRUCTION: ATTEMPT ALL QUESTIONS
+
+1. The following are true about oxidation of glucose
+A. Glycolysis produces 3% of the energy ultimately obtained from glucose
+B. First stage of glycolysis involves phosphorylation
+C. It occurs within the mitochondria
+D. Enters the Kreb's cycle as pyruvate
+E. Kreb's cycle then generates 36 ATP molecules.
+
+2. What are the end products of the hydrolysis of a polysaccharide?
+A. Dextrins
+B. Fatty acids
+C. Simple sugars
+D. Maltose
+E. Reducing sugars
+
+3. The following is an/are anomeric pair(s)
+A. D-glucose and L-glucose
+B. D-glucose and D-fructose
+C. β-D-glucose and α-D-glucose
+D. β-D-glucose and β-L-glucose
+E. D-glucose and L-fructose
+
+4. From the abbreviated name of the compound Gal(α1→4)Glc, we know that
+A. Glucose residue is the α-anomer
+B. Galactose residue is at the reducing end
+C. C-4 of glucose is joined to C-1 of galactose by a glycosidic bond
+D. Glucose is in its pyranose form.
+E. None of the above
+
+5. Which of the following is a heteropolysaccharide?
+A. Glycogen
+B. Hyaluronate
+C. Starch
+D. Cellulose
+E. Heparin
+
+6. Consider the following about chemical reactions involving carbohydrates
+A. Molisch test is a test for all carbohydrates
+B. Molisch test is a test for ketoses and sucrose only
+C. Seliwanoff's test is a test for ketoses and sucrose only
+D. Bial's test is a test for all carbohydrates
+E. Benedict's test is a general test for all carbohydrates
+
+7. According to the fluid mosaic model of cell membrane, which type of molecule spans the membrane from its inner to outer surface?
+A. Cholesterol
+B. Phospholipid
+C. Protein
+D. Triacylglycerol
+E. Carbohydrates
+
+Footer: PLIMS Biochemistry Part I MBBS Resit Examination    Page 1 of 13
 
 ---
 
 <!-- exam-questions/mb-300/1000307814.md -->
 ## Exam questions — 1000307814
 
-> Source: `1000307814.jpg` · 1 pages · text 0 · OCR 1
+> Source: `1000307814.jpg` · 1 pages · text 1 · OCR 0 · vision-transcribed
 
 
 ## Page 1
 
-[
-P S Index) is p o et
-B.ltis very useful in as: Eencrally Considered ag 5 800d ind 5
-n .
-D. It correlates weil with copmic ¢ dh 40030, the protein and fat reserves of the bedy can be |
-i 5 Ic
-E. It provides nformation oy body c::"pomm
-63. The mid y
-A. Screening r&p::\';",,:""u';?fmnu MUAC ks useful in
-;&,m,,,. ¥ among children, and people living with HIV/AIDS and other wasting
-Am_mg nutritional statys 4
-C. screening tool for communinrmln"wg p;e:n_apt owen. : :
-(OTP), for community-based interverti O PFOgrammes such as an outpaticnt therapeutic programme
-programmes. < crventions, supplementary feeding programmes and enhanced outreach
-D. MUAC is also ol i
-and moderat cnacux:s:: 1?51:1:;";:5,\!;%“ children and pregnant women for severe acute maloutrition (SAM)
-E. None of the above i correct.
-:‘ \-ll;l:,eml:: ‘:," {kl;:fin'"'g‘“‘;:;"l' markers for nutrients matched with them
-B. Vitamin A: Serum album?:: T
-4 C. Cglc:u.m: Urinary excretion of hydroxyproline
-D. Vitamin B-]2: Measurement of Methyl malonic acid
+62. The merits of using BMI in assessment
+A. BMI (Body mass index) is generally considered as a good indicator of energy balance status of individuals.
+B. It is very useful in assessment of chronic energy deficiency of adults, especially in developing countries.
+C. It is highly correlated with fat and fat-free mass and so, the protein and fat reserves of the body can be estimated.
+D. It correlates well with cormic index
+E. It provides information on body composition
+
+63. The mid upper arm circumference MUAC is useful in
+A. Screening for risk of mortality among children, and people living with HIV/AIDS and other wasting disorders.
+B. Assessing nutritional status among pregnant women.
+C. screening tool for community based nutrition programmes such as an outpatient therapeutic programme (OTP), for community-based interventions, supplementary feeding programmes and enhanced outreach programmes.
+D. MUAC is also used for screening target children and pregnant women for severe acute malnutrition (SAM) and moderate acute malnutrition (MAM)
+E. None of the above is correct.
+
+64. The under listed are functional markers for nutrients matched with them
+A. Vitamin D: Alkaline phosphatase activity in serum
+B. Vitamin A: Serum albumin
+C. Calcium: Urinary excretion of hydroxyproline
+D. Vitamin B-12: Measurement of Methyl malonic acid
 E. Iron: Hemoglobin concentration
+
 65. Factors affecting basal metabolic rate include
 A. Level of physical activity
 B. Age
 C. Body composition
 D. Sex/gender
 E. Pregnancy
+
 66. The affinity of haemoglobin for oxygen is primarily determined by which of the following?
 A. structure of haemoglobin
 B. pH within red cell
 C. 2,3-diphosphoglycerate
 D. Presence of electrolytes
 E. Glycaemic status of an individual
+
 67. The following conditions can cause leukopenia, except
 A. autoimmune conditions
 B. bone marrow damage
 C. leukemia
 D. severe infection
 E. All of the above
-68. Concerning innate immunity ;.
+
+68. Concerning innate immunity
 A. Reflects the first line of defense against infections
 B. It Usually after encountering an infectious agents
 C. Its mechanism is specific
 D. It is inherent
-‘ E. It is not mediated by antibodies
+E. It is not mediated by antibodies
+
 69. The functions of the liver include the following, except
 A. Synthesis
 B. Detoxification
-C. Glucoronidation
+C. Glucuronidation
+D. Storage
 E. Conjugation
-s Page 9of 13
+
+Footer: PLIMS Biochemistry Part I MBBS Resit Examination    Page 9 of 13
 
 ---
 
 <!-- exam-questions/mb-300/1000307817.md -->
 ## Exam questions — 1000307817
 
-> Source: `1000307817.jpg` · 1 pages · text 0 · OCR 1
+> Source: `1000307817.jpg` · 1 pages · text 1 · OCR 0 · vision-transcribed
 
 
 ## Page 1
 
-__ <52 o::
-g I o N L5 -]
-== e i 4 6}'0‘ o
-! 28 A S
-) o v
-e 0‘}0:6’«
-it O g1 0w
-cm"'__uf",.,‘.’, ) : " :
-0 Cortsn Maﬂm -
-EHAES o chaiS
-* They do oox 0050 IS bon st 31 R boed .
-(()rg;lﬂ*"‘“"ﬂm‘ﬂ"-f*‘: -
-! LM‘U £
-| I
-ekt o |
-! . Ave foy acid distems O SO0 o
-3 | c'lmn«-nm"‘“"’r m::wﬁ"fw"um A
-D eepesedofgheero et o ity sl il S8 h ‘
-| - the follow ing statements concerning glyceropOSPAGTEE
-‘ B. They are amphipathic mokeules with hydrocarbon tails and po! o sall smouts i me B
-. The simplest types are pbosphatidic acids, which are present only in small amourits in m g
-D. The polar bead groups are mainly polar akohols .
+54. Consider the following statements with regards to lipids.
+A. Lipids are substances of biological origin
+B. Lipids are soluble in organic solvents such as chloroform and ether
+C. They are sparingly soluble if at all in water
+D. Contain vitamins, hormones and most non-protein membrane components are lipids
+E. Lipids can form complexes with proteins
+
+55. About fatty acids
+A. They are carboxylic acids with hydrocarbon chains
+B. They are rarely free in nature
+C. They do not occur in esterified forms
+D. Fatty acids with <14 or >20 carbon atoms are uncommon.
+E. Monounsaturated fatty acids have more than one double bond
+
+56. Triglycerides
+A. Are also referred to as neutral fats
+B. Are fatty acid diesters of glycerol
+C. Functions as energy reservoirs in animals.
+D. Contains two or three different types of fatty acid residues
+E. They are composed of glycerol esterified to 3 fatty acid chains
+
+57. Evaluate the following statements concerning glycerophospholipids
+A. They are the major lipid components of biological membranes.
+B. They are amphipathic molecules with hydrocarbon tails and polar head groups
+C. The simplest types are phosphatidic acids, which are present only in small amounts in membranes.
+D. The polar head groups are mainly polar alcohols
 E. They contain 2 fatty acid chains
-S8 The function of antloxidants ks to protect unsaturated fats from
-A. Lipid reduction !
-B. Lipid Peroxidation d
-C. Lipid sequestration i
-D, Lipid per redoction '
-E. Free radicals =
-9, i
-C Ami, =t af ”“’:“; ‘;’ o;”;:;dw g
-D, Deghyd-organ 0
-E Fny i 08 detves o s
-0. Chronie afcopicy
-w’"“"“"\'ornhn ATE suseeptible g thiaming 4,
-efic
-:’:2:7 allergio bmhm lency and iy, €xtreme cases, g manifests
-. K akoho jeg the as
-C. Akioho] jngeqs = 18 absorngin. =
-D nmmmm; g:-.mhc PTOcess is inhipjgeq by akcohoy
-E Allor 0 be bio . actyge
-i U&&o\rmm,c_ h"!m““lkohol
-'.Al[k
-0zymes
-i gk W i
-Soccnat gep 4 10 the forgy o
-€ ociirop oy VEEASE ¥AD for their
-£ .‘%‘M
-L™ |
-bty P
+
+58. The function of antioxidants is to protect unsaturated fats from
+A. Lipid reduction
+B. Lipid Peroxidation
+C. Lipid sequestration
+D. Lipid per reduction
+E. Free radicals
+
+59. Structurally, water soluble vitamins may be
+A. Derivatives of pyridine
+B. Derivatives of purines and pyrimidine
+C. Amino acid-organic acid complex
+D. Derivatives/ substituted derivatives of sugars
+E. Fatty acids
+
+60. Chronic alcoholics are susceptible to thiamine deficiency and in extreme cases, this manifests as Wernicke-Korsakoff syndrome because
+A. They are allergic to thiamine
+B. In chronic alcoholics this absorptive process is inhibited by alcohol.
+C. Alcohol inactivates thiamine
+D. Thiamine cannot be bio - activated in the presence alcohol
+E. All of the above are true.
+
+61. All the enzymes below require riboflavin in the form of FAD for their activity;
+A. Hexokinase
+B. Succinate dehydrogenase
+C. cytochrome reductase,
+D. glucose oxidase
+E. Lactate dehydrogenase.
+
+Footer: PLIMS Biochemistry Part I MBBS Resit Examination (page 8 of 13; page 9 with questions 62-69 is visible in the next page's edge)
 
 ---
 
 <!-- exam-questions/mb-300/1000307820.md -->
 ## Exam questions — 1000307820
 
-> Source: `1000307820.jpg` · 1 pages · text 0 · OCR 1
+> Source: `1000307820.jpg` · 1 pages · text 1 · OCR 0 · vision-transcribed
 
 
 ## Page 1
 
-f,“
-v AT
-I\‘\'('”"\"' RSITY OF MEDICAL 5¢4y P
-S l'al\ OF BASIC MEDICAL 5¢ "\;\(I
-D ARTMUNT OF ANATONY
-- Ll 175
-FESS1ON A Mpns TN AMINATION 2010 RS SESSION
-Sl DAY MON. 08 NOVIMppg 220 A
-M e FSSAy L a0z0
-s ETIoNG \,\:‘l I’ A
-'oON 3 2 Al o NS
-_marks "uv\l,) LONG ESSAYS ( ANSWER \N\III”‘” 1 () QUESTIO LI
-. Sy 3 s N
-./ "“""R"(,q‘\) :fn ;il‘:‘l)(':.\l:é\('\s“l RESSAy s 110N ANSWEILANY
-’/ Giseud e questions t'x;rcll':l’ll':»l.l“.k\ cach)
-{ gnCTION A
-A “L‘S('r“
-! e the Basal g: . - s the traditions
-W 2w asal ganglia bpsed OF aditional el .
-) ::[-l lh: “l".flfl labelled schematie diagram of Basal gﬂng\ind‘:ﬁ:'l';\lun;_ ; ;
-c) 4 * differences between Direct and Indireet Pa et and indirect pathwiys
-W it > ‘h‘m) Connections of the Basal p;.nw,\ul
-> A. With illustrative diagre .cribe thee
-- e S agram, describe IN€ emergence . T b
-nerve from the brachial plexus = '8 s COUrse and distribition of the median
-B, Distinguish between ‘carpal alie 3 S
-24 retween ‘carpal runnel syndrome' and medinn nerve palsy!
-3 A. With the aid of diagramnlalk illustration, describe the Gross anatomy of . 3
-b. Comment on ‘locking and unlocking’ of the knee joint. yof the Knee Joint.
-4. A. Discuss the Anatomy of the Uterus. Comment on “Supportof the Uterys'
-B. Add a note on the Applied Anatomy. ;
-5. Write short notes on the histology of any four (4) of the following, Use approprinte diageams
-where appropriate.
-4. Adrenal medulla oy Vi
-b. Simple cuboidal epithelium and transitional epithelium -t
-c. Artery
-d. Hyaline cartilage
-@ Steps in the healing of a fractured bone
-)
-| i
-i 1
-‘ 3
-ﬂ ’ |
+PAMO UNIVERSITY OF MEDICAL SCIENCES
+FACULTY OF BASIC MEDICAL SCIENCES
+DEPARTMENT OF ANATOMY
+
+1ST PROFESSIONAL MBBS EXAMINATION 2019/2020 ACADEMIC SESSION
+DATE: MON. 9TH NOVEMBER, 2020
+TIME: 3hrs
+
+PAPER 2 - ESSAY PAPER
+INSTRUCTIONS:
+i. SECTION A - LONG ESSAYS (ANSWER ANY THREE (3) QUESTIONS (20 marks each)
+ii. SECTION B - SHORT ANSWER ESSAY QUESTIONS: ANSWER ANY FOUR (4) QUESTIONS (10 marks each)
+iii. Read the questions carefully.
+
+SECTION A:
+
+1. A. Describe the Basal ganglia based on the traditional classification.
+   B. Draw a well labelled schematic diagram of Basal ganglia direct and indirect pathways.
+   C. List the differences between Direct and Indirect Pathway connections of the Basal ganglia.
+
+2. A. With illustrative diagram, describe the emergence, course and distribution of the median nerve from the brachial plexus.
+   B. Distinguish between 'carpal tunnel syndrome' and 'median nerve palsy'.
+
+3. A. With the aid of diagrammatic illustration, describe the Gross anatomy of the Knee Joint.
+   b. Comment on 'locking and unlocking' of the knee joint.
+
+4. A. Discuss the Anatomy of the Uterus. Comment on 'Support of the Uterus'.
+   B. Add a note on the Applied Anatomy.
+
+5. Write short notes on the histology of any four (4) of the following. Use appropriate diagrams where appropriate.
+   a. Adrenal medulla
+   b. Simple cuboidal epithelium and transitional epithelium
+   c. Artery
+   d. Hyaline cartilage
+   e. Steps in the healing of a fractured bone
+
+[Question 1 is ticked on the paper.]
+
+[Duplicate photo of the same 2019/2020 Anatomy Paper 2 sheet; faint handwriting shows through from the reverse.]
 
 ---
 
 <!-- exam-questions/mb-300/1000307823.md -->
 ## Exam questions — 1000307823
 
-> Source: `1000307823.jpg` · 1 pages · text 0 · OCR 1
+> Source: `1000307823.jpg` · 1 pages · text 1 · OCR 0 · vision-transcribed
 
 
 ## Page 1
 
-¥ g
-b ——————— DEPARTMENT OF PHYSIOLOGY
-~ FACULTYOF BASIC MEDICAL SCIENCES,
-. _ PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT
-~ 'SECOND MBBS MOCK EXAMINATION, 201572020 SESSION
-PHYSIOLOGY PAPER 2" r“;'g“,\"“'-.-JA.BAJMJ.'E (TIME=3HOURS .
-INSTRUCTIO "‘"’”fNE '_ QUES! JESTIONS
-! Hemastaais s n homeosuisix meshanion, Dicas TE (8Marks)
-Thy Disctiss the action potential in the ventrieles of b st "";%hrm
-J&The functioniog, of the Kidieys may be likeried 1 cleaning Vour foom by iowinjL everyamag
-out the window, then going oumside to retrjeve .,,,m,m”;.\”“wr Ae) ki Jatrmes
-slippers. Imagine the contents of & roant, 1iken them 10 the materials iy 1he bload (SOUY Wl
-are a kidaey), and deseribe what happens (o each, and why (IMarks)
-24, Sute five functio) ' bile sals : 3 o
-i D“ Ve function ‘Ll ile salts Discuss e pricess of enerohepatic circulation (AMarks)
-i = eeuss neuromusculanjinefion: —{SMarks)
-A 26 Deseribe the sponthneous corical potential of the bruin and frctors affectingdls (ZMArka)
-3 Explain the physiological fusctions of the pancreatic enaymes. (10Marks)
-3b. Diseuss the most powerful mechanism for the regulation of acid and base balaries i the body
-Nuids. (100 chsh
-42 While on hollday, John-a 17 year old uniyersity student dived off the rocks infOReSSEHE.
-” i R S
-emerged motionless and face down in the water, His fricadsil ely = wF' Mo shore
-and applied artificinl resuscilasig cdd and b {}._3; .“
-g d BN
+Matric No. ____
+
+DEPARTMENT OF PHYSIOLOGY
+FACULTY OF BASIC MEDICAL SCIENCES,
+PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT
+
+SECOND MBBS MOCK EXAMINATION, 2019/2020 SESSION
+
+PHYSIOLOGY PAPER 2    FRIDAY 13TH, NOVEMBER, 2020    TIME: 3HOURS
+
+INSTRUCTION: ANSWER ANY FIVE QUESTIONS
+
+1a. Hemostasis is a homeostasis mechanism. Discuss (8Marks)
+1b. Discuss the action potential in the ventricles of a heart muscle (5Marks)
+1c. The functioning of the kidneys may be likened to cleaning your room by throwing everything out the window, then going outside to retrieve what you wish to keep, such as jammies and slippers. Imagine the contents of a room, liken them to the materials in the blood (you yourself are a kidney), and describe what happens to each, and why. (7Marks)
+
+2a. State five functions of bile salts. Discuss the process of enterohepatic circulation. (8Marks)
+2b. Discuss neuromuscular junction. (5Marks)
+2c. Describe the spontaneous cortical potential of the brain and factors affecting it. (7Marks)
+
+3a. Explain the physiological functions of the pancreatic enzymes. (10Marks)
+3b. Discuss the most powerful mechanism for the regulation of acid and base balance in the body fluids. (10Marks)
+
+4a. While on holiday, John a 17 year old university student dived off the rocks into the sea. He emerged motionless and face down in the water. His friends immediately rescued him to shore and applied artificial resuscitation. The emergency services were later called and he was put in a neck brace and taken to the hospital. At the hospital he underwent a complete neurological assessment and was sent for magnetic resonance imaging (MRI). The MRI scan showed a complete fracture dislocation at C4 which had severed the spinal cord. His parents arrive shortly after and asked about his condition and the likely outcome of his situation.
+
+   i. Is it possible to give an accurate outcome of his situation/condition at this stage?
+
+[Text continues below the bottom edge of the photograph. Page 18 of the paper.]
+
+[Duplicate photo of the same 2019/2020 Physiology mock paper (page 18) as IMG 1000307802.]
 
 ---
 
 <!-- exam-questions/mb-300/1000307826.md -->
 ## Exam questions — 1000307826
 
-> Source: `1000307826.jpg` · 1 pages · text 0 · OCR 1
+> Source: `1000307826.jpg` · 1 pages · text 1 · OCR 0 · vision-transcribed
 
 
 ## Page 1
 
-| SECTION B - SHORT ESSAY QUESTIONS
-1. Describe the stages inVolved in ti
-1¢ Development of the
-carrelates S PDICERNE lungs, Add a note op o
-2. Write short notes on 4034 of the following
-a: Cruciate anastomosts =
-b. Femoral triangle
-¢, Anatomical snuffbox
-d. Axillary lvinph nodes
-. Medial Longitudinal arch of the foot
-3. A. Write short notes on the five main lavers of the evelids
-b. Write briefly on the neuroanatomy o S
-] Y. @ 1y of the s ora. wi e s
-in Parkinson disease. < substantia nigra, with emphasis on its Mmportancs
+SECTION B - SHORT ESSAY QUESTIONS
+
+1. Describe the stages involved in the Development of the lungs. Add a note on the clinical correlates.
+
+2. Write short notes on any 4 of the following
+   a. Cruciate anastomosis
+   b. Femoral triangle
+   c. Anatomical snuffbox
+   d. Axillary lymph nodes
+   e. Medial Longitudinal arch of the foot
+
+3. A. Write short notes on the five main layers of the eyelids.
+   b. Write briefly on the neuroanatomy of the substantia nigra, with emphasis on its importance in Parkinson disease.
+
 4. List the typical characteristics of subjects with the following genetic abnormalities:
-a. Trisomy 21
-b. Angelman syndrome
-5. a. List ten (ten) events that take place at the Sternal Angle of Louis
-b. List the characteristic differences between the cervical and lumbar vertebras
+   a. Trisomy 21
+   b. Angelman syndrome
+
+5. a. List ten (ten) events that take place at the Sternal Angle of Louis.
+   b. List the characteristic differences between the cervical and lumbar vertebrae.
+
+[The photograph shows only this page; the paper header (department, session, course code) is not included.]
 
 ---
 
 <!-- exam-questions/mb-300/1000307829.md -->
 ## Exam questions — 1000307829
 
-> Source: `1000307829.jpg` · 1 pages · text 0 · OCR 1
+> Source: `1000307829.jpg` · 1 pages · text 1 · OCR 0 · vision-transcribed
 
 
 ## Page 1
 
-|
-I’ »
-JENCE:
-S AR R AN SCIEN =
-PAMO UNIVERSITY (_' MEDICAL CIENE | 7=
-FACULTY. OF BASIC MEDIGAL S
-e PDEPARTMENT
-ANATON ARTH DrC SERSION
-i ATION 2010720204 C AR AN Orfnlier, 2030
-Y FINST SE \n\lll(l\\\ll\. g e AON-17
-Ff.nrz-srén AT (NEUROANATONY/NEUROSCIENCEY DA e PIMES Die 10 miny
-INSTRI C‘rxo:'l‘“‘e.- Essay Questions % (el SURNOEYOUE Answers a3
-APPropriate g SEATTEMPT ANY EIVE (5) QUESTIONS (20 marks cic
-Hiramy. : -
-‘ 1 In n-Medial lemniseus 87¢
-mn-Medial lemnis
-| mezh,'l’ulnr form, Compare and contrastbetween the Dorsal Lll]U.l‘&
-pm“”‘-’llumiv pathways in relation 10 their structure and functio™
-% : “hical
-2. Diseyy, ) and: stating the clinics
-signil;ik‘ the qnatomy of the abducent NEIVe, tracing its course ANCENEEE
-CANCe of j1s complete paralysis.
-‘ 3 .‘ D i u ays
-AT 5 i - IWaAYS: :
-} B Llr_u\\ A wel] abelled schematic diagram 0f Basal ganglia direct and l“q‘r‘;c{ Pa[h:,’“ canglis:
-St thediferences hetveen Dirct and ndirect Pathway cannections oEthe BasEi S
-4. a.Iisl = 3
-. List the Zones of the hypothalamus.
-b. List 5 functions of the hypothalamus and the consequences of their (1)'5f\|llcli(\ll~
-G Using g sclematic dingram, illustrate the internal structure of the sholusmes to S
-VAo nueled,
-§- Briefly describe the anatomy of the substantio nigra and its conneetions, with smphasis an 1
-importance in Parlinson disease.
+PAMO UNIVERSITY OF MEDICAL SCIENCES
+FACULTY OF BASIC MEDICAL SCIENCES
+ANATOMY DEPARTMENT
+
+ANA 312 (NEUROANATOMY/NEUROSCIENCE)
+FIRST SEMESTER EXAMINATION 2019/2020 ACADEMIC SESSION
+DATE: MON. 19TH October, 2020
+PART 2 - Short Answer Essay Questions    TIME: 1hr 10 mins
+
+INSTRUCTIONS: ATTEMPT ANY FIVE (5) QUESTIONS (20 marks each). Support your answers with appropriate diagrams.
+
+1. In a tabular form, Compare and contrast between the Dorsal column-Medial lemniscus and the Spinothalamic pathways in relation to their structure and functions.
+
+2. Discuss the anatomy of the abducent nerve, tracing its course, and stating the clinical significance of its complete paralysis.
+
+3. A. Draw a well labelled schematic diagram of Basal ganglia direct and indirect pathways.
+   B. List the differences between Direct and Indirect Pathway connections of the Basal ganglia.
+
+4. a. List the zones of the hypothalamus.
+   b. List 5 functions of the hypothalamus and the consequences of their dysfunction.
+   c. Using a schematic diagram, illustrate the internal structure of the thalamus to show the various nuclei.
+
+5. Briefly describe the anatomy of the substantia nigra and its connections, with emphasis on its importance in Parkinson disease.
+
 6. a. List the ventricular systems of the brain and their boundaries.
-b. Write sliortnotes on the subarachnoid cisterns,
+   b. Write short notes on the subarachnoid cisterns.
 
 ---
 
 <!-- exam-questions/mb-300/1000307832.md -->
 ## Exam questions — 1000307832
 
-> Source: `1000307832.jpg` · 1 pages · text 0 · OCR 1
+> Source: `1000307832.jpg` · 1 pages · text 1 · OCR 0 · vision-transcribed
 
 
 ## Page 1
 
--
-X ,m‘""-‘\R’I‘.\ll".x'l‘mf PHYSIOLOGY
-| PAMO FACULTY OF BASIC MEDICAL SCIENCES ‘
-Al UNIVERSITY OF MEDICAL SCIENCES, PORT H ARCOURT
-FIRST SEMESTER 1°' CONTINUOUS ASSESSMENT FEST 20252026
-- ACADEMIC SESSION
+DEPARTMENT OF PHYSIOLOGY
+FACULTY OF BASIC MEDICAL SCIENCES
+PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT
+
+FIRST SEMESTER 1ST CONTINUOUS ASSESSMENT TEST 2025/2026 ACADEMIC SESSION
 WEDNESDAY, 21/01/2026
-> .
+
 PHS 203: BLOOD PHYSIOLOGY
+
 ATTEMPT ANY THREE (3) QUESTIONS
-. Explain five functions ol the blood
+
+1. Explain five functions of the blood
 2. Write short note on plasma proteins
-3. Write short note on hematopolIesis
-4. Write on Polycythemia
+3. Write short note on hematopoiesis.
+4. Write on Polycythemia.
+
+[Handwritten signature/name at the foot: "Temiya" (legible only in part).]
 
 ---
 
 <!-- exam-questions/mb-300/1000307833.md -->
 ## Exam questions — 1000307833
 
-> Source: `1000307833.jpg` · 1 pages · text 0 · OCR 1
+> Source: `1000307833.jpg` · 1 pages · text 1 · OCR 0 · vision-transcribed
 
 
 ## Page 1
 
-g 7 - A R T e
-s 1 B L 5, . Aterala o
-L2 ™ e ‘5-.51‘:4 i i - u“ Muﬂ, l G~ /
+PAMO UNIVERSITY OF MEDICAL SCIENCES
+FACULTY OF BASIC MEDICAL SCIENCES
+DEPARTMENT OF ANATOMY
+
 FIRST SEMESTER EXAMINATION 2025/2026 ACADEMIC SESSION.
 ANA 203 (GENERAL EMBRYOLOGY) FOR 200L MBBS STUDENTS
-a DATE: TUE. 10™ MARCH, 2026
-<:,‘_-l"'."i',';"»“_'3 54 & ONS: ANSWER ANY FOUR (4) QUESTIONS (25 marks each).
-1. Describe the phases of ovarian cycle. Add notes on the structural and hormonal changes
-v that occur in the ovary during each phase.
-oL 2. Describe in detail the events that occur during the first week of human development.
-i ‘3. In the seminiferous tubules of the testes, a diploid spermatogonium gives rise to four
-e , haploid spermatozoa. Explain the cellular processes involved.
-e < 4. Describe the phases of fertilization and state the results of fertilization
-\ ‘ 5. Describe Neurulation.
-we
-Yy
-§
-3
-W)
+DATE: TUE. 10TH MARCH, 2026
+
+PAPER II: ESSAY    TIME: 2 hours
+
+INSTRUCTIONS: ANSWER ANY FOUR (4) QUESTIONS (25 marks each).
+
+1. Describe the phases of ovarian cycle. Add notes on the structural and hormonal changes that occur in the ovary during each phase.
+2. Describe in detail the events that occur during the first week of human development.
+3. In the seminiferous tubules of the testes, a diploid spermatogonium gives rise to four haploid spermatozoa. Explain the cellular processes involved.
+4. Describe the phases of fertilization and state the results of fertilization.
+5. Describe Neurulation.
+
+[The sheet has handwritten rough work/notes on the reverse showing through; not part of the paper.]
 
 ---
 
 <!-- exam-questions/mb-300/1000307834.md -->
 ## Exam questions — 1000307834
 
-> Source: `1000307834.jpg` · 1 pages · text 0 · OCR 1
+> Source: `1000307834.jpg` · 1 pages · text 1 · OCR 0 · vision-transcribed
 
 
 ## Page 1
 
-~revsn ACADEMIC SESSION -
-..r (= —?_.". v
-; p AI."
-DEPARTMENT OF prysion 0G) EHR
-EACLLTY OF BASIC MEDIC A\ SCIENCES %“3
-PAMO UNIVERSI 'Y OFMEDICAL SCIENCY S, PORT HARCOUR i
-o FIRST SEMESTER 1 CONTINUOUS ASSESSMENT TES 2025/2626 \
-2 ACADENMIC SESSION
-7 FHURSD AN, 22012000
-' PHS 201 INTRODUCTORY PHYSIOLOGY AND FHE AUTONOMIC NERVOUS
-SYSTEN ownload the Apgp
-\ \ ANY THREE (3) OUESTIONS Tv}:&\‘\\
-\\ e n\\\
-\ \Qi\v/ '"@iﬁ%f}éf)
+DEPARTMENT OF PHYSIOLOGY
+FACULTY OF BASIC MEDICAL SCIENCES
+PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT
+
+FIRST SEMESTER 1ST CONTINUOUS ASSESSMENT TEST 2025/2026 ACADEMIC SESSION
+THURSDAY, 22/01/2026
+
+PHS 201: INTRODUCTORY PHYSIOLOGY AND THE AUTONOMIC NERVOUS SYSTEM
+
+ATTEMPT ANY THREE (3) QUESTIONS
+
+1. Write on the importance of the nucleus in the cell.
+2. Discuss the physiological importance of the cell membrane.
+3. Explain pinocytosis.
+4. Write short note on sodium-potassium pump.
+
+[Handwritten at the top: MED/21/0001249.]
 
 ---
 
 <!-- exam-questions/mb-300/1000307835.md -->
 ## Exam questions — 1000307835
 
-> Source: `1000307835.jpg` · 1 pages · text 0 · OCR 1
+> Source: `1000307835.jpg` · 1 pages · text 1 · OCR 0 · vision-transcribed
 
 
 ## Page 1
 
-';Eb',. ) o v !
-i SRR ‘ MATRIC NO.
-e ‘ ~ VS 20/ OB 214G
-et . DEPARTMENT OF PHYSIOLOGY / === :
-Y _ ' FACULTY OF BASIC MEDICAL SCIENCES
-U R p PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT
-b i FIRST SEMESTER EXAMINATION 2025/2026 ACADEMIC SESSION
-k- COURSE CODE: PHS 203 200 LEVEL (MBBS) PAPER 11 EE
-iy COURSE TITTLE: BLOOD PHYSIOLGY S
-WEDNESDAY 117" MARCH, 2026 TIME: 2 HOUR
-\
+DEPARTMENT OF PHYSIOLOGY
+FACULTY OF BASIC MEDICAL SCIENCES
+PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT
+
+FIRST SEMESTER EXAMINATION 2025/2026 ACADEMIC SESSION
+
+COURSE CODE: PHS 203    200 LEVEL (MBBS)    PAPER II
+COURSE TITTLE: BLOOD PHYSIOLOGY
+WEDNESDAY 11TH MARCH, 2026    TIME: 2 HOUR
+
 INSTRUCTION: ATTEMPT ANY FOUR (4) QUESTIONS
-. 1. Define anemia and discuss the classification, causes, and physiological effects of anema
-3. Discuss the mechanism of cellular immunity and explain its role in defense against intracellular
-10SSNS Download the App
-; ' s L ' AR LN
-[ > : iR
-\ —
+
+1. Define anemia and discuss the classification, causes, and physiological effects of anemia.
+2. Discuss the mechanism of cellular immunity and explain its role in defense against intracellular pathogens.
+3. Explain the role of platelets in hemostasis and discuss clinical conditions resulting from platelet dysfunction.
+4. Describe the ABO and Rh blood group systems and discuss their clinical importance in blood transfusion.
+5. Discuss HIV/AIDS and any other two immunodeficiency.
+
+[Handwritten in the MATRIC NO. box: MED/24/0007249 (partly legible).]
 
 ---
 
 <!-- exam-questions/mb-300/1000307837.md -->
 ## Exam questions — 1000307837
 
-> Source: `1000307837.jpg` · 1 pages · text 0 · OCR 1
+> Source: `1000307837.jpg` · 1 pages · text 1 · OCR 0 · vision-transcribed
 
 
 ## Page 1
 
-1. Discuss the anatomy of the flexor
-retinaculum and add a note on the
-clinicals.
-2. Discuss fully the anatomy of the flexor
-compartment of the forearm.
-3. Discuss the cubital fossa and add a
-note on the clinical anatomy.
-4. Write on the anatomy of the brachial
-plexus.
-5. Discuss the anatomy of the extensor
-compartment of the arm.
+[Phone screenshot (dark mode) of ANA 201 Section A questions — same paper as the 3 March 2026 photograph (IMG 1000306953), upper-limb questions only.]
+
+1. Discuss the anatomy of the flexor retinaculum and add a note on the clinicals.
+2. Discuss fully the anatomy of the flexor compartment of the forearm.
+3. Discuss the cubital fossa and add a note on the clinical anatomy.
+4. Write on the anatomy of the brachial plexus.
+5. Discuss the anatomy of the extensor compartment of the arm.
 
 ---
 
 <!-- exam-questions/mb-300/1000307838.md -->
 ## Exam questions — 1000307838
 
-> Source: `1000307838.jpg` · 1 pages · text 0 · OCR 1
+> Source: `1000307838.jpg` · 1 pages · text 1 · OCR 0 · vision-transcribed
 
 
 ## Page 1
 
-1. Discuss the anatomy of the femoral
-triangle and how it contributes to
-femoral hernia.
-2. Describe the anatomy of the sacral
-plexus with the aid of a well-labelled
-diagram.
-3. Write a short note on gluteus medius
-and add a note on the clinical anatomy.
-4. Discuss the popliteal fossa and its
-clinical correlation.
-5. A boy had a stab wound on the lower
-limb, external iliac artery was damaged
-and the site of injury was ligated.
-Blood still flows to the lower limb -
-explain what happened and add
-anatomical basis of the process.
+[Phone screenshot (dark mode) of ANA 201 Section B questions — same paper as the 3 March 2026 photograph (IMG 1000306953), lower-limb questions only.]
+
+1. Discuss the anatomy of the femoral triangle and how it contributes to femoral hernia.
+2. Describe the anatomy of the sacral plexus with the aid of a well-labelled diagram.
+3. Write a short note on gluteus medius and add a note on the clinical anatomy.
+4. Discuss the popliteal fossa and its clinical correlation.
+5. A boy had a stab wound on the lower limb, external iliac artery was damaged and the site of injury was ligated. Blood still flows to the lower limb - explain what happened and add anatomical basis of the process.
+
+[A fingertip/thumb partly obscures the bottom-right corner; no text is hidden.]
 
 ---
 
 <!-- exam-questions/mb-300/1000307845.md -->
 ## Exam questions — 1000307845
 
-> Source: `1000307845.jpg` · 1 pages · text 0 · OCR 1
+> Source: `1000307845.jpg` · 1 pages · text 1 · OCR 0 · vision-transcribed
 
 
 ## Page 1
 
-Pt ‘f'(’&‘;& - R e R N > ~
-s
-I .
-X ‘ ; DEPARTMENT OF PHYSIOLOGY \
-; ’ ‘ FACULTY OF BASIC MEDICAL SCIENCES,
-— . PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT
-" 3 SECOND MBBS PROFESSIONAL EXAMINATION, 2023/2024 SESSION |
-PHYSIOLOGY PAPER2 FRIDAY, 26 ™ APRIL, 2024 TIME: 3HOURS M
-o~ 1a. Describe the possible consequences that could arise from damage to the occipital lobe
-, _ duetotrauma 8marks
-57 O\ . 1b. Explain the physiological role of the testes in both male and females and outline the
-. 7 feedback mechanisms involved in the regulation of testosterone secretion 7marks
-= i 'jc.vwnn reference to the discovery of Sir Lewis Thomas, concisely describe how generated
-" [ses fora heartbeat are distributed to all parts of the heart Smarks !
-i ' a ,: A young boy has just finished eating a bow! of porridge beans as his lunch, describe he
-, fatg of the meal. 8marks i
-4 2b, 'QUr bodies are exposed continually to bacteria, viruses, fungi and parasites. With your
-= [En_ ‘:”e_dge of physiology, carefully narrate how the body is able to mitigate this
-N ineyitable invasion. Tmarks
-,& 2¢. The lungs are under constant threat to collapse even under resting conditions, identify
-B factors responsibl for such threats and descibe the physiological mechanisms nifigating
-against the collapse tendency of the lungs. Smarks
-3a. The blood vessel of a taxi driver was severed during a car accident, he bled for some
-time, ur ﬂlﬁit‘eventuélly stopped. Describe the physiological mechanisms that resulted in the
-cessation of the bleeding.8marks |
-3bi Explain the principle of hemodynamics and explain 5 factors that affect blood flow and ‘
-. blood pressure 7marks b 1
-SR < 36 ol o age related changes in organ systems contribute (o increased susceptibility o ‘
-“¥d ""“m%@ functional decline? Support your answer with 3 examples 5 marks }
-- . - J -
-. E 1
-Y A
-A / _ Tened ¥
-B> — — _
-A AR e v .
-- : Tt - pe > @
+DEPARTMENT OF PHYSIOLOGY
+FACULTY OF BASIC MEDICAL SCIENCES,
+PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT
+
+SECOND MBBS PROFESSIONAL EXAMINATION, 2023/2024 SESSION
+
+PHYSIOLOGY PAPER 2    FRIDAY, 26TH APRIL, 2024    TIME: 3HOURS
+
+INSTRUCTION: ANSWER ANY FIVE QUESTIONS
+
+1a. Describe the possible consequences that could arise from damage to the occipital lobe due to trauma 8marks
+1b. Explain the physiological role of the testes in both male and females and outline the feedback mechanisms involved in the regulation of testosterone secretion 7marks
+1c. With reference to the discovery of Sir Lewis Thomas, concisely describe how generated impulses for a heartbeat are distributed to all parts of the heart 5marks
+
+2a. A young boy has just finished eating a bowl of porridge beans as his lunch, describe the fate of the meal. 8marks
+2b. Our bodies are exposed continually to bacteria, viruses, fungi and parasites. With your knowledge of physiology, carefully narrate how the body is able to mitigate this inevitable invasion. 7marks
+2c. The lungs are under constant threat to collapse even under resting conditions, identify factors responsible for such threats and describe the physiological mechanisms mitigating against the collapse tendency of the lungs. 5marks
+
+3a. The blood vessel of a taxi driver was severed during a car accident, he bled for some time, until it eventually stopped. Describe the physiological mechanisms that resulted in the cessation of the bleeding. 8marks
+3b. Explain the principle of hemodynamics and explain 5 factors that affect blood flow and blood pressure 7marks
+3c. How do age related changes in organ systems contribute to increased susceptibility to chronic diseases and functional decline? Support your answer with 3 examples 5 marks
+
+[Page 1 of the paper; the photograph shows questions 1-3.]
 
 ---
 
 <!-- exam-questions/mb-300/1000307846.md -->
 ## Exam questions — 1000307846
 
-> Source: `1000307846.jpg` · 1 pages · text 0 · OCR 1
+> Source: `1000307846.jpg` · 1 pages · text 1 · OCR 0 · vision-transcribed
 
 
 ## Page 1
 
-(‘-ﬁ.‘ _sIe - 2% - ¥ . — F > - R s
-s, /- o O AR ‘-ﬂ’w-,.a‘:ag}}“‘s
-, Brom 2V N e
-- -~ “ - 3 -
-by B o N Guag
-: Bows o AN T e
-- « o o) » *
-> - » 5 A p ‘.' ) ", »
-~ :
-©
-4
-& ‘ : B
-" -
-: ; <«
-4a. A young medical student was standing outside his lecture hall looking at an object at the
-front of the administrative building of the University. Describe how his brain is able to !
-perceive the object and What is the specific role of the lens in vision? Describe common
-visual defects 8marks R
-4b. Discuss the various movements found in the gastro-intestinal tract 7marks SEY
-4c. Explain the possible physiological effects that may arise from buildup of wax, obstruction A
-by foreign objects or benign tumor or ruptured ear drum or fluid buildup in the auditory canal . S
-"-;L;Jé‘flﬁf} stively describe how individual cells communicate with one anether 8marks ) c
-A " 5b. Explain the feedback mechanisms involved in the hypothalamic-pituitary-ovarian (HPO) J
-axis and their role in regulating gonadotropin secretion and ovarian function during the : 3
-menstrual cycle 7marks .
-‘ 5c. A patient complains of urinary. incontinence following a spinal cord injury, physical i 1
-. examination showed the injury to be atthe level of T10. Explain the neural pathways involved -
-in the micturition reflex and how disruption atthis level can lead to loss of bladder control § : 1
-| - marks [ )! )
-i € 1
-\ Ba. Write extensively on the lifesaving hormone. 8marks
-Bb: Describe the mechanisms involved in the control of respiration 7marks J
-besDescribe the physiological mechanisms responsible for thermoregulation during ’ j
-Brcise Smarks : il
-|
-R |
-ol
+4a. A young medical student was standing outside his lecture hall looking at an object at the front of the administrative building of the University. Describe how his brain is able to perceive the object and What is the specific role of the lens in vision? Describe common visual defects 8marks
+4b. Discuss the various movements found in the gastro-intestinal tract 7marks
+4c. Explain the possible physiological effects that may arise from buildup of wax, obstruction by foreign objects or benign tumor or ruptured ear drum or fluid buildup in the auditory canal 5marks
+
+5a. Exhaustively describe how individual cells communicate with one another 8marks
+5b. Explain the feedback mechanisms involved in the hypothalamic-pituitary-ovarian (HPO) axis and their role in regulating gonadotropin secretion and ovarian function during the menstrual cycle 7marks
+5c. A patient complains of urinary incontinence following a spinal cord injury, physical examination showed the injury to be at the level of T10. Explain the neural pathways involved in the micturition reflex and how disruption at this level can lead to loss of bladder control 5 marks
+
+6a. Write extensively on the lifesaving hormone. 8marks
+6b. Describe the mechanisms involved in the control of respiration 7marks
+6c. Describe the physiological mechanisms responsible for thermoregulation during exercise 5marks
+
+[Page 2 of the paper.]
 
 ---
 
 <!-- exam-questions/mb-300/1000307847.md -->
 ## Exam questions — 1000307847
 
-> Source: `1000307847.jpg` · 1 pages · text 0 · OCR 1
+> Source: `1000307847.jpg` · 1 pages · text 1 · OCR 0 · vision-transcribed
 
 
 ## Page 1
 
-| R N . . -
-Pl ey
-F 3 ‘"'>§9 Sng
-: < -]
-50 FH55888C oy,
-B = ?;s:e K:\ o ".Cﬁ~\
-g-a nc:<g-,,.g'.3.§g. RS oo B o
-B R e 1 s preoiF rooes.
-P F¥IF 3 c3§°§§3§§z EESFEY 535878 FI000F 020005 rona,
-S I e SSFSTN 2ASpE0 SEISE FISTE 905708 mong,
-£ 59‘9: E"??a"ngé 5-5;3'57'2"5 257258 FaFE33 SF53eF SIEFSY EEFSss
-EE SES5SA 7 EEESET Jdpgss Fiisss FEfdEF SRSy Fii8s
-by s Ss&Fs2y 2ECE0L S2o03FF Bo25dF 55 & 2 7 r YER¥a)
-B = TEgSF F582z3 FEScHE ZEFPoL oF 5 ¥ g » s R SEF
-! 3 Eg..»ge; =5_5~,_E ,;5—'-‘3555_ 253:':' g =B =1 5:'7?_:.,.:‘
-5 S E¥Fz=i} "SEgE 257%s3 *¥TET 4% & a J 2Sfs3s
-5.2 G deagsES&sy #5233 Fs883s F2E83: 1 4 5 EYES50
-=4 | 3#-5,‘“«. Ses~S 275835 £7F S2® § EgEZED
-Ezzirn 23 T & EFfigs GamE T3 o S =883%.,
-S dpskred B33 FIFUiR, Fass & f s52id]
-i gwgoﬂiag 555 % g8 553 SEER S Z;..;:; i
-[ 2 ;fggs s£3 % gz g8 §°3% T saf°
-' SE35f 5od ) #80 5 BE = §oF 13
-sw#‘fgs g2 E ofF £%F o £z g3 2
-j BT cs g 5% FYE 5 fég
-FrgfsE £F T 7g i i3 538 B i
-R & ¥ g 2
-b i e ] H T
-ﬁr;?i 5 i g3
-,,_'-‘ s 8—« s 76 “L ~
-§ §5s & e
-n g b ko 3 -
-eFs
-- D,
-, . % b,
+8. The translocation of Ca2+ across a membrane
+A. Is a passive mediated transport
+B. Is an example of a symport system
+C. Involves the phosphorylation of a serine residue by ATP
+D. May be regulated by the binding of a Ca2+-calmodulin complex to the transporter
+E. Maintains (Ca2+) very much higher in the cell than in extracellular fluid.
+
+9. The following is / are membrane lipids
+A. Cholesterol
+B. Triacylglycerol
+C. Phosphatidylglycerol
+D. Cerebrosides
+E. Sphingomyelin
+
+10. Biological membranes
+A. Are dynamic
+B. Are non-covalent assemblies
+C. Are symmetric
+D. Are sheet-like structures
+E. Consist of hydrophobic moieties only
+
+11. In all enzymes, the active site
+A. Contains the substrate-binding site
+B. Is contiguous with the substrate binding site in the primary sequence
+C. Lies in the region of the primary sequence distant from the substrate-binding site
+D. Contains a metal ion as a prosthetic group
+E. Contains the amino acid side chains involved in catalyzing the reaction
+
+12. A non-competitive inhibitor of an enzyme catalyzed reaction
+A. Is not structurally similar to one of the substrates
+B. Cannot be displaced off of the enzyme by excess substrate
+C. Binds to the active site of the enzyme
+D. Is the preferred type of inhibitor in clinical treatment of diseased or infection.
+E. Binds to a site on the enzyme other than the active site
+
+13. In type 2 (non-insulin-dependent) diabetes mellitus :
+A. hypertriglyceridemia does not occur
+B. ketoacidosis in the untreated state is always present
+C. β-cells of the pancreas are no longer able to make any insulin
+D. may be accompanied by high levels of insulin in the blood
+E. severe weight loss always occurs
+
+14. Untreated diabetics experience hyperglycemia, which is an excess of glucose in their blood. Any glucose present in the blood normally gets reabsorbed by transporters present in the nephrons of the kidney. In diabetics, not all blood glucose is reabsorbed and excreted in urine (hence the name diabetes mellitus, meaning "sweet urine"). What is the most likely molecular explanation for these effects?
+A. The transporters are inhibited by the presence of high levels of glucose.
+B. The binding affinity of these transporters is increased in diabetics
+C. The Vmax of the transporter is reached at lower blood glucose levels.
+D. The binding capacity of the transporters has been exceeded.
+E. Both C and D
+
+15. In a plot of 1/V against 1/[S] for an enzyme-catalyzed reaction, the presence of a competitive inhibitor will alter the
+A. Vmax.
+B. intercept on the 1/V axis.
+C. intercept on the 1/[S] axis.
+D. curvature of the plot.
+E. Km.
+
+Footer: PLIMS Biochemistry Part I MBBS Resit Examination, Page 2 of 13. [The next page, Q16 onwards, is just visible at the right edge.]
 
 ---
 
 <!-- exam-questions/mb-300/IMG-20251123-WA0005.md -->
 ## Exam questions — IMG-20251123-WA0005
 
-> Source: `IMG-20251123-WA0005.jpg` · 1 pages · text 0 · OCR 1
+> Source: `IMG-20251123-WA0005.jpg` · 1 pages · text 1 · OCR 0 · vision-transcribed
 
 
 ## Page 1
 
-1 Imonary segments '1""'”‘"\[
-§ 34. Describe the gross and applied anatomy of thebronchopuimes
-(Y _8b.Describe the gross anatomy of the interior of the right ventn le (10 marks)
-Add a note on angina Pectaris
-2 s § o 1 snnort of the Uterus
-4c. Discuss the Anatomy of the Uterus. Comment on ‘Support (10 marks)
-Add a note on the Applied Anatomy
-5 s eorcise for increased
-s d 3. Discuss briefly: (i) Pudendal and inguinal nerve blocks (i) Exere (5 marks)
-, development of female perineal muscles
-4. Describe the nevroanatomy of the olfuctory pathway (10 marks)
-Add a note on its applied anatomy 1)
-etons (10 marks
-4b. 1dentify the structure called corpora quadrigemine and their function
-Ac. Deseribe in detall, the anatomy of the nasal cavity, Add notes on: )
-v (i) deviation of the nasal septum (if) Nasal fracture (iii) Epistaxis
-l 3. Provide a concise description of the anteriar trianghes of the neck (10 marks)
-sa. At birth, an apparently male baby has no testices in the scrotum. Later, it i
-determined that both are in the abdominal casity. What i the term given to
-o this condition? Explain the embryological origin of this defect (10 marks)
-f- 5b. Explain briefly: (i) Amniotic cavity disordemn
-(ii) Umbilical cord abnormalities (iif) Yolk sae embryology (10 marks)
-. se. Explain: (i) Ventricular septal defects (i) Songenital disphragmatic hernia (10 marks)
-sd. Highlight the stages of parturition and their tharcteristics (5 marks)
-X, 627 Discuss the gross anatomy of the spleen under the following >
-subheadings: (i) gross structure and relation (i) blood supply
-(i) innervation (iv) lymphatic dealnage (V) elinical importance (10 marks)
-6b, A man who hn .\l‘hr-nlhnpluﬂl: ”]‘:"’T““y" phenotypically normal woran. If they
-II--\Jr-; ‘n;'mlvill"nj &\1 l'[l‘» I‘I,r-' u-”«"-siﬂlﬂx- I”\-xllx--l.lr., lwi their ehildren will be affected
-with this disorder hat is the probability that allof them will e « ol
-il be affected? (10 marks)
-6c. List the hpu':lIA(I|.11:|i'IN'x~(;\‘ of subjects with the following genetic
-abnormalities: (1) fn.‘nm_\ 2 (ii) Angelmin syndrome (iif) 47 Xxv 0 .
-15 marks)
-4 foswnd
-.
+[Continuation page of an anatomy essay paper — questions 3 to 6; the paper header is on the preceding page, which is not in this photo. Several questions are ticked in pencil.]
+
+3a. Describe the gross and applied anatomy of the bronchopulmonary segments (10 marks)
+3b. Describe the gross anatomy of the interior of the right ventricle. Add a note on angina Pectoris (10 marks)
+3c. Discuss the Anatomy of the Uterus. Comment on 'Support of the Uterus'. Add a note on the Applied Anatomy. (10 marks)
+3d. Discuss briefly: (i) Pudendal and inguinal nerve blocks (ii) Exercise for increased development of female perineal muscles (5 marks)
+
+4a. Describe the neuroanatomy of the olfactory pathway. Add a note on its applied anatomy (10 marks)
+4b. Identify the structure called corpora quadrigemina and their functions (10 marks)
+4c. Describe in detail, the anatomy of the nasal cavity. Add notes on: (i) deviation of the nasal septum (ii) Nasal fracture (iii) Epistaxis (10 marks)
+4d. Provide a concise description of the anterior triangles of the neck. (10 marks)
+
+5a. At birth, an apparently male baby has no testicles in the scrotum. Later, it is determined that both are in the abdominal cavity. What is the term given to this condition? Explain the embryological origin of this defect. (10 marks)
+5b. Explain briefly: (i) Amniotic cavity disorders (ii) Umbilical cord abnormalities (iii) Yolk sac embryology (10 marks)
+5c. Explain: (i) Ventricular septal defects (ii) Congenital diaphragmatic hernia (10 marks)
+5d. Highlight the stages of parturition and their characteristics (5 marks)
+
+6a. Discuss the gross anatomy of the spleen under the following subheadings: (i) gross structure and relation (ii) blood supply (iii) innervation (iv) lymphatic drainage (v) clinical importance. (10 marks)
+6b. A man who has achondroplasia marries a phenotypically normal woman. If they have four children, what is the probability that none of their children will be affected with this disorder? What is the probability that all of them will be affected? (10 marks)
+6c. List the typical characteristics of subjects with the following genetic abnormalities: (i) Trisomy 21 (ii) Angelman syndrome (iii) 47 XXY (15 marks)
+
+[Faint pencil ticks mark questions 3b, 3c, 4c, 4d, 5b and 6a; faint handwriting at the foot cannot be read.]
 
 ---
 
 <!-- exam-questions/mb-300/IMG-20251123-WA0006.md -->
 ## Exam questions — IMG-20251123-WA0006
 
-> Source: `IMG-20251123-WA0006.jpg` · 1 pages · text 0 · OCR 1
+> Source: `IMG-20251123-WA0006.jpg` · 1 pages · text 1 · OCR 0 · vision-transcribed
 
 
 ## Page 1
 
-ey e 5 i o s ———
-4 AT \ w '; , \: ‘,"" B
-e ‘\\Y"&u : “.'
-/ bl ) By
-¢ Describe the stages involved in the pevelopment of the lungs;ﬁc_}\c& a note on the clinical’
-‘ coyrelates. 0o i
-4 rite short notes on any 4 of the following E
-a. Cruciate anastomosis ¥ “\,957
-b. Femoral triangle~" 0
-- ¢. Anatomical snuffbox>"
-d. Axillary lymph nodes ™ & :
-e. Medial Longitudinal arch of the foot ‘
-3. A. Write short notes on the five main layers of the eyelids. 2D DEm \\ :
-| b. Write briefly on the neuroanatomy of the substantia nigrz;,kdmth emphasis on its importance
-\ in Parkinson disease.
-“./ét the typical characteristics of subjects with the following genetic abnormalities: 40
-a. Trisomy 21 — i
-yeMan syndrome
-r
-“a. List ten (ten) events that take place at the Sternal Angle of Louis. 5
-b. List the characteristic differences between the cervical and lumbar vertebrae./ >
-; ® el
-12 - -.;\\ T ‘: < g 1
+SECTION B - SHORT ESSAY QUESTIONS
+
+1. Describe the stages involved in the Development of the lungs. Add a note on the clinical correlates.
+
+2. Write short notes on any 4 of the following
+   a. Cruciate anastomosis
+   b. Femoral triangle
+   c. Anatomical snuffbox
+   d. Axillary lymph nodes
+   e. Medial Longitudinal arch of the foot
+
+3. A. Write short notes on the five main layers of the eyelids.
+   b. Write briefly on the neuroanatomy of the substantia nigra, with emphasis on its importance in Parkinson disease.
+
+4. List the typical characteristics of subjects with the following genetic abnormalities:
+   a. Trisomy 21
+   b. Angelman syndrome
+
+5. a. List ten (ten) events that take place at the Sternal Angle of Louis.
+   b. List the characteristic differences between the cervical and lumbar vertebrae.
+
+[The photograph shows only this page; the paper header (department, session, course code) is not included.]
+
+[This photo of the same Section B sheet carries heavy pencil annotations: lung-development stages ("Pseudoglandular 8-16, Canalicular 16-26, Terminal 26-, Alveo..."), "20 marks" against Q1/Q2, "40" and "20" against Q4/Q5, ticks against Q1, Q2a-d, Q4a-b and Q5, "maternal Chr 15" beside Angelman syndrome, and the scribble "AIRED DFKM!!!" beside Q3.]
 
 ---
 
 <!-- exam-questions/mb-300/IMG-20251123-WA0007.md -->
 ## Exam questions — IMG-20251123-WA0007
 
-> Source: `IMG-20251123-WA0007.jpg` · 1 pages · text 0 · OCR 1
+> Source: `IMG-20251123-WA0007.jpg` · 1 pages · text 1 · OCR 0 · vision-transcribed
 
 
 ## Page 1
 
-1
-'t PAMO) Un )
-> '“lnp"'""“"" MEDICAL S0y &
-K » Ty OF BASITOMEDICAL Scqyoay
-Rl DY p AR EMENT OFANATON Yy L8 B
-l-m)ll\\um ALy IXAMIN . SION
-Mnns \ ATION 2044, DEMIC SESSI0
-R 2 DAYy MON, 0 NOVY anag AN
-aw Iy 1 MBER -
-:\s.l'“ A} “,\\.\“. PAFIR 2020
-TLSECTION 1 ahes
-e .-xu-\l., LONG ESSAYS (ANSWIR Any 1111 (3) QUIST 1ONS g
-: €TI0 1OF GV d
-i FOUR (.';\) :;mﬁ»‘:' I(:r:s\('\:m"“ ESSAY @uiSTIONS ANSW L ANY
-'( L Read the questions t'nn-n.'||';.‘_“"““ cach)
-{ opCTION A;
-A I)QS(.'.“
-! e the Basal ganeli the traditi
-DAW A Wall Tatal e ganglia based on raditional clag :
-% List ”lL"(‘]"f?]‘! labelled schematic diagram Of Basal ganglin :l?mc;“""‘.
-o) ifferences between Direct and Indirect Pathway Q:)Lx:: ““‘(.‘ "““‘i"‘i‘ P““‘“l'““‘ i
-A . nections of the Basa yuup, 10
-3 A. With illustrative di ; \
-2 Ly str » diagram, describe the emen
-nvr\)«; from the l)ruclliu% plexus‘?\ BENCe, course and distribution of the median
-B, Distinguish between ‘carpal tunnel syndrome' and ‘median n \
-E an nerve palsy'
-5. A Withthe aid of diagrammatic illustration, describe the Gross ana i
-b. Comment on ‘locking and unlocking’ of the knee joint. S lomy of the Knee Joint
-4. A. Discuss the Anatomy c?f the Uterus. Comment on ‘Supportof the Uterus'
-B. Add a note on the Applied Anatomy. "
-P. )
-5. Write short nolgs on the histology of any four (4) of the following, Use approprinte diaggams
-where appropriate.
-a. Adrenal medulla
-b. Simple cuboidal epithelium and transitional epithelium. «Metd=
-c. Artery
-d. Hyaline cartilage
-@ Steps in the healing of a fractured bone
-;
-: {
-\
-d p -
+PAMO UNIVERSITY OF MEDICAL SCIENCES
+FACULTY OF BASIC MEDICAL SCIENCES
+DEPARTMENT OF ANATOMY
+
+1ST PROFESSIONAL MBBS EXAMINATION 2019/2020 ACADEMIC SESSION
+DATE: MON. 9TH NOVEMBER, 2020
+TIME: 3hrs
+
+PAPER 2 - ESSAY PAPER
+INSTRUCTIONS:
+i. SECTION A - LONG ESSAYS (ANSWER ANY THREE (3) QUESTIONS (20 marks each)
+ii. SECTION B - SHORT ANSWER ESSAY QUESTIONS: ANSWER ANY FOUR (4) QUESTIONS (10 marks each)
+iii. Read the questions carefully.
+
+SECTION A:
+
+1. A. Describe the Basal ganglia based on the traditional classification.
+   B. Draw a well labelled schematic diagram of Basal ganglia direct and indirect pathways.
+   C. List the differences between Direct and Indirect Pathway connections of the Basal ganglia.
+
+2. A. With illustrative diagram, describe the emergence, course and distribution of the median nerve from the brachial plexus.
+   B. Distinguish between 'carpal tunnel syndrome' and 'median nerve palsy'.
+
+3. A. With the aid of diagrammatic illustration, describe the Gross anatomy of the Knee Joint.
+   b. Comment on 'locking and unlocking' of the knee joint.
+
+4. A. Discuss the Anatomy of the Uterus. Comment on 'Support of the Uterus'.
+   B. Add a note on the Applied Anatomy.
+
+5. Write short notes on the histology of any four (4) of the following. Use appropriate diagrams where appropriate.
+   a. Adrenal medulla
+   b. Simple cuboidal epithelium and transitional epithelium
+   c. Artery
+   d. Hyaline cartilage
+   e. Steps in the healing of a fractured bone
+
+[Question 1 is ticked on the paper.]
+
+[Another duplicate photo of the same 2019/2020 Anatomy Paper 2 sheet (fourth copy in this set).]
 
 ---
 
 <!-- exam-questions/mb-300/IMG-20251123-WA0008.md -->
 ## Exam questions — IMG-20251123-WA0008
 
-> Source: `IMG-20251123-WA0008.jpg` · 1 pages · text 0 · OCR 1
+> Source: `IMG-20251123-WA0008.jpg` · 1 pages · text 1 · OCR 0 · vision-transcribed
 
 
 ## Page 1
 
-f S — e -
-M. ot
-PAMO UNIVERSITY OF MEDICAL SCIENCES L
-FACULTY OF BASIC M E})l(,’f\l. SCIENCES z 3
-DEPARTMENT OF ANATOMY 7-1‘» G
-)
-hy PART I MBBS (RESIT) PROFESSIONAL EXAMINATION | A
-‘ ANATOMY PAPER I1: ESSAY N
-> DATE: Mon. 26% August, 2024 TIME: 3 hotirs e 4
-2 INSTRUCTIONS TO CANDIDATES 1=
-T 4 Attempr any five (S) questions /lly 1
-2 Start each mumiber vn a separate sheet of the answer booklet t
-L 3. Write your Matriculation Numbers ONLY on the answer booklef, PLEASE DO \ p
-(f' NOT WRITE YOUR NAME ==
-< Do not write anvthing on the question paper
-2 ¢ {
-Sv 3. Do all rough on the answer sheet.
-06, Use diagrams [reely
-o 1. Deseribe the Planes and Regional sub-divisions of the abdomen
-2 Comment on the clinical importance
-(20 marks).
-‘ g‘ 2a. Write a short note on the Cricothyroid muscle (10 Marks)
-b. Write a note on the anatomy and clinical relevance of the Corpus Callosum
-ﬁ‘ (10 Marks)
+PAMO UNIVERSITY OF MEDICAL SCIENCES
+FACULTY OF BASIC MEDICAL SCIENCES
+DEPARTMENT OF ANATOMY
+
+PART I MBBS (RESIT) PROFESSIONAL EXAMINATION
+ANATOMY PAPER II: ESSAY
+
+DATE: Mon. 26th August, 2024    TIME: 3 hours
+
+INSTRUCTIONS TO CANDIDATES
+1. Attempt any five (5) questions
+2. Start each number on a separate sheet of the answer booklet.
+3. Write your Matriculation Numbers ONLY on the answer booklet. PLEASE DO NOT WRITE YOUR NAME
+4. Do not write anything on the question paper
+5. Do all rough on the answer sheet.
+6. Use diagrams freely
+
+1. Describe the Planes and Regional sub-divisions of the abdomen. Comment on the clinical importance. (20 marks).
+
+2a. Write a short note on the Cricothyroid muscle (10 Marks)
+b. Write a note on the anatomy and clinical relevance of the Corpus Callosum (10 Marks)
+
 3a. Describe the development of the spinal cord. (10 Marks)
-[© b: Diseuss the development of the lungs (10 Marks)
-4 Describe extensively the gross anatomy of the tongue. Add a note on its applied
-‘“ anatomy, (20 marks)
-" Sa. Describe the microscopic anatomy of the uterus, (10 Marks)
-; b. With definite examples, classify the rib under the following subheudings
-[ i. typical ribs (4marks)
-% il false ribs (2marks)
-1y i, true ‘rihs . (2murks)
-1 iv. flonting ribs {2marks)
-6a. With a clearly lnbelled dingram, deseribe the seapuln ansstomosis (10marks)
-| b, Write a note on the coronary sinus and 1t tributaries (10marks)
+b. Discuss the development of the lungs (10 Marks)
+
+4. Describe extensively the gross anatomy of the tongue. Add a note on its applied anatomy. (20 marks)
+
+5a. Describe the microscopic anatomy of the uterus. (10 Marks)
+b. With definite examples, classify the rib under the following subheadings:
+   i. typical ribs (4marks)
+   ii. false ribs (2marks)
+   iii. true ribs (2marks)
+   iv. floating ribs (2marks)
+
+6a. With a clearly labelled diagram, describe the scapula anastomosis (10marks)
+b. Write a note on the coronary sinus and its tributaries (10marks)
+
 GOOD LUCK
-. . ’
-£
 
 ---
 
 <!-- exam-questions/mb-300/IMG-20251123-WA0020.md -->
 ## Exam questions — IMG-20251123-WA0020
 
-> Source: `IMG-20251123-WA0020.jpg` · 1 pages · text 0 · OCR 1
+> Source: `IMG-20251123-WA0020.jpg` · 1 pages · text 1 · OCR 0 · vision-transcribed
 
 
 ## Page 1
 
-)
-~"UGUSTATE UNIvggs;Ty OF SCIENCE AND TECHNOLOGY
-~___ COLLEGE OF MEDICINE
-‘ DEPARTMENT OF ANATOMY
-JND . 3
-7 ND n R BS (MATNY DD . A - N U | it p L. ; ]
-~ > (MAIN) PROFESSIONAL EXAMINATION (22//07/2024) g ‘
-i f‘r\-.f'\""'”f]' 1 YOy 'l - T 1 .'J s . " -
-% "NSTRUCTIONS: Attemptall questions ~~~~ Time: 2 hours, 30 minutes
-J < 4 ‘V -y ]
-A ""." N Q)\ﬂ‘-’%rzj’z;&‘ n the ‘ 4 'lm!“‘ canal '51':4:-"' :.‘;vi_ cont S ’B'
-.S RIDJE & ITaSs of the Ureter
-: Y o)
--y 2
-erve *'J > and clipjes ] LL(\:vj(Ofiw
-(10 .
+ENUGU STATE UNIVERSITY OF SCIENCE AND TECHNOLOGY
+COLLEGE OF MEDICINE
+FACULTY OF BASIC MEDICAL SCIENCES
+DEPARTMENT OF ANATOMY
+
+2ND MBBS (MAIN) PROFESSIONAL EXAMINATION (22/07/2024)
+
+INSTRUCTIONS: Attempt all questions    Time: 2 hours, 30 minutes
+
+1a. Write short note on the Pterygopalatine ganglion (10 marks)
+1b. Describe in detail the gross anatomy of the Cerebellum (10 marks)
+
+2a. Write a concise note on the Inguinal canal and its contents. Add a note on inguinal hernia (10 marks)
+2b. Discuss the Gross anatomy of the Ureter (10 marks)
+
+3a. Describe the origin, course, relations, branches and clinical correlates of Ulnar nerve (10 marks)
+3b. Write short note on the Ankle joint (10 marks)
+
+4a. Discuss the histology of the Testis (10 marks)
+4b. Write short note on the Rotation of the gut (10 marks)
+
+5a. Write an essay on the Gross anatomy of the Heart (10 marks)
+5b. Describe in detail the anatomy of the Uterus (10 marks)
 
 ---
 
 <!-- exam-questions/mb-300/IMG-20251123-WA0023.md -->
 ## Exam questions — IMG-20251123-WA0023
 
-> Source: `IMG-20251123-WA0023.jpg` · 1 pages · text 0 · OCR 1
+> Source: `IMG-20251123-WA0023.jpg` · 1 pages · text 1 · OCR 0 · vision-transcribed
 
 
 ## Page 1
 
-3
-‘ SECTION B
-QUESTION 13
-, State four postulares of g, cell theory [4 mur
-f b, Why are some celulfir org e d‘cs‘crih Semi-nuonomous? Mention two examples of
-A/ such organelles [4 marks] T
-; ¢ Comment briefly on atutophagy, Where dogs! process occur? |4 marks) )
-‘ QUESTION 2 ‘
-1
-U a State 7 functions of proteins Dl
-p. List 5 membrane of cell composed of phe S
-QUESTION 3 9
-' & Whatare the expected products of hyd 5 of luctose? . “
-b. Stated categories of biomolecules -~ |
-¢ State 2 main functions of carbohydrat = et
-d. List4 nitrogenous bases that you kno : o
-L ‘ -
-QUESTION 4 o
-N L e king in biochemical measuremenis. 1) Standards
-‘ u), Explain briefly the importance of the follofing in biod oL
-B SHArGs s vttt Blank BT - _!l"'
-h), What are the steps involved in flame phe ‘oﬁé“’ﬂ Mention IS disavanmgesis —
-Q2. Schematically show the arrangement ofbhe bisic components of a mass gpecvomc:%rma& .
-the essentinl features of mass spectrometric tc§ nigues. : "
-QUESTION 5 ey :
-| 4 b.i, Mention any $ applications of High-perfof nee liquid chromatography. ‘trls b min od
-: ; il sntificat iewing spots o j
-] M‘mmﬂ, any 4 methods that can be appt I in the identification or \lc\wngﬂo >
-1 - 'rom paper chromutograph y or TLC. -4
-| 'QUESTION ¢ F Wy A _ -9
-(&) With the uid of. sch il Ahawe slearly. Competitive, Non-competitive and
-AMAMILUE LS L L " - . : ) g
-o o\ m\ﬁw; ‘ c.,:\an SVl .
+SECTION B
+
+QUESTION 1:
+a. State four postulates of the cell theory [4 marks]
+b. Why are some cellular organelles described [as] semi-autonomous? Mention two examples of such organelles [4 marks]
+c. Comment briefly on autophagy. Where does [th]is process occur? [4 marks]
+
+QUESTION 2
+a. State 7 functions of proteins
+b. List 5 membrane[s] of cell composed of phospholipids
+
+QUESTION 3
+a. What are the expected products of hydrolysis of lactose?
+b. State 4 categories of biomolecules
+c. State 2 main functions of carbohydrates
+d. List 4 nitrogenous bases that you know.
+
+QUESTION 4
+a). Explain briefly the importance of the following in biochemical measurements. i). Standards and Standards curves ii). Blank
+b). What are the steps involved in flame photometry? Mention its disadvantages?
+Q2.a. Schematically show the arrangement of the basic components of a mass spectrometer and the essential features of mass spectrometric techniques. 10mks
+
+QUESTION 5
+b. i. Mention any 5 applications of High-performance liquid chromatography. 5mks.
+ii. Mention any 4 methods that can be applied in the identification or viewing spots obtained from paper chromatography or TLC.
+
+QUESTION 6
+(a) What are enzymes? Identify two ways in which they are different from inorganic catalysts. (2 marks)
+(b) List in order the major classes of enzymes (3 marks)
+(c) With the aid of schematic graphs, show clearly Competitive, Non-competitive and Uncompetitive inhibitions (3 marks)
+(d) Identify four (4) major factors affecting the rate of enzyme-catalyzed reactions (2 marks)
+(e) List any two (2) enzymes and their co-enzyme forms (2 marks)
+
+[A vertical crease down the middle obscures a few words, reconstructed in [brackets]. Handwritten answers at the foot — "d) Guanine ii) Thymine Cytosine Adenine" and notes on phospholipids — are a student's rough work, not part of the paper.]
 
 ---
 
 <!-- exam-questions/mb-300/IMG-20251123-WA0032.md -->
 ## Exam questions — IMG-20251123-WA0032
 
-> Source: `IMG-20251123-WA0032.jpg` · 1 pages · text 0 · OCR 1
+> Source: `IMG-20251123-WA0032.jpg` · 1 pages · text 1 · OCR 0 · vision-transcribed
 
 
 ## Page 1
 
-¢ PAMO UNIVERSITY OF MEDICAL SCIENCES
+PAMO UNIVERSITY OF MEDICAL SCIENCES
 FACULTY OF BASIC MEDICAL SCIENCES
-— i DEPARTMENT OF ANATOMY
-FIRST PROFESSIONAL MBBS EXAMINATION 2022/2023 ACADEMIC SESSION Al
-DATE; TUE. 25" APRIL, 2023 ,
-PAPER 2 — ESSAY . Ao
-R ESSAY PAPER TIME: ghrs 2k
-INSTRUCTIONS: t‘l\l\l\\l PT ALL QUESTIONS- T ROORIER o \
-ANSWER EACH QUESTION ON A SEPARATE BOOKLET !
-SUPPORT YOUR ANSWERS WITH APPROPRIATE DIAGRAMS v
-A 1a. Complete this table about the movements of the shoulderjoint . __(/smarkeach) s
-Movement Prime mover(s) (from pendent | Synergists Bl
-| (f\ll\clim\\) position) B e
-R Flexion Pectoralis major (clavicular head), deltoid a. A
-—= | (clavicular and anterior nﬁrouli:!“\.u'h'l | . — o
-Extension b. 3 TNt | R ,t 1)
-‘ Abduction d e WK = — %
-- Adduction f p |8 B
-Medial rotation | b, e [ | 2
-: 1b. Discuss the concepts of posture and gait in anatomical terms under the
-following subheadings (i¥nding at ease (i) Walking and the gait cycle (10 marks) "
+DEPARTMENT OF ANATOMY
+
+FIRST PROFESSIONAL MBBS EXAMINATION 2022/2023 ACADEMIC SESSION
+DATE: TUE. 25TH APRIL, 2023
+
+PAPER 2 - ESSAY PAPER    TIME: 3hrs
+
+INSTRUCTIONS: ATTEMPT ALL QUESTIONS.
+ANSWER EACH QUESTION ON A SEPARATE BOOKLET
+SUPPORT YOUR ANSWERS WITH APPROPRIATE DIAGRAMS
+
+1a. Complete this table about the movements of the shoulder joint. (1/2 mark each)
+
+| Movement (functions) | Prime mover(s) (from pendent position) | Synergists |
+|---|---|---|
+| Flexion | Pectoralis major (clavicular head), deltoid (clavicular and anterior acromial parts) | a. |
+| Extension | b. | c. |
+| Abduction | d. | e. |
+| Adduction | f. | g. |
+| Medial rotation | h. | i. |
+| Lateral rotation | j. | k. |
+
+1b. Discuss the concepts of posture and gait in anatomical terms under the following subheadings (i) moving at ease (ii) Walking and the gait cycle (10 marks)
+
 1c. Write short notes on any two below: (10 marks)
-(i) Enlarged inguinal lymph nodes ’
-(ii) Compartment syndrome and fasciotomy'in the lower limb Uty
-(i) Venous drainage of the lower limb with applied anatomy e
+(i) Enlarged inguinal lymph nodes
+(ii) Compartment syndrome and fasciotomy in the lower limb
+(iii) Venous drainage of the lower limb with applied anatomy
 (iv) Varicose vein thrombosis and thrombophlebitis
-] 1d. Discuss briefly any two of the following: (10 marks) X
-(i) principles and practices of magnetic resonance imaging (ii) enlargement and dissection of 2
-- axillary lymph nodes (iii) brachial plmu.\‘ injury and brachial plexus block (iv) Tenosynovitis Sy
-e 2a. Describe the histology of bone under the following headings: (10 marks)
-(1) Cells (ii) Any four vitamins, minerals and hormones as factors that affect bone growth
-. (iii) Intramembranous ossification (iv) Steps in the repair of a bone fracture
+
+1d. Discuss briefly any two of the following: (10 marks)
+(i) principles and practices of magnetic resonance imaging (ii) enlargement and dissection of axillary lymph nodes (iii) brachial plexus injury and brachial plexus block (iv) Tenosynovitis
+
+2a. Describe the histology of bone under the following headings: (10 marks)
+(i) Cells (ii) Any four vitamins, minerals and hormones as factors that affect bone growth (iii) Intramembranous ossification (iv) Steps in the repair of a bone fracture
+
 2b (i) Describe the histology of the trachea. (10 marks)
-$ (_l_l_) In a tabular form, differentiate between bronchi and bronchioles £
-(i) Comment on: (a) Obliterate bronchiolitis (b) Asthma. £
-2c. Describe the histology of saliy : <
-it (i) Necrotizin :xlcrmf’ﬁ\ & Si'l‘f‘_"'iﬂ.glanfis- Add comments on:
-o 3 8 ative gingivitis (ii) Spindle cell carcinoma (10 marks)
-2d. List the histological layers of the adrenal gland and their secretions. ;.. (5marks)
-5 ¢ ’ ') e T \
-& ;
-c ________________________J
+(ii) In a tabular form, differentiate between bronchi and bronchioles
+(iii) Comment on: (a) Obliterate bronchiolitis (b) Asthma.
+
+2c. Describe the histology of salivary glands. Add comments on: (10 marks)
+(i) Necrotizing ulcerative gingivitis (ii) Spindle cell carcinoma
+
+2d. List the histological layers of the adrenal gland and their secretions. (5 marks)
+
+[Faint pencil notes at the foot of the sheet are student rough work; one phrase near 1d, "...delay of...stage of L1...", cannot be read confidently.]
 
 ---
 
 <!-- exam-questions/mb-300/IMG-20251123-WA0034.md -->
 ## Exam questions — IMG-20251123-WA0034
 
-> Source: `IMG-20251123-WA0034.jpg` · 1 pages · text 0 · OCR 1
+> Source: `IMG-20251123-WA0034.jpg` · 1 pages · text 1 · OCR 0 · vision-transcribed
 
 
 ## Page 1
 
-DEPARTMEN
-| < FACULTY OF BAS
-7, PAMO UNIVERSITY
-| = PORT HARC
-| 2" MBBS BIOCHEMISTRY EX
+DEPARTMENT OF BIOCHEMISTRY
+FACULTY OF BASIC MEDICAL SCIENCES
+PAMO UNIVERSITY OF MEDICAL SCIENCES,
+PORT HARCOURT, NIGERIA,
+
+2ND MBBS BIOCHEMISTRY EXAMINATIONS 2019/2020 SESSION
 NOVEMBER 2020
-PAPER 11
-INSTRUCTION ; ANSWER ANY 5 QUESTIONS IN|
-4. (a). Discuss succinctly the sliding filament th 'f""
-(b)Write briefly on disorders of connective tissues
-(¢) Outline the Biochemical functions of the liver
-(d) Highlight the Medical Applications of ‘
-in the production of monoclonal antib '
-2 chnainfuwncanprcdispmv nr}
-4. Explain extensively why dialx
-5 (o) i
-(@)
+
+PAPER II
+
+INSTRUCTION; ANSWER ANY 5 QUESTIONS IN PAPER II TIME; 2 HOURS
+
+1. (a). Discuss succinctly the sliding filament theory of muscle contraction [4 Mks]
+(b) Write briefly on disorders of connective tissues. [3 Mks]
+(c) Outline the Biochemical functions of the liver. [3 Mks]
+(d) Highlight the Medical Applications of Immunoglobulins and enumerate the steps in the production of monoclonal antibodies? [10 Mks]
+
+2. a. Certain factors can predispose an individual to cancer. Discuss [10 Mks]
+a. Explain extensively why diabetics are said to be 'starving in a sea of plenty' [5 Mks]
+b. Ketone bodies are used as an alternative source of fuel during starvation. Describe how ketone bodies are synthesized. [5 Mks]
+
+3. (a) Discuss the principle, procedure, and applications of the Polymerase Chain Reaction (PCR) [9 marks]
+(a) Explain in reasonable details, the processes involved in DNA replication. [8 marks]
+(C) "Hemoglobin demonstrates structure-function relationship". Briefly discuss. [3 marks]
+
+4. (a) Highlight the metabolic alterations that may be associated with carbohydrate metabolism in insulin-dependent diabetes mellitus [5 marks]
+(b) Differentiate clearly between an inhibitor of electron transport and an uncoupler of oxidative phosphorylation. Give one example of each. [5 marks]
+(c) What is the link between Glucose-6-phosphate dehydrogenase deficiency and hemolytic anemia? [5 marks]
+(d) Explain why glycolysis is faster under anaerobic than aerobic condition? What is this phenomenon called? [5 marks]
+
+[Questions 1, 2, 3 and 4 are ticked in pencil. Page 13 of the booklet is printed at the foot.]
 
 ---
 
 <!-- exam-questions/mb-300/IMG-20251123-WA0038.md -->
 ## Exam questions — IMG-20251123-WA0038
 
-> Source: `IMG-20251123-WA0038.jpg` · 1 pages · text 0 · OCR 1
+> Source: `IMG-20251123-WA0038.jpg` · 1 pages · text 1 · OCR 0 · vision-transcribed
 
 
 ## Page 1
 
-o DEPARTMENT OF BIOCHEMISTRY o
-, I MIHS RESTT EXAMINATION FOR 201972020 SESSIO!
-mwm MARCH 2021
-AR . Pe
-- ANSERUCTIONS Attompt ANY FIVE (8) Questions TIME: 3 hours
-A Patlonn presnted Wit sympton of i disease suspected 1 nvolve mitochondrial enzymes of the skeletal
-- N Mention the echiniques (e will be useful (i lsofation of the affected orgmelle and purification of the
-i STENTTION OF Dyttt rom w myuscle blopsy. (5 mirks)
-0 Weite beiotly on uny (iree (1) of the following
-= Wil matabotism |8 murks| y
-o AERate ol hydrochlneie acid i digostion (n e stomicls region |8 murks] 1 1 '; i
-WL Fumotions of simple Hpids (8 marks) i
-v D e toxdns thar aer ox mhibiors of protein synthesis (5 murks|
-‘
-20, Relying on rapld equilibeium and steady state assumptions, derve an expression [or i }inetle behaviour of o Fl l
-! alnple substrte enzyme-catnlyzed reaction |10 murks| )
-'y 21, Hence, abiain an expression for the double reciprocal plotand define the key terms ushng i graphical sketoh,
-i i |5 marks|
-1 20, Uning o doemud oxypen-cireying i Wienle a o st v, briel'y diseuss structure-tunction relationship: ]
-h (8 marks]
-=4, Write on the following
-g The mechunism of absorption of L-Amino Acid. [10 murks] A
-e motbolc f of 1310500 (10 marks| o
-i 1y
-4. Comment an the following: - .
-/v-‘i“ " ' - teps involved in digestion and absorption of dietary carbohydrates, {10 miarks) : N
-aafiatee ¥ .,', 'y !
-ricturfunction relitionship of biologica! membrane, {10 marks] i
-S i RaTaoaEmE - ¢ ei .
-h . \ et A% one 01 1he |
-‘ 8 i ‘,,I'.-'.'T'J'”:'"-",'lr"]-“,'_\'"""r“. ccule and INCGICHTE THEE 1T
-CAMEN 11
-16 M Al Clear Selfie
+PAMO UNIVERSITY OF MEDICAL SCIENCES
+FACULTY OF BASIC MEDICAL SCIENCES
+DEPARTMENT OF BIOCHEMISTRY
+
+2ND MBBS RESIT EXAMINATION FOR 2019/2020 SESSION
+PAPER II - ESSAY    MARCH 2021    TIME: 3 hours
+
+INSTRUCTION: Attempt ANY FIVE (5) Questions
+
+1a. A patient presented with symptoms of a disease suspected to involve mitochondrial enzymes of the skeletal muscle. Mention the techniques that will be useful in isolation of the affected organelle and purification of the enzymes of interest from a muscle biopsy. [5 marks]
+1b. Write briefly on any three (3) of the following:
+i. Basal metabolism [5 marks]
+ii. Role of hydrochloric acid in digestion in the stomach region [5 marks]
+iii. Functions of simple lipids [5 marks]
+iv. Drugs and toxins that act as inhibitors of protein synthesis [5 marks]
+
+2a. Relying on rapid equilibrium and steady state assumptions, derive an expression for the kinetic behaviour of a single substrate enzyme-catalyzed reaction. [10 marks]
+2b. Hence, obtain an expression for the double reciprocal plot and define the key terms using a graphical sketch. [5 marks]
+2c. Using a named oxygen-carrying molecule as a case study, briefly discuss structure-function relationship. [5 marks]
+
+3. Write on the following:
+a. The mechanism of absorption of L-Amino Acid. [10 marks]
+b. The metabolic fate of Tyrosine. [10 marks]
+
+4. Comment on the following:
+a. The major steps involved in digestion and absorption of dietary carbohydrates. [10 marks]
+b. Structure-function relationship of biological membrane. [10 marks]
+
+5a. "Immune complex activates several immune responses". Discuss complement system as one of the immune responses activated by immune complex. [13 marks]
+5b. Structurally, describe the human immunoglobulin molecule and indicate the types. [7 marks]
+
+[Phone watermark "CAMON 11 / 16M AI Clear Selfie" at the foot is not part of the paper.]
 
 ---
 
 <!-- exam-questions/mb-300/IMG-20251123-WA0060.md -->
 ## Exam questions — IMG-20251123-WA0060
 
-> Source: `IMG-20251123-WA0060.jpg` · 1 pages · text 0 · OCR 1
+> Source: `IMG-20251123-WA0060.jpg` · 1 pages · text 1 · OCR 0 · vision-transcribed
 
 
 ## Page 1
 
-T L mbBy/BDS PART TWO RESIT EXAMINATIONS |
-Biochemistry Paper I1: THEORY
-DATE: 7m
-- 7M February, 2005 TIME: 9:00am - 11:30am
+[PROFESSIONAL MBBS/BDS PART TWO RESIT EXAMINATIONS — heading cropped at the top of the photo]
+
+Biochemistry Paper II: THEORY
+
+DATE: 7TH February, 2005    TIME: 9:00am - 11:30am
+
 INSTRUCTIONS: ANSWER FIVE QUESTIONS
-1. Glycpgen breakdpwn is stimulated by adrenaline in some mammalian tissues. Describe
-the chain of events lpvolved in the action of adrenaline in liver and skeletal muscle.
-S}xggesl an explanation for the fact that the amount of glycogen in type 1 glycogen storage
-disease the (Von Gierkes disease) is increased.
+
+1. Glycogen breakdown is stimulated by adrenaline in some mammalian tissues. Describe the chain of events involved in the action of adrenaline in liver and skeletal muscle. Suggest an explanation for the fact that the amount of glycogen in type 1 glycogen storage disease the (Von Gierkes disease) is increased.
+
 2. Write short notes on:
-a. The efffects of antibiotics on protein synthesis
+a. The effects of antibiotics on protein synthesis
 b. Reverse transcriptase
 c. polymerase chain reactions
-d. Watson - crick structure of DNA and RNA ‘
-3. Discuss these: ‘
-a.The reactions of importance in relation to oxidative stress in Red Blood Cells |
+d. Watson - crick structure of DNA and RNA
+
+3. Discuss these:
+a. The reactions of importance in relation to oxidative stress in Red Blood Cells
 b. The events in the initiatyion phase of chemical carcinogenesis
 c. Oxygen deprivation in heart attack
+
 4. Write short notes on:
 a. Ketone body formation
-b. Essential fatty acids A
+b. Essential fatty acids
 c. Gall stones
 d. The role of glutamic acid in amino acid metabolism
-| 5. Write concise notes on the metabolism of porphyrin in man,
-/ Discuss how lesions in these pathways can cause diseases
-6. Discuss the following clearly: o > )
+
+5. Write concise notes on the metabolism of porphyrin in man. Discuss how lesions in these pathways can cause diseases
+
+6. Discuss the following clearly:
 a. The role of antioxidants and carotenoids in the prevention of diseases
-| b. The use of vitamin B complex in medical practise )
-c. The role of folic acid and vitamin B, in the prevention of anaemia ;
+b. The use of vitamin B complex in medical practise
+c. The role of folic acid and vitamin B12 in the prevention of anaemia
 d. The role of calcium and iodine in human metabolism
 
 ---
@@ -161006,133 +161179,162 @@ d. The role of calcium and iodine in human metabolism
 <!-- exam-questions/mb-300/IMG-20251123-WA0076.md -->
 ## Exam questions — IMG-20251123-WA0076
 
-> Source: `IMG-20251123-WA0076.jpg` · 1 pages · text 0 · OCR 1
+> Source: `IMG-20251123-WA0076.jpg` · 1 pages · text 1 · OCR 0 · vision-transcribed
 
 
 ## Page 1
 
-R4 PORT-HARCOURT .
-. DEPARTMENT OF ANATOMY
-nitructions: Answer fl questions. Each question should be answered on a separate sheet of pape
-S %9&$;¢¢‘§@tgmx-pf;he knee joint. et
-S é#} ':-f:v’%;-ri,u:it.éﬁggfu-’f’%‘ blood supply of the stomach. =
-%0 ‘; a-’e‘;f%"”'. gﬂg&t}@.&c@ndpag@ﬁme duodenumt: F e
-S 5 Ce e 1€ anato; Y Oof : 3 p 1 e e AR s %2
-o .’T‘-.- ’ o Wﬁ@'j&.ﬂ%ﬁf‘g’%’??i%ggz@ﬂwcowf_:_pf,on‘ points of
-L ;i’ﬁi limportance. el e B S S SR AR A TR
-a ke e SRR St N R T TS B SRS A & el S
-§ o A eSﬁnbeﬂlebasd'Em‘ s S SOE T S e [ FEReas . )
-SRR A ey gl : ‘edg__ilgn;e@‘ its applied anatomy.
-3 ¥ s T T R J«,U" el E0
-3o a G SO }2”"3 VR TR SR VR e S T e S
+PAMO UNIVERSITY OF MEDICAL SCIENCES,
+PORT-HARCOURT
+DEPARTMENT OF ANATOMY
+
+MBBS RESIT EXAMINATIONS AUGUST 14' 2023 TIME: 2 ½ HR[S] [right edge cropped]
+
+Instructions: Answer all questions. Each question should be answered on a separate sheet of pape[r] [right edge cropped]
+
+1. Describe the anatomy of the knee joint.
+2. (a) Describe in detail the arterial blood supply of the stomach.
+   (b) Write short notes on the second part of the duodenum
+3. Describe the anatomy of the inguinal canal. Comment on points of clinical importance.
+4. Describe the basal ganglia and add a note on its applied anatomy.
+5. Write short notes on any 3 of the following:
+   (a) The development of the diaphragm
+   (b) The histology of the trachea
+   (c) Autonomic control of the bronchi
+   (d) The tympanic membrane
 
 ---
 
 <!-- exam-questions/mb-300/IMG-20251123-WA0079.md -->
 ## Exam questions — IMG-20251123-WA0079
 
-> Source: `IMG-20251123-WA0079.jpg` · 1 pages · text 0 · OCR 1
+> Source: `IMG-20251123-WA0079.jpg` · 1 pages · text 1 · OCR 0 · vision-transcribed
 
 
 ## Page 1
 
-— /
-BIOCHEMISTRY Tl RORY QUESTIONS
-1 a). Discuss the pentose phosphate pathway .
-b)Discuss the biological significance and the regulation of this pathway.
-aa) Describe the process of DNA replication.
-b) Give a detailed account of the transcription process, how is it regulated?, highlight
-inhibitors of transcription.
-3. a)What are enzymes?
-b)Briefly discuss the factors affecting enzyme activity.
-¢) Classify enzymes with an example for each class.
-4. a)Dr Johnson has just prescribed Atorvastatin to a patient that presented to his clinic with
-Atherosclerosis. With your knowledge of endogenous cholesterol synthesis pathway explain
-the rationale for this prescription.
-b)The Recommended fat intake for adults is 25% of total caloric intake. Briefly describe the
-digestion and absorption of fats and oils.
-5.a)Insulin inhibits lipolysis. Discuss
-b)i)Discuss the role of vitamins in the Krebs cycle .
-ii) Discuss the importance of vitamins and minerals in red cell metabolism .
-¢) In a tabular form, differentiate between marasmus and kwashiorkor.
+BIOCHEMISTRY THEORY QUESTIONS
+
+1 a). Discuss the pentose phosphate pathway.
+b) Discuss the biological significance and the regulation of this pathway.
+
+2a) Describe the process of DNA replication.
+b) Give a detailed account of the transcription process, how is it regulated?, highlight inhibitors of transcription.
+
+3. a) What are enzymes?
+b) Briefly discuss the factors affecting enzyme activity.
+c) Classify enzymes with an example for each class.
+
+4. a) Dr Johnson has just prescribed Atorvastatin to a patient that presented to his clinic with Atherosclerosis. With your knowledge of endogenous cholesterol synthesis pathway explain the rationale for this prescription.
+b) The Recommended fat intake for adults is 25% of total caloric intake. Briefly describe the digestion and absorption of fats and oils.
+
+5.a) Insulin inhibits lipolysis. Discuss
+b)i) Discuss the role of vitamins in the Krebs cycle.
+ii) Discuss the importance of vitamins and minerals in red cell metabolism.
+c) In a tabular form, differentiate between marasmus and kwashiorkor.
 
 ---
 
 <!-- exam-questions/mb-300/IMG-20251123-WA0082.md -->
 ## Exam questions — IMG-20251123-WA0082
 
-> Source: `IMG-20251123-WA0082.jpg` · 1 pages · text 0 · OCR 1
+> Source: `IMG-20251123-WA0082.jpg` · 1 pages · text 1 · OCR 0 · vision-transcribed
 
 
 ## Page 1
 
-- LB
-: s
+Rivers State University
+College of Medical Sciences
+Faculty of Basic Medical Sciences
+Dept of Medical Biochemistry
+
+Part 1 MBBS Professional Examination (main) Paper 2    July 2024.
+Attempt Any 5 questions    3HRS.
+
+1 a) Write an essay on the Electron Transport Chain (ETC), giving mechanistic details of 3 inhibitors of the chain. (8 marks)
+b) How does RNA processing affect the expression of genes coding for proteins?, Do non coding codons perform any functions? Explain. (6 marks)
+c) Write a concise essay on PCR, and differentiate between PCR and DNA replication. (6 marks)
+
+2 a) Describe the chemical structure of the DNA and explain how this is essential for genetic information storage and transmission. (6 marks)
+b) Discuss the role of the kidneys in maintaining acid base balance and essentially do a concise note on the bicarbonate buffer system with its relevance. (9 marks)
+c) Write an essay on the structure and functions of any 5 types of RNA. (5marks)
+
+3 a) Write an essay on the disorders and clinical manifestations of purines and pyrimidine metabolism. (6 marks)
+b) Discuss the de novo biosynthesis and regulations of purine biosynthesis. Add a note on the types, characteristics and roles of Antimetabolites. (9 marks)
+c) Discuss the major pyrimidine catabolism pathways. (5 marks)
+
+4 a) Classify the Amino acids according to the structure of the side chain and hence write an essay on the biochemical basis of phenylketonuria with emphasis on symptoms, diagnosis and treatment. (6marks)
+b) Discuss exhaustively on the structures and organizations of proteins. (6 marks)
+c) Write essays on the following: i) Biochemical basis of Diabetic cataract ii) Muscle contraction iii) Column chromatography. (8 marks)
+
+5 a) Immunological protective activities are expressed via several mechanisms, Discuss (6 marks)
+b) Write an essay on the following ;- i) Five characteristics of antigens. ii) Five Immunological laboratory methods. iii) Drepanocytosis. (8 marks)
+c) Discuss the metabolic pathway of Gluconeogenesis with emphasis on the key enzymes. (6 marks)
+
+6 a) Write an essay on Renin and its functions in the Renin Angiotensin system. (5 marks)
+b) Discuss haemoglobinopathies and write on the molecular basis of sickle cell anaemia. (6 marks)
+c) Write notes on any three of the following:- i) Enzyme Inhibition ii) Erythropoetin iii) Acute phase proteins. iv) vitamin B1 (9 marks)
+
+7 a) Write an essay on steroid hormones and Discuss the disorders of steroid hormone metabolism. (7 marks)
+b) i) Discuss the metabolism of chylomicrons. ii) Write a note on regulation of ketogenesis. (6marks)
+c) Write notes on any three of the following;- i) Bile acid synthesis and functions ii) Metabolism of HDL. iii) Enterohepatic circulation. iv) Inhibitory neuro transmitters (7 marks)
+
+[Watermark "@Med-zoneTV +2348074481070 www.medzonetv.com" runs down the right edge; a thumb partly obscures the left margin but no text.]
 
 ---
 
 <!-- exam-questions/mb-300/IMG-20251123-WA0083.md -->
 ## Exam questions — IMG-20251123-WA0083
 
-> Source: `IMG-20251123-WA0083.jpg` · 1 pages · text 0 · OCR 1
+> Source: `IMG-20251123-WA0083.jpg` · 1 pages · text 1 · OCR 0 · vision-transcribed
 
 
 ## Page 1
 
-9 P'\'l\\l((')l i NAVERSITY OF MEDICAL SCIENCES Zifmc
-FACULE Y OF BASIC MEDICAL SCIENCES
-DEPARTNENT OF B MISTRY
-PART | MBBS ENAMINATION F( X I”‘\"'\”“. N
-SR ! = Lon N FOR 2022/2023 ACADEMIC SESSION
-INSTRUCTION: AT PAPER 11 (ESSAY) DATE: APRIL 27,2023
-=% Dl‘it'f ::01\ ATTEMPT ANy FIVE (5) QUESTIONS TIME ALLOWED: 3 hours
-‘wl\h (i) l)i\lxllu;:s:l.{llljd biochemical events that can OC€irna Gram negative bacterin cell wall. [15 marks]
-1, M»L.mi sh clearly lﬁclwc:n u benign nml‘nulhb‘"ﬂnl lumuy 12 marks)
-. on three carcinogenic agents and €1t one example in cach case. |3 marks]
-: VLA W (W o p Pt
-2a. “A cell has low intracellular sodium cmu-mmmiuu. with high potassinnt cancentration and is maintained by the
-sodium pump*. Briefly discuss the clinical application of this pump with respect to cardio-tonic drugs like Digoxin or
-Ouabain. [9 marks]
-* 2b. Using only schematic diagrams with an example in each case, explain the three (3) different types of transport
-system, e femr! [6 marks]
-2c (i.)- Define Lipids and classify them with suitable examples. {3 marks]
-2¢ (ii). What are saponifiable and non-saponifiable Lipids? Give one example of each. [2 marks]
-[\3/:1 “Glycogenolysis is important in controlling blood sugar levels by ensuring glucose is readily available when
-/ ieeded”. Using a well detailed pathway, show clearly, the entire process of glycogenolysis. [10 marks]
-/ 3b. Adduce biochemical reasons for the following symptgms of malnutrition diseases: -
-(i), Decreased immunity in Kwashiokor — fés Girplfyr {1 mark]
-(ii). General weakness in iron deficiency anaemia - Vit P [1 mark]
-3¢, What is the body mass index of Harrison who is 1.7m tall and weighs 80kg? [2 marks]
-3d. Mention one status marker and one functional marker for assessing an individual’s:
-(i). iron status - Ge—s <ol oy (1 mark]
-(ii). Zinc status Dlgzdnans [1 mark]
-u,3c. Briefly explain gender and ethnic differences in body fat distribution and its health implication(s). 4 marks]
-\‘»/ 4a; Outline five (5) tests you will carry out to rule out the involvement of the liver in a disease process, stating the
-A biochemical basis for each test. fid=nl 110 marks]
-4b. Draw the heme biosynthetic pathway, showing clearly all the biochemical intermediates and relevant enzymes.
-[10 marks]
-L/(_Su/."ﬁxpluin clearly, the different stages involved in the body’s utilization of its most preferred and immediate energy
-‘source from the diet for encrgy generation. [10 marks]
-(5B, Using appropriate diagrammatic representation, illustrate the microscopic view of a myofibril and write notes on
-the possible metabolic fuels for myocytes. (rlume Loyt [10 marks]
-A\ /@) “Biological | inheritance is anchored on the duplication of DNA molecules in a template-driven manner”, Discuss
-~ this du’pTicéli/on process exhaustively. P Ropbrs | FER Pl Umin Fesh— [12 marks]
-_ 6b. Attempt a lucid commentary on the molecular basis for Cancer cells' quest for immortality. [3 marks] 1
-* 6c. Distinguish between 2 missense mutation and 8 nonsense mutation. Lefeitens (2 marks] &
-6d. “The genetic. code is degenerate but not ambiguous”. Briefly explain this statement. Hence, justify the existence of -
-silent mutations.- & {3 marks) .
-@A Give an account of metabolic adaptation by the body during prolonged fast with appropriate reference 1o 3,
-rbohydrates, proteins and lipids. 16 marks] _ = 2 "A“ﬁ
-71, With the aid of a suitable diagram, clearly describe the importance of vitamins in the TCA cyele. {smarks] ~ 72 € £
-7c. “Deficiency of V”f""’" B6 could result in :‘)'"'I'“’"'-‘ with far-reaching effects due to impairments in metabolic Vo
-processes”: Discuss this statement with approPTee examples. =T {5 marks] R
-7d. Describe the monoacylglycerol pathwaY of rebuilding triacylglycerol. () marks) A : :
-onip Cinobie D™ . W h ’
-(e | St s, :
-LS Blochem sy part I MBBS Examination Sk b Page 1 of 1 :
-it Ly g > Aot e
-Hurva Qome Fopes? sk dmon’ i
-J Ml
+PAMO UNIVERSITY OF MEDICAL SCIENCES
+FACULTY OF BASIC MEDICAL SCIENCES
+DEPARTMENT OF BIOCHEMISTRY
+
+PART I MBBS EXAMINATION FOR 2022/2023 ACADEMIC SESSION
+PAPER II (ESSAY)    DATE: APRIL 27, 2023
+INSTRUCTION: ATTEMPT ANY FIVE (5) QUESTIONS    TIME ALLOWED: 3 hours
+
+1a. Discuss the detailed biochemical events that can occur in a Gram negative bacteria cell wall. [15 marks]
+1b (i). Distinguish clearly between a benign and malignant tumor. [2 marks]
+1b (ii). Mention three carcinogenic agents and cite one example in each case. [3 marks]
+
+2a. "A cell has low intracellular sodium concentration, with high potassium concentration and is maintained by the sodium pump". Briefly discuss the clinical application of this pump with respect to cardio-tonic drugs like Digoxin or Ouabain. [9 marks]
+2b. Using only schematic diagrams with an example in each case, explain the three (3) different types of transport system. [6 marks]
+2c (i). Define Lipids and classify them with suitable examples. [3 marks]
+2c (ii). What are saponifiable and non-saponifiable Lipids? Give one example of each. [2 marks]
+
+3a. "Glycogenolysis is important in controlling blood sugar levels by ensuring glucose is readily available when needed". Using a well detailed pathway, show clearly, the entire process of glycogenolysis. [10 marks]
+3b. Adduce biochemical reasons for the following symptoms of malnutrition diseases:
+(i). Decreased immunity in Kwashiokor [1 mark]
+(ii). General weakness in iron deficiency anaemia [1 mark]
+3c. What is the body mass index of Harrison who is 1.7m tall and weighs 80kg? [2 marks]
+3d. Mention one status marker and one functional marker for assessing an individual's: [1 mark]
+(i). iron status [1 mark]
+(ii). Zinc status [4 marks]
+3e. Briefly explain gender and ethnic differences in body fat distribution and its health implication(s).
+
+4a. Outline five (5) tests you will carry out to rule out the involvement of the liver in a disease process, stating the biochemical basis for each test. [10 marks]
+4b. Draw the heme biosynthetic pathway, showing clearly all the biochemical intermediates and relevant enzymes. [10 marks]
+
+5a. Explain clearly, the different stages involved in the body's utilization of its most preferred and immediate energy source from the diet for energy generation. [10 marks]
+5b. Using appropriate diagrammatic representation, illustrate the microscopic view of a myofibril and write notes on the possible metabolic fuels for myocytes. [10 marks]
+
+6a. "Biological inheritance is anchored on the duplication of DNA molecules in a template-driven manner". Discuss this duplication process exhaustively. [12 marks]
+6b. Attempt a lucid commentary on the molecular basis for cancer cells' quest for immortality. [3 marks]
+6c. Distinguish between a missense mutation and a nonsense mutation. [2 marks]
+6d. "The genetic code is degenerate but not ambiguous". Briefly explain this statement. Hence, justify the existence of silent mutations. [3 marks]
+
+7a. Give an account of metabolic adaptation by the body during prolonged fast with appropriate reference to carbohydrates, proteins and lipids. [6 marks]
+7b. With the aid of a suitable diagram, clearly describe the importance of vitamins in the TCA cycle. [5 marks]
+7c. "Deficiency of Vitamin B6 could result in symptoms with far-reaching effects due to impairments in metabolic processes". Discuss this statement with appropriate examples. [5 marks]
+7d. Describe the monoacylglycerol pathway of rebuilding triacylglycerol. [4 marks]
+
+Footer: PUMS Biochemistry Part I MBBS Examination, Page 1 of 1. [Heavy pencil annotations and ticks throughout are a student's rough work; question numbers 1a, 3a, 5a, 5b, 6a, 7a are circled/ticked. "21A1C" is written at the top right.]
 
 ---
 
@@ -173513,540 +173715,6 @@ Senescent Cell
 ---
 
 <!-- physiology/300-level/pathophysiology/PHS 311 Pathophs (MBBS 300L).md -->
-## PHS 311 Pathophysiology II Lecturers:
-
-> Source: `PHS 311 Pathophs (MBBS 300L).pptx` · 29 pages · text 29 · OCR 0
-
-
-## Page 1
-
-PHS 311
-Pathophysiology II
-Lecturers:
-Dr. V.O. Hart
-Dr. Iniobong A. Ante
-
-<!-- speaker notes -->
-GERD, or gastroesophageal reflux disease, is a chronic digestive disorder where stomach acid frequently flows back into the esophagus, causing symptoms like heartburn, regurgitation, and chest pain
-
-## Page 2
-
-Outline:
-• Pathophysiology of stomatitis, xerostomia, dysphagia, achalasia and upper esophageal regurgitation. Pathophysiology of peptic ulcer, gastric and duodenal, pathophysiology and causes of vomiting, acute pancreatitis, pathophysiology of paralytic ileus, causes of diarrheal and constipation, irritable bowel syndrome, ulcerative colitis. Pathophysiology of jaundice, hepatitis, and cholecystitis, types of bile stones, predisposing factors for hepatic cancer and cancer head of pancreas.
-• Pathophysiology of gigantism, acromegaly, dwarfism infantilism, Simmons disease pathophysiology of cretinism, myxoedema and Grave’s disease. Pathophysiology of exophthalmos, Addison’s disease, Cushing disease, virilism.
-• Pathophysiology of male infertility, azoospermia, male chromosomal disturbances and impotence puberty disturbances, disturbance of female menstrual cycle, pathophysiology of conception, lactation and hormones acting on mammary glands. Pathophysiology of sensory disturbances
-• Pathophysiology syringomyelia, aneuropathies, neurosyphilis, thalamic syndrome, herpes simplex. Pathophysiology of pain, types of pain, hyperalgesia algesia, and allodynia. Pathophysiology of headache. Pathophysiology of tendon jerk, knee, ankle, biceps and triceps. Pathophysiology of cerebral palsy, muscle tone changes. Pathophysiology of basal ganglia lesions. Pathophysiology of chorea, athetosis and hemiballismus. Pathophysiology of parkinsonism, pathophysiology and causes of course tremors and fine tremors. Pathophysiology of gait change, pathophysiology of social behavior. Pathophysiology of ataxia, sensory and motor ataxia. Pathophysiology of memory disturbances, anterograde and retrograde amnesia, speech disturbance. Pathophysiology of balance and equilibrium complete and incomplete section of spinal cord. Causes of aphasia.
-• Pathophysiology of corneal opacity, cataract, glaucoma, pathophysiology of errors of refraction, myopia, and hypermetropia, pathophysiology of visual pathway disturbance, disturbances color vision. Deafness.
-• Pathophysiology of hearing disturbance. Pathophysiology of anosmia, hyposomnia
-• Pathophysiology of taste disturbances, ageusia hypogeusia and dysgeusia.
-• Pathophysiology of myasthenia gravis, muscle dystrophy, intestinal colic, sympathomimetic and sympatholytics, pathophysiology of demyelinating disease pathophysiology of muscle denervation. Pathophysiology of botulinum and tetanus toxoid, Eaton-lambert syndrome, schizophrenia, pathophysiology of depressions.
-
-## Page 3
-
-Pathophysiology of:
-1. Stomatitis is the inflammation of the mouth's mucous membranes, causing symptoms like redness, swelling, and sores (such as canker sores or cold sores). It can be caused by infections, injuries, allergic reactions, vitamin deficiencies, or be a side effect of treatments like chemotherapy.
-In viral stomatitis, the virus (e.g Herpes simplex virus (HSV-1) enters and replicates in epithelial cells, causing them to rupture spreading the virus to neighboring cells and results in the formation of small vesicles that break down to form painful, irregular ulcers.
-In recurrent aphthous stomatitis, a T-cell mediated immune response involving the cytokine TNF-alpha causes lymphocytes to infiltrate the epithelium, leading to swelling and eventual ulceration.
-Other Causes:
-Trauma: Damage from things like ill-fitting dentures can initiate an inflammatory response that may lead to stomatitis.
-Nutritional deficiencies: A lack of iron, folate, or B12 vitamins can contribute to canker sores.
-Systemic conditions: Certain systemic diseases can manifest with oral inflammation and ulceration.
-Chemotherapy and radiation: These treatments can damage the oral mucosa and trigger stomatitis.
-
-<!-- speaker notes -->
-normal serum bilirubin level is 0.5 to 1.5 mg/dL. Jaundice occurs when bilirubin level exceeds 2 mg/dL.
-
-## Page 4
-
-Treatment for stomatitis:
-Depends on underlying cause; (1) use of antivirals(e.g acyclovir) for viral (Herpes) stomatitis, over-the-counter ointments (e.g docosanol) can be applied to shorten healing time. (2) Aphthous stomatitis is rarely severe and symptoms clear within 1-2weeks. (3) anti-inflammatory such as dexamethasone can be used to reduce inflammation.
-2. Xerostomia, or dry mouth, results from a dysfunctional or reduced production of saliva due to damage to salivary glands, nerve damage, or altered saliva consistency.
-Causes:
-Damage to salivary gland tissue:
-Autoimmune destruction of salivary gland (e.g Sjögren's syndrome) by the immune system.
-Radiation therapy
-Systemic diseases like hemochromatosis and amyloidosis can cause iron or amyloid deposits in salivary glands, impairing function.
-
-## Page 5
-
-Nerve and signaling pathway dysfunction:
-Nerve damage: Radiation therapy can damage the parasympathetic nerves (CN VII, CN IX) that are essential for stimulating saliva secretion.
-Medications: including those for depression, anxiety, high blood pressure, and Parkinson's disease, can interfere with the signaling pathways that trigger saliva production.
-Changes in saliva consistency:
-Dehydration: Lack of sufficient body fluids leads to less water in saliva, making it thick and stringy.
-Increased acidity of saliva, making it thicker and more irritating to oral tissues.
-Symptoms include a dry, sore, rough tongue, difficulty chewing, swallowing, speech, bad breath, & altered sense of taste.
-Treatment:
-Increase fluid intake, chewing sugar free gum/candy to stimulate saliva production, oral hygiene, avoid caffein, alcohol & tobacco.
-Treatment of underlying condition, review of medication, medication that increase saliva production (pilocarpine (Salagen) and cevimeline (Evoxac))
-
-## Page 6
-
-Dysphagia is difficulty swallowing, which can result from various issues in the mouth, throat, or esophagus.
-It can manifest as a feeling of food being stuck, pain when swallowing (odynophagia), choking, or coughing. Causes range from temporary issues like eating too fast to serious conditions such as stroke, inflammation, or neurological disorders
-Types:
-Oropharyngeal dysphagia: Difficulty moving food from the mouth to the throat to start the swallowing process.
-Esophageal dysphagia: Food or liquid is getting stuck or "hiccupping" in the esophagus after swallowing.
-Causes:
-Mechanical obstructions: physical blockage, such as growths or narrowing of the esophagus.
-Motility disorders: These are problems with the nerves and muscles involved in swallowing, including issues from conditions like stroke, Parkinson's disease, or muscular dystrophy.
-Inflammation: Swelling due to infections, allergic reactions, or chronic conditions like eosinophilic esophagitis.
-Gastrointestinal issues: Conditions affecting the esophagus can interfere with the transport of food.
-
-## Page 7
-
-Treatment varies based on cause;
-Dietary changes like eating softer foods, medication to treat underlying conditions like acid reflux or infections, and in severe cases, feeding tubes.
-Other options include medical procedures to open blockages, such as endoscopic dilation or stent placement, and nerve-stimulating treatments
-Achalasia
-Is a motility disorder caused by the degeneration of inhibitory neurons in the myenteric plexus of the esophagus. This neuronal loss leads to a lack of peristalsis in the esophagus and an inability of the lower esophageal sphincter (LES) to relax properly.
-While the exact cause is unknown, the leading hypothesis is an autoimmune process that is triggered by an environmental factor, such as a viral infection.
-Certain viruses (like those causing measles or herpes zoster) are suspected because they can infect and damage nerve cells, and some studies show higher antibody levels to these viruses in achalasia patients. The body's immune response to the virus could damage the esophageal neurons.
-
-## Page 8
-
-Autoimmune component: The autoimmune hypothesis is supported by the presence of autoantibodies against the myenteric plexus neurons in some patients.
-Genetic predisposition: A genetic susceptibility, possibly linked to certain HLA variants, is also a factor that makes individuals more prone to developing achalasia after exposure to a trigger.
-Treatments involve:
-Relaxing the lower esophageal sphincter (LES) through endoscopic balloon dilation, surgery, or a less common endoscopic procedure called Per-Oral Endoscopic Myotomy (POEM).
-Heller myotomy: A surgical procedure that cuts the muscle fibers of the LES to permanently improve swallowing.
-Medications, such as botulinum toxin (Botox) injections or oral drugs like calcium channel blockers and nitrates, are options, especially for patients who cannot undergo more definitive treatments.
-
-## Page 9
-
-Upper esophageal regurgitation
-is primarily caused by a failure in the lower esophageal sphincter (LES) to remain closed, allowing the retrograde flow of gastric contents into the esophagus.
-Primary mechanisms
-Lower Esophageal Sphincter (LES) Dysfunction: The LES is the primary barrier between the stomach and esophagus.
-Transient LES relaxations: The most common mechanism involves the LES relaxing spontaneously and not for the purpose of swallowing, which is more frequent in people with GERD.
-Incompetent LES: The LES is simply too weak or short to maintain a proper seal against the stomach.
-Hiatal Hernia: The upward displacement of the stomach into the chest cavity can disrupt the normal function of the LES.
-Esophageal Clearance Impairment: The esophagus normally has mechanisms to clear refluxed material back into the stomach.
-
-## Page 10
-
-Dysmotility: Problems with esophageal muscle contractions can prevent or slow the clearance of refluxed contents.
-Other factors
-Delayed Gastric Emptying: If the stomach takes longer than normal to empty, it can increase the pressure and volume of material available to reflux.
-Increased Intra-abdominal Pressure: Activities/conditions that increase abdominal pressure, such as pregnancy, obesity, can push stomach contents upward against the LES
-Treatment involves a combination of lifestyle changes, over-the-counter and prescription medications, and sometimes surgery.
-Lifestyle changes include losing weight, avoiding trigger foods such as alcohol, chocolate, citrus juice, fatty foods, coffee, and peppermint. , eating smaller meals, and not lying down for a few hours after eating.
-Medications like antacids, H2 blockers, and proton pump inhibitors (PPIs) reduce stomach acid.
-If other treatments are unsuccessful, surgery may be an option to strengthen the esophageal sphincter.
-
-## Page 11
-
-Paralytic ileus
-This is a temporary lack of peristalsis in the intestines due to neuromuscular dysfunction, leading to a functional obstruction rather than a physical blockage.
-The pathophysiology involves a combination of factors, including activation of the sympathetic nervous system (especially during surgery), local inflammation from trauma or infection, electrolyte imbalances (like hypokalemia), and the effects of certain medications (such as opioids).
-These factors disrupt the nerves controlling intestinal muscle movement, causing the bowel to become "paralyzed" and leading to the accumulation of food, fluid and gas causing symptoms like bloating, abdominal pain and vomiting.
-Treatment
-Supportive care to help the bowel rest and recover, such as making the patient NPO (nothing by mouth), mobility, administering IV fluids to prevent dehydration, and using a nasogastric tube to relieve distension.
-Other treatments include addressing the underlying cause, using prokinetic medications to stimulate intestinal movement, in rare cases, surgery if the condition is severe or caused by a blockage, resection or ostomy may be a final resort.
-
-## Page 12
-
-Diarrhea
-Diarrhea is the condition of having at least three loose, watery bowel movements per day and is often caused by infections like gastroenteritis or food allergies.
-It can be acute, lasting less than a week, or chronic, lasting four weeks or more.
-involves an imbalance in water and electrolyte absorption and secretion in the intestines, leading to an excess of fluid in the stool
-Causes
-Osmotic diarrhea
-Occurs when there are nonabsorbable solutes in the intestinal lumen, such as from lactose intolerance or artificial sweeteners. These solutes "pull" water into the intestines, increasing the volume of liquid stool.
-The diarrhea typically stops if the individual stops consuming the offending substance or fasts.
-Secretory diarrhea
-The intestinal epithelium secretes excess H2O and electrolytes into the lumen. This is often triggered by toxins, such as those from Vibrio cholerae or E. coli.
-
-## Page 13
-
-These toxins can increase intracellular cyclic AMP, leading to a prolonged opening of chloride channels and uncontrolled water secretion.
-The diarrhea continues even during a fast because the secretory process is an active, ongoing one.
-Inflammatory diarrhea
-Conditions like Crohn's disease or ulcerative colitis damage the intestinal mucosa, causing inflammation and ulceration. This leads to an outpouring of plasma, serum proteins, and mucus into the lumen, increasing stool volume and fluid content.
-Stools often contain blood and mucus and can be associated with abdominal pain & cramping.
-Malabsorption and rapid transit
-Diarrhea can result from the bowel's inability to properly absorb nutrients and water. This can be due to a reduced absorptive surface area (e.g., after surgery) or reduced digestive enzymes (e.g., pancreatic insufficiency). Rapid transit time also prevents adequate time for absorption.
-Stools may be greasy, bulky, and foul-smelling due to the malabsorbed fats (steatorrhea).
-Treatment typically involves staying hydrated by drinking plenty of fluids and may include over-the-counter medication or, in some cases, prescription drugs.
-
-## Page 14
-
-Constipation
-A condition xterized by infrequent bowel movement with hard stool.
-often caused by low fiber or fluid intake, inactivity, change in routine (e.g travel or change in regular schedule), certain medications (e.g antidepressants, pain meds).
-Symptoms include: Fewer than three bowel movements per week, Stools that are hard, dry, or lumpy, Straining to pass stool, feeling of incomplete emptying, abdominal pain or bloating
-Treatments and prevention
-Increase fiber intake; from fruits, vegetables, and whole grains to diet.
-Stay hydrated, regular physical activity to help stimulate your bowels.
-Respond to the urge: Go to the toilet when you feel the need, and don't delay.
-In severe cases, laxatives could be used.
-
-## Page 15
-
-Irritable Bowel Syndrome (IBS)
-Is complex and multifactorial, involving a disorder of the brain-gut axis characterized by altered GI motility, visceral hypersensitivity, and exaggerated stress responses
-Symptoms include; Abdominal pain or cramping due to visceral hypersensitivity, bloating and gas, changes in bowel movements (diarrhea, constipation, or alternating between the two), Changes in stool appearance.
-Causes and risk factors
-The exact cause is unclear, but it's linked to a gut-brain interaction that causes the gut to be more sensitive and change how muscles contract.
-Triggers can include stress, and it can sometimes develop after a bacterial or parasitic infection of the intestines (postinfectious IBS).
-Other factors include a family history of IBS and certain foods.
-IBS is twice as common in women and often begins in the teenage years or early adulthood
-
-## Page 16
-
-Management of IBS
-Dietary changes can help manage symptoms e.g Eating smaller, more frequent meals, Avoiding trigger foods, which vary for each person but can include caffeine, alcohol, and certain sweeteners like sorbitol, Increasing fiber intake depending on symptom.
-Lifestyle: Regular exercise may help reduce anxiety and bowel symptoms, Stress management techniques, such as deep breathing or yoga, can be beneficial.
-Over-the counter medication to manage symptoms (pain, diarrhea, constipation).
-
-## Page 17
-
-Ulcerative colitis
-is a chronic inflammatory bowel disease (IBD) that causes inflammation and ulcers in the lining of the large intestine (colon and rectum).
-It involves a defective epithelial barrier in the colon, leading to increased antigen exposure, and an overactive immune system that creates chronic inflammation, ulceration, and crypt abscesses in the colonic mucosa.
-This process is further influenced by an altered gut microbiota (dysbiosis).
-Factors in ulcerative colitis pathophysiology
-Genetic predisposition: Many genes have been linked to an increased risk of UC, particularly those involved in immune regulation and the intestinal epithelial barrier.
-Environmental factors: Environmental triggers are believed to initiate the disease in genetically susceptible individuals. with increasing incidence in developing countries.
-Epithelial barrier dysfunction: The colonic epithelial barrier is impaired, with defects in mucin and "tight junctions" between cells. This allows for increased uptake of luminal antigens (like bacteria).
-
-## Page 18
-
-Dysregulated immune response: An inappropriate and uncontrolled immune response against gut microbes occurs in the colon.
-Altered gut microbiota (Dysbiosis): The gut microbiome in people with UC is often less diverse and stable than in healthy individuals. This imbalance likely contributes to the inflammatory process.
-The combination of these factors leads to the characteristic inflammation and ulceration of the colon's inner lining (mucosa), typically starting in the rectum and spreading continuously. This inflammation is characterized by an influx of immune cells, leading to damage such as crypt abscesses and goblet cell depletion.
-Treatment for ulcerative colitis (UC) typically involves anti-inflammatories to promote healing, with options including aminosalicylates, corticosteroids, and immunosuppressants.
-For moderate to severe cases that don't respond to medication, or if complications arise, surgery may be necessary such as removing the colon and rectum (proctocolectomy) or just the colon (colectomy).
-After surgery, the patient may have an internal pouch (J-pouch) or an external pouch (ileostomy) to collect waste. .
-
-## Page 19
-
-PEPTIC ULCER
-Peptic ulcer is an erosion and injury in the wall of the stomach or duodenum caused by digestive action of gastric juice.
-If peptic ulcer is found in stomach, it is called gastric ulcer and if found in duodenum, it is called duodenal ulcer.
-Causes
-i. excessive secretion of pepsin in gastric juice. ii. Hyperacidity of gastric juice. iii. Reduced alkalinity of duodenum. iv. Decreased mucin content in gastric juice or decreased protective activity in stomach or Duodenum. v. Constant physical or emotional stress. vi. Food with excess spices or smoking (classical causes of ulcers). vii. Longterm use of NSAIDs
-viii. Chronic inflammation due to Helicobacter pylori.
-Features
-Most common feature of peptic ulcer is severe burning pain in epigastric region.
-In gastric ulcer, pain occurs while eating or drinking.
-In duodenal ulcer, pain is felt 1 or 2 hours after food intake and during night.
-Other symptoms are: Nausea, Vomiting, Hematemesis (vomiting blood), Heartburn (burning pain in chest due to regurgitation of acid from stomach into esophagus), Anorexia (loss of appetite), Loss of weight.
-
-## Page 20
-
-Vomiting (Emesis)
-Vomiting is the forceful expulsion of stomach contents through the mouth.
-It is a protective reflex that helps the body get rid of harmful substances from the stomach or a reaction to gut irritation
-Common causes include gastroenteritis, food poisoning, motion sickness, migraines, and early pregnancy, irritants and certain smell, it can also be a symptom of more serious conditions.
-involves the coordinated action of the emetic center in the medulla oblongata, which receives input from multiple sources; chemoreceptor trigger zone (CTZ) in the brainstem, the gastrointestinal tract, the vestibular system, and higher brain centers.
-The emetic center triggers vomiting upon recieving signals from one or more of the aforementioned areas. The following processes ensues;
-often preceded by deep breathing, increased salivation, and a rise in heart rate.
-
-## Page 21
-
-The lower esophageal sphincter relaxes, while abdominal and diaphragm muscles contract forcefully. This creates a significant increase in pressure within the abdomen.
-The epiglottis closes off the airway to prevent stomach contents from entering the lungs.
-The increased abdominal pressure forces the stomach's contents upward through the relaxed esophagus and out the mouth.
-Sympathetic nervous system activation during the process can lead to sweating and a rapid heart rate.
-
-## Page 22
-
-PANCREATITIS
-Pancreatitis is the inflammation of pancreatic acini. It is a rare but dangerous disease.
-Are of two types: 1. Acute pancreatitis, 2. Chronic pancreatitis.
-Acute pancreatitis is more severe and it occurs because of heavy alcohol intake or gallstones. While Chronic pancreatitis develops due to repeated acute inflammation or chronic damage to pancreas.
-Features of acute pancreatitis:
-Severe upper abdominal pain, Nausea and vomiting, Loss of appetite and weight, Fever, Shock.
-
-## Page 23
-
-Jaundice or icterus (French ‘Jaune’-yellow)
-Is the condition characterized by yellow coloration of the skin, mucous membrane and deeper tissues due to increased bilirubin level in blood.
-Jaundice is of three types:
-1. Prehepatic or hemolytic – excessive destruction of RBC (e.g malaria)
-2. Hepatic or hepatocellular – damage to hepatic cells (e.g infection- hepatitis, cirrhosis, toxins)
-3. Posthepatic or obstructive – obstruction of biliary system (e.g gall stones, cancer of BS)
-
-## Page 24
-
-HEPATITIS
-Hepatitis is liver damage caused by many agents. xrized by swelling and inadequate functioning of liver. Hepatitis may be acute or chronic. In severe conditions, it may lead to liver failure and death.
-Causes
-Viral hepatitis (viral infection- hepatitis A & B). B is more common & serious, could lead to liver cirrhosis & liver cancer.
-Bacterial infection like leptospirosis and Q fever
-Excess consumption of alcohol
-Excess administration of drugs like paracetamol
-Poisons like carbon tetrachloride and aflatoxin
-Wilson disease
-Circulatory insufficiency
-Inheritance from mother during parturition.
-Features of Hepatitis
-Fever, Nausea, Vomiting, diarrhea and loss of appetite, Headache and weakness, In addition, chronic hepatitis is characterized by stomach pain, paleness of skin, dark colored urine & pale stool, jaundice, personality changes.
-
-## Page 25
-
-Cholecystitis
-Is the inflammation of the gallbladder.
-The most common cause is a gallstone blocking the bile duct, leading to a backup of bile and inflammation, tumor, bacterial infection.
-Symptoms include severe pain in the upper right abdomen that may radiate to the right shoulder, nausea, vomiting, loss of appetite. jaundice and sometimes fever.
-Treatment: Acute cholecystitis often requires hospital admission. Treatment typically involves pain management, antibiotics for infection, and in many cases, surgical removal of the gallbladder (cholecystectomy).
-Complications: If left untreated, cholecystitis can lead to serious complications like a perforated gallbladder (a tear) or gangrene (tissue death).
-
-## Page 26
-
-GALLSTONES
-Gallstone is a solid crystal deposit that is formed by cholesterol, calcium ions and bile pigments in the gallbladder or bile duct.
-If the stones is formed in gall bladder its termed Cholelithiasis.
-If gall stones is formed in bile duct, it’s termed Choledocholithiasis.
-Normally, cholesterol present in bile combines with bile salts & lecithin, which makes it water soluble. Under abnormal conditions, this cholesterol precipitates resulting in the formation of many small crystals of cholesterol in the mucosa of gallbladder. This stimulates more crystal formation. Later, bile pigments and calcium are attached to these crystals, resulting in formation of gallstones.
-Causes include: Reduction in bile salts or lecithin, Excess of cholesterol, Disturbed cholesterol metabolism, Excess of Ca2+ ions due to increased concentration of bile, damage or infection of gallbladder epithelium, obstruction of bile flow from the gallbladder.
-diagnosed by ultrasound scanning and cholangiography.
-
-## Page 27
-
-Common feature of gallstone is pain in stomach area or in upper right part of the belly under the ribs. Also, nausea, vomiting, abdominal bloating and indigestion.
-Treatment
-1-1.5 gm of chemodeoxycholic acid daily for 1-2yrs for simple cholesterol gallstones to prevent excessive conc. of bile.
-Cholecystectomy through Laparoscopic surgery in sever cases.
-
-## Page 28
-
-Major predisposing factors for hepatic cancer
-Chronic viral hepatitis: Long-term infections with hepatitis B or C are a leading cause worldwide of chronic inflammation and scarring of the liver.
-Heavy alcohol use directly damage liver cells & indirectly lead to cirrhosis, increasing cancer risk.
-Cirrhosis: Scarring of the liver from any cause, e.g viral hepatitis or alcohol, is a major risk factor.
-Other risk factors
-Obesity: obesity is linked to an increased risk, often due to its association with fatty liver disease and diabetes.
-Age: The risk of liver cancer increases with age.
-Metabolic dysfunction-associated steatotic liver disease (MASLD): Also known as non-alcoholic fatty liver disease, this condition raises the risk.
-Inherited liver diseases: Conditions like hemochromatosis (excess iron) and alpha-1-antitrypsin deficiency increase susceptibility, family history of the disease increases personal risk.
-Aflatoxin exposure: This is a poisonous substance produced by a mold that can contaminate certain crops like peanuts, corn, and grains.
-Smoking: Tobacco use is associated with a significant increase in the risk of liver cancer.
-
-## Page 29
-
-Pancreatic cancer
-Is a disease where malignant cells form in the pancreas
-Common symptoms include jaundice, abdominal pain radiating to the back, unexplained weight loss, and fatigue.
-Due to its late diagnosis, treatments often have low success rates, but include surgery, chemotherapy, and radiation therapy.
-Causes and risk factors
-Lifestyle: Smoking is a major risk factor, as is being overweight or obese.
-Genetics: A family history of pancreatic cancer or certain genetic syndromes (like BRCA1/BRCA2 mutations) can increase risk.
-Medical conditions: Long-term inflammation of the pancreas (chronic pancreatitis) and type 2 diabetes increase the risk.
-Age: The risk increases sharply after age 55.
-
----
-
-<!-- physiology/300-level/PHS 305 -pathophysiology I (MBBS 300L).md -->
-## PHS 305 Pathophysiology I Lecturers:
-
-> Source: `PHS 305 -pathophysiology I (MBBS 300L).pptx` · 18 pages · text 17 · OCR 1
-
-
-## Page 1
-
-PHS 305
-Pathophysiology I
-Lecturers:
-Dr. V.O Hart
-Dr. Iniobong A. Ante
-
-## Page 2
-
-Outline:
-• Introduction to pathophysiology. Cellular response to persistent stress, adaptations hyperplasia, hypertrophy, metaplasia, atrophy, intracellular accumulations, cell injury death and senescence mechanisms of cell injury, programmed cell death and necrosis, cellular ageing.
-• Pathophysiology of prolonged bleeding time, purpura, haemophilia, hemoglobinopathies, pathophysiology of sickle cell disease, thalassemia, hypersplenism. Pathophysiology of anaemia, megaloblastic anaemia, pathophysiology erythroblastosis fetalis, incompatible blood transfusion.
-• Pathophysiology of palpitation, cardiac arrhythmia, heart block, angina pectoris, myocardial infarction, murmurs, pathophysiology of heart failure, hypertension, Reynold’s disease, pulmonary embolism, pulmonary oedema, pulmonary hypertensions and cor pulmonale. Pathophysiology of cerebral blood flow disturbance (stroke), pathophysiology oedema and lymphedema, pathophysiology of syncope and postural hypotension. Respiratory distress syndrome, Pathophysiology of haemothorax hydrothorax and pneumothorax. Pathophysiology of bronchial asthma, bronchitis and pneumonia, hypoxia and cyanosis, Undine’s curse.
-• Pathophysiology of respiratory acidosis. Pathophysiology of tachypnoea, apnoea and asphyxia. Pathophysiology of cough and sneezing, hiccup and yawning. Pathophysiology of albuminuria, nephritic and nephrotic syndrome, acute tubular necrosis. Glycosuria, pathophysiology of kidney stone, hydro-nephrosis, pyelonephritis and haemonephrosis. Causes of haematuria, causes of urine retention, dehydration and over-hydration.
-
-## Page 3
-
-Introduction to pathophysiology
-pathophysiology is a biological discipline, which describes the changes in the biochemical processes or mechanisms, operating within an organism during a disease state.
-It’s the study of how diseases and injuries alter the body's normal functions
-The understanding of pathophysiology is essential for healthcare professionals to effectively diagnose, treat, and manage various conditions
-Key aspects of pathophysiology includes:
-Studies the "why" of diseases:- While pathology describes the abnormal condition or lesions, pathophysiology focuses on the processes that cause and result of these changes.
-Investigates functional changes:- It examines how the body's functions, at the molecular, cellular, and systemic levels, are altered during a disease process.
-Explains disease progression:- It helps explain how a disease develops over time, from initial injury to its consequences.
-Informs treatment:- By understanding the underlying mechanisms of a disease, healthcare professionals can develop more effective diagnostic and treatment strategies.
-
-## Page 4
-
-e.g
-The molecular and cellular changes that lead to conditions like inflammation, which causes warmth, redness, swelling, and loss of function.
-How the body responds to a toxicant, including the initial damage and the body's attempts to counteract it.
-How uncontrolled cell division leads to cancerous tumors.
-However, Pathophysiology shouldn’t be confused with disciplines like Etiology and Pathology.
-The causes of a particular disease are studied in etiology. The symptoms of the disease are studied in pathology. The functional changes within the organism during the disease is studied in pathophysiology.
-
-## Page 5
-
-Persistent cellular stress triggers a response involving survival pathways and repair mechanisms like activating heat shock proteins and autophagy.
-If the stress continues, cells may activate death pathways like apoptosis to eliminate damaged cells.
-Prolonged activation can increase the risk of diseases such as cancer.
-Initial survival and repair: The cell first attempts to survive the stress by activating repair mechanisms, conserving energy, and boosting defenses.
-Heat Shock Proteins (HSPs): These are "stress proteins" that help repair misfolded or damaged proteins.
-Autophagy: This is a process where the cell cleans itself by breaking down and recycling damaged components.
-Unfolded Protein Response (UPR): This is a specific response to the accumulation of misfolded proteins in the endoplasmic reticulum.
-
-## Page 6
-
-If stress continues: If the stress is unresolvable, the cell will activate programmed cell death pathways to prevent further damage.
-Apoptosis: A form of programmed cell death that allows the cell to self-destruct in a controlled manner.
-Other cell death pathways: Depending on the cell type and stress, other forms of cell death, like necrosis or pyroptosis, can be activated.
-Role of transcription factors: Proteins like NFκβ and Foxo are transcription factors that help mediate and resolve the stress response.
-Consequences of prolonged stress: If cells cannot adapt to persistent stress, it can lead to chronic inflammation and increase the risk of diseases like cancer and age-related conditions.
-
-## Page 7
-
-Adaptation hyperplasia
-an increase in the number of cells in a tissue or organ as a form of cellular adaptation, often triggered by physiological or pathological stimuli.
-This increase in cell number, through increased mitosis, causes enlargement of the tissue or organ.
-It can be a normal response to factors like hormones during pregnancy or a reaction to an injury, and is distinct from hypertrophy, which is an increase in cell size.
-Types of adaptive hyperplasia
-Physiological hyperplasia: A normal and beneficial response to stimuli.
-Hormonal: The uterus enlarges to accommodate a growing fetus due to hormonal changes during pregnancy.
-Compensatory: Occurs after a tissue has been damaged or removed, allowing for regeneration of the tissue. For example, the liver can regenerate after a portion is removed.
-Pathological hyperplasia: Excessive growth response to a persistent, abnormal stimulus such as a chronic injury or excessive hormones. While not cancerous, it can be a precursor to cancer, as seen in some cases like atypical ductal hyperplasia in the breast.
-Benign Prostatic Hyperplasia (BPH): A common age-related condition where the prostate gland enlarges due to increased cell numbers.
-
-## Page 8
-
-Hypertrophy
-the enlargement of an organ or tissue due to an increase in the size of its cells.
-The most common example is muscle hypertrophy, where muscle fibers get bigger in response to exercise, leading to increased muscle size and strength.
-This process is driven by mechanical tension, muscle damage, and metabolic stress during resistance training, which causes the body to repair and rebuild muscle fibers to be larger and stronger.
-
-## Page 9
-
-Metaplasia
-is a reversible condition where one differentiated cell type is replaced by another, typically in response to stress or chronic irritation.
-It is a form of cellular adaptation where the new cells are better suited to the new environment, but it can progress to more serious conditions like dysplasia and cancer if the stressor is not removed.
-A classic example is the replacement of normal lung lining cells with squamous cells due to cigarette smoke.
-Atrophy
-partial or complete wasting away or decrease in size of a cell, tissue, organ, or body part.
-It can be caused by a lack of use (disuse atrophy), poor nutrition, aging, loss of nerve supply (neurogenic atrophy), or various medical conditions.
-Atrophy results in reduced mass, strength, and function in the affected area
-
-## Page 10
-
-Intracellular accumulation
-is the buildup of abnormal quantities of various substances within cells, often as a sign of metabolic derangement or cell injury.
-This buildup can be harmless and temporary, or it can be toxic and permanent, ultimately leading to cell death and organ dysfunction.
-Accumulations can be found in the cytoplasm, within organelles like lysosomes, or in the cell nucleus.
-Mechanisms of accumulation
-Abnormal substances accumulate in cells through one of three main pathways:
-Increased production with inadequate removal: A normal substance is produced at a normal or accelerated rate, but the cell's metabolic processes are too slow to clear it. E.g Fatty liver (steatosis).
-
-## Page 11
-
-Genetic or acquired defects: The accumulation is caused by a defect in the cell's ability to metabolize, transport, or secrete a substance.
-Lack of enzymes: In conditions like lysosomal storage diseases (e.g., Tay-Sachs or Gaucher disease), a missing enzyme prevents the breakdown of complex lipids or carbohydrates, causing them to accumulate in lysosomes.
-Protein folding problems: Genetic mutations can cause proteins to fold incorrectly. These misfolded proteins are not properly transported or secreted and aggregate inside the cell. E.g Alpha-1 antitrypsin deficiency.
-Deposition of exogenous material: The cell is unable to break down or transport an external, abnormal substance that it has absorbed.
-E.g, inhaled carbon particles are phagocytosed by macrophages in the lungs but cannot be degraded.
-
-## Page 12
-
-Major types of intracellular accumulations
-Lipids
-Fatty change (steatosis): The accumulation of triglycerides in parenchymal cells, most commonly seen in the liver. It is associated with conditions like alcohol abuse, obesity, and diabetes mellitus.
-Cholesterol and cholesterol esters can accumulate in smooth muscle cells and macrophages, causing plaque formation (atherosclerosis).
-Proteins
-Renal tubular reabsorption: In kidney diseases with excessive protein loss (proteinuria), the protein is reabsorbed by proximal tubular cells, appearing as distinctive pink, hyaline droplets.
-Russell bodies: These are large, eosinophilic bodies resulting from excessive immunoglobulin production which accumulates in the endoplasmic reticulum of plasma cells, often seen in multiple myeloma.
-Misfolded protein aggregates: Accumulations of misfolded proteins are implicated in a range of neurodegenerative diseases, including the neurofibrillary tangles in Alzheimer's disease.
-
-## Page 13
-
-Glycogen
-Diabetes mellitus: Due to hyperglycemia, glycogen accumulates in the epithelial cells of the renal tubules, pancreatic beta cells, and cardiac muscle.
-Glycogen storage diseases: These are a group of inherited genetic disorders caused by defects in the enzymes involved in glycogen metabolism, leading to excessive glycogen buildup in various organs.
-Pigments
-Exogenous pigments:
-Carbon (anthracosis): Inhaled carbon particles from air pollution or smoking accumulate in the lungs and associated lymph nodes, causing black discoloration.
-Tattoos: The insoluble dyes used in tattoos are engulfed by macrophages in the skin's dermis, where they remain permanently.
-Endogenous pigments:
-Lipofuscin: This "wear-and-tear" pigment consists of oxidized lipids and proteins. It appears as a yellowish-brown granular material that accumulates with age, particularly in the heart and liver, but is generally not harmful.
-
-## Page 14
-
-Melanin: The brown-black pigment responsible for skin and hair color. Abnormal accumulation can result in hyperpigmentation disorders.
-Hemosiderin: This is a golden-yellow to brown pigment derived from hemoglobin. It accumulates when there is excess iron, either locally (like in a bruise) or systemically (as in hemochromatosis).
-Clinical significance
-The effects of intracellular accumulations vary depending on the substance, the organ affected, and the degree of buildup.
-While some accumulations, like mild fatty change in the liver, are reversible, others are permanent and can cause serious harm.
-The accumulation of toxic substances or excessive crowding of cellular organelles can interfere with normal cellular function, ultimately contributing to cell death and disease.
-
-## Page 15
-
-Cell injury or cell damage
-is a disruption of normal cell structure and function due to a stressor (physical, chemical, infectious, biological, nutritional or immunological factors), which can be reversible or irreversible.
-Depending on the extent of injury, the cellular response may be adaptive and where possible, homeostasis is restored.
-Cell death occurs when the severity of the injury exceeds the cell's ability to repair itself.
-Cell death is relative to both the length of exposure to a harmful stimulus and the severity of the damage caused.
-Cell death may occur by necrosis or apoptosis.
-Targets of cell damage is usually; DNA, cell membrane, mitochondria, ribosomes.
-
-## Page 16
-
-Necrosis is the premature death of body tissue caused by injury, infection, or disease, leading to uncontrolled cell death and inflammation.
-It happens when cells are damaged by external factors, causing them to swell, rupture, and release their contents into surrounding tissues.
-Apoptosis is the process of programmed cell death; a natural, regulated self-destruction of a cell essential for healthy development and tissue maintenance.
-N/B:
-Apoptosis is distinct from necrosis, which is accidental cell death caused by injury and can lead to inflammation.
-Apoptosis involves a cell shrinking and breaking into small, membrane-bound fragments called apoptotic bodies, which are then cleaned up by phagocytic cells without causing damage.
-
-## Page 17
-
-Activation of Apoptosis
-Positive signal withdral (e.g nerve growth factor neurons, IL2 for lymphocytes).
-Arrival of Negative signals . Could be external or internal & include; cellular stress, oxidant accumulation DNA damage, virus, chemo,
-Death-receptor ligands and death receptors
-Death receptor ligands are the substances which bind with specific cell membrane receptors and initiate the process of apoptosis. E.g TNF-α, TNF-β. & Fas ligand (which binds to the receptor called Fas).
-Death receptors are the cell membrane receptors which receive the death-receptor ligands. inclufes TNF receptor-1 (TNFR1) and TNF-related apoptosis inducing ligand (TRAIL) receptors called DR4 and DR5.
-
-## Page 18
-
-Plasn;::;2§rane I.Iy;::::?; Mitochondrial Activation of
-loss of cellr entymes, membrane pro-apoptotic
-components (ions, destruction of damage factors
-ATP..), osmotic cellular Severe DNA /
-imbalance components e \
-Membrane \ Protein
-damage misfolding
-Failure of ] Damage of
-membrane proteins,
-pumps, lipids, DNA
-protein
-synthesis /
-Oxidative
-stress
-Switchto /
-anaerobic
-metabolism
-Ce®*
-; \ Activation of
-cellular
-enzymes
-Oxidative Mitochondrial
-stress, ROS damage
-Aease of
-Decreased pro-apoptotic
-ATP factors
-production
-Normal Cell
-Secretion of molecules that
-trigger inflammation
-(senescent secretome)
-Stress, damage, etc.
-Senescent Cell
-
----
-
-<!-- physiology/300-level/PHS 311 Pathophs (MBBS 300L).md -->
 ## PHS 311 Pathophysiology II Lecturers:
 
 > Source: `PHS 311 Pathophs (MBBS 300L).pptx` · 29 pages · text 29 · OCR 0

@@ -139,6 +139,22 @@ Calcaneous
 
 ## Page 10
 
+Hallux
+‘ |
+Distal Phalanges
+Middie
+Proximal
+Metatarsals
+Medial
+cuneiform
+Intermediate
+Lateral
+cuneiform
+cuneiform
+Navicular Cuboid
+Tarsals
+Talus
+Calcaneus
 
 ## Page 11
 

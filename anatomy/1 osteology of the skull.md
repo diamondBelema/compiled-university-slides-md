@@ -1851,21 +1851,9 @@ Sagittal suture
 
 ## Page 110
 
+[diagram: bones forming the orbit]
 
-Supenior orbaal fissawe
-
-Greater wing E themoiciad 10 arminag
-- thenosd _t_)onn
-
-Fromal bone
-
-Lacrnimad Hone
-infersor orbnal Nssare Palatne bhone
-
-MNaxila
-
-| ——— e - C——
-
+Lesser wing of sphenoid; superior orbital fissure; greater wing of sphenoid; frontal bone; optic canal; ethmoidal foramina; ethmoid bone; zygomatic bone; inferior orbital fissure; maxilla; palatine bone; lacrimal bone.
 
 ## Page 111
 

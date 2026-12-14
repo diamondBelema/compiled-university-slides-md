@@ -1567,6 +1567,22 @@ Clinicals
 
 ## Page 59
 
+IINTERVERTEBERAL DISCS
+® Jocated
+between the bodies of the adjacent vertebrae
+C2 to the
+sacrum.
+|
+® Each forms
+a cartilaginous joint, acts as shock
+absorber and allow slight movement of the vertebrae,
+and acts as a ligament to hold the vertebrae together.
+® Each vertebral discs consist of:
+» an outer fibrous ring
+, annulus fibrosus.
+» and
+an inner
+one, nucleus pulposus
 
 ## Page 60
 

@@ -64,7 +64,7 @@
   "pages": 129,
   "text_pages": 64,
   "ocr_pages": 65,
-  "tokens_est": 8238,
+  "tokens_est": 8258,
   "topics": [
    "head & neck",
    "musculoskeletal",
@@ -675,7 +675,7 @@
   "pages": 43,
   "text_pages": 38,
   "ocr_pages": 5,
-  "tokens_est": 3296,
+  "tokens_est": 3499,
   "topics": [
    "gross anatomy",
    "musculoskeletal",
@@ -725,7 +725,7 @@
   "pages": 97,
   "text_pages": 76,
   "ocr_pages": 21,
-  "tokens_est": 9484,
+  "tokens_est": 9499,
   "topics": [
    "gross anatomy",
    "musculoskeletal",
@@ -877,7 +877,7 @@
   "pages": 59,
   "text_pages": 50,
   "ocr_pages": 9,
-  "tokens_est": 4986,
+  "tokens_est": 5016,
   "topics": [
    "histology",
    "histology basics"
@@ -978,7 +978,7 @@
   "pages": 141,
   "text_pages": 80,
   "ocr_pages": 61,
-  "tokens_est": 13960,
+  "tokens_est": 14225,
   "topics": [
    "neuroanatomy"
   ],
@@ -1027,7 +1027,7 @@
   "pages": 60,
   "text_pages": 40,
   "ocr_pages": 20,
-  "tokens_est": 5748,
+  "tokens_est": 5760,
   "topics": [
    "cardiovascular",
    "histology"
@@ -1228,7 +1228,7 @@
   "pages": 115,
   "text_pages": 102,
   "ocr_pages": 13,
-  "tokens_est": 13950,
+  "tokens_est": 14063,
   "topics": [
    "abdomen",
    "digestive",
@@ -1529,7 +1529,7 @@
   "pages": 101,
   "text_pages": 76,
   "ocr_pages": 25,
-  "tokens_est": 6272,
+  "tokens_est": 6311,
   "topics": [
    "gross anatomy",
    "lower limb",
@@ -1555,7 +1555,7 @@
   "pages": 57,
   "text_pages": 45,
   "ocr_pages": 12,
-  "tokens_est": 4985,
+  "tokens_est": 5020,
   "topics": [
    "histology",
    "reproductive"
@@ -1763,7 +1763,7 @@
   "pages": 28,
   "text_pages": 24,
   "ocr_pages": 4,
-  "tokens_est": 2398,
+  "tokens_est": 2444,
   "topics": [
    "gross anatomy",
    "head & neck"
@@ -1961,7 +1961,7 @@
   "pages": 35,
   "text_pages": 28,
   "ocr_pages": 7,
-  "tokens_est": 4140,
+  "tokens_est": 4156,
   "topics": [
    "gross anatomy",
    "lower limb",
@@ -2013,7 +2013,7 @@
   "pages": 46,
   "text_pages": 12,
   "ocr_pages": 34,
-  "tokens_est": 3506,
+  "tokens_est": 3561,
   "topics": [
    "histology",
    "reproductive"
@@ -2038,7 +2038,7 @@
   "pages": 71,
   "text_pages": 48,
   "ocr_pages": 23,
-  "tokens_est": 5490,
+  "tokens_est": 5525,
   "topics": [
    "histology",
    "musculoskeletal"
@@ -2318,7 +2318,7 @@
   "pages": 140,
   "text_pages": 109,
   "ocr_pages": 31,
-  "tokens_est": 11020,
+  "tokens_est": 11065,
   "topics": [
    "gross anatomy",
    "lower limb",
@@ -2497,7 +2497,7 @@
   "pages": 126,
   "text_pages": 99,
   "ocr_pages": 27,
-  "tokens_est": 11847,
+  "tokens_est": 11926,
   "topics": [
    "gross anatomy",
    "respiratory",
@@ -2647,7 +2647,7 @@
   "pages": 37,
   "text_pages": 29,
   "ocr_pages": 8,
-  "tokens_est": 2248,
+  "tokens_est": 2314,
   "topics": [
    "gross anatomy",
    "head & neck"
@@ -2955,7 +2955,7 @@
   "pages": 98,
   "text_pages": 73,
   "ocr_pages": 25,
-  "tokens_est": 6298,
+  "tokens_est": 6402,
   "topics": [
    "gross anatomy",
    "musculoskeletal",
@@ -3019,7 +3019,7 @@
   "low_confidence_pages": 5,
   "verified_transcription": false,
   "near_duplicate_of": "anatomy/Urinary System.md",
-  "similarity": 0.66
+  "similarity": 0.65
  },
  {
   "path": "anatomy/Urinary System.md",
@@ -3059,7 +3059,7 @@
   "pages": 62,
   "text_pages": 42,
   "ocr_pages": 20,
-  "tokens_est": 4710,
+  "tokens_est": 4745,
   "topics": [
    "gross anatomy",
    "musculoskeletal"
@@ -3084,7 +3084,7 @@
   "pages": 62,
   "text_pages": 29,
   "ocr_pages": 33,
-  "tokens_est": 6589,
+  "tokens_est": 6682,
   "topics": [
    "gross anatomy",
    "musculoskeletal"
@@ -4995,9 +4995,9 @@
   "semester": null,
   "course_code": null,
   "pages": 1,
-  "text_pages": 0,
-  "ocr_pages": 1,
-  "tokens_est": 334,
+  "text_pages": 1,
+  "ocr_pages": 0,
+  "tokens_est": 338,
   "topics": [
    "past questions"
   ],
@@ -5019,9 +5019,9 @@
   "semester": null,
   "course_code": null,
   "pages": 1,
-  "text_pages": 0,
-  "ocr_pages": 1,
-  "tokens_est": 312,
+  "text_pages": 1,
+  "ocr_pages": 0,
+  "tokens_est": 418,
   "topics": [
    "past questions"
   ],
@@ -5043,9 +5043,9 @@
   "semester": null,
   "course_code": null,
   "pages": 1,
-  "text_pages": 0,
-  "ocr_pages": 1,
-  "tokens_est": 229,
+  "text_pages": 1,
+  "ocr_pages": 0,
+  "tokens_est": 248,
   "topics": [
    "past questions"
   ],
@@ -5054,7 +5054,9 @@
   "split_part": null,
   "ocr_confidence": null,
   "low_confidence_pages": 0,
-  "verified_transcription": false
+  "verified_transcription": false,
+  "near_duplicate_of": "exam-questions/mb-300/1000307307.md",
+  "similarity": 0.48
  },
  {
   "path": "exam-questions/mb-300/1000307307.md",
@@ -5067,9 +5069,9 @@
   "semester": null,
   "course_code": null,
   "pages": 1,
-  "text_pages": 0,
-  "ocr_pages": 1,
-  "tokens_est": 249,
+  "text_pages": 1,
+  "ocr_pages": 0,
+  "tokens_est": 268,
   "topics": [
    "past questions"
   ],
@@ -5091,9 +5093,9 @@
   "semester": null,
   "course_code": null,
   "pages": 1,
-  "text_pages": 0,
-  "ocr_pages": 1,
-  "tokens_est": 355,
+  "text_pages": 1,
+  "ocr_pages": 0,
+  "tokens_est": 378,
   "topics": [
    "past questions"
   ],
@@ -5102,7 +5104,9 @@
   "split_part": null,
   "ocr_confidence": null,
   "low_confidence_pages": 0,
-  "verified_transcription": false
+  "verified_transcription": false,
+  "near_duplicate_of": "exam-questions/mb-300/1000307820.md",
+  "similarity": 0.6
  },
  {
   "path": "exam-questions/mb-300/1000307802.md",
@@ -5115,9 +5119,9 @@
   "semester": null,
   "course_code": null,
   "pages": 1,
-  "text_pages": 0,
-  "ocr_pages": 1,
-  "tokens_est": 516,
+  "text_pages": 1,
+  "ocr_pages": 0,
+  "tokens_est": 504,
   "topics": [
    "past questions"
   ],
@@ -5126,7 +5130,9 @@
   "split_part": null,
   "ocr_confidence": null,
   "low_confidence_pages": 0,
-  "verified_transcription": false
+  "verified_transcription": false,
+  "near_duplicate_of": "exam-questions/mb-300/1000307823.md",
+  "similarity": 0.64
  },
  {
   "path": "exam-questions/mb-300/1000307805.md",
@@ -5139,9 +5145,9 @@
   "semester": null,
   "course_code": null,
   "pages": 1,
-  "text_pages": 0,
-  "ocr_pages": 1,
-  "tokens_est": 374,
+  "text_pages": 1,
+  "ocr_pages": 0,
+  "tokens_est": 404,
   "topics": [
    "past questions"
   ],
@@ -5150,7 +5156,9 @@
   "split_part": null,
   "ocr_confidence": null,
   "low_confidence_pages": 0,
-  "verified_transcription": false
+  "verified_transcription": false,
+  "near_duplicate_of": "exam-questions/mb-300/1000307820.md",
+  "similarity": 0.6
  },
  {
   "path": "exam-questions/mb-300/1000307808.md",
@@ -5163,9 +5171,9 @@
   "semester": null,
   "course_code": null,
   "pages": 1,
-  "text_pages": 0,
-  "ocr_pages": 1,
-  "tokens_est": 502,
+  "text_pages": 1,
+  "ocr_pages": 0,
+  "tokens_est": 645,
   "topics": [
    "past questions"
   ],
@@ -5187,9 +5195,9 @@
   "semester": null,
   "course_code": null,
   "pages": 1,
-  "text_pages": 0,
-  "ocr_pages": 1,
-  "tokens_est": 389,
+  "text_pages": 1,
+  "ocr_pages": 0,
+  "tokens_est": 485,
   "topics": [
    "past questions"
   ],
@@ -5211,9 +5219,9 @@
   "semester": null,
   "course_code": null,
   "pages": 1,
-  "text_pages": 0,
-  "ocr_pages": 1,
-  "tokens_est": 487,
+  "text_pages": 1,
+  "ocr_pages": 0,
+  "tokens_est": 585,
   "topics": [
    "past questions"
   ],
@@ -5235,9 +5243,9 @@
   "semester": null,
   "course_code": null,
   "pages": 1,
-  "text_pages": 0,
-  "ocr_pages": 1,
-  "tokens_est": 328,
+  "text_pages": 1,
+  "ocr_pages": 0,
+  "tokens_est": 598,
   "topics": [
    "past questions"
   ],
@@ -5259,9 +5267,9 @@
   "semester": null,
   "course_code": null,
   "pages": 1,
-  "text_pages": 0,
-  "ocr_pages": 1,
-  "tokens_est": 383,
+  "text_pages": 1,
+  "ocr_pages": 0,
+  "tokens_est": 406,
   "topics": [
    "past questions"
   ],
@@ -5283,9 +5291,9 @@
   "semester": null,
   "course_code": null,
   "pages": 1,
-  "text_pages": 0,
-  "ocr_pages": 1,
-  "tokens_est": 358,
+  "text_pages": 1,
+  "ocr_pages": 0,
+  "tokens_est": 527,
   "topics": [
    "past questions"
   ],
@@ -5307,9 +5315,9 @@
   "semester": null,
   "course_code": null,
   "pages": 1,
-  "text_pages": 0,
-  "ocr_pages": 1,
-  "tokens_est": 202,
+  "text_pages": 1,
+  "ocr_pages": 0,
+  "tokens_est": 230,
   "topics": [
    "past questions"
   ],
@@ -5318,7 +5326,9 @@
   "split_part": null,
   "ocr_confidence": null,
   "low_confidence_pages": 0,
-  "verified_transcription": false
+  "verified_transcription": false,
+  "near_duplicate_of": "exam-questions/mb-300/IMG-20251123-WA0006.md",
+  "similarity": 0.52
  },
  {
   "path": "exam-questions/mb-300/1000307829.md",
@@ -5331,9 +5341,9 @@
   "semester": null,
   "course_code": null,
   "pages": 1,
-  "text_pages": 0,
-  "ocr_pages": 1,
-  "tokens_est": 366,
+  "text_pages": 1,
+  "ocr_pages": 0,
+  "tokens_est": 340,
   "topics": [
    "past questions"
   ],
@@ -5355,9 +5365,9 @@
   "semester": null,
   "course_code": null,
   "pages": 1,
-  "text_pages": 0,
-  "ocr_pages": 1,
-  "tokens_est": 107,
+  "text_pages": 1,
+  "ocr_pages": 0,
+  "tokens_est": 121,
   "topics": [
    "past questions"
   ],
@@ -5379,9 +5389,9 @@
   "semester": null,
   "course_code": null,
   "pages": 1,
-  "text_pages": 0,
-  "ocr_pages": 1,
-  "tokens_est": 200,
+  "text_pages": 1,
+  "ocr_pages": 0,
+  "tokens_est": 226,
   "topics": [
    "past questions"
   ],
@@ -5403,9 +5413,9 @@
   "semester": null,
   "course_code": null,
   "pages": 1,
-  "text_pages": 0,
-  "ocr_pages": 1,
-  "tokens_est": 106,
+  "text_pages": 1,
+  "ocr_pages": 0,
+  "tokens_est": 134,
   "topics": [
    "past questions"
   ],
@@ -5427,9 +5437,9 @@
   "semester": null,
   "course_code": null,
   "pages": 1,
-  "text_pages": 0,
-  "ocr_pages": 1,
-  "tokens_est": 168,
+  "text_pages": 1,
+  "ocr_pages": 0,
+  "tokens_est": 224,
   "topics": [
    "past questions"
   ],
@@ -5451,9 +5461,9 @@
   "semester": null,
   "course_code": null,
   "pages": 1,
-  "text_pages": 0,
-  "ocr_pages": 1,
-  "tokens_est": 83,
+  "text_pages": 1,
+  "ocr_pages": 0,
+  "tokens_est": 121,
   "topics": [
    "past questions"
   ],
@@ -5475,9 +5485,9 @@
   "semester": null,
   "course_code": null,
   "pages": 1,
-  "text_pages": 0,
-  "ocr_pages": 1,
-  "tokens_est": 133,
+  "text_pages": 1,
+  "ocr_pages": 0,
+  "tokens_est": 191,
   "topics": [
    "past questions"
   ],
@@ -5499,9 +5509,9 @@
   "semester": null,
   "course_code": null,
   "pages": 1,
-  "text_pages": 0,
-  "ocr_pages": 1,
-  "tokens_est": 475,
+  "text_pages": 1,
+  "ocr_pages": 0,
+  "tokens_est": 459,
   "topics": [
    "past questions"
   ],
@@ -5523,9 +5533,9 @@
   "semester": null,
   "course_code": null,
   "pages": 1,
-  "text_pages": 0,
-  "ocr_pages": 1,
-  "tokens_est": 402,
+  "text_pages": 1,
+  "ocr_pages": 0,
+  "tokens_est": 348,
   "topics": [
    "past questions"
   ],
@@ -5547,9 +5557,9 @@
   "semester": null,
   "course_code": null,
   "pages": 1,
-  "text_pages": 0,
-  "ocr_pages": 1,
-  "tokens_est": 256,
+  "text_pages": 1,
+  "ocr_pages": 0,
+  "tokens_est": 687,
   "topics": [
    "past questions"
   ],
@@ -5571,9 +5581,9 @@
   "semester": null,
   "course_code": null,
   "pages": 1,
-  "text_pages": 0,
-  "ocr_pages": 1,
-  "tokens_est": 527,
+  "text_pages": 1,
+  "ocr_pages": 0,
+  "tokens_est": 578,
   "topics": [
    "past questions"
   ],
@@ -5595,9 +5605,9 @@
   "semester": null,
   "course_code": null,
   "pages": 1,
-  "text_pages": 0,
-  "ocr_pages": 1,
-  "tokens_est": 224,
+  "text_pages": 1,
+  "ocr_pages": 0,
+  "tokens_est": 317,
   "topics": [
    "past questions"
   ],
@@ -5619,9 +5629,9 @@
   "semester": null,
   "course_code": null,
   "pages": 1,
-  "text_pages": 0,
-  "ocr_pages": 1,
-  "tokens_est": 383,
+  "text_pages": 1,
+  "ocr_pages": 0,
+  "tokens_est": 402,
   "topics": [
    "past questions"
   ],
@@ -5630,7 +5640,9 @@
   "split_part": null,
   "ocr_confidence": null,
   "low_confidence_pages": 0,
-  "verified_transcription": false
+  "verified_transcription": false,
+  "near_duplicate_of": "exam-questions/mb-300/1000307820.md",
+  "similarity": 0.6
  },
  {
   "path": "exam-questions/mb-300/IMG-20251123-WA0008.md",
@@ -5643,9 +5655,9 @@
   "semester": null,
   "course_code": null,
   "pages": 1,
-  "text_pages": 0,
-  "ocr_pages": 1,
-  "tokens_est": 371,
+  "text_pages": 1,
+  "ocr_pages": 0,
+  "tokens_est": 357,
   "topics": [
    "past questions"
   ],
@@ -5667,9 +5679,9 @@
   "semester": null,
   "course_code": null,
   "pages": 1,
-  "text_pages": 0,
-  "ocr_pages": 1,
-  "tokens_est": 125,
+  "text_pages": 1,
+  "ocr_pages": 0,
+  "tokens_est": 233,
   "topics": [
    "past questions"
   ],
@@ -5691,9 +5703,9 @@
   "semester": null,
   "course_code": null,
   "pages": 1,
-  "text_pages": 0,
-  "ocr_pages": 1,
-  "tokens_est": 346,
+  "text_pages": 1,
+  "ocr_pages": 0,
+  "tokens_est": 465,
   "topics": [
    "past questions"
   ],
@@ -5715,9 +5727,9 @@
   "semester": null,
   "course_code": null,
   "pages": 1,
-  "text_pages": 0,
-  "ocr_pages": 1,
-  "tokens_est": 553,
+  "text_pages": 1,
+  "ocr_pages": 0,
+  "tokens_est": 560,
   "topics": [
    "past questions"
   ],
@@ -5739,9 +5751,9 @@
   "semester": null,
   "course_code": null,
   "pages": 1,
-  "text_pages": 0,
-  "ocr_pages": 1,
-  "tokens_est": 117,
+  "text_pages": 1,
+  "ocr_pages": 0,
+  "tokens_est": 452,
   "topics": [
    "past questions"
   ],
@@ -5763,9 +5775,9 @@
   "semester": null,
   "course_code": null,
   "pages": 1,
-  "text_pages": 0,
-  "ocr_pages": 1,
-  "tokens_est": 403,
+  "text_pages": 1,
+  "ocr_pages": 0,
+  "tokens_est": 468,
   "topics": [
    "past questions"
   ],
@@ -5787,9 +5799,9 @@
   "semester": null,
   "course_code": null,
   "pages": 1,
-  "text_pages": 0,
-  "ocr_pages": 1,
-  "tokens_est": 356,
+  "text_pages": 1,
+  "ocr_pages": 0,
+  "tokens_est": 364,
   "topics": [
    "past questions"
   ],
@@ -5811,9 +5823,9 @@
   "semester": null,
   "course_code": null,
   "pages": 1,
-  "text_pages": 0,
-  "ocr_pages": 1,
-  "tokens_est": 163,
+  "text_pages": 1,
+  "ocr_pages": 0,
+  "tokens_est": 199,
   "topics": [
    "past questions"
   ],
@@ -5835,9 +5847,9 @@
   "semester": null,
   "course_code": null,
   "pages": 1,
-  "text_pages": 0,
-  "ocr_pages": 1,
-  "tokens_est": 262,
+  "text_pages": 1,
+  "ocr_pages": 0,
+  "tokens_est": 263,
   "topics": [
    "past questions"
   ],
@@ -5859,9 +5871,9 @@
   "semester": null,
   "course_code": null,
   "pages": 1,
-  "text_pages": 0,
-  "ocr_pages": 1,
-  "tokens_est": 2,
+  "text_pages": 1,
+  "ocr_pages": 0,
+  "tokens_est": 732,
   "topics": [
    "past questions"
   ],
@@ -5883,9 +5895,9 @@
   "semester": null,
   "course_code": null,
   "pages": 1,
-  "text_pages": 0,
-  "ocr_pages": 1,
-  "tokens_est": 978,
+  "text_pages": 1,
+  "ocr_pages": 0,
+  "tokens_est": 938,
   "topics": [
    "past questions"
   ],
@@ -6034,54 +6046,6 @@
    "reproductive"
   ],
   "source_file": "300 LVL/MISCALLENOUS/OVARIAN PHYSIOLOGY AND OOGENESIS.pptx",
-  "source_root": "PHS-and-BCH",
-  "split_part": null,
-  "ocr_confidence": null,
-  "low_confidence_pages": 0,
-  "verified_transcription": false
- },
- {
-  "path": "physiology/300-level/PHS 305 -pathophysiology I (MBBS 300L).md",
-  "file": "PHS 305 -pathophysiology I (MBBS 300L).md",
-  "title": "PHS 305 Pathophysiology I Lecturers:",
-  "course": "Physiology",
-  "area": "Physiology",
-  "region": "300 Level",
-  "level": 300,
-  "semester": null,
-  "course_code": "PHS 305",
-  "pages": 18,
-  "text_pages": 17,
-  "ocr_pages": 1,
-  "tokens_est": 3572,
-  "topics": [
-   "general"
-  ],
-  "source_file": "300 LVL/Others 2/PHS 305 -pathophysiology I (MBBS 300L).pptx",
-  "source_root": "PHS-and-BCH",
-  "split_part": null,
-  "ocr_confidence": null,
-  "low_confidence_pages": 0,
-  "verified_transcription": false
- },
- {
-  "path": "physiology/300-level/PHS 311 Pathophs (MBBS 300L).md",
-  "file": "PHS 311 Pathophs (MBBS 300L).md",
-  "title": "PHS 311 Pathophysiology II Lecturers:",
-  "course": "Physiology",
-  "area": "Physiology",
-  "region": "300 Level",
-  "level": 300,
-  "semester": null,
-  "course_code": "PHS 311",
-  "pages": 29,
-  "text_pages": 29,
-  "ocr_pages": 0,
-  "tokens_est": 6620,
-  "topics": [
-   "general"
-  ],
-  "source_file": "300 LVL/Others 2/PHS 311 Pathophs (MBBS 300L).pptx",
   "source_root": "PHS-and-BCH",
   "split_part": null,
   "ocr_confidence": null,
@@ -6700,9 +6664,7 @@
   "split_part": null,
   "ocr_confidence": null,
   "low_confidence_pages": 0,
-  "verified_transcription": false,
-  "near_duplicate_of": "physiology/300-level/PHS 305 -pathophysiology I (MBBS 300L).md",
-  "similarity": 0.69
+  "verified_transcription": false
  },
  {
   "path": "physiology/300-level/pathophysiology/PHS 311 Pathophs (MBBS 300L).md",
@@ -6726,9 +6688,7 @@
   "split_part": null,
   "ocr_confidence": null,
   "low_confidence_pages": 0,
-  "verified_transcription": false,
-  "near_duplicate_of": "physiology/300-level/PHS 311 Pathophs (MBBS 300L).md",
-  "similarity": 0.76
+  "verified_transcription": false
  },
  {
   "path": "physiology/blood-physiology/AIDS Note.md",

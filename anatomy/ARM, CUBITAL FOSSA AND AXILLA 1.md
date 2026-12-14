@@ -388,6 +388,65 @@ Branches of Brachial Artery Cont’d
 
 ## Page 28
 
+F
+—— Cords of brachial h
+plexus:
+N\ ‘
+e
+_ Lateral cord
+Medial cord
+/
+; Posterior cord
+'
+= /
+Ulnar nerve
+Humerus f <0 7/
+Radial nerve
+Radial nerve and
+————— -
+profunda brachii artery ?
+f / A
+2 ! in radial groove T = usculocutaneous
+/ [
+. nerve
+Brachial fascia i m Tl? Median nerve
+enclosing posterior | >)
+compartment of , r
+| ( Brachial artery
+arm ‘ 2
+| | - Ulnar nerve
+il
+Lateral - !
+1]
+- Brachial fascia enclosing
+intermuscular
+: ;l
+i ‘
+anterior compartment
+septum of arm ’
+‘ \! 'T L
+Medial intermuscular
+W septum of arm
+Radial nerve ' F \| }
+Brachioradialis
+Y z Brachialis
+)"
+L o Biceps brachii
+&y —
+Brachial fascia
+Brachioradialis = —
+Brachialis = Median nerve
+Lateral
+A 4 \
+Medial epicondyle
+cutaneous nerve ‘l
+= of humerus
+of forearm <
+{ IR Brachial artery A
+L
+k & Biceps tendon
+Radial nerve .
+Ulnar nerve
 
 ## Page 29
 

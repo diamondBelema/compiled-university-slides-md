@@ -1517,6 +1517,17 @@ APPLIED ANATOMY
 
 ## Page 90
 
+LESIONS OF THE
+BRACHIAL PLEXUS
+-
+T
+) 9
+N\
+) v
+X ) i
+A,
+4
+W
 
 ## Page 91
 

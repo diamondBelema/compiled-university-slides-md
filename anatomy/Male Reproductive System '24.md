@@ -683,6 +683,25 @@ erectile tissues.
 
 ## Page 38
 
+‘7 ‘\l
+7 K i) g
+Prostate
+/
+; \ \\ ~*-"//,)
+Opening of
+k \‘\
+,“‘ f‘fﬂ/
+gland
+Opening of '\\\*a :i ” /
+m”___--""
+cavernosa ’(,. ]} \ h, '\\\.
+|
+Penile urethra g,
+\‘41‘ ;}"")
+\'\\_
+Glans T Propuce T
+Extemal urethral
+meatus
 
 ## Page 39
 

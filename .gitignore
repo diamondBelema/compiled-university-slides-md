@@ -1,3 +1,4 @@
 .ocr-scores.jsonl
 .cache/
 .DS_Store
+__pycache__/

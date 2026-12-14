@@ -1670,20 +1670,14 @@ A
 
 ## Page 92
 
+BRONCHOPULMONARY SEGMENTS
 
-Lingedla Tofers
+Right lung — upper lobe: 1 apical, 2 posterior, 3 anterior.
+Right lung — middle lobe: 4 lateral, 5 medial.
+Right lung — lower lobe: 6 superior, 7 medial basal, 8 anterior basal, 9 lateral basal, 10 posterior basal.
 
-Lt hasg (orwer bobe)c
-fi. Bupesior
-
-7. Medal basal
-
-& Anterics besal
-9. Lateral basal
-10. Paosterior basal
-
-92
-
+Left lung — upper lobe: 1 apical, 2 posterior, 3 anterior, 4 lingula superior, 5 lingula inferior.
+Left lung — lower lobe: 6 superior, 7 medial basal, 8 anterior basal, 9 lateral basal, 10 posterior basal.
 
 ## Page 93
 

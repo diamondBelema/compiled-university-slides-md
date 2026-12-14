@@ -339,24 +339,13 @@ ORIGIN
 
 ## Page 28
 
+[plate: muscles of the infratemporal fossa, medial view]
 
-Pars basilaris
-ftilin
-1)
+Left: pars basilaris ossis occipitalis (cut); vomer; fossa pterygoidea; cavum nasi; palatum durum; hamulus pterygoideus.
 
-Arvus wy g
+Right: os temporale (cut); arcus zygomaticus; processus condyloideus mandibulae; musculus pterygoideus externus; musculus masseter; ramus mandibulae.
 
-Vomer A
-vyl
-
-Yossa prevygoldes
-
-alatum durw
-
-Harealus plerygoldess
-
-rygpoldeus (nivrum
-
+Below: musculus pterygoideus internus; corpus mandibulae.
 
 ## Page 29
 
