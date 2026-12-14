@@ -1,10 +1,10 @@
 # University Slides — All Notes
 
-427 documents, text-only, page markers preserved. Generated from the per-lecture files; edit those, not this.
+572 documents, text-only, page markers preserved. Generated from the per-lecture files; edit those, not this.
 
 ## Contents
 
-### 100 Level (116)
+### 100 Level (261)
 
 -  First Semester course content  Cell structure and organisation  Functions of cellular organelles — `100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/1a Cell Struct And Fxn 1.md`
 - Endoplasmic reticulum (ER)  The ER is a system of membranous tubules and sacs — `100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/1c Cell Str And Fxn 1.md`
@@ -20,12 +20,33 @@
 - GENE • Gene is the unit of heredity that is transferred from parent to offsprings and is still retained to determine the — `100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/GENE Lecure Notes Pdf Version.md`
 - GENE: STUDY Q&A Comprehensive Question & Answer Review | 205 Questions Created by: Samuell Sunny — `100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/GENE QA SamuellSunny.md`
 - ◼ First Semester course content ◼ Cell structure and organisation ◼ Functions of cellular organelles — `100-level/1-first-semester/BIO 101 - General Biology/Other Resources/Biology.md`
+- BIO 101- 20201028 194108 Copy — `100-level/1-first-semester/BIO 101 - General Biology/Past Questions/BIO 101- 20201028 194108 Copy.md`
+- BIO 101- 20201028 194117 Copy — `100-level/1-first-semester/BIO 101 - General Biology/Past Questions/BIO 101- 20201028 194117 Copy.md`
+- BIO 101- IMG 20220509 WA0023 — `100-level/1-first-semester/BIO 101 - General Biology/Past Questions/BIO 101- IMG 20220509 WA0023.md`
+- BIO 101- IMG 20220509 WA0024 — `100-level/1-first-semester/BIO 101 - General Biology/Past Questions/BIO 101- IMG 20220509 WA0024.md`
+- BIO 101- IMG 20220509 WA0025 — `100-level/1-first-semester/BIO 101 - General Biology/Past Questions/BIO 101- IMG 20220509 WA0025.md`
+- BIO 101-20201028 194046 Copy — `100-level/1-first-semester/BIO 101 - General Biology/Past Questions/BIO 101-20201028 194046 Copy.md`
+- BIO 101-20201028 194128 Copy — `100-level/1-first-semester/BIO 101 - General Biology/Past Questions/BIO 101-20201028 194128 Copy.md`
 - BIOLOGICAL DRAWINGS AIM draw biological diagrams and illustrations; and — `100-level/1-first-semester/BIO 107 - Biology Practical/Lecture Slides/BIOLOGICAL DRAWINGS 1.md`
 - PAMO UNIVERSITY OF MEDICAL SCIENCES PORT HARCOURT BASIC SCIENCES UNIT — `100-level/1-first-semester/BIO 107 - Biology Practical/Lecture Slides/LAB HAZARD AND SAFETY.md`
 - Microscopy Objective: To learn the different parts of the microscope and how it works. Microscope — `100-level/1-first-semester/BIO 107 - Biology Practical/Lecture Slides/MICROSCOPY.md`
+- 1.Calculate the weighted atomic mass of neon with the provided information — `100-level/1-first-semester/CHM 101 - General Chemistry/Past Questions/Chem C.A 1 And 2 Questions.md`
+- ■■ CHEMISTRY Comprehensive Q&A; Study Guide PAMO University of Medical Sciences — `100-level/1-first-semester/CHM 101 - General Chemistry/Past Questions/Chemistry QA SamuelSunny.md`
+- ■■ GENERAL CHEMISTRY CHM 101 & CHM 107 – Practical Chemistry PAMO University of Medical Sciences (PUMS) — `100-level/1-first-semester/CHM 101 - General Chemistry/Past Questions/CHM101 107 QA StudyGuide SamuelSunny.md`
+- IMG 20201018 150925 258 — `100-level/1-first-semester/CHM 101 - General Chemistry/Past Questions/IMG 20201018 150925 258.md`
+- IMG 20210623 WA0005 — `100-level/1-first-semester/CHM 101 - General Chemistry/Past Questions/IMG 20210623 WA0005.md`
+- IMG 20210623 WA0006 — `100-level/1-first-semester/CHM 101 - General Chemistry/Past Questions/IMG 20210623 WA0006.md`
+- IMG 20210624 WA0018 — `100-level/1-first-semester/CHM 101 - General Chemistry/Past Questions/IMG 20210624 WA0018.md`
+- IMG 20210704 140607 6 — `100-level/1-first-semester/CHM 101 - General Chemistry/Past Questions/IMG 20210704 140607 6.md`
+- IMG 20210704 140613 6 — `100-level/1-first-semester/CHM 101 - General Chemistry/Past Questions/IMG 20210704 140613 6.md`
+- IMG 20210704 140621 5 — `100-level/1-first-semester/CHM 101 - General Chemistry/Past Questions/IMG 20210704 140621 5.md`
+- IMG 20210704 140700 3 — `100-level/1-first-semester/CHM 101 - General Chemistry/Past Questions/IMG 20210704 140700 3.md`
+- IMG 20210704 140706 0 — `100-level/1-first-semester/CHM 101 - General Chemistry/Past Questions/IMG 20210704 140706 0.md`
+- IMG 2436 — `100-level/1-first-semester/CHM 101 - General Chemistry/Past Questions/IMG 2436.md`
 - COS 101 - Questions and Answers (First 34 Pages) SECTION A: SUBJECTIVE QUESTIONS AND ANSWERS 1. A computer is an electro — `100-level/1-first-semester/COS 101 - Introduction to Computer Science/Handouts/COS 101 First 34 Pages Questions And Answers.md`
 - INTRODUCTION TO COMPUTER CSC 101 (PUMS) — `100-level/1-first-semester/COS 101 - Introduction to Computer Science/Lecture Slides/1.CSC101 Course Pamo.md`
 - uler|ecag Leqm.'aq_ Qudeorres ; ?J*}Be er\c] af Hd. couvae _S'bh‘-erv‘:s S\"Ot:;lcl be — `100-level/1-first-semester/COS 101 - Introduction to Computer Science/Lecture Slides/COS 101 Slides.md`
+- COS 101 Introduction to Computer Science COMPREHENSIVE Q&A STUDY GUIDE — `100-level/1-first-semester/COS 101 - Introduction to Computer Science/Past Questions/COS101 QA StudyGuide (1).md`
 - Collocations Words that naturally follow other words — `100-level/1-first-semester/GST 111 - Communication in English/Lecture Slides/Collocations.md`
 - COMPREHENSION SKILLS What is the best way to process information? — `100-level/1-first-semester/GST 111 - Communication in English/Lecture Slides/Comprehension Skills 015130 (1).md`
 - Concord Generally, concord refers to the agreement that exists between various elements of a sentence with respect to nu — `100-level/1-first-semester/GST 111 - Communication in English/Lecture Slides/Concord.md`
@@ -35,6 +56,8 @@
 - The English Sentence (Types) — `100-level/1-first-semester/GST 111 - Communication in English/Lecture Slides/The English Sentence (Types) Week Four 125524.md`
 - THE GRAMMATICAL(FUNCTION) CLASS — `100-level/1-first-semester/GST 111 - Communication in English/Lecture Slides/WORD CLASSES THE CLOSED CLASS 010813.md`
 - Copyright and Intellectual Property GST: 133 — `100-level/1-first-semester/LSI 109 - Use of Library/Lecture Slides/Copyright And Its Implications.md`
+- 1. What is a library [ it is a building or space where collections of books and print materials are kept to be accessed — `100-level/1-first-semester/LSI 109 - Use of Library/Past Questions/LSI Practice Questions.md`
+- ■ USE OF LIBRARY Comprehensive Q&A Study Guide PAMO University of Medical Sciences — `100-level/1-first-semester/LSI 109 - Use of Library/Past Questions/Use Of Library QA Samuel Sunny.md`
 - 1. Medicine is derived recently from____(social and behavioural sciences) 2. What are the goals of modern medicine__(dis — `100-level/1-first-semester/MED 111 - History of Medicine/Handouts/H Med Practice Questions.md`
 - HISTORY OF MEDICINE MED 111 — Comprehensive Q&A Study Guide From the Beginning to the Dawn of Scientific Medicine — `100-level/1-first-semester/MED 111 - History of Medicine/Handouts/History Of Medicine QA Guide.md`
 - HISTORY OF MEDICINE MED 111 — Complete Q&A; Study Guide Organized from Beginning to End of Course Slides — `100-level/1-first-semester/MED 111 - History of Medicine/Handouts/History Of Medicine QA SamuelSunny.md`
@@ -48,6 +71,8 @@
 - PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT Course Code: MTH 101 Course Title: Elementary Mathematics l — `100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides.6.md`
 - PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT Course Code: MTH 101 Course Title: Elementary Mathematics l — `100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides.9pptx.md`
 - PHYSICS COURSE TITLE: GENERAL PHYSICS 1 (Mechanics) COURSE CODE: PHY 101 — `100-level/1-first-semester/PHY 101 - General Physics/Lecture Slides/PAMO PHY101.md`
+- BASIC SCIENCES UNIT — `100-level/1-first-semester/PHY 101 - General Physics/Past Questions/Phy I0i Ca22.md`
+- PHY101 - General Physics 1 — `100-level/1-first-semester/PHY 101 - General Physics/Past Questions/PHY101 Solutions.md`
 - ■ FUNGI BIO 102 · Complete Study Guide PAMO University of Medical Sciences — `100-level/2-second-semester/BIO 102 - General Biology II/Handouts/FUNGI BIO102 StudyGuide.md`
 - Microbiology Masterclass Viruses · Bacteria · Fungi · Protista — `100-level/2-second-semester/BIO 102 - General Biology II/Handouts/Microbiology Masterclass(bacteria,virus,protista,fungi).md`
 - Plant Biology Masterclass Thallophytes · Bryophytes · Pteridophytes · Spermatophytes · Viruses — `100-level/2-second-semester/BIO 102 - General Biology II/Handouts/PlantBiology Masterclass.md`
@@ -59,6 +84,7 @@
 - LEVELS OF ORGANISATIONS (CELL-TISSUE-ORGAN) Life exist at different levels of organisation. Atoms are organized into mol — `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 5 Plant Tissues.md`
 - PROTISTA BASIC CHARACTERISTICS They are very diverse group of organisms widely distributed — `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 5 Protista.md`
 - Ciliophora (Ciliates) They are heterotrophic unicellular protists Most members have numerous cilia and vary in sizes, sh — `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 6 Ciliophora.md`
+- DIVERSITY OF ORGANISMS IN PLANTS Plants are all living things that are not animals growing in a place and capable of abs — `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 6 Thallophytes (1) 1749228695960.md`
 - DIVERSITY OF ORGANISMS IN PLANTS \Plants are all living things that are not animals growing in a place and capable of ab — `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 6 Thallophytes (1).md`
 - BRYOPHYTES They are intermediate between higher algae and lower pteridophytes with many known species eg. mosses, liverw — `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 7 Bryophytes.md`
 - EUMETAZOA Include all animals except sponges (parazoans) and a few others (placozoans) They have neurons — `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 7 Eumatazoans.md`
@@ -82,10 +108,28 @@
 - Spermatophytes – The Seed Plants COURSE CODE: BIO 102 COURSE TITLE: GENERAL BIOLOGY II — `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/Spermatophytes Presentation B10 102.md`
 - BIO 102 – GENERAL BIOLOGY II Learning outcomes List the characteristics, methods of identification and classification of — `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/VIRUSES 1.md`
 - VIRUSES A virus is a non living particle composed of nucleic acid and a protein coat We are interested in them because t — `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/VIRUSES.md`
+- SLIDRA • SAMUELL SUNNY Zoology Subjective Q&A Study Guide — `100-level/2-second-semester/BIO 102 - General Biology II/Past Questions/Bio 102 2nd Test. Q A.md`
+- Biology Exam: Short-Answer Subjective Questions and Answers — `100-level/2-second-semester/BIO 102 - General Biology II/Past Questions/Biology Exam. Subjectivedocx.md`
+- Technical Subjective Questions — `100-level/2-second-semester/BIO 102 - General Biology II/Past Questions/Fungi Questions.md`
+-  What unique component do Archaebacteria have in their cell membranes? — `100-level/2-second-semester/BIO 102 - General Biology II/Past Questions/Q&A Bacteria.md`
+- Which group of bryophytes contains species that have a thallus body structure with air chambers and fixed pores? — `100-level/2-second-semester/BIO 102 - General Biology II/Past Questions/Q&A Bryophytes.md`
+-  Describe the symbiotic relationship in lichens. — `100-level/2-second-semester/BIO 102 - General Biology II/Past Questions/Q&A Fungi.md`
+- Which part of Nephrolepis contains the sporangium, and what does it produce? — `100-level/2-second-semester/BIO 102 - General Biology II/Past Questions/Q&A Pteridophytes.md`
+- Which type of algae have no specialized conducting tissues except in large forms where membranous nature assists in water conduction? — `100-level/2-second-semester/BIO 102 - General Biology II/Past Questions/Q&A Thallophytes.md`
+- What type of nucleic acid can a virus contain? Answer: DNA or RNA — `100-level/2-second-semester/BIO 102 - General Biology II/Past Questions/Q&A Virus.md`
+- Describe the unique feature of ciliates and its arrangement. — `100-level/2-second-semester/BIO 102 - General Biology II/Past Questions/Questions On Ciliphora.md`
+- Certainly! Here are 35 technical subjective and fill-in-the-blank questions that require short answers: — `100-level/2-second-semester/BIO 102 - General Biology II/Past Questions/Questions On Protists.md`
 - PAMO University of Medical Sciences CHM 102 & CHM 211 — Complete Exam Answers CHM 102 — TEST 1 (2020/2021 Session) — `100-level/2-second-semester/CHM 102 - General Chemistry II/Handouts/CHM Answers.md`
 - CHM 102 · General Chemistry II General Chemistry II Organic Chemistry, Carbon Chemistry & Group II Elements — `100-level/2-second-semester/CHM 102 - General Chemistry II/Handouts/CHM102 General Chemistry II.md`
+- 25 26 CHEM 102 COURSE OUTLINE — `100-level/2-second-semester/CHM 102 - General Chemistry II/Lecture Slides/25 26 CHEM 102 COURSE OUTLINE.md`
 - GENEfd CHEMSTRY 2 [ /Om1 103 R Funetion Al Rm(ﬁc&g Rencent Protucr [F gy \ ite XAMPLE — `100-level/2-second-semester/CHM 102 - General Chemistry II/Lecture Slides/CHEM 102 MADE EASY.md`
 - NOMENCLATURE (Alkane, Alkenes, Alcohol, Alkyl Halides, Alkynes) Class: F.Y.B.Pharm — `100-level/2-second-semester/CHM 102 - General Chemistry II/Lecture Slides/Nomenclature 1.md`
+- IMG 20201122 WA0004 — `100-level/2-second-semester/CHM 102 - General Chemistry II/Past Questions/IMG 20201122 WA0004.md`
+- IMG 20201122 WA0005 — `100-level/2-second-semester/CHM 102 - General Chemistry II/Past Questions/IMG 20201122 WA0005.md`
+- IMG 20230716 WA0037 — `100-level/2-second-semester/CHM 102 - General Chemistry II/Past Questions/IMG 20230716 WA0037.md`
+- IMG 20240125 WA0004 — `100-level/2-second-semester/CHM 102 - General Chemistry II/Past Questions/IMG 20240125 WA0004.md`
+- IMG 20240125 WA0005 — `100-level/2-second-semester/CHM 102 - General Chemistry II/Past Questions/IMG 20240125 WA0005.md`
+- WhatsApp Image 2023 06 29 At 18.04.24 — `100-level/2-second-semester/CHM 102 - General Chemistry II/Past Questions/WhatsApp Image 2023 06 29 At 18.04.24.md`
 - BASIC STRATEGIES OF COLONIAL DOMINATION of NIGERIAN INDIGENOUS PEOPLES (NPC COURSE NOTES BY DR. TETE) — `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Lecture Slides/BASIC STRATEGIES OF COLONIAL DOMINATION.md`
 - PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT — `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Lecture Slides/Course Notes For Nigerian People And Culture.md`
 - PAMO UNIVERSITY OF MEDICAL SCIENCES NPC 101 Nigerian Peoples & Cultures — `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Lecture Slides/NPC 101 (25 26) Study Guide Updated.md`
@@ -93,16 +137,68 @@
 - PAMO UNIVERSITY OF MEDICAL SCIENCES NPC 101 Nigerian Peoples & Cultures — `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Lecture Slides/NPC 26 STUDY NOTE.md`
 - PAMO UNIVERSITY OF MEDICAL SCIENCES NPC 101 Exam Q&A Master Study Guide — `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Lecture Slides/NPC EXAM PREP(2025 26).md`
 - INTRODUCTION We would scarcely call anyone "educated" who had no knowledge whatsoever of history; we all recognize that — `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Lecture Slides/NPC.md`
+- IMG 20200601 WA0096 — `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0096.md`
+- IMG 20200601 WA0097 — `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0097.md`
+- IMG 20200601 WA0098 — `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0098.md`
+- IMG 20200601 WA0109 — `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0109.md`
+- IMG 20200601 WA0110 — `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0110.md`
+- IMG 20200601 WA0111 — `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0111.md`
+- IMG 20200601 WA0112 — `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0112.md`
+- IMG 20200601 WA0113 — `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0113.md`
+- IMG 20200601 WA0114 — `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0114.md`
+- IMG 20200601 WA0115 — `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0115.md`
+- IMG 20200601 WA0116 — `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0116.md`
+- IMG 20210913 WA0015 — `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0015.md`
+- IMG 20210913 WA0019 — `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0019.md`
+- IMG 20210913 WA0020 — `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0020.md`
+- IMG 20210913 WA0021 — `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0021.md`
+- IMG 20210913 WA0022 — `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0022.md`
+- IMG 20210913 WA0023 — `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0023.md`
+- IMG 20210913 WA0024 — `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0024.md`
+- IMG 20210913 WA0025 — `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0025.md`
+- IMG 20210913 WA0026 — `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0026.md`
+- IMG 20210913 WA0028 — `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0028.md`
+- IMG 2405 — `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 2405.md`
+- IMG 2410 — `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 2410.md`
+- Npc 1 — `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/Npc 1.md`
+- Npc 2 — `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/Npc 2.md`
+- Npc Past Question — `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/Npc Past Question.md`
+- Sir F — `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/Sir F.md`
 - MED 112 - Medical Sociology 1st Continuous Assessment - Past Questions with Answers & Explanations Compiled and Answered — `100-level/2-second-semester/MED 112 - Medical Sociology/Handouts/MED112 Medical Sociology CA With Answers.md`
 - MEDICAL SOCIOLOGY MED 112 — E-Learning Study Guide Questions · Answers · Explanations — `100-level/2-second-semester/MED 112 - Medical Sociology/Handouts/Medical Sociology QA Samuell Sunny.md`
 - MEDICAL SOCIOLOGY Comprehensive Question & Answer Study Guide Course Code: SL-MED112 | Discipline: Social & Community Me — `100-level/2-second-semester/MED 112 - Medical Sociology/Handouts/Medical Sociology QA SamuelSunny.md`
 - MEDICAL SOCIOLOGY Q & A Study Guide Covering: Social Sciences · Social Medicine · Health Sociology — `100-level/2-second-semester/MED 112 - Medical Sociology/Handouts/MedSociology QA Guide.md`
+- 2nd Test-IMG 20211009 121211 5 (1) — `100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/2nd Test-IMG 20211009 121211 5 (1).md`
+- 2nd Test-IMG 20211009 121223 8 (1) — `100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/2nd Test-IMG 20211009 121223 8 (1).md`
+- 2nd Test-IMG 20211009 121232 3 (1) — `100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/2nd Test-IMG 20211009 121232 3 (1).md`
+- 2nd Test-IMG 20211109 WA0070 (1) — `100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/2nd Test-IMG 20211109 WA0070 (1).md`
+- 2nd Test-IMG 20211109 WA0071 (1) — `100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/2nd Test-IMG 20211109 WA0071 (1).md`
+- 2nd Test-IMG 20211109 WA0072 (1) — `100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/2nd Test-IMG 20211109 WA0072 (1).md`
+- 2nd Test-IMG 20211109 WA0073 (1) — `100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/2nd Test-IMG 20211109 WA0073 (1).md`
+- 2nd Test-IMG 20211109 WA0083 — `100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/2nd Test-IMG 20211109 WA0083.md`
+- 2nd Test-IMG 20211109 WA0084 — `100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/2nd Test-IMG 20211109 WA0084.md`
+- 2nd Test-IMG 20211109 WA0085 — `100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/2nd Test-IMG 20211109 WA0085.md`
 - MEDICAL SOCIOLOGY Complete Study Guide: Definitions, Revision Questions & Exam-Style Practice Source: MEDICAL SOCIOLOGY — `100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/MED 112-EXAM-PREP.md`
 - REV. PROF. OSAELOKA C. EKWUEME COMMUNITY MEDICINE DEPARTMENT PAMO UNIVERSITY OF MEDICAL SCIENCES — `100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/MEDICAL SOCIOLOGY 2020 E LEARNING.md`
 - REV. PROF. OSAELOKA C. EKWUEME COMMUNITY MEDICINE DEPARTMENT PAMO UNIVERSITY OF MEDICAL SCIENCES — `100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/MEDICAL SOCIOLOGY 2021 YEAR 2.md`
 - DR ONYECHE GIFT .O (MBBS, FWACP) COMMUNITY MEDICINE DEPARTMENT PAMO UNIVERSITY OF MEDICAL SCIENCES — `100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/MEDICAL SOCIOLOGY 2025-26.md`
+- IMG 20200602 WA0354 — `100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/IMG 20200602 WA0354.md`
+- IMG 20200602 WA0355 — `100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/IMG 20200602 WA0355.md`
+- IMG 20200602 WA0356 — `100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/IMG 20200602 WA0356.md`
+- IMG 20211009 121147 5 (1) — `100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/IMG 20211009 121147 5 (1).md`
+- IMG 20211009 121201 1 (1) — `100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/IMG 20211009 121201 1 (1).md`
+- IMG 20211109 WA0082 — `100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/IMG 20211109 WA0082.md`
+- IMG 4467 — `100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/IMG 4467.md`
+- IMG 4468 — `100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/IMG 4468.md`
+- IMG 4469 — `100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/IMG 4469.md`
+- IMG 4470 — `100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/IMG 4470.md`
+- IMG 4471 — `100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/IMG 4471.md`
+- Med Question 1 — `100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/Med Question 1.md`
+- COMMUNITY MEDICINE DEPARTMENT PAMO UNIVERSITY, PORTHARCOURT RIVERS STATE — `100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/PAMO ONLINE MEDICAL SOCIOLOGY 1ST CA YEAR 1 2ND SEMESTER.md`
+- Which social science examines human behavior, social life, and interactions within a group setting? — `100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/Q&A Med.md`
 - PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT Course Code: MTH 102 Course Title: Elementary Mathematics ll — `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/Chisegum Owhoeli MTH 102 Slides.md`
 - 📐 MTH 102 Functions, — `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/Functions  Limits and continuity - Slidra.md`
+- Mathssss — `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/Mathssss.md`
 - PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT Course Code: MTH 102 Course Title: Elementary Mathematics ll — `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides 1 (1).md`
 - PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT Course Code: MTH 102 Course Title: Elementary Mathematics ll — `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides 1.md`
 - PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT Course Code: MTH 102 Course Title: Elementary Mathematics ll — `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides 4.md`
@@ -121,7 +217,56 @@
 - PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT Course Code: MTH 102 Course Title: Elementary Mathematics ll — `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.Integration.md`
 - PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT Course Code: MTH 102 Course Title: Elementary Mathematics ll — `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.md`
 - PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT Course Code: MTH 102 Course Title: Elementary Mathematics ll — `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Tutorial Slides....X.md`
+- IMG 20200601 WA0024 — `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Past Questions/IMG 20200601 WA0024.md`
+- IMG 20211109 WA0104 — `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Past Questions/IMG 20211109 WA0104.md`
+- IMG 20211129 WA0020 — `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Past Questions/IMG 20211129 WA0020.md`
+- IMG 20220719 WA0022 — `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Past Questions/IMG 20220719 WA0022.md`
+- IMG 20220801 WA0001 — `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Past Questions/IMG 20220801 WA0001.md`
+- IMG 20220924 WA0003 — `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Past Questions/IMG 20220924 WA0003.md`
+- IMG 20220926 WA0016 — `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Past Questions/IMG 20220926 WA0016.md`
+- InkedIMG 20211026 WA0043 LI — `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Past Questions/InkedIMG 20211026 WA0043 LI.md`
+- InkedInkedIMG 20211026 WA0043 LI — `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Past Questions/InkedInkedIMG 20211026 WA0043 LI.md`
+- Snapchat 1328630741 — `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Past Questions/Snapchat 1328630741.md`
+- Snapchat 396835842 — `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Past Questions/Snapchat 396835842.md`
+- Snapchat 475330777 — `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Past Questions/Snapchat 475330777.md`
 - GENERAL PHYSICS II COURSE CODE: PHY102 COURSE TITLE: ELECTRICITY AND MAGNETISM — `100-level/2-second-semester/PHY 102 - General Physics II/Lecture Slides/Phy102.md`
+- BASIC SCIENCES UNIT — `100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102 CA 1.md`
+- BASIC SCIENCES UNIT PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT. SECOND CONTINUOUS ASSESSMENT — `100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102 CA 2 2022.md`
+- BASIC SCIENCES UNIT PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT. SECOND SEMESTER, 2nd CONTINUOUS ASSESSMENT: 2021/2022 ACADEMIC SESSIONS. COURSE CODE AND COURSE TITLE: PHY102 (GENERAL PHYSICS II) TIME: 40 MINUTES NAME---------------------------------------------MAT NO................................................DEPT — `100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102 CA 2.md`
+- PHY 102-IMG 20200602 WA0150 — `100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0150.md`
+- PHY 102-IMG 20200602 WA0154 — `100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0154.md`
+- PHY 102-IMG 20200602 WA0155 — `100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0155.md`
+- PHY 102-IMG 20200602 WA0156 — `100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0156.md`
+- PHY 102-IMG 20200602 WA0158 — `100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0158.md`
+- PHY 102-IMG 20200602 WA0159 — `100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0159.md`
+- PHY 102-IMG 20200602 WA0162 — `100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0162.md`
+- PHY 102-IMG 20200602 WA0163 — `100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0163.md`
+- PHY 102-IMG 20200602 WA0164 — `100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0164.md`
+- PHY 102-IMG 20200602 WA0165 — `100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0165.md`
+- PHY 102-IMG 20200602 WA0166 — `100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0166.md`
+- PHY 102-IMG 20200602 WA0167 — `100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0167.md`
+- PHY 102-IMG 20200602 WA0168 — `100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0168.md`
+- PHY 102-IMG 20200602 WA0169 — `100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0169.md`
+- PHY 102-IMG 20210913 WA0007 — `100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20210913 WA0007.md`
+- PHY 102-IMG 20210913 WA0008 — `100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20210913 WA0008.md`
+- PHY 102-IMG 20230905 WA0047 — `100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20230905 WA0047.md`
+- PHY 102-IMG 20230905 WA0048 — `100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20230905 WA0048.md`
+- PHY 102-IMG 20230905 WA0049 — `100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20230905 WA0049.md`
+- PHY 102-IMG 20230905 WA0050 — `100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20230905 WA0050.md`
+- PHY 102-WhatsApp Image 2023 06 29 At 18.01.12 — `100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-WhatsApp Image 2023 06 29 At 18.01.12.md`
+- PHY 102WhatsApp Image 2023 06 29 At 18.01.13 — `100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102WhatsApp Image 2023 06 29 At 18.01.13.md`
+- BASIC SCIENCES UNIT — `100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/Phy02 Pamo Ca2 202.md`
+- PHY 108-IMG 20230830 WA0018 — `100-level/2-second-semester/PHY 108 - Physics Practical II/Past Questions/PHY 108-IMG 20230830 WA0018.md`
+- PHY 108-IMG 20230830 WA0019 — `100-level/2-second-semester/PHY 108 - Physics Practical II/Past Questions/PHY 108-IMG 20230830 WA0019.md`
+- PHY 108-IMG 20230830 WA0020 — `100-level/2-second-semester/PHY 108 - Physics Practical II/Past Questions/PHY 108-IMG 20230830 WA0020.md`
+- PHY 108-IMG 20230830 WA0021 — `100-level/2-second-semester/PHY 108 - Physics Practical II/Past Questions/PHY 108-IMG 20230830 WA0021.md`
+- PHY 108-IMG 20230830 WA0022 — `100-level/2-second-semester/PHY 108 - Physics Practical II/Past Questions/PHY 108-IMG 20230830 WA0022.md`
+- PHY 108-IMG 20230830 WA0023 — `100-level/2-second-semester/PHY 108 - Physics Practical II/Past Questions/PHY 108-IMG 20230830 WA0023.md`
+- PHY 108-IMG 20230905 WA0033 — `100-level/2-second-semester/PHY 108 - Physics Practical II/Past Questions/PHY 108-IMG 20230905 WA0033.md`
+- PHY 108-IMG 20230905 WA0034 — `100-level/2-second-semester/PHY 108 - Physics Practical II/Past Questions/PHY 108-IMG 20230905 WA0034.md`
+- PHY 108-IMG 20230905 WA0035 — `100-level/2-second-semester/PHY 108 - Physics Practical II/Past Questions/PHY 108-IMG 20230905 WA0035.md`
+- PHY 108-QUESTIONS — `100-level/2-second-semester/PHY 108 - Physics Practical II/Past Questions/PHY 108-QUESTIONS.md`
+- BASIC SCIENCES UNIT PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT. SECOND SEMESTER ,2nd CONTINUOUS ASSESSMENT: 2021/2022 ACADEMIC SESSIONS. COURSE CODE AND COURSE TITLE: PHY108 (PRACTICAL PHYSICS II) TIME: 30 MINUTES NAME---------------------------------------------MAT NO................................................DEPT — `100-level/2-second-semester/PHY 108 - Physics Practical II/Past Questions/PHY 108.md`
 
 ### Anatomy (124)
 
@@ -4746,6 +4891,226 @@ organisms eg sponges, liver cell, humans
 
 ---
 
+<!-- 100-level/1-first-semester/BIO 101 - General Biology/Past Questions/BIO 101- 20201028 194108 Copy.md -->
+## BIO 101- 20201028 194108 Copy
+
+> Source: `BIO 101- 20201028 194108 Copy.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+d;&
+O
+&
+:\ ]\\ h}-‘l( 1!:: the reason for the action in question 16 above
+O, 1N the 13 SrafaTry VI - e - - " A= , v = .
+e \boratory your research colleague asked you the meaning of magnification.
+What's your response f
+10 One of the care of the d A 5 e S s :
+QR RICicRre of the microscope boarders on how it is placed in the cabin after use
+How 1s this done
+70, You were asked to achieve parfocal during your observation. How did you do that?
+21. Which part of the microscope 18 handled in order to switch objective lenses?
+3 Tn the course of observing plant and animal cells structure in the laboratory, you were
+given a coloured reagent. What possibly could this be?
+23, Why were you given that material in question 22 (function)
+24, What particular reagent is key for the mitotic experiment and why?
+)5, Give 3 reasons why were you given Glycerine instead of Rose Bengal for your cell
+division experiment
+06, After observing your mitotic experiment you found the figures A and D. what stages are
+they? .
+L‘___,..ﬂ———m"»m‘_j‘ l.‘i s e — i. e ~ "
+; . 7 - B e e -—*'. o ‘
+4 ) . : A.-x""".__"i' X g ,: , ¢ = }" 2 i
+4:? e : = ,“ " »’,;‘_4 3 3
+A | o
+
+27. You were given a quadrat (1m x 1m) during a field work. What was it meant for?
+
+28. In your exercise you enumerated 43 stands of Talinum triangulare at site A. Calculate
+correctly the abundance and density of this organism.
+
+29. Site B had the following counts, Panicum sp = 2, Ants =3 and Talinum sp = 4. What is
+the population density for the organisms at site B. Which site has better population size
+and better species diversity?
+
+ §
+
+---
+
+<!-- 100-level/1-first-semester/BIO 101 - General Biology/Past Questions/BIO 101- 20201028 194117 Copy.md -->
+## BIO 101- 20201028 194117 Copy
+
+> Source: `BIO 101- 20201028 194117 Copy.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+at?
+e BASIC SCIENCES UNIT
+PAMO UNIVERSITY OF MEDICAL SCIENCES
+R’ FIRST SEMESETER EXAMINATION, 2017/2018 ACADEMIC SESSION
+i BIO 101 (BASIC BIOLOGY). Instruction: Answer All Questions in Section A. TIME;: 3 hours
+SECTION A "
+1. Briefly state the highlights of the cell theory........
+2. The place of respiration in the eukaryotic organism is ........ ;
+3. Why are plant cells able to produce their food.........
+% 6. Proteins embedded m‘$;°C§;°pelw Sl GT.ldS Of'p hosphol3pid moles
+membrane are basically involved in ...........
+7. Give a title to the figure above and state the function...... :
+| 8. The rigidity and shape of a photosynthetic cell is maintained by .........
+9. Plants do not have kidney, how then do they handle their wastes? '
+10. Chloroplasts contain membrane bound sacs called _..while the fluid in it is known as ....
+11. In unicellular organisms, single cells perform all life functions dependently, true or false
+12. Name the four basic types of tissues in humans
+]13. What is an organism.....
+14. The most abundant and versatile cell types in plants are
+15. Name the vascular tissues in plant and their functions.....
+16. The leaves of plant are the key area for ......
+17. Endocrine glands are ductless, why.........
+18. Bone cells are also called .............
+19. The blood is a connective tissue made up of two key cells. Name them.
+20. Muscle tissue is mainly responsible for ......... in the body
+21. The main components of neurons are .........
+79 The central nervous system is made up of e .
+g N7 L4 e
+T, ® @
+73 Label each of the three figures and stale what level of organization each stand for
+24. Name four types of cell signaling
+75 Name the first two phases of the cell ycle and the activity during each of them
+26. State the role of the kinetochore during cell division
+27. How is it (kinetochore) different from centromerc
+1
+
+---
+
+<!-- 100-level/1-first-semester/BIO 101 - General Biology/Past Questions/BIO 101- IMG 20220509 WA0023.md -->
+## BIO 101- IMG 20220509 WA0023
+
+> Source: `BIO 101- IMG 20220509 WA0023.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+gt
+e N m—
+
+---
+
+<!-- 100-level/1-first-semester/BIO 101 - General Biology/Past Questions/BIO 101- IMG 20220509 WA0024.md -->
+## BIO 101- IMG 20220509 WA0024
+
+> Source: `BIO 101- IMG 20220509 WA0024.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+< P
+S v\\':nj' E—
+ot -
+
+---
+
+<!-- 100-level/1-first-semester/BIO 101 - General Biology/Past Questions/BIO 101- IMG 20220509 WA0025.md -->
+## BIO 101- IMG 20220509 WA0025
+
+> Source: `BIO 101- IMG 20220509 WA0025.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+10 Whatis et by the resolving pover ofhe nstrument you earlier idenified
+1. List three Iboratary safety les you pacticed in he lab
+
+---
+
+<!-- 100-level/1-first-semester/BIO 101 - General Biology/Past Questions/BIO 101-20201028 194046 Copy.md -->
+## BIO 101-20201028 194046 Copy
+
+> Source: `BIO 101-20201028 194046 Copy.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+f BASIC SCIENCES UNIT
+PAMO UNIVERSITY OF MEDICAL SCIENCES
+FIRST SEMESETER EXAMINATION, 2017/2018 ACADEMIC SESSION
+BIO 107 (B1IOLOGY PRACTICALS) TIME: 3 HOURS
+INSTRUCTION: ANSWER ALL QUESTIONS
+L. Youare provided with two specimens (A and B), use the procedure below to carry out an |
+experiment
+* Cutasmall piece of specimen A
+* Use foreeps to peel off the thin inner surface of the specimen
+¢ Putthe peeled inner surface on the middle of the slide
+* Addone or two drop of water to the specimen on the slide
+e Add a small drop of the coloured reagent to the specimen A only e
+e Gently lower the cover slip onto the slide
+e Be careful to eliminate air bubbles
+ Place the slide onto the microscope and use the coarse adjustment to focus
+e Using the second to the lowest magnification power objective lens, carefully locate and
+focus your specimen |
+¢ Draw what you see ‘
+e Repeat the procedure for specimen B
+2. Give the scientific names of the specimen used
+3. What type of specimen preparation have you made and why?
+4. State the magnification of your diagrams
+5. Draw what you see
+6. Label the three most visible parts of what you observed. '
+7. State the functions of parts mentioned in question 6 =
+8. What is the chief difference between the two specimens observed
+9. What is a microscope?
+10. Correctly Identify the type of instrument (question 9 above) before you in the laboratory
+I1. Make a sketch of the instrument you just identified before you in the laboratory
+12. Label the 3 components of the mechanical parts of your sketch diagram
+13. State the function of the parts labeled '
+14. Label the magnifying parts of the instrument you sketched
+15. Look at the instrument before you, What is the magnification of the lens where the final
+image was viewed.
+16. What do you do when you want to use the highest magnification to observe your |
+| specimen on the instrument before you
+- . A e
+
+---
+
+<!-- 100-level/1-first-semester/BIO 101 - General Biology/Past Questions/BIO 101-20201028 194128 Copy.md -->
+## BIO 101-20201028 194128 Copy
+
+> Source: `BIO 101-20201028 194128 Copy.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+28. Name all the stages that occur during mitotic division P
+- 29. Attachment of the two sides of the centromere to the same pole during cell divisionisaa =
+anomaly why? .
+30. The stage where the chromosomes align at the centre on a plane is called .t
+31. What is cytokinesis ke
+32. Cell plate is for .................. while cleavage furrow is for. ..y
+33. What stage of the cell is represented above...... E |
+34, What are somatic cells?........... ' i
+35. What is meiosis?
+36. State three distinct features of meiosis E
+37. What is crossing over and where does it OCCUT. ... ..cvveneens
+38. Prophase 1 is quite complex, list the stages involved
+39. Distinguish between genotype and phenotype........cocveueee
+- 40. In Mendels experiment, all F1 plants were tall why,
+§ 1. State Mendels Grst Jaw. .....ocoevieenviiivonni
+47. Assuming you want to advise your patients (couples) looking for a male/female child, .
+[Nlustrate sex determination with a cross as a guide. -
+4% What is evolution in relation to hereditary E
+44, The theory of natural selection best support which group of organism. 2
+T 45 Differentiate between cold blooded and warm blooded animals
+46, Give three key feature of the class Mammalia |
+. 47 Distinguish between Angiosperms and Gymnosperms |
+k. . Givetbe correct scientific name of man following binomial nomenclature .
+80, VWhat do you understand by the term heterozygous -
+b the rule of inberitance as given by Gregor Mendel
+. # piven the parental genomes as S (dominant) and sa (recessive), passing (hrough g
+40 2 gemerations according 1o Mendel using & monobybrid cross - show woeking i
+SRR T e N e R R e e BN e S R e e T 4 ¥
+
+---
+
 <!-- 100-level/1-first-semester/BIO 107 - Biology Practical/Lecture Slides/BIOLOGICAL DRAWINGS 1.md -->
 ## BIOLOGICAL DRAWINGS AIM draw biological diagrams and illustrations; and
 
@@ -5446,6 +5811,2121 @@ Dry objective should never come in contact with oil.
 At the end of every experiment, clean the lenses with lens paper.
 The scanning objective or the 4x objective should be locked in place in the revolving nose piece, the stage should be centered and objectives should be rolled up away from the stage, when the microscope is placed after use.
 When the microscope is placed in the cabin .the microscope's arm/pillar must face the opening of the cabin.
+
+---
+
+<!-- 100-level/1-first-semester/CHM 101 - General Chemistry/Past Questions/Chem C.A 1 And 2 Questions.md -->
+## 1.Calculate the weighted atomic mass of neon with the provided information
+
+> Source: `Chem C.A 1 And 2 Questions.docx` · 1 sections · text 1 · OCR 0
+
+
+## Section 1
+
+1.Calculate the weighted atomic mass of neon with the provided information
+isotope | Atomic mass | Fractional abundance
+Neon 22 | 21.99 | 0.09
+Neon 21 | 20.99 | 0.0027
+Neon 20 | 19.99 | 0.90
+2. What is the percentage mass composition of water in the compound Fe(NO3)3.9H2O
+3. What are the three methods of writing electronic configuration and write the configuration of nitrogen with each of them
+4. What are the three quantum numbers gotten from Schrodinger’s equation
+\. What are the sub-shells for l=2, l=1, l=0
+6. Define; sub atomic particles, isotopy, atomic orbital, metalloid
+
+---
+
+<!-- 100-level/1-first-semester/CHM 101 - General Chemistry/Past Questions/Chemistry QA SamuelSunny.md -->
+## ■■ CHEMISTRY Comprehensive Q&A; Study Guide PAMO University of Medical Sciences
+
+> Source: `Chemistry QA SamuelSunny.pdf` · 19 pages · text 19 · OCR 0
+
+
+## Page 1
+
+■■ CHEMISTRY
+Comprehensive Q&A; Study Guide
+PAMO University of Medical Sciences
+Department of Radiography & Radiation Sciences
+Covering: Scientific Laws · Atomic Structure · Electronic Configuration
+Quantum Mechanics · Electromagnetic Spectrum · Bohr's Model
+Stoichiometry · Periodic Table · Chemical Bonding & More
+Created by: Samuel Sunny (Sunny Ebieobari Samuel)
+PAMO University of Medical Sciences — 2025/2026 Session
+Chemistry Q&A Guide | Samuel Sunny | PAMO University Page 1
+
+## Page 2
+
+SECTION 1: SCIENTIFIC METHOD — Laws, Theories & Hypotheses
+Q1. What is a scientific law and when is a scientific law proposed?
+Answer: A scientific law is a concise statement that describes a consistent, reproducible observation
+or pattern in nature. It is proposed when sufficient, reproducible experimental data from multiple
+scientists confirm the same observation.
+■ Explanation: Think of a scientific law like a traffic rule — it tells you what happens (cars stop at red lights)
+but NOT why. Laws summarize patterns without explaining causes. They can be modified or abandoned if
+new observations disagree with them.
+■ Exam Focus: Key point: Scientific laws do NOT have the inevitability of moral or physical laws. They
+can be modified or abandoned based on new evidence.
+Q2. Distinguish between a Hypothesis, a Theory, and a Law.
+Answer: • Hypothesis: An educated guess / proposed explanation for an observation. It is testable
+and falsifiable. • Theory: A well-supported explanation backed by repeated experiments. A theory
+explains WHY something happens. • Law: A statement that describes WHAT happens consistently. It
+does not explain causes.
+■ Explanation: Memory trick: H → T → L (Hypothesis → Theory → Law). A scientist sees something →
+makes a guess (hypothesis) → tests it → if consistently correct, it becomes a theory → repeated patterns
+become laws.
+■ Exam Focus: Exam note: A hypothesis becomes a theory when supported by evidence; a law
+describes a consistent pattern. Neither automatically becomes the other — they are separate concepts.
+SECTION 2: ATOMIC THEORY & SUBATOMIC PARTICLES
+Q3. Define an atom, and name the three subatomic particles.
+Answer: An atom is the smallest unit of an element that retains its chemical properties. The three
+subatomic particles are: (1) Proton — positive charge, in nucleus; (2) Neutron — no charge, in
+nucleus; (3) Electron — negative charge, orbits nucleus.
+■ Explanation: Imagine the atom like a tiny solar system: the nucleus (protons + neutrons) is the 'sun', and
+electrons are the 'planets' orbiting around it. Protons determine the element; electrons determine reactivity.
+■ Exam Focus: Proton: +1 charge, mass ≈ 1 amu. Neutron: 0 charge, mass ≈ 1 amu. Electron: −1 charge,
+mass ≈ 1/1836 amu (negligible).
+Q4. What is atomic number and what is mass number?
+Answer: Atomic number (Z) = number of protons in an atom (= number of electrons in a neutral
+atom). Mass number (A) = number of protons + number of neutrons. Neutrons = A − Z.
+■ Explanation: Atomic number is like your student ID — it uniquely identifies the element. If Z = 11, it is
+ALWAYS Sodium (Na). Mass number tells the total 'weight' of the nucleus.
+■ Exam Focus: Formula: Neutrons = Mass number − Atomic number. For Na (Z=11, A=23): neutrons =
+23−11 = 12.
+Q5. What are isotopes?
+Answer: Isotopes are atoms of the same element (same atomic number / same number of protons)
+but with different mass numbers (different number of neutrons).
+■ Explanation: Like identical twins with different weights — same identity (element), different mass.
+Example: Carbon-12 (6p, 6n) and Carbon-14 (6p, 8n) are isotopes of Carbon.
+■ Exam Focus: Isotopes have identical chemical properties but slightly different physical properties
+(e.g., density, rate of reaction in some cases).
+Q6. Who is J.J. Thomson and what did his cathode ray experiment discover?
+Answer: J.J. Thomson (1897) used a vacuum cathode ray tube to show that: (1) Cathode rays
+consist of negatively charged particles (electrons). (2) These particles are present in ALL atoms
+Chemistry Q&A Guide | Samuel Sunny | PAMO University Page 2
+
+## Page 3
+
+regardless of the cathode material. (3) Electrons have very small mass compared to atoms. This led
+to the Plum Pudding model of the atom.
+■ Explanation: Thomson's Plum Pudding Model: He imagined the atom as a sphere of positive charge with
+electrons embedded in it — like raisins (plums) in a pudding. This was later disproved by Rutherford.
+■ Exam Focus: Thomson discovered the ELECTRON. Remember: year = 1897, experiment = cathode ray
+tube, conclusion = electrons are universal subatomic particles.
+Q7. Describe Rutherford's gold foil experiment and its conclusions.
+Answer: Rutherford fired alpha (α) particles at a thin gold foil surrounded by a zinc sulphide screen.
+Observations: (1) Most α-particles passed straight through → most of the atom is empty space. (2)
+Some were slightly deflected → positive charge is unevenly distributed. (3) A few bounced back at
+nearly 180° → a tiny, dense, positively-charged nucleus exists. Conclusion: Atom has a tiny, dense,
+positively-charged nucleus; electrons orbit at a distance.
+■ Explanation: Imagine firing bullets at a box of cotton wool — most go through, but a very few hit a tiny
+steel ball inside and bounce back. That steel ball is the nucleus!
+■ Exam Focus: Rutherford's model limitation: Could NOT explain why electrons don't spiral into the
+nucleus (according to classical physics, an accelerating charge should lose energy and collapse). This
+was addressed by Bohr.
+Q8. What are the three key definitions: Matter, Element, Molecule, Compound, Mixture?
+Answer: • Matter: Anything that has mass and occupies space. • Element: A pure substance made of
+only one type of atom (cannot be broken down chemically). • Molecule: Two or more atoms bonded
+together (e.g., O■, H■O). • Compound: A pure substance with two or more DIFFERENT elements
+chemically combined in fixed ratios (e.g., NaCl, H■O). • Mixture: Two or more substances physically
+combined (NOT chemically bonded), can be separated by physical means.
+■ Explanation: Compound vs Mixture: Water (H■O) is a compound — always 2H + 1O. Salt water is a
+mixture — varying amounts of NaCl in H■O, separable by evaporation.
+■ Exam Focus: Elements: pure, single-type atom. Compound: chemically bonded, fixed ratio, different
+elements. Mixture: physically combined, variable ratio, separable.
+SECTION 3: ELECTRONIC CONFIGURATION
+Q9. What is electron configuration and state the three rules governing it.
+Answer: Electron configuration is the arrangement of electrons in the orbitals/energy levels of an
+atom. The three rules are: (1) Aufbau Principle: Electrons fill orbitals from lowest to highest energy (1s
+→ 2s → 2p → 3s → 3p → 4s → 3d…) (2) Pauli Exclusion Principle: No two electrons in the same
+orbital can have the same set of four quantum numbers. Each orbital holds max 2 electrons with
+opposite spins. (3) Hund's Rule: Electrons fill degenerate (same energy) orbitals one at a time before
+pairing up.
+■ Explanation: Aufbau = 'building up' in German. Think of it like filling seats in a cinema: fill the front rows
+(lowest energy) first, then go up. Hund's rule = 'bus rule' — every seat gets one person before anyone
+doubles up.
+■ Exam Focus: Order of filling: 1s² 2s² 2p■ 3s² 3p■ 4s² 3d¹■ 4p■ 5s² 4d¹■ ...
+Q10. Write the electronic configuration of the following elements: Na (11), Mg (12), Al (13), P (15),
+Cl (17), K (19), Ca (20).
+Answer: Na (11): 1s² 2s² 2p■ 3s¹ Mg (12): 1s² 2s² 2p■ 3s² Al (13): 1s² 2s² 2p■ 3s² 3p¹ P (15): 1s² 2s²
+2p■ 3s² 3p³ Cl (17): 1s² 2s² 2p■ 3s² 3p■ K (19): 1s² 2s² 2p■ 3s² 3p■ 4s¹ Ca (20): 1s² 2s² 2p■ 3s²
+3p■ 4s²
+■ Explanation: The noble gas shorthand (abbreviated notation): Na = [Ne] 3s¹. [Ne] represents 1s² 2s² 2p■.
+This shorthand saves time in exams.
+■ Exam Focus: Valence shell number = Period number. Valence electrons = Group number. For Na
+(Period 3, Group 1): valence shell = 3, valence electrons = 1.
+Q11. Write the electron configurations of ions: O²■, Na■, Al³■.
+Chemistry Q&A Guide | Samuel Sunny | PAMO University Page 3
+
+## Page 4
+
+Answer: O²■: O has Z=8. Gains 2 electrons → 10 electrons total. Configuration: 1s² 2s² 2p■ (same
+as Neon) Na■: Na has Z=11. Loses 1 electron → 10 electrons total. Configuration: 1s² 2s² 2p■ (same
+as Neon) Al³■: Al has Z=13. Loses 3 electrons → 10 electrons total. Configuration: 1s² 2s² 2p■ (same
+as Neon)
+■ Explanation: Ions formed by gaining electrons are called ANIONS (negative). Ions formed by losing
+electrons are called CATIONS (positive). O²■, Na■, and Al³■ are all isoelectronic — same electron config as
+Ne (10 electrons).
+■ Exam Focus: For cations: subtract electrons from the outer shell first. For anions: add electrons to the
+next available subshell.
+Q12. Write the electron configuration of element with atomic number 13. Suggest its period and
+group number.
+Answer: Al (Z=13): 1s² 2s² 2p■ 3s² 3p¹ Period: The highest principal quantum number (n) used = 3,
+so it is in Period 3. Group: It has 3 valence electrons (3s² 3p¹), so it is in Group 13 (Group IIIA).
+■ Explanation: Rule: Period number = number of the highest occupied shell. Group number = number of
+valence electrons (for main group elements).
+Q13. What are valence electrons and core electrons?
+Answer: Valence electrons: Electrons in the outermost (valence) shell of an atom. They determine
+chemical reactivity and bonding. Core electrons: All electrons NOT in the valence shell. They are the
+'inner' electrons between the nucleus and the valence shell.
+■ Explanation: For Na (1s² 2s² 2p■ 3s¹): The 3s¹ electron is the valence electron. The 1s² 2s² 2p■ = 10
+electrons are core electrons. Valence electrons are the ones involved in chemical bonding.
+■ Exam Focus: The number of valence electrons = Group number (for main group). Noble gases have 8
+valence electrons (except He = 2) → very stable (Octet rule).
+Q14. What is orbital notation (spdf notation) and how do you graphically represent electronic
+configuration?
+Answer: Orbital notation uses boxes (orbitals) with arrows to show electron spin. Each box = 1
+orbital. ↑ = spin up (ms = +½), ↓ = spin down (ms = −½). A filled orbital = ↑↓. Example for Carbon
+(Z=6): 1s: [↑↓] 2s: [↑↓] 2p: [↑][↑][ ] showing Hund's rule — 2p electrons fill separately before pairing.
+■ Explanation: Orbital box diagrams visually show Hund's rule in action. For p-orbitals (which hold up to 6
+electrons in 3 sub-orbitals), each sub-orbital gets 1 electron before any gets 2.
+■ Exam Focus: For Chromium (Cr, Z=24): Expected config is [Ar] 3d■ 4s², but actual is [Ar] 3d■ 4s¹ —
+because half-filled 3d is more stable. This is a key exception!
+SECTION 4: QUANTUM NUMBERS
+Q15. What are quantum numbers? List all four and describe each.
+Answer: Quantum numbers describe the state and position of an electron in an atom. There are four:
+(1) Principal Quantum Number (n): Describes the main energy level/shell. n = 1, 2, 3, 4... (2) Angular
+Momentum/Azimuthal Quantum Number (l): Describes the subshell/shape of orbital. l = 0 to (n−1). l=0
+→ s, l=1 → p, l=2 → d, l=3 → f. (3) Magnetic Quantum Number (ml): Describes orientation of orbital in
+space. ml = −l to +l. (4) Spin Quantum Number (ms): Describes electron spin. ms = +½ (spin up) or
+−½ (spin down).
+■ Explanation: Think of it like an address: n = country, l = state, ml = city, ms = apartment number. No two
+electrons can have the exact same full address (Pauli Exclusion Principle).
+■ Exam Focus: For n=3: l can be 0, 1, 2 (subshells s, p, d). ml for l=2 (d orbital) ranges from −2 to +2 (5
+values). Total orbitals in n=3 shell = n² = 9.
+Q16. State Heisenberg's Uncertainty Principle.
+Answer: It is impossible to simultaneously determine both the exact position and the exact
+momentum (or velocity) of an electron. Mathematically: ∆x · ∆p ≥ h/4π, where ∆x = uncertainty in
+position, ∆p = uncertainty in momentum, h = Planck's constant.
+Chemistry Q&A Guide | Samuel Sunny | PAMO University Page 4
+
+## Page 5
+
+■ Explanation: The more precisely you know WHERE an electron is, the less precisely you can know HOW
+FAST it is moving, and vice versa. This is why we use 'orbitals' (probability regions) rather than fixed 'orbits'.
+■ Exam Focus: Heisenberg's principle was key to the development of quantum mechanics and replaced
+Bohr's fixed circular orbit model with probability clouds (orbitals).
+Q17. What is an atomic orbital?
+Answer: An atomic orbital is a region in space around the nucleus of an atom where there is the
+highest probability of finding an electron. It is described by quantum numbers n, l, and ml.
+■ Explanation: Orbitals are NOT fixed paths. They are 3D probability clouds. s-orbitals are spherical;
+p-orbitals are dumbbell-shaped; d-orbitals have clover-leaf shapes. The orbital represents where the electron
+spends ~90-95% of its time.
+■ Exam Focus: Types: s (1 orbital), p (3 orbitals), d (5 orbitals), f (7 orbitals). Capacities: s=2e, p=6e,
+d=10e, f=14e.
+SECTION 5: NEIL BOHR'S MODEL & HYDROGEN ATOM
+Q18. Briefly explain Neil Bohr's history, achievements, and his model of the hydrogen atom.
+Answer: Niels Bohr (1885–1962) was a Danish physicist who proposed the Bohr model in 1913. He
+built on Planck's quantum theory and Rutherford's nuclear model. Key postulates: (1) Electrons orbit
+the nucleus in fixed circular paths called 'stationary states' or 'orbits' with specific energy levels. (2)
+Electrons do not radiate energy while in these orbits. (3) Electrons can jump to a higher energy level
+by absorbing energy (excitation/absorption) or fall to a lower level by emitting energy as light
+(emission). (4) The energy of each orbit is quantized: En = −2.179×10■¹■ / n² Joules.
+■ Explanation: Bohr used Planck's idea that energy is quantized to explain why hydrogen emits only
+specific colors of light (spectral lines). His model was like stairs — electrons can only be on a step, never
+between steps.
+■ Exam Focus: Bohr won the Nobel Prize in Physics in 1922. His model works perfectly for hydrogen but
+fails for multi-electron atoms.
+Q19. Explain excitation, absorption, and emission in the context of Bohr's model.
+Answer: • Excitation: When an electron absorbs energy and jumps from a lower energy level (n_i) to
+a higher energy level (n_f). • Absorption: The process of absorbing photons of specific energies;
+produces dark lines in an absorption spectrum. • Emission: When an excited electron falls back to a
+lower energy level, releasing a photon of light; produces bright lines in an emission spectrum. Energy
+change: ∆E = −2.179×10■¹■ (1/n_f² − 1/n_i²) Joules
+■ Explanation: Absorption spectrum = dark lines on a rainbow background (light is absorbed). Emission
+spectrum = bright colored lines on a dark background (light is emitted). Each element has a unique spectral
+'fingerprint'.
+■ Exam Focus: Energy released (emission): negative ∆E. Energy absorbed (excitation): positive ∆E. The
+magnitude is the same; only direction differs.
+Q20. What are the spectral series for hydrogen? Where does each series terminate?
+Answer: • Lyman Series: Electron transitions TO n=1 (ground state). Region: Ultraviolet (UV). •
+Balmer Series: Electron transitions TO n=2. Region: Visible light (ROYGBV). • Paschen Series:
+Electron transitions TO n=3. Region: Infrared (IR). • Brackett Series: Electron transitions TO n=4.
+Region: Infrared. • Pfund Series: Electron transitions TO n=5. Region: Far Infrared.
+■ Explanation: Memory: L-B-P-B-P → Lyman (UV), Balmer (Visible), Paschen (IR). The Balmer series is the
+only one visible to the naked eye — it gives hydrogen its characteristic pink/red glow in discharge tubes.
+■ Exam Focus: The series terminates at the lowest n it can reach. Lyman terminates at n=1, Balmer at
+n=2, Paschen at n=3.
+Q21. Calculate ∆E level if n_i = 3 and n_f = 1 (electron falls from n=3 to n=1).
+Answer: Using: ∆E = −2.179×10■¹■ (1/n_f² − 1/n_i²) = −2.179×10■¹■ (1/1² − 1/3²) = −2.179×10■¹■
+(1 − 1/9) = −2.179×10■¹■ (8/9) = −2.179×10■¹■ × 0.8889 = −1.936×10■¹■ J The negative sign
+indicates energy is RELEASED (emission).
+Chemistry Q&A Guide | Samuel Sunny | PAMO University Page 5
+
+## Page 6
+
+■ Explanation: The formula gives a NEGATIVE value when n_f < n_i (electron falls down = emission).
+Positive value when n_f > n_i (electron jumps up = absorption). Always check the sign!
+■ Exam Focus: ∆E = −2.179×10■¹■ (1/n_f² − 1/n_i²). Common exam trap: make sure which is n_i (initial)
+and n_f (final).
+Q22. Calculate ∆E if n_i = 2 and n_f = 3.
+Answer: ∆E = −2.179×10■¹■ (1/3² − 1/2²) = −2.179×10■¹■ (1/9 − 1/4) = −2.179×10■¹■ (0.1111 −
+0.25) = −2.179×10■¹■ × (−0.1389) = +3.025×10■¹■ J Positive ∆E = energy is ABSORBED
+(excitation, n_f > n_i).
+■ Explanation: Electron going UP (from n=2 to n=3) requires energy input — like climbing stairs, you need
+energy. Positive ∆E confirms absorption.
+SECTION 6: PLANCK'S HYPOTHESIS & ELECTROMAGNETIC
+SPECTRUM
+Q23. State Planck's Quantum Hypothesis and Planck's constant.
+Answer: Planck's Quantum Hypothesis (1900): Energy is not emitted or absorbed continuously but in
+discrete packets called 'quanta' (singular: quantum) or photons. The energy of one quantum is: E =
+hν, where h = Planck's constant = 6.626×10■³■ J·s, and ν (nu) = frequency of radiation.
+■ Explanation: Before Planck, scientists thought energy was like water — you could have ANY amount.
+Planck showed it's more like coins — you can only have whole coin amounts. This revolutionized physics
+and chemistry.
+■ Exam Focus: E = hν is one of the most important equations in chemistry. Also: E = hc/λ where c =
+speed of light (3×10■ m/s) and λ = wavelength.
+Q24. What are wavelength, frequency, and amplitude? State the relationship between
+wavelength and frequency.
+Answer: • Wavelength (λ): The distance between two successive crests (or troughs) of a wave. Unit:
+meters (m), nanometers (nm). • Frequency (ν): The number of wave cycles passing a point per
+second. Unit: Hz (s■¹). • Amplitude: The height of the wave from its rest position to the crest. It
+determines the INTENSITY (brightness) of light. Relationship: c = λν → ν = c/λ (frequency and
+wavelength are INVERSELY proportional at constant speed c = 3×10■ m/s).
+■ Explanation: Think of waves in a pool: wavelength = distance between ripples; frequency = how fast
+ripples are created; amplitude = height of the waves. For light: shorter wavelength = higher frequency =
+higher energy.
+■ Exam Focus: c = λν. λ and ν are inversely related: longer λ → lower ν → lower energy. Shorter λ →
+higher ν → higher energy.
+Q25. What are the regions of the electromagnetic spectrum? Give their approximate
+wavelength/frequency ranges and uses.
+Answer: From longest wavelength (lowest energy) to shortest (highest energy): 1. Radio waves
+(ELF/Radio): λ > 1 m. Uses: radio/TV broadcasting. 2. Microwaves: λ ~ 1mm–1m. Uses: microwave
+ovens, radar, mobile phones. 3. Infrared (IR): λ ~ 700nm–1mm. Uses: thermal imaging, remote
+controls, night vision. 4. Visible light (ROYGBV): λ ~ 400–700 nm. Uses: human vision; R=700nm,
+V=400nm. 5. Ultraviolet (UV): λ ~ 10–400nm. Uses: sterilization, detecting forged documents,
+sunbeds. 6. X-rays: λ ~ 0.01–10nm. Uses: medical imaging, bone scans, security scanners. 7.
+Gamma (γ) rays: λ < 0.01nm. Uses: cancer treatment, sterilizing medical equipment.
+■ Explanation: Mnemonic: CGIMRXG (from your notes) = Cosmic, Gamma, Infrared, Microwave, Radio,
+X-ray, but organized as: Radio → Microwave → IR → Visible → UV → X-ray → Gamma.
+■ Exam Focus: Visible spectrum ROYGBV: Red (longest λ, lowest ν, lowest energy) to Violet (shortest λ,
+highest ν, highest energy). X-rays and gamma rays are most dangerous due to high energy.
+Q26. What are the colors of the visible spectrum? Compare red and violet light in terms of
+frequency and wavelength.
+Chemistry Q&A Guide | Samuel Sunny | PAMO University Page 6
+
+## Page 7
+
+Answer: Colors (ROYGBV): Red, Orange, Yellow, Green, Blue, Violet. Red light: λ ≈ 700nm (longest
+visible wavelength), lowest frequency in visible range, lowest energy. Violet light: λ ≈ 400nm (shortest
+visible wavelength), highest frequency in visible range, highest energy. Since λ = c/ν: longer
+wavelength → lower frequency. Red has the longest λ so it has the LOWEST ν, and violet has the
+shortest λ so it has the HIGHEST ν.
+■ Explanation: Red = relaxed/slow (low frequency). Violet = vigorous/fast (high frequency). ROY G BIV is
+the order from low energy to high energy — same as increasing frequency, decreasing wavelength.
+■ Exam Focus: Increasing frequency in visible spectrum (left to right): R → O → Y → G → B → V. Use <
+symbol: ν_red < ν_orange < ν_yellow < ν_green < ν_blue < ν_violet.
+Q27. Calculate the frequency of light whose wavelength is 590 nanometers.
+Answer: Given: λ = 590 nm = 590×10■■ m = 5.90×10■■ m; c = 3×10■ m/s Formula: ν = c/λ ν =
+(3×10■) / (5.90×10■■) ν = 5.08×10¹■ Hz Answer: ν ≈ 5.08×10¹■ Hz (visible light — yellow/orange
+region)
+■ Explanation: 590 nm is in the yellow-orange region of visible light. The sun appears yellow partly because
+of its strong emission near this wavelength.
+Q28. Calculate the energy in joules of violet light that has a frequency of 6.15×10¹■ s■¹.
+Answer: Given: ν = 6.15×10¹■ Hz; h = 6.626×10■³■ J·s Formula: E = hν E = (6.626×10■³■) ×
+(6.15×10¹■) E = 4.075×10■¹■ J per photon Answer: E ≈ 4.08×10■¹■ J
+■ Explanation: This is the energy of a single photon of violet light. To find energy per mole, multiply by
+Avogadro's number (6.022×10²³): E = 4.08×10■¹■ × 6.022×10²³ ≈ 245,700 J/mol = 245.7 kJ/mol.
+Q29. Calculate the energy in joules per photon of a microwave that has a frequency of 2.39×10¹■
+s■¹.
+Answer: Given: ν = 2.39×10¹■ Hz; h = 6.626×10■³■ J·s E = hν = (6.626×10■³■)(2.39×10¹■) E =
+1.584×10■²³ J per photon
+■ Explanation: Compare: microwave photon (1.58×10■²³ J) is FAR less energetic than a violet photon
+(4.08×10■¹■ J). This is why microwaves heat food gradually rather than causing radiation damage.
+Q30. Calculate the energy in joules per photon of ultraviolet light with a wavelength of 235 nm.
+Answer: Given: λ = 235 nm = 2.35×10■■ m; c = 3×10■ m/s; h = 6.626×10■³■ J·s First: ν = c/λ =
+(3×10■)/(2.35×10■■) = 1.277×10¹■ Hz Then: E = hν = (6.626×10■³■)(1.277×10¹■) = 8.46×10■¹■ J
+per photon Or directly: E = hc/λ = (6.626×10■³■ × 3×10■)/(2.35×10■■) = 8.46×10■¹■ J
+■ Explanation: UV light is about 10 times more energetic than visible light — this is why UV radiation
+causes sunburn and DNA damage. Sunscreen absorbs UV photons before they can damage skin cells.
+Q31. A laser produces red light of 632.8 nm. Calculate the energy in kilojoules of one mole of
+photons.
+Answer: Given: λ = 632.8 nm = 6.328×10■■ m ν = c/λ = (3×10■)/(6.328×10■■) = 4.742×10¹■ Hz E
+per photon = hν = (6.626×10■³■)(4.742×10¹■) = 3.141×10■¹■ J E per mole = 3.141×10■¹■ ×
+6.022×10²³ = 189,100 J/mol = 189.1 kJ/mol
+■ Explanation: The mole concept bridges single-photon scale to lab scale. One mole of red photons carries
+~189 kJ — enough energy to drive certain chemical reactions.
+Q32. Calculate the frequency of radiation whose energy per mole is 200 kJ/mol.
+Answer: Given: E per mole = 200 kJ/mol = 200,000 J/mol E per photon = 200,000 / 6.022×10²³ =
+3.322×10■¹■ J Using E = hν: ν = E/h = 3.322×10■¹■ / 6.626×10■³■ ν = 5.01×10¹■ Hz Answer: ν ≈
+5.01×10¹■ Hz (visible light range — green region)
+■ Explanation: Reverse calculation: start from molar energy, divide by Avogadro's number to get energy per
+photon, then divide by h to get frequency.
+SECTION 7: PERIODIC TABLE & ATOMIC PROPERTIES
+Q33. What is the Periodic Table and state the Periodic Law.
+Answer: The Periodic Table is a tabular arrangement of all known elements organized by increasing
+atomic number. Periods (rows) and Groups (columns) organize elements with similar properties.
+Chemistry Q&A Guide | Samuel Sunny | PAMO University Page 7
+
+## Page 8
+
+Periodic Law: The physical and chemical properties of elements are periodic functions of their atomic
+numbers. Elements in the same GROUP have similar chemical properties and the same number of
+valence electrons.
+■ Explanation: Mendeleev arranged elements by atomic mass; the modern periodic table uses atomic
+number (Moseley, 1913). The law means properties 'repeat' with regularity — like a pattern or cycle.
+■ Exam Focus: Groups (vertical columns) have similar properties. Periods (horizontal rows) show
+gradual property changes across. Group 1 = Alkali Metals, Group 17 = Halogens, Group 18 = Noble
+Gases.
+Q34. Define atomic radius. How does it vary across a period and down a group?
+Answer: Atomic radius is half the distance between the nuclei of two identical atoms (e.g., metallic
+radius for metals, covalent radius for nonmetals). • Across a period (left to right): Atomic radius
+DECREASES — more protons added but electrons in same shell → stronger nuclear pull → smaller
+atom. • Down a group (top to bottom): Atomic radius INCREASES — new shells added → electrons
+farther from nucleus → larger atom.
+■ Explanation: Imagine the nucleus as a magnet. Going across a period = more protons = stronger magnet
+= electrons pulled in tighter = smaller. Going down a group = more electron shells = electrons farther away =
+bigger atom.
+■ Exam Focus: Li > Na > K (going down Group 1 = bigger). Li < Na is WRONG — Li is SMALLER. Across
+Period 2: Li > Be > B > C > N > O > F.
+Q35. Define ionization energy. How does it vary across periods and down groups?
+Answer: Ionization energy (IE) is the minimum energy required to remove the most loosely bound
+electron from an isolated gaseous atom in its ground state. First IE: M(g) → M■(g) + e■ • Across a
+period (left to right): IE generally INCREASES — smaller atomic radius, stronger nuclear attraction →
+harder to remove electron. • Down a group (top to bottom): IE DECREASES — larger atomic radius,
+more electron shielding → easier to remove electron. IE also increases from top to bottom in the
+right-to-left direction (bottom-left = lowest IE → alkali metals).
+■ Explanation: Ionization energy is like the 'grip' of the nucleus on its outer electrons. Fluorine (small atom,
+many protons) has a very strong grip. Francium (large atom, many shielding layers) has weak grip.
+■ Exam Focus: Noble gases have the highest IE in each period. Alkali metals (Group 1) have the lowest
+IE in each period. Exceptions: IE(Be) > IE(B) and IE(N) > IE(O) due to orbital stability.
+Q36. What is electron affinity?
+Answer: Electron affinity (EA) is the energy change when a neutral gaseous atom gains one electron
+to form a negative ion (anion): X(g) + e■ → X■(g) + energy. Electron affinity generally increases
+(becomes more negative/more exothermic) from left to right across a period and decreases going
+down a group.
+■ Explanation: Electron affinity measures how much an atom 'wants' an extra electron. Halogens (Group
+17) have very high electron affinity — they desperately want one more electron to complete their octet. Noble
+gases have essentially zero EA (already full).
+■ Exam Focus: High electron affinity = atom strongly attracts electrons = more nonmetallic. Fluorine
+and Chlorine have the highest electron affinities.
+Q37. What is electronegativity and how does it vary across the periodic table?
+Answer: Electronegativity is the ability of an atom in a molecule to attract shared (bonding) electrons
+toward itself. Measured on Pauling scale (F = 4.0, highest). • Increases across a period (left to right). •
+Decreases down a group (top to bottom). Most electronegative: F > O > N > Cl.
+■ Explanation: Electronegativity is like a 'tug of war' for shared electrons. In H-F bond, fluorine pulls the
+electrons much more strongly toward itself — this makes the bond polar.
+■ Exam Focus: Know the trend: increases left→right, increases bottom→top. F is the most
+electronegative element (4.0). Fr is the least electronegative metal.
+Q38. Define and compare: metals, nonmetals, metalloids (semimetals), and noble gases.
+Answer: • Metals (left/center of periodic table): Good conductors of heat/electricity, lustrous (shiny),
+malleable, ductile, tend to LOSE electrons (form cations). Examples: Na, Fe, Cu, Au. • Nonmetals
+(top right of periodic table): Poor conductors, tend to GAIN electrons (form anions). Examples: O, N,
+Cl, S. • Metalloids/Semimetals (staircase border): Have properties of both metals and nonmetals.
+Chemistry Q&A Guide | Samuel Sunny | PAMO University Page 8
+
+## Page 9
+
+Used in semiconductors. Examples: Si, Ge, As, Sb. • Noble gases (Group 18): Extremely stable, full
+outer shells (8 electrons), almost zero reactivity. Examples: He, Ne, Ar, Kr.
+■ Explanation: Think of the periodic table like a neighbourhood: metals live on the left (social, easily give
+things away — electrons). Nonmetals live on the right (greedy, take electrons). Metalloids live on the border
+(both tendencies). Noble gases live in a gated community (don't react with anyone).
+■ Exam Focus: Alkali metals (Group 1): Most reactive metals, 1 valence electron. Halogens (Group 17):
+Most reactive nonmetals, 7 valence electrons. Noble gases (Group 18): Most stable, 8 valence electrons
+(He has 2).
+Q39. What is ionic radius and how does it compare to atomic radius?
+Answer: Ionic radius is the radius of an atom when it has formed an ion. • Cations (positive ions,
+M■): SMALLER than the parent atom — electrons removed from outer shell, remaining electrons
+pulled closer by same nucleus. • Anions (negative ions, X■): LARGER than the parent atom — extra
+electrons added → increased electron-electron repulsion → atom expands. Example: Na atom > Na■
+(cation is smaller); Cl atom < Cl■ (anion is larger).
+■ Explanation: Sodium loses its outer shell entirely when it forms Na■ — like losing your backpack, you
+become 'smaller'. Chlorine gaining an electron is like packing an extra item — it gets 'bigger' due to electron
+repulsion.
+■ Exam Focus: Na is in Period 3 (3 shells). Na■ loses the 3rd shell → becomes Period 2-sized. Na■ has
+fewer electrons than Na despite same protons → stronger pull on remaining electrons → smaller radius.
+Q40. What is the atomic mass unit (amu)? Why is carbon-12 used as the standard?
+Answer: The atomic mass unit (1 amu or 1 u) is defined as exactly 1/12th the mass of one carbon-12
+atom. 1 amu = 1.6605×10■²■ g. Carbon-12 is used as the standard because: (1) Carbon is abundant
+and stable. (2) Carbon-12 has exactly 6 protons and 6 neutrons — a round, even number. (3) Carbon
+chemistry is central to all life. (4) It provides a reproducible, accurate reference that all other atomic
+masses are measured against.
+■ Explanation: Before C-12, oxygen-16 was the standard (but this caused confusion because chemists and
+physicists used slightly different versions). In 1961, C-12 became the universal standard.
+■ Exam Focus: Relative atomic mass = (average mass of one atom of element) / (1/12 × mass of one
+C-12 atom). The amu of C-12 is 1.6605×10■²■ g.
+SECTION 8: MAGNETIC PROPERTIES OF ATOMS
+Q41. Define and distinguish: diamagnetism, paramagnetism, and ferromagnetism.
+Answer: • Diamagnetism: Property of atoms/ions with ALL electrons PAIRED. Diamagnetic
+substances are weakly REPELLED by magnetic fields. All electrons in a diamagnetic atom cancel
+each other's magnetic moment. • Paramagnetism: Property of atoms/ions with one or more
+UNPAIRED electrons. Paramagnetic substances are weakly ATTRACTED to magnetic fields. •
+Ferromagnetism: A special, much stronger form of magnetism found in certain metals (Fe, Co, Ni)
+where unpaired electron spins align collectively in 'domains', creating a permanent magnet.
+■ Explanation: Para = 'alongside' (attracted). Dia = 'across/through' (repelled). Think: if electrons are like
+couples at a party — all paired up (diamagnetic) = no dance partners needed. Unpaired (paramagnetic) =
+looking for a partner → responds to a magnetic 'invitation'. Ferromagnetic = the entire dance floor moves in
+the SAME direction.
+■ Exam Focus: Identify by counting unpaired electrons: O■ (has 2 unpaired electrons) = paramagnetic.
+Ne (all paired) = diamagnetic. Fe metal = ferromagnetic.
+Q42. Between Fe²■ (Iron II) and Fe³■ (Iron III), which is more ferromagnetic and why?
+Answer: Fe (Z=26): Full configuration: [Ar] 3d■ 4s² Fe²■: Loses 2 electrons (from 4s first): [Ar] 3d■
+→ 4 unpaired electrons in 3d. Fe³■: Loses 3 electrons (2 from 4s, 1 from 3d): [Ar] 3d■ → 5 unpaired
+electrons in 3d. Fe³■ has MORE unpaired electrons (5 vs 4), so Fe³■ is MORE
+paramagnetic/ferromagnetic.
+■ Explanation: More unpaired electrons = more magnetic moment = stronger response to magnetic fields.
+Each unpaired electron acts like a tiny magnet. Fe³■ has 5 tiny magnets all pointing different directions but
+Chemistry Q&A Guide | Samuel Sunny | PAMO University Page 9
+
+## Page 10
+
+alignable — stronger overall.
+■ Exam Focus: Key rule: When transition metals form ions, they lose 4s electrons FIRST, then 3d
+electrons.
+Q43. Write the electronic configurations and orbital diagrams of Scandium (Sc, Z=21) and Zinc
+(Zn, Z=30). State which is paramagnetic and which is diamagnetic.
+Answer: Scandium (Z=21): [Ar] 3d¹ 4s² → 3d orbital: [↑][ ][ ][ ][ ] → 1 unpaired electron →
+PARAMAGNETIC Zinc (Z=30): [Ar] 3d¹■ 4s² → 3d orbital: [↑↓][↑↓][↑↓][↑↓][↑↓] → 0 unpaired
+electrons → DIAMAGNETIC
+■ Explanation: Sc has one lone electron in the 3d, making it paramagnetic. Zn has a completely filled 3d
+subshell — no unpaired electrons — diamagnetic.
+■ Exam Focus: Transition metals with completely filled or empty d subshells tend to be diamagnetic.
+Most transition metals are paramagnetic because of partially filled d orbitals.
+SECTION 9: QUANTUM MECHANICS & WAVE MECHANICS
+Q44. Explain the wave nature of light.
+Answer: Light behaves as a transverse electromagnetic wave. It consists of oscillating electric and
+magnetic fields perpendicular to each other and to the direction of propagation. Properties:
+wavelength (λ), frequency (ν), amplitude, and speed (c = 3×10■ m/s in vacuum). Wave equation: c =
+λν.
+■ Explanation: Light waves don't need a medium to travel (unlike sound waves) — they can travel through a
+vacuum. This explains how sunlight reaches Earth through outer space.
+Q45. What is the dual nature of light?
+Answer: The dual nature of light means light behaves BOTH as a wave AND as a particle (photon)
+depending on the experiment. Wave behavior: diffraction, interference, polarization. Particle behavior:
+photoelectric effect (photons ejecting electrons from a material). This was established in the early
+20th century by Planck, Einstein, and others.
+■ Explanation: Like the old story of blind men and an elephant — each touching different parts and getting a
+different 'truth'. Light is both: it shows wave properties in some experiments and particle properties in others.
+This is quantum duality.
+■ Exam Focus: Photoelectric effect (Einstein, 1905): UV light hits a metal surface → electrons are
+ejected. This ONLY works if light is treated as particles (photons) with minimum energy. Einstein won
+the Nobel Prize for this.
+Q46. What is the photoelectric effect?
+Answer: The photoelectric effect is the phenomenon where electrons are ejected from a material's
+surface when electromagnetic radiation (usually UV or visible light) of sufficient frequency strikes it.
+Condition: The photon's frequency must be ≥ the threshold frequency (minimum frequency needed to
+eject an electron). Energy of ejected electron = E_photon − Work function = hν − φ.
+■ Explanation: It's like a ball (photon) hitting a pin (electron) in a bowling game. Only a ball (photon) with
+enough energy/frequency can knock out the pin (electron). A slow ball (low frequency), no matter how many
+you throw, won't knock it out.
+■ Exam Focus: The reverse of the photoelectric effect: when electrons hit a material and EMIT light —
+this is seen in X-ray generation (electrons hit metal target → X-rays emitted).
+Q47. What did Erwin Schrödinger do? What does the wave function represent?
+Answer: Erwin Schrödinger (1926) developed the wave mechanical model of the atom. He replaced
+Bohr's fixed circular orbits with mathematical wave functions (ψ). The wave function (ψ) itself has no
+direct physical meaning, but ψ² (probability density) gives the probability of finding an electron at a
+particular point in space. This led to the concept of 'orbitals' as probability clouds rather than fixed
+paths.
+■ Explanation: Schrödinger treated electrons as standing waves around the nucleus — like a guitar string
+vibrating in different modes. His equation describes all allowed wave patterns (orbitals). Quantum mechanics
+Chemistry Q&A Guide | Samuel Sunny | PAMO University Page 10
+
+## Page 11
+
+speaks only about the PROBABILITY of finding electrons in certain regions.
+■ Exam Focus: Key distinction: Bohr → fixed orbits (like planet paths). Schrödinger/Quantum
+mechanics → orbitals (probability clouds where electron is LIKELY to be, ~90-95% of the time).
+Q48. What is quantum mechanics (wave mechanics)?
+Answer: Quantum mechanics (QM) is the branch of physics that describes the behavior of matter
+and energy at the atomic and subatomic scale. It is based on the principles that: (1) Energy is
+quantized (Planck). (2) Light and matter have dual wave-particle nature (de Broglie, Einstein). (3) It is
+impossible to simultaneously know exact position and momentum of a particle (Heisenberg). (4)
+Electrons are described by wave functions (Schrödinger). QM only speaks about the PROBABILITY
+of finding electrons in certain regions.
+■ Explanation: Quantum mechanics replaced classical (Newtonian) mechanics at the atomic scale. In
+classical mechanics, you can exactly track a ball's position and speed. In QM, you can only talk about
+probability distributions — this is not a limitation of measurement tools but a fundamental property of nature.
+SECTION 10: STOICHIOMETRY
+Q49. What is stoichiometry and what are its uses?
+Answer: Stoichiometry is the branch of chemistry that deals with the quantitative relationship
+between reactants and products in a chemical reaction, based on the law of conservation of mass.
+Uses: (1) Calculating how much product can be made from given reactants. (2) Determining how
+much reactant is needed. (3) Finding the limiting reagent. (4) Calculating percentage yield. (5)
+Preparing solutions of known concentration.
+■ Explanation: Stoichiometry is like a recipe: if a recipe (balanced equation) calls for 2 cups of flour per 1
+egg, and you have 4 cups of flour and 3 eggs — the flour is your 'limiting reagent' (only enough for 2 eggs
+worth). Stoichiometry does this math for chemistry.
+■ Exam Focus: Always start with a balanced equation. Use molar ratios from the coefficients to convert
+between moles of different substances.
+Q50. What is a limiting reagent and why is it important?
+Answer: The limiting reagent (limiting reactant) is the reactant that is completely consumed first in a
+chemical reaction, thereby limiting the amount of product that can be formed. The other reactant(s)
+are in excess. Importance: The limiting reagent determines the THEORETICAL YIELD (maximum
+possible product). In industry, identifying the limiting reagent is crucial for efficiency and cost
+management.
+■ Explanation: Imagine making sandwiches with 10 slices of bread and 3 slices of cheese. Each sandwich
+needs 2 bread + 1 cheese. You can only make 3 sandwiches (limited by cheese). The cheese is the 'limiting
+reagent'. You'll have leftover bread (excess reagent).
+■ Exam Focus: To find limiting reagent: convert all reactants to moles → use molar ratios to find which
+runs out first → that is the limiting reagent.
+Q51. What is a standard solution and what are its properties?
+Answer: A standard solution is a solution of precisely known concentration, used as a reference in
+titrations and analytical chemistry. Properties of a standard solution: (1) Known, accurate
+concentration. (2) Must be stable (not decompose or react with air/light). (3) Must be soluble in the
+solvent. (4) Must have a high molar mass (for accurate weighing). (5) Must be available in high purity.
+■ Explanation: Standard solutions are like a reference ruler for measuring concentrations. Primary
+standards (e.g., Na■CO■, KHP) are prepared directly by weight. Secondary standards (e.g., NaOH, HCl)
+are standardized against primary standards because they absorb moisture or CO■.
+■ Exam Focus: Primary standard = can be weighed directly and dissolved to make accurate standard
+solution. Secondary standard = must be standardized against a primary standard.
+Q52. What is relative atomic mass? How is it calculated?
+Answer: Relative atomic mass (Ar) is the average mass of one atom of an element relative to 1/12
+the mass of a carbon-12 atom. It accounts for the natural abundance of isotopes. Formula: Ar =
+Σ(isotope mass × fractional abundance) Example: Chlorine has Cl-35 (75% abundance) and Cl-37
+Chemistry Q&A Guide | Samuel Sunny | PAMO University Page 11
+
+## Page 12
+
+(25% abundance): Ar(Cl) = (35 × 0.75) + (37 × 0.25) = 26.25 + 9.25 = 35.5
+■ Explanation: The relative atomic mass of chlorine is 35.5 — a decimal that no single chlorine atom
+actually has (you can't have half a neutron). It's an average that reflects the natural mixture of Cl-35 and
+Cl-37 isotopes.
+■ Exam Focus: Formula: RAM = (mass of element) / (1/12 × mass of C-12 atom). Always specified
+relative to C-12.
+Q53. What is a mole and what is Avogadro's number?
+Answer: A mole is the SI unit for the amount of substance. It is defined as the amount of substance
+that contains exactly 6.022×10²³ elementary entities (atoms, molecules, ions, etc.). Avogadro's
+number (N■) = 6.022×10²³ mol■¹ Molar mass (g/mol) = mass of one mole of a substance =
+numerically equal to relative atomic/molecular mass.
+■ Explanation: A mole is just a very large counting number — like a 'dozen' means 12, a 'mole' means
+6.022×10²³. It bridges the atomic world (tiny masses in amu) to the laboratory world (grams we can
+measure). 1 mole of carbon = 12 g of carbon = 6.022×10²³ carbon atoms.
+■ Exam Focus: n = m/M where n = moles, m = mass in grams, M = molar mass in g/mol. Also: n = N/N■
+where N = number of particles.
+Q54. How do you prepare a dilute solution and what is the dilution formula?
+Answer: To prepare a dilute solution: Measure required volume of concentrated stock solution and
+add (dilute with) solvent (usually water) to the desired final volume. Use a volumetric flask for
+accuracy. Dilution formula: C■V■ = C■V■, where C■ = initial concentration, V■ = initial volume, C■
+= final concentration, V■ = final volume.
+■ Explanation: Dilution is like adding water to juice concentrate: you're spreading the same amount of 'stuff'
+(moles of solute) across a bigger volume. The moles of solute stay constant: moles = C■V■ = C■V■.
+■ Exam Focus: Formula C■V■ = C■V■ is extremely important for calculations. Units of C must be
+consistent (both in M or both in mol/L), and V must be in the same units.
+Q55. Calculate the formula mass of ammonium sulphate (NH■)■SO■. Give the period and group
+of each element.
+Answer: Formula: (NH■)■SO■ Atomic masses: N=14, H=1, S=32, O=16 Formula mass = 2(N + 4H)
++ S + 4O = 2(14 + 4×1) + 32 + 4×16 = 2(18) + 32 + 64 = 36 + 32 + 64 = 132 g/mol Elements and
+positions: • N (Z=7): Period 2, Group 15 (VA) • H (Z=1): Period 1, Group 1 (IA) • S (Z=16): Period 3,
+Group 16 (VIA) • O (Z=8): Period 2, Group 16 (VIA)
+■ Explanation: Ammonium sulphate [(NH■)■SO■] is a common fertilizer providing nitrogen to plants.
+Formula mass = molar mass = 132 g/mol.
+Q56. Calculate the molecular mass of rubbing alcohol (C■H■O) and find the percent mass of
+oxygen.
+Answer: Molecular mass of C■H■O: = 3(12) + 8(1) + 16 = 36 + 8 + 16 = 60 g/mol Percent mass of
+oxygen: = (mass of O / molecular mass) × 100 = (16/60) × 100 = 26.67%
+■ Explanation: Percent composition tells you 'how much' of a compound is a particular element by mass.
+This is useful in nutrition labels, industrial chemistry, and drug formulations.
+SECTION 11: CHEMICAL BONDING & LEWIS STRUCTURES
+Q57. What is a chemical bond? Define ionic, covalent, and metallic bonds.
+Answer: A chemical bond is the attractive force that holds atoms together in a molecule or
+compound. • Ionic bond: Formed by TRANSFER of electrons from a metal to a nonmetal → forms
+cations and anions attracted by electrostatic force. (e.g., NaCl) • Covalent bond: Formed by
+SHARING of electrons between two nonmetals. (e.g., H■O, CO■) • Metallic bond: Formed between
+metal atoms — a 'sea' of delocalized electrons surrounding positive metal ion cores. Explains
+conductivity and malleability of metals.
+■ Explanation: Ionic bond = complete transfer (one atom gives, one receives). Covalent bond = sharing (like
+sharing a toy). Metallic bond = common pool of electrons (like a communal swimming pool that everyone in
+the neighborhood uses).
+Chemistry Q&A Guide | Samuel Sunny | PAMO University Page 12
+
+## Page 13
+
+■ Exam Focus: Ionic bonds form between metals and nonmetals. Covalent bonds form between
+nonmetals. Metallic bonds form between metals.
+Q58. State the Lewis Octet Rule.
+Answer: The Octet Rule states that atoms tend to gain, lose, or share electrons in chemical bonding
+so as to achieve a full outer shell of 8 electrons (an octet) — similar to the electron configuration of
+noble gases. (Exception: H and He need only 2 electrons — a 'duet'.)
+■ Explanation: Think of atoms as wanting to complete a '4-pair club' (8 electrons = 4 pairs). Noble gases
+are already members. Other atoms bond to join the club. This driving force for stability explains most of
+chemistry!
+■ Exam Focus: Exceptions to the octet rule: (1) Incomplete octets: BF■ (B has only 6 electrons). (2)
+Expanded octets: PCl■, SF■ (can hold more than 8 if in Period 3+). (3) Odd electron molecules: NO,
+NO■.
+Q59. How do you write a Lewis (dot) structure? Draw the Lewis structures of H■O, NH■, CO■,
+and O■.
+Answer: Steps to draw Lewis structure: 1. Count total valence electrons. 2. Connect atoms with
+single bonds (2 electrons each). 3. Complete octets of outer atoms with lone pairs. 4. If central atom
+lacks octet, form double/triple bonds. 5. Verify total electron count. H■O: O in center, 2 H bonded, 2
+lone pairs on O. (8 total valence e■) NH■: N in center, 3 H bonded, 1 lone pair on N. (8 total) CO■: C
+in center, double bond to each O. (O=C=O) (16 total) O■: :O=O: — double bond, lone pairs on each
+O. (12 total)
+■ Explanation: Lone pairs = non-bonding electron pairs (stay on the atom). Bonding pairs = shared between
+atoms. Lewis structures show EVERY electron. This is the foundation for understanding molecular shape,
+polarity, and reactivity.
+■ Exam Focus: Count valence electrons: use group numbers. Lone pair vs bonding pair: know the
+difference. Common structures: H■O (bent), NH■ (trigonal pyramidal), CO■ (linear), CH■ (tetrahedral).
+Q60. What are intermolecular forces?
+Answer: Intermolecular forces (IMF) are weak attractive forces between separate molecules (not the
+strong covalent/ionic bonds within molecules). Types (weakest to strongest): 1. London Dispersion
+Forces (LDF / Van der Waals): Present in ALL molecules; caused by temporary induced dipoles.
+Strength increases with molecular size. 2. Dipole-Dipole Forces: Between polar molecules with
+permanent dipoles. 3. Hydrogen Bonding: Strongest IMF; between H bonded to N, O, or F and
+another electronegative atom. Explains water's unusual properties.
+■ Explanation: IMF determine boiling points and solubility. Water has an unusually high boiling point
+(100°C) for its small size because of strong hydrogen bonds. 'Like dissolves like' — polar solvents dissolve
+polar solutes; nonpolar solvents dissolve nonpolar solutes.
+■ Exam Focus: Hydrogen bonds (H-bond): H must be bonded to N, O, or F. H-bonds in water are
+responsible for: high boiling point, surface tension, ice floating on water (solid water is less dense than
+liquid).
+Q61. What is hybridization?
+Answer: Hybridization is the mixing of atomic orbitals of the same atom to form new hybrid orbitals of
+equal energy and shape, suitable for bonding. Types: sp (linear, 180°), sp² (trigonal planar, 120°), sp³
+(tetrahedral, 109.5°) Example: Carbon in methane (CH■) undergoes sp³ hybridization — one 2s and
+three 2p orbitals mix to form 4 equivalent sp³ orbitals, each bonding with one H.
+■ Explanation: Hybridization is like blending smoothies: you mix different fruits (s and p orbitals) and get
+identical cups of smoothie (hybrid orbitals). sp³ = mixing 1s + 3p = 4 identical orbitals pointing at corners of a
+tetrahedron.
+■ Exam Focus: sp³ = 4 hybrid orbitals = tetrahedral = 109.5° (e.g., CH■, H■O, NH■). sp² = 3 hybrid
+orbitals = trigonal planar = 120° (e.g., BF■, C■H■). sp = 2 hybrid orbitals = linear = 180° (e.g., CO■,
+C■H■).
+Q62. What is valence bond theory?
+Answer: Valence Bond Theory (VBT) is a theory that explains covalent bond formation as the overlap
+of half-filled atomic orbitals from two atoms. The greater the overlap, the stronger the bond. Key
+principles: (1) A covalent bond forms when orbitals of two atoms overlap and share electrons. (2) The
+Chemistry Q&A Guide | Samuel Sunny | PAMO University Page 13
+
+## Page 14
+
+bonding orbitals must be half-filled (contain 1 electron each). (3) The electrons in the bond have
+opposite spins (Pauli exclusion).
+■ Explanation: VBT explains WHY bonds form and their directionality. Sigma (σ) bonds = direct/head-on
+orbital overlap (single bonds). Pi (π) bonds = sideways/lateral overlap (present in double and triple bonds).
+Every double bond has 1 σ + 1 π. Every triple bond has 1 σ + 2 π.
+■ Exam Focus: Valence bond theory is mostly about covalent bonding. 'The bonding orbitals must be
+half-filled' is a key statement. Compare with MO theory (molecular orbital theory) which treats electrons
+as spread over the whole molecule.
+SECTION 12: FIRST 30 ELEMENTS — REFERENCE TABLE
+Name Period Group Mass(amu) Electron Config (Full)
+Hydrogen 1 1 1.008 1s¹
+Helium 1 18 4.003 1s²
+Lithium 2 1 6.941 1s² 2s¹
+Beryllium 2 2 9.012 1s² 2s²
+Boron 2 13 10.81 1s² 2s² 2p¹
+Carbon 2 14 12.01 1s² 2s² 2p²
+Nitrogen 2 15 14.01 1s² 2s² 2p³
+Oxygen 2 16 16.00 1s² 2s² 2p■
+Fluorine 2 17 19.00 1s² 2s² 2p■
+Neon 2 18 20.18 1s² 2s² 2p■
+Sodium 3 1 22.99 [Ne] 3s¹
+Magnesium 3 2 24.31 [Ne] 3s²
+Aluminium 3 13 26.98 [Ne] 3s² 3p¹
+Silicon 3 14 28.09 [Ne] 3s² 3p²
+Phosphorus 3 15 30.97 [Ne] 3s² 3p³
+Sulphur 3 16 32.07 [Ne] 3s² 3p■
+Chlorine 3 17 35.45 [Ne] 3s² 3p■
+Argon 3 18 39.95 [Ne] 3s² 3p■
+Potassium 4 1 39.10 [Ar] 4s¹
+Calcium 4 2 40.08 [Ar] 4s²
+Scandium 4 3 44.96 [Ar] 3d¹ 4s²
+Titanium 4 4 47.87 [Ar] 3d² 4s²
+Vanadium 4 5 50.94 [Ar] 3d³ 4s²
+Chromium 4 6 52.00 [Ar] 3d■ 4s¹ *
+Manganese 4 7 54.94 [Ar] 3d■ 4s²
+Iron 4 8 55.85 [Ar] 3d■ 4s²
+Cobalt 4 9 58.93 [Ar] 3d■ 4s²
+Nickel 4 10 58.69 [Ar] 3d■ 4s²
+Copper 4 11 63.55 [Ar] 3d¹■ 4s¹ *
+Zinc 4 12 65.38 [Ar] 3d¹■ 4s²
+Chemistry Q&A Guide | Samuel Sunny | PAMO University Page 14
+
+## Page 15
+
+* Exceptions: Cr ([Ar] 3d■ 4s¹) and Cu ([Ar] 3d¹■ 4s¹) deviate from expected pattern due to extra stability of
+half-filled (3d■) and fully-filled (3d¹■) d-subshells.
+SECTION 13: KEY DEFINITIONS QUICK REFERENCE
+Term Definition
+Atomic Orbital A 3D region in space around the nucleus where there is high probability of finding an electron. Types: s
+Electronic Configuration The systematic arrangement of electrons in the orbitals and energy levels of an atom. Written as: 1s² 2s
+Valence Shell The outermost electron shell of an atom. Contains valence electrons which participate in bonding.
+Valence Electrons Electrons in the outermost shell. Equal to Group number for main group elements. Determine chemical r
+Core Electrons All electrons except valence electrons. They shield valence electrons from the full nuclear charge.
+Ionization Energy The energy required to remove one electron from a gaseous atom. Increases across a period, decrease
+Electron Affinity Energy released when a gaseous atom gains one electron. High in halogens, near zero in noble gases.
+Electronegativity Ability of a bonded atom to attract electrons toward itself. Highest: F (4.0). Increases →, decreases ↓ on
+Ionic Radius Radius of an ion. Cations < parent atom. Anions > parent atom.
+Covalent Radius Half the distance between nuclei of two identical covalently bonded atoms.
+Atomic Radius Half the distance between nuclei of two identical atoms. Decreases → across period, increases ↓ down
+Paramagnetism Weak attraction to magnetic fields due to presence of unpaired electrons.
+Diamagnetism Weak repulsion from magnetic fields due to all electrons being paired.
+Ferromagnetism Strong permanent magnetism (Fe, Co, Ni) due to aligned electron spin domains.
+Quantum Number (n) Principal quantum number. Describes energy level/shell. n = 1, 2, 3, 4...
+Quantum Number (l) Angular momentum quantum number. Describes subshell shape. l = 0 (s), 1 (p), 2 (d), 3 (f).
+Quantum Number (ml) Magnetic quantum number. Describes orbital orientation. ml = −l to +l.
+Quantum Number (ms) Spin quantum number. ms = +½ (up ↑) or −½ (down ↓).
+Planck's Constant (h) h = 6.626×10■³■ J·s. Relates photon energy to frequency: E = hν.
+Photon A quantum (packet) of electromagnetic energy. E = hν = hc/λ.
+Wavelength (λ) Distance between two successive wave crests. Unit: m or nm. Inversely proportional to frequency.
+Frequency (ν) Number of wave cycles per second. Unit: Hz = s■¹. c = λν.
+Amplitude Height of wave crest from equilibrium. Determines intensity/brightness of light.
+Mole Amount of substance containing 6.022×10²³ entities. SI unit: mol.
+Avogadro's Number N■ = 6.022×10²³ mol■¹. The number of atoms/molecules in one mole.
+Molar Mass Mass of one mole of a substance in g/mol. Numerically equal to the relative atomic/molecular mass.
+Stoichiometry Quantitative study of reactants and products in chemical reactions based on balanced equations.
+Limiting Reagent Reactant completely consumed first; limits the amount of product formed.
+Theoretical Yield Maximum amount of product expected based on limiting reagent and stoichiometry.
+Standard Solution A solution of precisely known concentration. Used in titrations.
+Atomic Mass Unit (amu) 1/12 the mass of one C-12 atom = 1.6605×10■²■ g. Used to express atomic/molecular masses.
+Relative Atomic Mass Average mass of one atom relative to 1/12 the mass of C-12. Takes isotope abundances into account.
+Isotopes Atoms of the same element with same atomic number but different mass numbers (different neutron cou
+Hypothesis A testable educated guess or proposed explanation for an observation.
+Chemistry Q&A Guide | Samuel Sunny | PAMO University Page 15
+
+## Page 16
+
+Term Definition
+Theory A well-tested explanation for a broad set of observations backed by substantial evidence.
+Law A concise statement describing a consistently observed pattern in nature. Does not explain causes.
+Hybridization Mixing of atomic orbitals within one atom to form new equivalent hybrid orbitals for bonding.
+Octet Rule Atoms tend to gain/lose/share electrons to achieve 8 valence electrons (like noble gases).
+Lewis Structure A diagram showing all valence electrons as dots/lines; represents bonding and lone pairs.
+Ionic Bond Bond formed by electrostatic attraction between oppositely charged ions (metal + nonmetal).
+Covalent Bond Bond formed by sharing of electron pairs between nonmetals.
+Hydrogen Bond Strong dipole-dipole interaction: H bonded to N, O, or F attracts another electronegative atom.
+Photoelectric Effect Ejection of electrons from a metal surface when struck by light of sufficient frequency (Einstein, 1905).
+Heisenberg Uncertainty Impossible to simultaneously know exact position AND momentum of an electron: ∆x·∆p ≥ h/4π.
+Bohr Model Model where electrons orbit nucleus in fixed energy levels; electrons emit/absorb photons when changin
+Wave Function (ψ) Mathematical description of electron states; ψ² gives probability density of finding electron at a point.
+Noble Gases Group 18 elements (He, Ne, Ar, Kr, Xe, Rn). Full outer shells, extremely stable, very low reactivity.
+Alkali Metals Group 1 metals (Li, Na, K, Rb, Cs, Fr). One valence electron, highly reactive, form +1 ions.
+Halogens Group 17 nonmetals (F, Cl, Br, I, At). Seven valence electrons, highly reactive, form −1 ions.
+Metalloids Elements with properties of both metals and nonmetals (Si, Ge, As, Sb, Te). Used in semiconductors.
+Cathode Ray Exp. J.J. Thomson (1897): showed cathode rays are electrons (negatively charged particles present in all ato
+Rutherford Experiment Gold foil experiment (1911): alpha particles deflected → small dense positive nucleus surrounded by mo
+Chemistry Q&A Guide | Samuel Sunny | PAMO University Page 16
+
+## Page 17
+
+SECTION 14: ELECTROMAGNETIC SPECTRUM SUMMARY
+Type Wavelength Frequency (Hz) Energy Common Uses / Notes
+γ-rays (Gamma) < 0.01 nm 10²■+ Highest Cancer therapy, sterilisation, nuclear reactions
+X-rays 0.01–10 nm 10¹■–10²■ Very High Medical imaging, bone scans, airport security
+Ultraviolet (UV) 10–400 nm 10¹■–10¹■ High Sunburn, sterilisation, detecting forgeries
+Visible 400–700 nm 4×10¹■–7×10¹■ Medium Human vision: ROYGBV (Red→Violet)
+Infrared (IR) 700 nm–1 mm 10¹¹–4×10¹■ Low Thermal imaging, remote controls, night vision
+Microwaves 1 mm–1 m 10■–10¹¹ Very Low Microwave ovens, radar, mobile phones, Wi-Fi
+Radio Waves >1m 10■–10■ Lowest AM/FM radio, TV broadcasting, MRI machines
+■ Note: Electromagnetic waves travel at c = 3×10■ m/s in vacuum. Higher frequency = shorter
+wavelength = higher energy. Formula: E = hν = hc/λ.
+SECTION 15: ■ MOST LIKELY EXAM / TEST QUESTIONS
+■ Definition questions
+• Define: atomic orbital, ionization energy, electron affinity, electronegativity, hybridization.
+• State the Aufbau, Pauli Exclusion, and Hund's rules.
+• What is Planck's Quantum Hypothesis? State Planck's constant.
+• Define: hypothesis, theory, law — and distinguish between them.
+• What is stoichiometry? What is a limiting reagent?
+• Define: mole, Avogadro's number, molar mass, relative atomic mass.
+■ Notable names & dates
+• J.J. Thomson (1897) — discovered the electron via cathode ray experiment.
+• Ernest Rutherford (1911) — nuclear model of the atom (gold foil experiment).
+• Niels Bohr (1913) — quantum model of hydrogen atom; Nobel Prize 1922.
+• Max Planck (1900) — quantum hypothesis E = hν.
+• Albert Einstein (1905) — photoelectric effect; Nobel Prize 1921.
+• Erwin Schrödinger (1926) — wave mechanical model; wave function ψ.
+• Werner Heisenberg (1927) — uncertainty principle.
+• J.J. Thomson → 'Plum Pudding Model'. Rutherford → 'Nuclear Model'. Bohr → 'Planetary Model'.
+■ Calculation questions
+• Calculate energy of photon: E = hν or E = hc/λ.
+• Calculate ∆E in hydrogen atom: ∆E = −2.179×10■¹■(1/n_f² − 1/n_i²).
+• Calculate frequency from wavelength: ν = c/λ.
+• Calculate formula/molecular mass of compounds.
+• Calculate percent composition of elements in a compound.
+Chemistry Q&A Guide | Samuel Sunny | PAMO University Page 17
+
+## Page 18
+
+• Calculate energy per mole from energy per photon (×Avogadro's number).
+• Relative atomic mass from isotope data.
+• Dilution calculations: C■V■ = C■V■.
+■ Key concepts to understand
+• Trends in atomic radius, IE, EA, electronegativity across periods and down groups.
+• Why Cr and Cu have exceptional electron configurations.
+• Difference between orbit (Bohr) and orbital (Schrödinger/QM).
+• Spectral series: Lyman (UV, n→1), Balmer (visible, n→2), Paschen (IR, n→3).
+• Paramagnetism vs diamagnetism — determined by unpaired electrons.
+• Cation radius < parent atom; anion radius > parent atom.
+• Lewis structures: counting valence electrons, applying octet rule.
+• Hybridization: sp (linear), sp² (trigonal planar), sp³ (tetrahedral).
+• Dual nature of light: wave (diffraction) + particle (photoelectric effect).
+• Heisenberg's principle replaces 'orbit' with 'orbital' (probability cloud).
+Chemistry Q&A Guide | Samuel Sunny | PAMO University Page 18
+
+## Page 19
+
+Chemistry Q&A; Study Guide
+Comprehensive First-Year University Chemistry Reference
+Created by: Samuel Sunny
+(Sunny Ebieobari Samuel)
+PAMO University of Medical Sciences, Port Harcourt
+Department of Radiography & Radiation Sciences
+Faculty of Allied Health Sciences — 2025/2026 Session
+"Chemistry is not magic — it is logic you haven't understood yet."
+Study hard. Stay consistent. You've got this! ■
+Chemistry Q&A Guide | Samuel Sunny | PAMO University Page 19
+
+---
+
+<!-- 100-level/1-first-semester/CHM 101 - General Chemistry/Past Questions/CHM101 107 QA StudyGuide SamuelSunny.md -->
+## ■■ GENERAL CHEMISTRY CHM 101 & CHM 107 – Practical Chemistry PAMO University of Medical Sciences (PUMS)
+
+> Source: `CHM101 107 QA StudyGuide SamuelSunny.pdf` · 22 pages · text 22 · OCR 0
+
+
+## Page 1
+
+■■ GENERAL CHEMISTRY
+CHM 101 & CHM 107 – Practical Chemistry
+PAMO University of Medical Sciences (PUMS)
+Basic Sciences Unit · First Semester Examination
+2017/2018 Academic Session
+■ Comprehensive Q&A Study Guide
+Covering ALL exam sections · Definitions · Explanations · Tables · Calculations
+Created by: Samuel Sunny
+For study use by PUMS Allied Health Sciences students
+
+## Page 2
+
+■ TABLE OF CONTENTS
+• PART 1 – HISTORY & NATURE OF SCIENCE (Hypothesis, Theory, Law, Atomic Theory)
+• PART 2 – SUBATOMIC PARTICLES & ATOMIC STRUCTURE
+• PART 3 – QUANTUM MECHANICS & ELECTRON CONFIGURATION
+• PART 4 – PERIODIC TABLE & PERIODIC PROPERTIES
+• PART 5 – CHEMICAL BONDING & LEWIS STRUCTURES
+• PART 6 – ELECTROMAGNETIC SPECTRUM & SPECTRAL SERIES
+• PART 7 – STOICHIOMETRY, MOLE & CALCULATIONS
+• PART 8 – SOLUTIONS, MOLARITY & CONCENTRATIONS
+• PART 9 – PRACTICAL CHEMISTRY (CHM 107)
+• PART 10 – TRUE/FALSE & MCQ ANSWER KEY
+• BONUS – FIRST 30 ELEMENTS TABLE
+• BONUS – QUICK REFERENCE DEFINITIONS TABLE
+
+## Page 3
+
+PART 1 – HISTORY & NATURE OF SCIENCE
+Scientific Method: Hypothesis, Theory, Law
+Q1. What is a Hypothesis?
+■ Answer: A hypothesis is a testable, educated guess or proposed explanation for an observation,
+based on limited evidence.
+■ Explanation: Think of it as your 'first guess' before doing experiments. It must be testable — if you can't test it, it's
+not a hypothesis.
+■ EXAM TIP: Hypothesis = educated guess that can be tested. NOT yet proven.
+Q2. What is a Scientific Theory?
+■ Answer: A scientific theory is a well-substantiated explanation of some aspect of the natural world,
+based on a body of facts repeatedly confirmed through observation and experimentation.
+■ Explanation: A theory is NOT a wild guess! In science, a theory is the highest form of explanation — it has been
+tested many times. Example: Atomic Theory, Cell Theory.
+■ EXAM TIP: Theory ≠ guess. Theory = repeatedly tested explanation backed by strong evidence.
+Q3. What is a Scientific Law?
+■ Answer: A scientific law is a statement that describes an observed phenomenon — it describes WHAT
+happens, not WHY it happens.
+■ Explanation: A law is like a rule the universe always follows. Example: Law of Conservation of Mass — matter is
+never created or destroyed. Laws describe patterns; theories explain them.
+■ EXAM TIP: Law = describes what happens. Theory = explains why it happens.
+Q4. What are the attributes of scientific knowledge?
+■ Answer: Testability, reproducibility, and predictability. (Note: unpredictability is NOT an attribute.)
+■ Explanation: Scientific knowledge must be: (1) Testable – you can experiment on it, (2) Reproducible – others can
+repeat it and get same results, (3) Predictable – can forecast future events.
+■ EXAM TIP: The exam question states unpredictability as an option — that is FALSE. Science must be predictable.
+Q5. What is Atomic Theory?
+■ Answer: Atomic theory is the scientific theory that matter is composed of tiny, indivisible particles
+called atoms.
+■ Explanation: Key milestones: (1) Dalton (1803) – atoms are indivisible solid spheres. (2) J.J. Thomson (1897) –
+atoms have electrons (plum pudding model). (3) Rutherford (1911) – atoms have a nucleus. (4) Bohr (1913) –
+electrons orbit in fixed energy levels. (5) Schrödinger – quantum mechanical model (orbitals).
+■ EXAM TIP: Know the names and contributions of Dalton, Thomson, Rutherford, Bohr, and Schrödinger.
+Q6. Who proposed the Plum Pudding (Raisin Pudding) Atomic Model?
+■ Answer: Sir J.J. Thomson proposed the Plum Pudding (Raisin Pudding) model in 1904.
+■ Explanation: Thomson discovered the electron using cathode ray experiments. His model showed the atom as a
+positive sphere with electrons (like raisins/plums) scattered inside. Note: The exam question (Image 1) says it was
+'suggested by James Cadwick' — this is WRONG. It was J.J. Thomson. Chadwick discovered the neutron.
+■ EXAM TIP: EXAM CORRECTION: Raisin/Plum Pudding model = J.J. Thomson (NOT Chadwick). Chadwick =
+neutron.
+Q7. Describe the Cathode Ray Experiment by J.J. Thomson.
+■ Answer: Thomson passed electric current through a gas in a sealed tube at low pressure. A beam of
+rays (cathode rays) traveled from the negative electrode (cathode) to the positive electrode (anode).
+■ Explanation: Findings: (1) Rays travel in straight lines. (2) Rays are deflected by electric and magnetic fields. (3)
+Rays have negative charge. (4) The mass-to-charge ratio was the same regardless of gas used — proving the
+particles (electrons) are the same in all atoms. This proved atoms contain subatomic particles.
+■ EXAM TIP: 6 key findings: straight line travel, deflected by fields, negative charge, same m/e ratio in all gases,
+carries energy, cast shadows.
+
+## Page 4
+
+PART 2 – SUBATOMIC PARTICLES & ATOMIC STRUCTURE
+Atoms, Subatomic Particles, Atomic Number & Mass Number
+Q8. What are subatomic particles?
+■ Answer: Subatomic particles are the particles that make up an atom: protons (positive, in nucleus),
+neutrons (neutral, in nucleus), and electrons (negative, orbit nucleus).
+■ Explanation: Think of the atom like a tiny solar system: the nucleus (sun) contains protons and neutrons, and
+electrons (planets) orbit around it. Proton: +1 charge, mass ≈ 1 amu. Neutron: 0 charge, mass ≈ 1 amu. Electron: -1
+charge, mass ≈ 1/1836 amu (almost massless).
+■ EXAM TIP: Proton = positive = nucleus. Neutron = neutral = nucleus. Electron = negative = orbit.
+Q9. What is Atomic Number (Z)?
+■ Answer: The atomic number is the number of protons in the nucleus of an atom. It uniquely identifies
+an element.
+■ Explanation: Example: Carbon has atomic number 6 — it always has 6 protons. If you change the number of
+protons, you change the element entirely. In a neutral atom, atomic number = number of electrons.
+■ EXAM TIP: Atomic number = protons = electrons (in neutral atom). This defines what element it is.
+Q10. What is Mass Number (A)?
+■ Answer: Mass number is the total number of protons and neutrons in the nucleus of an atom. Formula:
+A = Z + N (where N = neutrons).
+■ Explanation: Example: Carbon-12 has mass number 12 (6 protons + 6 neutrons). Mass number is always a whole
+number. It does NOT include electrons (they're too light to matter).
+■ EXAM TIP: Mass number = protons + neutrons. To find neutrons: N = A − Z.
+Q11. What are isotopes?
+■ Answer: Isotopes are atoms of the same element that have the same atomic number (same number of
+protons) but different mass numbers (different number of neutrons).
+■ Explanation: Example: Carbon-12 (6p + 6n) and Carbon-14 (6p + 8n) are isotopes. They behave the same
+chemically because they have the same electrons, but they have different masses. Carbon-14 is radioactive and
+used in dating ancient objects.
+■ EXAM TIP: Isotopes: same element, same protons, DIFFERENT neutrons.
+Q12. What is an Element?
+■ Answer: An element is a pure substance made of only one kind of atom, which cannot be broken
+down into simpler substances by ordinary chemical means.
+■ Explanation: Examples: Hydrogen (H), Oxygen (O), Gold (Au). There are 118 known elements. Each element has
+a unique atomic number.
+■ EXAM TIP: Element = one type of atom only. Cannot be chemically broken down further.
+Q13. Can atoms be chemically synthesized?
+■ Answer: FALSE. Atoms cannot be chemically synthesized. They can be created only through nuclear
+reactions.
+■ Explanation: Chemical reactions rearrange electrons between atoms but do NOT create or destroy atoms.
+Nuclear reactions (like in stars or particle accelerators) can create new atoms. So chemically? No. Nuclear? Yes.
+■ EXAM TIP: Atoms cannot be made by chemistry — only nuclear processes can create/destroy atoms.
+Q14. Are all atoms of a given element identical in every respect?
+■ Answer: FALSE. Atoms of the same element can differ in mass number (isotopes), though they have
+the same atomic number.
+■ Explanation: Isotopes of an element are NOT identical — they have different numbers of neutrons and therefore
+different masses. However, they ARE chemically identical (same electron configuration).
+■ EXAM TIP: Same element atoms: same protons, but can differ in neutrons (isotopes).
+Q15. What are core electrons?
+
+## Page 5
+
+■ Answer: Core electrons are the inner-shell electrons that are NOT in the outermost energy level
+(valence shell). They shield valence electrons from the full nuclear charge.
+■ Explanation: Think of core electrons as 'bodyguards' standing between the nucleus and the outer electrons. They
+reduce the pull the nucleus has on valence electrons (shielding effect).
+■ EXAM TIP: Core electrons = inner electrons = NOT in outermost shell. They shield valence electrons.
+Q16. What are valence electrons?
+■ Answer: Valence electrons are the electrons in the outermost energy level (valence shell) of an atom.
+They determine the chemical properties and bonding behavior of an element.
+■ Explanation: Example: Sodium (Na) has electron config 2,8,1 — it has 1 valence electron. Elements in the same
+group have the same number of valence electrons, which is why they have similar chemical properties.
+■ EXAM TIP: Valence electrons = outermost electrons = determine reactivity and bonding.
+Q17. What are cathode rays?
+■ Answer: Cathode rays are streams of electrons emitted from the cathode (negative electrode) in a
+cathode ray tube when a high voltage is applied.
+■ Explanation: These rays were studied by J.J. Thomson. They proved electrons exist as subatomic particles.
+Properties: travel in straight lines, carry negative charge, deflected by electric and magnetic fields, can cause
+fluorescence.
+■ EXAM TIP: Cathode rays = electron beams. Discovered via cathode ray tube experiments by Thomson.
+PART 3 – QUANTUM MECHANICS & ELECTRON CONFIGURATION
+Bohr's Model, Quantum Numbers, Orbitals, Electron Configuration
+Q18. What is Neil Bohr's model of the hydrogen atom?
+■ Answer: Bohr proposed that electrons orbit the nucleus in fixed circular energy levels (shells), and can
+only jump between levels by absorbing or emitting specific amounts of energy (photons).
+■ Explanation: Like a staircase — electrons can only be on specific steps (energy levels), not between them. When
+an electron jumps DOWN, it releases a photon of light. When it jumps UP, it absorbs energy. This explains why
+hydrogen emits specific colors of light.
+■ EXAM TIP: Bohr: electrons in fixed orbits. Jumping between orbits = absorbing/emitting energy (photons).
+Q19. What is Quantum Mechanics / the Quantum Model?
+■ Answer: Quantum mechanics (developed by Schrödinger, Heisenberg, and others) describes
+electrons not as particles in fixed orbits, but as probability clouds (orbitals) around the nucleus.
+■ Explanation: Erwin Schrödinger developed the wave equation that describes where electrons are likely to be
+found. Unlike Bohr's fixed paths, orbitals are regions of space where there's a high probability (~90%) of finding an
+electron.
+■ EXAM TIP: Quantum mechanics = electrons as probability clouds (orbitals), not fixed circular paths.
+Q20. What is Heisenberg's Uncertainty Principle?
+■ Answer: It states that it is impossible to simultaneously know both the exact position and exact
+momentum (velocity) of an electron.
+■ Explanation: The more precisely you know where an electron IS, the less precisely you know where it's GOING —
+and vice versa. This is why we use 'orbitals' (probability regions) not exact paths.
+■ EXAM TIP: Uncertainty Principle: cannot know both position AND momentum of electron exactly at same time.
+Q21. What are the four Quantum Numbers? Define each.
+■ Answer: 1. Principal Quantum Number (n): energy level/shell. n = 1,2,3... 2. Angular/Azimuthal
+Quantum Number (l): subshell shape. l = 0 to (n-1). 3. Magnetic Quantum Number (ml): orbital
+orientation. ml = -l to +l. 4. Spin Quantum Number (ms): electron spin. ms = +1/2 or -1/2.
+■ Explanation: Think of it like an address: n = country (which energy level), l = city (which subshell: s,p,d,f), ml =
+street (which specific orbital), ms = house number (spin up or down). Every electron has a unique set of all 4
+quantum numbers (Pauli Exclusion Principle).
+
+## Page 6
+
+■ EXAM TIP: 4 quantum numbers: n (shell), l (subshell), ml (orbital orientation), ms (spin). KNOW WHAT EACH
+MEANS.
+Q22. What is an Atomic Orbital?
+■ Answer: An atomic orbital is a region of space around the nucleus where there is a high probability of
+finding an electron. Each orbital can hold a maximum of 2 electrons (with opposite spins).
+■ Explanation: Types: s-orbital (spherical, 1 per subshell), p-orbital (dumbbell-shaped, 3 per subshell), d-orbital
+(complex shapes, 5 per subshell), f-orbital (most complex, 7 per subshell).
+■ EXAM TIP: Orbital = probability region. s=1 orbital, p=3, d=5, f=7. Each holds max 2 electrons.
+Q23. State Hund's Rule.
+■ Answer: Hund's Rule states that electrons fill each orbital in a subshell singly (one by one) before
+pairing up. All single electrons in a subshell have the same spin.
+■ Explanation: Like seats on a bus — everyone takes a single seat first before anyone doubles up. This minimizes
+electron-electron repulsion and gives maximum unpaired electrons (maximum multiplicity).
+■ EXAM TIP: Hund's Rule = single occupancy first, then pair up. Applies when filling p, d, f orbitals.
+Q24. State the Pauli Exclusion Principle.
+■ Answer: No two electrons in the same atom can have the same set of all four quantum numbers.
+Therefore, each orbital can hold at most 2 electrons with opposite spins.
+■ Explanation: Think of it as: no two people can be in exactly the same place doing exactly the same thing at the
+same time. Two electrons can share an orbital only if they spin in opposite directions.
+■ EXAM TIP: Pauli: max 2 electrons per orbital, and they must have opposite spins.
+Q25. What is Electron Configuration? Write the configuration for Na (Z=11).
+■ Answer: Electron configuration is the arrangement of electrons in an atom's orbitals. For Na (Z=11):
+1s² 2s² 2p■ 3s¹. Noble gas notation: [Ne] 3s¹.
+■ Explanation: Fill orbitals in order: 1s, 2s, 2p, 3s, 3p, 4s, 3d... (use Aufbau principle). Na has 11 electrons. The last
+electron goes in 3s¹, making Na very reactive (wants to lose that 1 valence electron).
+■ EXAM TIP: Know how to write electron config using spdf notation and noble gas notation.
+Q26. What is Ionization Energy?
+■ Answer: Ionization energy (IE) is the minimum energy required to remove an electron from a gaseous
+atom in its ground state.
+■ Explanation: Think of it as the 'security fee' to remove an electron from an atom. First ionization energy removes
+the easiest electron. IE increases across a period (stronger nuclear pull) and decreases down a group (electrons
+farther from nucleus).
+■ EXAM TIP: IE increases → across period. IE decreases ↓ down group. First IE is always lowest.
+Q27. What is Electron Affinity?
+■ Answer: Electron affinity is the energy change that occurs when an electron is added to a neutral
+gaseous atom to form a negative ion.
+■ Explanation: Halogens (like Cl, F) have very high electron affinities — they LOVE gaining electrons. Noble gases
+have near-zero electron affinity — they're already full and stable.
+■ EXAM TIP: Electron affinity = energy released when gaining an electron. Halogens have highest EA.
+Q28. What is Electronegativity?
+■ Answer: Electronegativity is the ability of an atom in a molecule to attract shared electrons (bonding
+electrons) toward itself.
+■ Explanation: Fluorine (F) is the MOST electronegative element (value = 4.0 on Pauling scale). Electronegativity
+increases across a period and decreases down a group — same trend as ionization energy.
+■ EXAM TIP: Most electronegative = Fluorine. Electronegativity increases across period, decreases down group.
+Q29. What is Covalent Radius?
+■ Answer: Covalent radius is half the distance between the nuclei of two identical atoms bonded
+together by a covalent bond.
+
+## Page 7
+
+■ Explanation: Example: if two Cl atoms are bonded and the Cl–Cl bond length is 198 pm, then the covalent radius
+of Cl = 99 pm. Covalent radius decreases across a period and increases down a group (same trend as atomic
+radius).
+■ EXAM TIP: Covalent radius decreases across period, increases down group.
+Q30. What is Ionic Radius vs Atomic Radius?
+■ Answer: Atomic radius: half the distance between nuclei of two bonded atoms of the same element.
+Ionic radius: the radius of an ion (atom that has lost or gained electrons).
+■ Explanation: Cations (lost electrons) are SMALLER than the parent atom — fewer electrons, same protons pulling
+harder. Anions (gained electrons) are LARGER than the parent atom — more electrons, more repulsion.
+■ EXAM TIP: Cation (positive ion) = smaller than atom. Anion (negative ion) = larger than atom.
+Magnetic Properties
+Q31. What is Paramagnetism?
+■ Answer: Paramagnetism is the property of atoms or molecules with one or more unpaired electrons.
+Paramagnetic substances are weakly attracted to a magnetic field.
+■ Explanation: Unpaired electrons behave like tiny magnets. When there's an external field, they align with it,
+causing weak attraction. Example: O■ molecule is paramagnetic (has 2 unpaired electrons).
+■ EXAM TIP: Paramagnetic = has unpaired electrons = weakly attracted to magnets.
+Q32. What is Diamagnetism?
+■ Answer: Diamagnetism is the property of atoms with ALL electrons paired. Diamagnetic substances
+are weakly REPELLED by a magnetic field.
+■ Explanation: All electrons are paired up (spinning in opposite directions), so their magnetic effects cancel out.
+These substances are not attracted to magnets — in fact, they're slightly repelled. Example: Helium, Zinc.
+■ EXAM TIP: Diamagnetic = ALL electrons paired = weakly repelled by magnets.
+Q33. What is Ferromagnetism?
+■ Answer: Ferromagnetism is the strong, permanent magnetic property found in materials like iron (Fe),
+cobalt (Co), and nickel (Ni), where unpaired electron spins align in the same direction even without an
+external field.
+■ Explanation: These are the materials you think of as 'magnets' — they can be permanently magnetized. Unlike
+paramagnetism (weak, temporary), ferromagnetism is strong and permanent.
+■ EXAM TIP: Ferromagnetic: Fe, Co, Ni. Permanent strong magnets. Very different from paramagnetic.
+PART 4 – PERIODIC TABLE & PERIODIC PROPERTIES
+Periodic Law, Groups, Periods, Element Families
+Q34. What is the Periodic Law?
+■ Answer: The Periodic Law states that the physical and chemical properties of elements are periodic
+(repeating) functions of their atomic numbers.
+■ Explanation: When elements are arranged in order of increasing atomic number, similar properties recur at
+regular intervals. This is why the periodic table works — elements in the same column (group) behave similarly.
+■ EXAM TIP: Periodic Law: properties repeat when elements ordered by atomic number.
+Q35. What is a Period in the Periodic Table?
+■ Answer: A period is a horizontal row in the periodic table. Elements in the same period have the same
+number of electron shells (energy levels).
+■ Explanation: Period 1 has 2 elements. Period 2 has 8. Period 3 has 8. Period 4 has 18. Across a period: atomic
+radius decreases, ionization energy increases, electronegativity increases.
+■ EXAM TIP: Period = horizontal row = same number of electron shells.
+Q36. What is a Group in the Periodic Table?
+
+## Page 8
+
+■ Answer: A group is a vertical column in the periodic table. Elements in the same group have the same
+number of valence electrons and therefore similar chemical properties.
+■ Explanation: Group 1 = Alkali Metals (1 valence electron). Group 17 = Halogens (7 valence electrons). Group 18 =
+Noble Gases (8 valence electrons, full shell).
+■ EXAM TIP: Group = vertical column = same valence electrons = similar properties.
+Q37. What are Alkali Metals? Give examples.
+■ Answer: Alkali metals are Group 1 elements (Li, Na, K, Rb, Cs, Fr). They have 1 valence electron and
+are highly reactive, forming +1 ions.
+■ Explanation: They react violently with water to form hydroxides and hydrogen gas. Example: 2Na + 2H■O →
+2NaOH + H■. They are soft metals, low melting points, stored under oil to prevent reaction with air.
+■ EXAM TIP: Alkali metals: Group 1, 1 valence electron, very reactive, form +1 ions.
+Q38. What are Halogens? Give examples.
+■ Answer: Halogens are Group 17 elements (F, Cl, Br, I, At). They have 7 valence electrons and are
+highly reactive non-metals, forming -1 ions.
+■ Explanation: Halogens are just ONE electron short of a full shell, making them electron hungry. They exist as
+diatomic molecules (F■, Cl■, Br■, I■). Fluorine is the most reactive non-metal.
+■ EXAM TIP: Halogens: Group 17, 7 valence electrons, form -1 ions. Most reactive non-metals.
+Q39. What are Noble Gases? Give examples.
+■ Answer: Noble gases are Group 18 elements (He, Ne, Ar, Kr, Xe, Rn). They have a full outer electron
+shell (8 electrons, except He which has 2) and are extremely unreactive.
+■ Explanation: Noble gases are the 'loners' of the periodic table — they don't react with anything because they're
+already complete. They're used in lighting (neon signs), welding (argon), and balloons (helium).
+■ EXAM TIP: Noble gases: Group 18, full valence shell, extremely unreactive (inert).
+Q40. What are Metalloids? Give examples.
+■ Answer: Metalloids (semi-metals) are elements that have properties of both metals and non-metals.
+Examples: Boron (B), Silicon (Si), Germanium (Ge), Arsenic (As), Antimony (Sb), Tellurium (Te).
+■ Explanation: They conduct electricity partially (semiconductors) — this is why Silicon is used in computer chips!
+They look metallic but are brittle like non-metals.
+■ EXAM TIP: Arsenic is a metalloid — this is a TRUE statement. Metalloids = semiconductors.
+Q41. Distinguish between Metals, Non-metals, and Metalloids.
+■ Answer: Metals: shiny, good conductors, malleable, ductile, lose electrons (form cations). Non-metals:
+dull, poor conductors, brittle, gain electrons (form anions). Metalloids: intermediate properties.
+■ Explanation: Metals are on the LEFT of the periodic table. Non-metals on the RIGHT. Metalloids form a 'staircase'
+diagonal in between. About 75% of all elements are metals.
+■ EXAM TIP: Metals = left side. Non-metals = right side. Metalloids = staircase diagonal border.
+Q42. What is the Valence Shell?
+■ Answer: The valence shell is the outermost electron shell of an atom — the highest energy level that
+contains electrons.
+■ Explanation: This is where all the chemistry happens! Bonding, reactions, and interactions are determined by
+valence shell electrons. Elements in the same group have the same valence shell configuration.
+■ EXAM TIP: Valence shell = outermost shell = where bonding happens. Valence electrons live here.
+Q43. What is Relative Atomic Mass (RAM)?
+■ Answer: Relative Atomic Mass is the average mass of one atom of an element relative to 1/12 the
+mass of a carbon-12 atom.
+■ Explanation: It's an average because most elements exist as a mixture of isotopes. Example: Chlorine has RAM ≈
+35.5 because it's a mixture of Cl-35 (75%) and Cl-37 (25%).
+■ EXAM TIP: RAM = average mass compared to C-12 standard. Accounts for isotope mixtures.
+Q44. What is an Atomic Mass Unit (amu)?
+
+## Page 9
+
+■ Answer: One atomic mass unit (amu or u) is defined as 1/12 the mass of a carbon-12 atom. 1 amu =
+1.66 × 10■²■ kg.
+■ Explanation: This tiny unit makes working with atomic masses convenient. The proton and neutron each have a
+mass of approximately 1 amu.
+■ EXAM TIP: 1 amu = 1/12 mass of C-12. Proton ≈ 1 amu, Neutron ≈ 1 amu, Electron ≈ 0.0005 amu.
+PART 5 – CHEMICAL BONDING & LEWIS STRUCTURES
+Types of Bonds, Lewis Structures, Intermolecular Forces
+Q45. What is a Chemical Bond?
+■ Answer: A chemical bond is a force of attraction that holds two atoms together in a compound. It forms
+when atoms share or transfer electrons.
+■ Explanation: Bonds form because the bonded state is more stable (lower energy) than separate atoms. Three
+main types: ionic bond (transfer of electrons), covalent bond (sharing of electrons), metallic bond (sea of electrons in
+metals).
+■ EXAM TIP: Chemical bond: atoms held together by electrostatic forces. Types: ionic, covalent, metallic.
+Q46. What is the Lewis Theory of Chemical Bonding? Outline its highpoints.
+■ Answer: Lewis theory states that atoms bond to achieve a stable, full outer shell (octet). Electrons are
+shown as dots around the symbol.
+■ Explanation: Key points: (1) Atoms want 8 electrons in outer shell (octet rule), except H (wants 2). (2) Electrons
+can be transferred (ionic) or shared (covalent). (3) Lewis dot structures show valence electrons as dots. (4) Lone
+pairs = unshared electron pairs. (5) Bonding pairs = shared pairs.
+■ EXAM TIP: Lewis theory: atoms bond to complete their octet (8 valence electrons). H is exception (needs 2).
+Q47. How do you draw a Lewis Dot Structure?
+■ Answer: Steps: 1) Count total valence electrons. 2) Draw skeletal structure (least electronegative atom
+in center). 3) Fill octets of outer atoms first. 4) Place remaining electrons on central atom. 5) Form
+double/triple bonds if needed to complete octets.
+■ Explanation: Example – H■O: O has 6 valence e■, each H has 1. Total = 8 electrons. O in center, 2 H attached
+with single bonds (using 4 e■), remaining 4 e■ form 2 lone pairs on O. Result: bent molecule.
+■ EXAM TIP: Lewis structure steps: count valence e■, skeleton, fill outer octets, central atom, double bonds if
+needed.
+Q48. Write the Lewis dot structure for ammonium ion [NH■]■ (from the fertilizer formula).
+■ Answer: NH■■: N has 5 valence electrons, each H has 1, minus 1 for the + charge. Total = 5 + 4(1) -
+1 = 8 valence electrons. N in center, 4 single bonds to H atoms, no lone pairs. Structure has 4 N–H
+bonds.
+■ Explanation: Ammonium ion [NH■]■ has 4 bonds, no lone pairs on N, and a +1 charge. It's tetrahedral in shape.
+■ EXAM TIP: NH■■ is tetrahedral: N bonded to 4 H atoms, positive charge because N 'donated' its lone pair to form
+the 4th bond.
+Q49. Is Water (H■O) a polar ionic compound?
+■ Answer: FALSE. Water is a polar COVALENT compound, not ionic.
+■ Explanation: Water has O–H covalent bonds (electrons are shared, not transferred). However, O is much more
+electronegative than H, so the electrons spend more time near O, creating a partial negative charge on O and partial
+positive on H — making it POLAR. Polar ≠ ionic.
+■ EXAM TIP: Water = polar covalent. Polar means unequal sharing of electrons. Ionic means electrons are fully
+transferred.
+Q50. Is Methane (CH■) a covalent molecule?
+■ Answer: TRUE. Methane is a nonpolar covalent molecule.
+■ Explanation: Carbon shares 4 electrons with 4 hydrogen atoms. All bonds are C–H covalent bonds. The
+electronegativity difference between C and H is small, so the bonds are essentially nonpolar. Methane is the
+simplest organic compound.
+
+## Page 10
+
+■ EXAM TIP: Methane CH■ = nonpolar covalent. Carbon forms 4 covalent bonds. It's the main component of natural
+gas.
+Q51. What are Intermolecular Forces?
+■ Answer: Intermolecular forces are the forces of attraction BETWEEN molecules (not within them).
+They are weaker than chemical bonds.
+■ Explanation: Types (weakest to strongest): (1) London Dispersion Forces — temporary dipoles in all molecules.
+(2) Dipole-Dipole Forces — between polar molecules. (3) Hydrogen Bonds — O-H, N-H, or F-H interactions. (4)
+Ion-Dipole Forces — between ions and polar molecules.
+■ EXAM TIP: Intermolecular forces determine boiling point, melting point, solubility. H-bonds are the strongest type.
+Q52. Do electrons and protons play important roles during chemical bonding?
+■ Answer: TRUE. Electrons and protons are both critically important in chemical bonding.
+■ Explanation: Electrons form the actual bonds (shared or transferred). Protons in the nucleus determine the
+nuclear charge, which influences how strongly an atom holds its electrons and attracts bonding partners.
+■ EXAM TIP: Electrons = do the bonding. Protons = determine nuclear charge that affects bonding strength.
+PART 6 – ELECTROMAGNETIC SPECTRUM & SPECTRAL SERIES
+Planck's Theory, Wave Properties, Spectral Series
+Q53. What is the Electromagnetic Spectrum?
+■ Answer: The electromagnetic spectrum is the complete range of all electromagnetic radiation, ordered
+by frequency and wavelength, from lowest energy to highest.
+■ Explanation: Order (low frequency/long wavelength → high frequency/short wavelength): Radio waves →
+Microwaves → Infrared → Visible light → Ultraviolet → X-rays → Gamma rays. Memorize: 'Raging Martians Invaded
+Venus Using X-ray Guns'
+■ EXAM TIP: EM Spectrum order: Radio, Microwave, Infrared, Visible, UV, X-ray, Gamma. Gamma = highest energy.
+Q54. What is Planck's Quantum Hypothesis?
+■ Answer: Max Planck proposed that energy is not continuous but is emitted or absorbed in discrete
+packets called quanta (singular: quantum). The energy of a quantum is E = hf, where h = Planck's
+constant (6.626 × 10■³■ J·s) and f = frequency.
+■ Explanation: Before Planck, scientists thought energy flowed like water (continuously). Planck showed energy
+comes in 'packets' — like coins instead of water. This revolutionized physics and led to quantum mechanics.
+■ EXAM TIP: Planck: E = hf. Energy comes in discrete quanta. h = 6.626 × 10■³■ J·s. This started quantum theory.
+Q55. What is a Photon?
+■ Answer: A photon is a discrete packet (quantum) of electromagnetic energy. It has no mass, travels at
+the speed of light (c = 3 × 10■ m/s), and carries energy E = hf.
+■ Explanation: When electrons jump to lower energy levels in atoms, they release photons. The color of light
+depends on photon energy. Blue light photons have more energy than red light photons.
+■ EXAM TIP: Photon = particle of light. E = hf. Higher frequency = higher energy photon.
+Q56. Define Wavelength, Frequency, and Amplitude.
+■ Answer: Wavelength (λ): distance between two successive crests of a wave (in metres). Frequency (f
+or ν): number of complete wave cycles per second (in Hz). Amplitude: the maximum displacement of a
+wave from its equilibrium position (height of the wave).
+■ Explanation: They are related by: c = λf (speed of light = wavelength × frequency). If wavelength increases,
+frequency decreases. Amplitude relates to intensity/brightness of light, not its color.
+■ EXAM TIP: c = λf. Wavelength and frequency are inversely related. Amplitude ≠ color/frequency — it's
+brightness/intensity.
+Q57. Calculate the frequency of an X-ray with wavelength 8.21 nm.
+■ Answer: f = c/λ = (3 × 10■ m/s) ÷ (8.21 × 10■■ m) = 3.655 × 10¹■ Hz
+
+## Page 11
+
+■ Explanation: Step 1: Convert nm to m: 8.21 nm = 8.21 × 10■■ m. Step 2: Use f = c/λ. Step 3: f = 3×10■ /
+8.21×10■■ ≈ 3.65 × 10¹■ Hz. This is in the X-ray range (10¹■-10¹■ Hz).
+■ EXAM TIP: Formula: f = c/λ. Always convert wavelength to metres first before calculating.
+Q58. What are the Spectral Series of Hydrogen? (Lyman, Paschen, Balmer, etc.)
+■ Answer: Lyman Series: electron transitions to n=1 shell; emits UV radiation. Balmer Series: transitions
+to n=2; emits visible light (the colorful lines you see). Paschen Series: transitions to n=3; emits infrared
+radiation. Brackett: to n=4, infrared. Pfund: to n=5, infrared.
+■ Explanation: When electrons in hydrogen fall from higher to lower energy levels, they emit light at specific
+wavelengths — creating the 'spectral lines' that act like a fingerprint for each element. The Balmer series is the only
+one visible to the naked eye.
+■ EXAM TIP: Lyman → n=1, UV. Balmer → n=2, visible light. Paschen → n=3, infrared. Know these for exams!
+Q59. Calculate the energy change when electron falls from n=5 to n=3 in hydrogen. (B = 2.179 ×
+10■¹■ J)
+■ Answer: ∆E = B(1/n■² − 1/n■²) = 2.179×10■¹■ × (1/3² − 1/5²) = 2.179×10■¹■ × (1/9 − 1/25) =
+2.179×10■¹■ × (0.1111 − 0.04) = 2.179×10■¹■ × 0.0711 = 1.549 × 10■¹■ J
+■ Explanation: This transition (n=5 to n=3) belongs to the Paschen series (infrared). The energy released = 1.55 ×
+10■¹■ J. This energy is emitted as an infrared photon.
+■ EXAM TIP: For energy calculations in hydrogen: ∆E = B(1/n_low² − 1/n_high²). Result is positive = energy emitted.
+Q60. What is hybridization?
+■ Answer: Hybridization is the mixing of atomic orbitals of different types (s, p, d) to form new hybrid
+orbitals of equal energy and shape, suited for bonding.
+■ Explanation: Types: sp³ (tetrahedral, 109.5°, e.g. CH■), sp² (trigonal planar, 120°, e.g. C■H■), sp (linear, 180°,
+e.g. C■H■). Hybridization explains why carbon forms 4 equal bonds even though its ground state has only 2
+unpaired electrons.
+■ EXAM TIP: Hybridization: sp³ = tetrahedral, sp² = trigonal planar, sp = linear. Carbon uses sp³ in most organic
+molecules.
+PART 7 – STOICHIOMETRY, MOLE CONCEPT & CALCULATIONS
+Mole, Avogadro's Number, Stoichiometry, Limiting Reagent
+Q61. What is the Mole?
+■ Answer: A mole is the SI unit for amount of substance. One mole contains exactly 6.022 × 10²³
+elementary entities (atoms, molecules, ions, etc.). This number is Avogadro's number.
+■ Explanation: Think of a 'mole' like a 'dozen' — a dozen = 12 of something. A mole = 6.022×10²³ of something. The
+molar mass (in grams) of an element equals its atomic mass in amu. Example: 1 mole of Carbon = 12 g.
+■ EXAM TIP: 1 mole = 6.022 × 10²³ particles. Molar mass (g/mol) = atomic mass (amu). KEY CONCEPT.
+Q62. What is Avogadro's Number?
+■ Answer: Avogadro's number (N■) = 6.022 × 10²³ mol■¹. It is the number of elementary entities
+(atoms, molecules, ions) in one mole of a substance.
+■ Explanation: IMPORTANT: The exam question (Image 1, Q.x) states 'Avogadro's number is the number of
+elementary entities in a MOLECULE' — this is FALSE. It is the number in ONE MOLE, not one molecule.
+■ EXAM TIP: Avogadro's number = 6.022×10²³ per MOLE (not per molecule). This is a common exam trick!
+Q63. What is Stoichiometry? State its importance.
+■ Answer: Stoichiometry is the branch of chemistry that deals with the quantitative relationships
+between reactants and products in chemical reactions.
+■ Explanation: Importance: (1) Predict amounts of products formed. (2) Calculate how much reactant is needed. (3)
+Determine limiting reagent. (4) Calculate theoretical yield. (5) Used in industrial chemistry, pharmaceuticals, and lab
+work.
+■ EXAM TIP: Stoichiometry = the maths of chemistry. It tells you HOW MUCH of everything in a reaction.
+
+## Page 12
+
+Q64. What is a Limiting Reagent?
+■ Answer: The limiting reagent is the reactant that is completely consumed first in a chemical reaction,
+thereby limiting the amount of product that can be formed.
+■ Explanation: Example: To make sandwiches, you need 2 slices of bread + 1 slice of cheese. If you have 10 slices
+of bread but only 3 slices of cheese, cheese is the limiting reagent — you can only make 3 sandwiches.
+■ EXAM TIP: Limiting reagent = the reactant that runs out first and stops the reaction. It determines max product.
+Q65. What is Theoretical Yield?
+■ Answer: Theoretical yield is the maximum amount of product that could be formed from given amounts
+of reactants, assuming the reaction goes to completion with no losses.
+■ Explanation: In reality, you never get 100% of the theoretical yield due to side reactions, losses, and incomplete
+reactions. Percent yield = (actual yield / theoretical yield) × 100%.
+■ EXAM TIP: Theoretical yield = max possible product. Percent yield = actual/theoretical × 100%.
+Q66. What is the molar mass of Ammonium Sulphate (NH■)■SO■?
+■ Answer: N: 14×2=28, H: 1×8=8, S: 32×1=32, O: 16×4=64. Total = 28+8+32+64 = 132 g/mol.
+■ Explanation: The fertilizer formula (NH■)■SO■ contains: 2 N, 8 H, 1 S, 4 O. Add up all atomic masses. This is
+the formula mass = molar mass = 132 g/mol. Used to calculate how many moles in a given mass.
+■ EXAM TIP: Atomic masses used: N=14, H=1, S=32, O=16. Practice formula mass calculations for ALL compounds.
+Q67. What is the molecular formula of 2-propanol and what is its molecular mass?
+■ Answer: 2-propanol (rubbing alcohol) = CH■CHOHCH■ = C■H■O. Molecular mass: C: 12×3=36, H:
+1×8=8, O: 16×1=16. Total = 60 g/mol.
+■ Explanation: 2-propanol has 3 carbons, 8 hydrogens, and 1 oxygen. The –OH group (hydroxyl group) makes it an
+alcohol and makes it polar. It's used as a disinfectant (70% solution).
+■ EXAM TIP: 2-propanol: C■H■O. Molar mass = 60 g/mol. Know how to derive formula from name.
+Q68. Why is 2-propanol said to be polar?
+■ Answer: 2-propanol is polar because of the –OH (hydroxyl) group. The O–H bond is highly polar due
+to oxygen's high electronegativity, creating a significant dipole moment.
+■ Explanation: The oxygen end of the O–H bond has a partial negative charge (δ■) and the hydrogen end has a
+partial positive charge (δ■). This polarity allows 2-propanol to mix with water (like dissolves like).
+■ EXAM TIP: Polarity in alcohols comes from the -OH group. O is electronegative → pulls electrons → creates dipole.
+PART 8 – SOLUTIONS, MOLARITY & CONCENTRATION
+CALCULATIONS
+Q69. What is Molarity? What is the correct definition?
+■ Answer: Molarity (M) is the number of moles of solute per litre of SOLUTION. Formula: M = moles of
+solute / volume of solution (in litres).
+■ Explanation: From Image 2, Q10: The correct answer is (c) 'Number of moles per litre of SOLUTION' — NOT per
+litre of solvent. The solution includes both the solvent and solute mixed together.
+■ EXAM TIP: Molarity = moles/litre of SOLUTION (not solvent). M = n/V where V is in litres.
+Q70. What is a Standard Solution?
+■ Answer: A standard solution is a solution of precisely known concentration, prepared by dissolving a
+known mass of a primary standard substance in a specific volume of solvent.
+■ Explanation: Used as a reference in titrations and analytical work. Must be prepared with accurate measurements
+using a volumetric flask. Example: 0.1 M NaOH solution prepared accurately.
+■ EXAM TIP: Standard solution = known concentration. Made using analytical balance + volumetric flask.
+Q71. What is a Blank Solution?
+■ Answer: A blank solution is a solution that contains all reagents except the analyte (the substance
+being tested/measured). It's used to zero the instrument and correct for background interference.
+
+## Page 13
+
+■ Explanation: In spectrophotometry, you first measure the blank (pure solvent or reagents without sample) to set
+absorbance = 0. Then you measure your sample. This removes instrument and reagent interference.
+■ EXAM TIP: Blank solution = everything EXCEPT the sample. Used to zero instruments (especially
+spectrophotometer).
+Q72. Calculate the mass of NaOH needed to prepare 0.5 M solution in 250 mL flask. (Molar mass
+NaOH = 40 g/mol)
+■ Answer: Moles needed = M × V = 0.5 mol/L × 0.250 L = 0.125 mol. Mass = moles × molar mass =
+0.125 × 40 = 5 g.
+■ Explanation: Step 1: Convert 250 mL to litres: 250/1000 = 0.25 L. Step 2: Find moles: n = M × V = 0.5 × 0.25 =
+0.125 mol. Step 3: Mass = n × M.M = 0.125 × 40 = 5 g. Answer: (b) 5 g.
+■ EXAM TIP: Formula: mass = M × V × molar mass. Always convert mL to L first. Answer = 5 g.
+Q73. Which of these correctly means molarity? (Exam Q10)
+■ Answer: Answer: (c) Number of moles per litre of solution.
+■ Explanation: Options: (a) per litre of solvent ■ — that's molality. (b) per kilogram of solution ■ — that's also
+molality-related. (c) per litre of solution ■ — correct definition of molarity. (d) per 250 mL ■ — not a standard
+definition.
+■ EXAM TIP: Molarity vs Molality: Molarity = moles/L of SOLUTION. Molality = moles/kg of SOLVENT.
+Q74. What is a Stock Solution?
+■ Answer: A stock solution is a concentrated solution of known concentration that is diluted to make
+working solutions of lower concentration as needed.
+■ Explanation: Like a concentrated fruit juice — you dilute it to make your drink. Using dilution formula: M■V■ =
+M■V■ (concentration before × volume before = concentration after × volume after).
+■ EXAM TIP: Stock solution = concentrated reserve. Dilution formula: C■V■ = C■V■.
+Q75. What is a Mixture?
+■ Answer: A mixture is a combination of two or more substances that are physically combined but NOT
+chemically bonded. The components retain their individual properties and can be separated by physical
+means.
+■ Explanation: Types: Homogeneous mixture (uniform throughout, e.g., saltwater, air) and Heterogeneous mixture
+(not uniform, e.g., sand in water, salad). Key difference from compound: no chemical reaction, no fixed ratio.
+■ EXAM TIP: Mixture: components NOT chemically bonded, can be separated physically. Fixed vs random ratio.
+Q76. What is Decantation? How does it differ from Filtration?
+■ Answer: Decantation: pouring off the clear liquid (supernatant) from a settled solid, leaving the solid
+behind. Filtration: passing a mixture through filter paper to separate a solid from a liquid.
+■ Explanation: Decantation is done when the solid is dense and settles quickly (like sand). Filtration uses filter paper
+to trap solids. Filtration is more thorough. Decantation is faster but less complete.
+■ EXAM TIP: Decantation = pour off liquid from settled solid. Filtration = use filter paper to separate. Filtration is
+more thorough.
+Q77. What is Evaporation vs Sublimation?
+■ Answer: Evaporation: liquid converts to gas/vapour below its boiling point (from surface only).
+Sublimation: solid converts directly to gas without passing through the liquid phase.
+■ Explanation: Example: Water evaporates at room temperature. Dry ice (solid CO■) sublimes at room temperature
+— goes straight from solid to gas. Which of the following sublimed during practical: SiO■, NaCl, Salt, or NH■Cl?
+Answer: NH■Cl (ammonium chloride sublimes!).
+■ EXAM TIP: NH■Cl = sublimes (solid → gas directly). NOT NaCl or SiO■. This is an exam question answer!
+Q78. What is Extraction?
+■ Answer: Extraction is a separation technique that uses a solvent to selectively dissolve and remove
+one component from a mixture.
+■ Explanation: Solvent extraction uses the principle that 'like dissolves like.' Example: using ether to extract caffeine
+from coffee. In liquid-liquid extraction, two immiscible solvents are used in a separating funnel.
+
+## Page 14
+
+■ EXAM TIP: Extraction = using solvent to selectively dissolve one component. 'Like dissolves like' principle.
+PART 9 – PRACTICAL CHEMISTRY (CHM 107) — LAB SAFETY &
+TECHNIQUES
+Laboratory Safety, Equipment, Techniques
+Q79. Which item is essential for safety in the laboratory?
+■ Answer: Answer: (d) Laboratory coat.
+■ Explanation: A laboratory coat protects your skin and clothes from chemical splashes and spills. Mobile phones
+are distractions (fire/distraction hazard), cameras are not safety equipment, and name tags alone provide no
+physical protection.
+■ EXAM TIP: Lab coat = essential safety item. Always wear it in the chemistry lab along with goggles and gloves.
+Q80. Which feature is LESS LIKELY to cause accidents in the laboratory?
+■ Answer: Answer: (a) Cover shoes (closed-toe shoes).
+■ Explanation: Cover shoes protect feet from chemical spills and broken glass. The other options are hazards:
+untied long hair can catch fire or get caught in equipment, sandals expose feet to danger, and an unbuttoned lab
+coat provides less protection.
+■ EXAM TIP: Cover shoes = SAFE. Untied hair, sandals, unbuttoned lab coat = DANGEROUS in the lab.
+Q81. What is the appropriate glassware for measuring liquid volume?
+■ Answer: Answer: (c) Graduated cylinder (measuring cylinder).
+■ Explanation: A graduated cylinder has volume markings and is specifically designed to measure liquid volumes
+accurately. Test tubes are for holding/reacting substances. Wash bottles are for rinsing. Test tube holders hold
+tubes.
+■ EXAM TIP: Graduated cylinder = measure volume. Volumetric flask = prepare exact volume solutions.
+Q82. What is the appropriate item for handling test tubes while boiling?
+■ Answer: Answer: (d) Test tube holder.
+■ Explanation: Test tube holders allow you to safely hold and manipulate hot test tubes during heating. Never use
+bare hands (burn risk!) or a rag (not secure). Crucible tongs are for crucibles, not test tubes.
+■ EXAM TIP: Always use a test tube HOLDER when heating liquids in a test tube. Never use bare hands!
+Q83. Which instrument is used to drop small volumes of liquid during quantitative work?
+■ Answer: Answer: (b) Pasteur pipette.
+■ Explanation: A Pasteur pipette (also called a dropper pipette) allows precise drop-by-drop addition of liquids. A
+wash bottle sprays, a measuring cylinder is for larger volumes, and a volumetric flask is for preparing solutions.
+■ EXAM TIP: Pasteur pipette = drops of liquid. Micropipette (like 1000 µL) = measuring precise volumes.
+Q84. What was the laboratory item used for weighing in Experiment 2?
+■ Answer: Answer: (a) Analytical balance.
+■ Explanation: Analytical balances measure mass with high precision (4 decimal places, to 0.0001 g). A centrifuge
+separates by density. A single-pan balance is less precise. Filter paper is for filtration.
+■ EXAM TIP: Analytical balance = precise weighing. Always tare (zero) the balance before weighing.
+Q85. What are Desiccators used for?
+■ Answer: Answer: (a) Drying glasswares and solids.
+■ Explanation: A desiccator contains a desiccant (like silica gel or CaCl■) that absorbs moisture. It's used to cool
+and store heated samples without picking up moisture from the air.
+■ EXAM TIP: Desiccator = drying cabinet. Keeps things dry using desiccant (moisture absorber). Use after
+oven-drying.
+Q86. Which item was NOT used in preparing the standard solution (Experiment 2)?
+■ Answer: Answer: (a) Filter paper.
+
+## Page 15
+
+■ Explanation: Preparing a standard solution requires: a beaker (dissolve the solute), a measuring cylinder or
+volumetric flask (measure the volume), and a stirrer (mix). Filter paper is used in filtration, not in standard solution
+preparation.
+■ EXAM TIP: Standard solution preparation: weigh → dissolve in beaker → transfer to volumetric flask → make up to
+mark.
+Q87. What does 'filling a volumetric flask to mark with distilled water' mean?
+■ Answer: Answer: (c) Adding the water until it reaches the mark point in the flask.
+■ Explanation: The mark on a volumetric flask is a calibration line on the neck. You add solvent precisely to this line
+— not above it (which would dilute too much) or below it (not enough volume). Always check the meniscus at eye
+level.
+■ EXAM TIP: Volumetric flask: fill to the calibration mark at eye level. Read the BOTTOM of the meniscus.
+Q88. What was the cuvet used for in the spectrometer?
+■ Answer: Answer: (d) Hold the test solution during analysis.
+■ Explanation: A cuvette (cuvet) is a small transparent rectangular container that holds the solution being analyzed
+in a spectrophotometer. It must be clean and free of fingerprints, as these affect light transmission.
+■ EXAM TIP: Cuvet/Cuvette = holds sample in spectrophotometer. Must be clean and positioned correctly.
+Q89. What data was obtained from the spectrometer during the lab class?
+■ Answer: Answer: (c) Absorbance.
+■ Explanation: A spectrophotometer measures how much light is absorbed by a solution (absorbance). The
+absorbance is then used with the calibration plot (Beer-Lambert law) to calculate concentration.
+■ EXAM TIP: Spectrophotometer measures ABSORBANCE. Beer-Lambert Law: A = εcl (absorbance = extinction
+coefficient × concentration × path length).
+Q90. How do you weigh a solid sample by difference?
+■ Answer: Tare (zero) the balance. Weigh the container + sample. Remove some sample. Reweigh
+container. The difference in mass = mass of sample transferred.
+■ Explanation: Weighing by difference is more accurate for hygroscopic (moisture-absorbing) samples. It avoids
+errors from the sample reacting with air. Steps: (1) Weigh container+sample. (2) Transfer sample. (3) Reweigh
+container. (4) Subtract = mass transferred.
+■ EXAM TIP: Weighing by difference: mass transferred = (mass before transfer) − (mass after transfer). Very precise
+technique.
+Q91. Describe how to conduct a flame test for metals.
+■ Answer: Dip a clean platinum or nichrome wire loop into the metal salt solution. Hold it in the hottest
+part of a Bunsen burner flame. Observe the color of the flame.
+■ Explanation: Flame test colors: Lithium (Li) = crimson red. Sodium (Na) = bright yellow. Potassium (K) =
+lilac/violet. Calcium (Ca) = brick red. Copper (Cu) = blue-green. Barium (Ba) = green. The metal ions emit specific
+wavelengths of light when excited by heat.
+■ EXAM TIP: Flame test: Na=yellow, K=lilac, Li=crimson, Ca=brick red, Cu=blue-green. MEMORIZE THESE COLORS.
+Q92. How do you transfer 4.5 mL of solution using a 1000 µL micropipette?
+■ Answer: A 1000 µL (= 1 mL) micropipette can dispense up to 1 mL at a time. To transfer 4.5 mL: use it
+4 times at full volume (4 × 1 mL = 4 mL) and once at 500 µL = 4.5 mL. Or use a larger pipette.
+■ Explanation: 1000 µL = 1 mL. To get 4.5 mL: dispense 1 mL four times (= 4 mL) + 0.5 mL once = 4.5 mL. For
+large volumes, use a 5 mL pipette or a measuring cylinder.
+■ EXAM TIP: 1000 µL = 1 mL. To transfer 4.5 mL with 1000 µL pipette: do 4 full transfers + 1 half transfer.
+Q93. What is the utility of the equation of the line and R² from a calibration plot?
+■ Answer: The equation of the line (y = mx + c) allows calculation of unknown concentrations from
+measured absorbance values. R² (coefficient of determination) indicates how well the data fits the
+straight line — R² close to 1.0 means an excellent linear fit.
+■ Explanation: In spectrophotometry: plot absorbance (y-axis) vs known concentration (x-axis). The resulting
+straight line is the calibration plot. To find unknown concentration: measure its absorbance, substitute into y = mx +
+
+## Page 16
+
+c, solve for x (concentration).
+■ EXAM TIP: R² close to 1.0 = good calibration. Use y = mx + c to calculate unknown concentration from absorbance.
+PART 10 – TRUE/FALSE & MCQ OFFICIAL ANSWER KEY (Exam
+Review)
+Section A (CHM 101) – True or False Answer Key
+# Statement Answer Reason
+i Atoms of a given element are like in every respect FALSE Isotopes differ in neutrons/mass
+ii Atoms cannot be chemically synthesized TRUE Only nuclear reactions create atoms
+iii Electrons and protons play important roles in chemical
+TRUE
+bonding Electrons bond; protons affect nuclear charge
+iv Raisin Pudding model was suggested by James Chadwick
+FALSE It was J.J. Thomson; Chadwick discovered neutron
+v Testability, reproducibility, unpredictability are attributes
+FALSE
+of scientific knowledge
+Unpredictability is NOT — should be predictability
+vi Pauli principle and Hund's rule considered whilst writing
+TRUE e■ config Both rules govern electron configuration writing
+vii Arsenic is a metalloid TRUE As is on the metal-nonmetal boundary (staircase)
+viii Water is a polar ionic compound FALSE Water is polar COVALENT, not ionic
+ix Methane is a covalent molecule TRUE CH■ has 4 covalent C-H bonds
+x Avogadro's number = elementary entities in a MOLECULE
+FALSE It's entities per MOLE, not per molecule
+CHM 107 MCQ Answer Key
+Q# Question Summary Correct Answer
+1 Essential for lab safety d. Laboratory coat
+2 Less likely to cause accident a. Cover shoes
+3 Appropriate glassware for liquid volume c. Graduated cylinder
+4 Handle hot test tubes while boiling d. Test tube holder
+5 Drop small volumes of liquid b. Pasteur pipette
+6 Used for weighing in Exp. 2 a. Analytical balance
+7 Desiccators are used for a. Drying glasswares and solids
+8 Not used in standard solution prep a. Filter paper
+9 (CHM101)Mass of NaOH for 0.5M in 250mL b. 5 g
+10 (CHM101)
+Correct meaning of molarity c. Number of moles per litre of solution
+11 (CHM101)
+Which sublimed in practical class d. NH■Cl
+12 (CHM101)
+SI unit of mass d. g (gram)
+13 (CHM101)
+Filling volumetric flask to mark means c. Adding water until it reaches the mark
+14 (CHM101)
+Cuvet used for in spectrometer d. Hold the test solution during analysis
+15 (CHM101)
+Data obtained from spectrometer c. Absorbance
+
+## Page 17
+
+■ BONUS TABLE: FIRST 30 ELEMENTS — COMPLETE REFERENCE
+Atomic Number, Symbol, Name, Mass Number, Electron Configuration (spdf & Noble Gas), Valence
+Electrons, Group/Period
+Z Sym Name Mass Full Config (spdf) Noble Gas Config Val.e■ Grp Per
+1 H Hydrogen 1 1s¹ 1s¹ 1 1 1
+2 He Helium 4 1s² 1s² 2 18 1
+3 Li Lithium 7 1s² 2s¹ [He] 2s¹ 1 1 2
+4 Be Beryllium 9 1s² 2s² [He] 2s² 2 2 2
+5 B Boron 11 1s² 2s² 2p¹ [He] 2s² 2p¹ 3 13 2
+6 C Carbon 12 1s² 2s² 2p² [He] 2s² 2p² 4 14 2
+7 N Nitrogen 14 1s² 2s² 2p³ [He] 2s² 2p³ 5 15 2
+8 O Oxygen 16 1s² 2s² 2p■ [He] 2s² 2p■ 6 16 2
+9 F Fluorine 19 1s² 2s² 2p■ [He] 2s² 2p■ 7 17 2
+10 Ne Neon 20 1s² 2s² 2p■ [He] 2s² 2p■ 8 18 2
+11 Na Sodium 23 [Ne] 3s¹ [Ne] 3s¹ 1 1 3
+12 Mg Magnesium 24 [Ne] 3s² [Ne] 3s² 2 2 3
+13 Al Aluminium 27 [Ne] 3s² 3p¹ [Ne] 3s² 3p¹ 3 13 3
+14 Si Silicon 28 [Ne] 3s² 3p² [Ne] 3s² 3p² 4 14 3
+15 P Phosphorus 31 [Ne] 3s² 3p³ [Ne] 3s² 3p³ 5 15 3
+16 S Sulfur 32 [Ne] 3s² 3p■ [Ne] 3s² 3p■ 6 16 3
+17 Cl Chlorine 35 [Ne] 3s² 3p■ [Ne] 3s² 3p■ 7 17 3
+18 Ar Argon 40 [Ne] 3s² 3p■ [Ne] 3s² 3p■ 8 18 3
+19 K Potassium 39 [Ar] 4s¹ [Ar] 4s¹ 1 1 4
+20 Ca Calcium 40 [Ar] 4s² [Ar] 4s² 2 2 4
+21 Sc Scandium 45 [Ar] 3d¹ 4s² [Ar] 3d¹ 4s² 2 3 4
+22 Ti Titanium 48 [Ar] 3d² 4s² [Ar] 3d² 4s² 2 4 4
+23 V Vanadium 51 [Ar] 3d³ 4s² [Ar] 3d³ 4s² 2 5 4
+24 Cr Chromium 52 [Ar] 3d■ 4s¹ [Ar] 3d■ 4s¹ 1 6 4
+25 Mn Manganese 55 [Ar] 3d■ 4s² [Ar] 3d■ 4s² 2 7 4
+26 Fe Iron 56 [Ar] 3d■ 4s² [Ar] 3d■ 4s² 2 8 4
+27 Co Cobalt 59 [Ar] 3d■ 4s² [Ar] 3d■ 4s² 2 9 4
+28 Ni Nickel 58 [Ar] 3d■ 4s² [Ar] 3d■ 4s² 2 10 4
+29 Cu Copper 64 [Ar] 3d¹■ 4s¹ [Ar] 3d¹■ 4s¹ 1 11 4
+30 Zn Zinc 65 [Ar] 3d¹■ 4s² [Ar] 3d¹■ 4s² 2 12 4
+■ Yellow = H & Alkali Metals (Group 1)■ Green = Noble Gases (Group ■ Pink = Halogens (Group 17) ■ Grey alternating = Transition metals / others
+18)
+
+## Page 18
+
+■ QUICK REFERENCE: KEY DEFINITIONS TABLE (Exam Cheat Sheet)
+Term Definition ■ Exam Tip
+Atom Smallest unit of an element that retains chemical properties Basic building block of all matter
+Ion Atom or molecule with net charge (lost/gained electrons) Cation=+, Anion=-
+Molecule Two or more atoms bonded together H■O, CO■, CH■ are molecules
+Compound Pure substance with two or more DIFFERENT elements bonded Fixed ratio, can be broken by chemistry
+Mixture Two or more substances physically combined, not bonded No fixed ratio, can be separated physically
+Isotope Same element, same protons, different neutrons C-12 vs C-14
+Atomic number Number of protons in nucleus Defines the element; Z=protons=electrons (neutral)
+Mass number Protons + Neutrons A=Z+N
+Mole 6.022×10²³ particles of substance Like a 'dozen' but 6×10²³
+Avogadro's No. 6.022×10²³ mol■¹ Per mole, NOT per molecule
+Molar mass Mass of one mole in grams = atomic mass in amu
+Molarity Moles of solute per litre of solution M = n/V (V in litres)
+Stoichiometry Quantitative relationships in chemical reactions The maths of chemistry
+Limiting reagent Reactant that runs out first Determines max product
+Theoretical yield Max product possible from reactants Never achieved 100% in practice
+Atomic orbital Region of space with high probability of finding electron s,p,d,f types
+Valence electron Electron in outermost shell Determines reactivity
+Core electron Inner shell electrons; not in valence shell Shield valence e■ from nucleus
+Ionization energy Energy to remove an electron from gaseous atom Increases across period
+Electron affinity Energy change on adding electron to neutral atom Halogens have highest EA
+Electronegativity Ability to attract bonding electrons in molecule F is most electronegative (4.0)
+Covalent radius Half the distance between bonded identical atoms Decreases across period
+Ionic radius Radius of an ion Cation smaller; anion larger than parent atom
+Paramagnetism Weak attraction to magnets due to unpaired electrons Has unpaired e■
+Diamagnetism Weak repulsion from magnets; all e■ paired All electrons paired
+Ferromagnetism Strong permanent magnetism (Fe, Co, Ni) Permanent magnets
+Photon Quantum of electromagnetic energy E=hf; massless, travels at c
+Wavelength Distance between successive wave crests λ; measured in metres
+Frequency Wave cycles per second f; measured in Hz; c=λf
+Planck's constant h = 6.626 × 10■³■ J·s E=hf — Planck's equation
+Quantum Discrete packet of energy Energy is not continuous (Planck)
+Principal Q.N. n Energy level / shell of electron n = 1,2,3...
+Angular Q.N. l Subshell shape (s,p,d,f) l = 0 to (n-1)
+Magnetic Q.N. ml Orbital orientation ml = -l to +l
+Spin Q.N. ms Electron spin direction +½ or -½
+Pauli Exclusion No 2 e■ with same 4 quantum numbers Max 2 e■ per orbital, opposite spins
+Hund's Rule Single occupancy first, then pair up Maximizes unpaired electrons
+
+## Page 19
+
+Aufbau Principle Fill lowest energy orbitals first 1s, 2s, 2p, 3s, 3p, 4s, 3d...
+Lewis Structure Diagram showing valence electrons as dots Helps visualize bonding and lone pairs
+Hybridization Mixing of orbitals to form new equivalent orbitals sp³=tetrahedral, sp²=planar, sp=linear
+Hydrogen bond Strong dipole-dipole involving O-H, N-H, or F-H Explains water's unusual properties
+Standard solution Solution of precisely known concentration Used in titrations; made in volumetric flask
+Blank solution All reagents except analyte Used to zero the spectrophotometer
+Calibration plot Absorbance vs concentration graph Use y=mx+c to find unknown concentration
+Desiccator Container for drying/storing samples without moisture Contains silica gel or CaCl■
+Decantation Pouring off liquid from settled solid Less thorough than filtration
+Sublimation Solid → Gas without liquid phase NH■Cl, dry ice (CO■)
+Flame test Identifying metals by flame color Na=yellow, K=lilac, Li=crimson
+Beer-Lambert Law Absorbance proportional to concentration A = εcl; used in spectrophotometry
+
+## Page 20
+
+■ ELECTROMAGNETIC SPECTRUM — VISUAL SUMMARY
+Order from Lowest Energy/Frequency to Highest Energy/Frequency:
+Type Frequency (Hz) Wavelength Energy Level Source/Use
+Radio Waves < 3×10■ > 10 cm Lowest Radio, TV, MRI
+Microwaves 3×10■ – 3×10¹² 1mm – 10cm Very Low Microwave ovens, radar
+Infrared (IR) 3×10¹² – 4×10¹■ 700nm – 1mm Low Heat, remote controls
+Visible Light 4×10¹■ – 7×10¹■ 400–700nm Medium Human vision (ROYGBIV)
+Ultraviolet (UV) 7×10¹■ – 3×10¹■ 10–400nm High Sun, sterilization, Paschen
+X-rays 3×10¹■ – 3×10¹■ 0.01–10nm Very High Medical imaging, crystallography
+Gamma (γ) rays > 3×10¹■ < 0.01nm Highest Nuclear reactions, cancer therapy
+Mnemonic: 'Raging Martians Invaded Venus Using X-ray Guns' = Radio, Microwave, Infrared, Visible, UV, X-ray,
+Gamma
+Hydrogen Spectral Series Summary
+Series Final Level (n) Region Key Formula
+Lyman n=1 Ultraviolet 1/λ = R(1/1² - 1/n²)
+Balmer n=2 Visible light (COLORS) 1/λ = R(1/2² - 1/n²)
+Paschen n=3 Infrared 1/λ = R(1/3² - 1/n²)
+Brackett n=4 Infrared 1/λ = R(1/4² - 1/n²)
+Pfund n=5 Far Infrared 1/λ = R(1/5² - 1/n²)
+■ EXAM: Balmer series = ONLY series visible to naked eye. Lyman = UV. Paschen and beyond = Infrared.
+
+## Page 21
+
+■ PERIODIC TRENDS — DIRECTION SUMMARY TABLE
+Property Across Period (→) Down Group (↓) Why?
+Atomic Radius DECREASES ← INCREASES ↓ More protons pull e■ closer / more shells added
+Ionic Radius (cation) DECREASES ← INCREASES ↓ Same trend as atomic radius
+Ionization Energy INCREASES → DECREASES ↑ Stronger nuclear pull / electrons farther away
+Electron Affinity INCREASES → DECREASES ↑ Atoms want to fill outer shell
+Electronegativity INCREASES → DECREASES ↑ Same factors as ionization energy
+Metallic Character DECREASES ← INCREASES ↓ Easier to lose electrons going down
+Non-metallic Character INCREASES → DECREASES ↑ Harder to lose electrons across period
+Melting/Boiling Point Generally increases then decreases
+Decreases (for metals) Depends on bonding type
+Quantum Numbers — Summary Table
+Quantum Number Symbol Values What it describes
+Principal n 1, 2, 3, 4... Energy level / shell (distance from nucleus)
+Angular/Azimuthal l 0 to (n-1) Subshell shape: 0=s, 1=p, 2=d, 3=f
+Magnetic ml -l to +l Orbital orientation in space
+Spin ms +½ or -½ Spin direction (up or down arrow)
+
+## Page 22
+
+■ STUDY GUIDE CREDITS ■
+Created by: Samuel Sunny (Ebieobari Samuel Sunny)
+PAMO University of Medical Sciences (PUMS), Port Harcourt
+Department of Radiography and Radiation Sciences
+Faculty of Allied Health Sciences
+CHM 101 – General Chemistry | CHM 107 – Practical Chemistry
+First Semester Examination Prep Guide — 2017/2018 Academic Session
+'Chemistry is not about memorizing — it's about understanding the WHY behind everything.'
+Best of luck in your exams! ■■■■
+
+---
+
+<!-- 100-level/1-first-semester/CHM 101 - General Chemistry/Past Questions/IMG 20201018 150925 258.md -->
+## IMG 20201018 150925 258
+
+> Source: `IMG 20201018 150925 258.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+. L T ) i . e
+3 ¢
+. Tejod oq 01 pres jouedord-z Aypyy 'p |
+% a[noa[our Ay} UdFAX0 Jo ssewr Juaorad ayy St jEYA D
+i [ouedoid-z Jo sseuw re[nogjowr Ay} SI IBYA  °q |
+% [ouedoid-g %glm\’\wl \l\.m[naa[om oY) ey B i
+- ((HOHOHD!HO) [ouedoid-g 9%(L Inoqe st [oyod[e Juiqqny £
+;&f SWIOJR JUAIIJJIP Y 10] SAIMONLS JOP SITMIT LA 2
+%& SUIOJR JURIJIP 2} 10J uoneiou Jpds ayy Sursn UoneINIJUOd UONIA[A LA ‘g
+%“ Fnap ur pauIeIuOd SJUIWI[D JUARJJIP JO SWOR 3y [[© ISIT ‘B |
+M '(S[ON\()q 1t} sodund Jeyl aoue)sqns v) QLLIBIED B SB J[I!J!pgu[ ur pasn
+S[ROILUAYD D1IPYIUAS 1811) Ay} JO auo seM (0°HOI * YOSTN) Q1BIpAYERIP deydms wnipog 9
+L IRINULIOJ 1OZ1[1119f 29U} Ul Al (N] ‘uor winuowie 10} aIjOnns JOp SIMAT 2t} ALIA\ 9 '
+?f o < JR[OULIO) JOZI1LIQ) Q) Ul SIUUWR[
+. g=b<el JURIDFJIP JO SWION Ay} JO SIoqUINU dnoud pue porad are Jeym a[qe |, SIpoLRd 2 u() °q
+#. 0 A B b Lab & h JOZI[1)9J ) JO SSBUL IB[NULIOJ AU} ARO[ v
+L - % 2 TL ’ e 2 pe v Ny by ¥t . 3 s ] ¥
+© o T Nsrouapied swoy Aq pasn A[uowiod IDZI{ILA) ST VOSUYHN) geydns waluowry: ¢ ‘
+faakey . e (f g 0T % 6417 = ORMIOINGR AIENEE ™ 18 h |
+M 06 = e oy Wody s[|ey HOL09[0 Uk uaym SI1Na00 el 's;.w[nn!" ul pauuy AGroud oYl AUBINO[R ) * ' |
+E;%é '}‘fulpu()q [BOIAYD JO 1091} STMO'] ay Jo .«m;ndqdm A QUG s ¢
+ﬁ%’:}?,;%?; s s an -z wu 17'9 Jo (“‘[“;)I;),\HM B seq eyl ABJ X UB JO [«& Ul \Jll.)llh&“ 241 e ME ) ¢ |
+b ? SHUIPULY O} JO (9) X18 Aur dUI[INO PUr Juowiadxa Awl apoyu) Ayl QQUOSAP Aljony < ‘
+g ~ 2210} JR[UIAOWLIANU] 4 ()
+o Spapudduonapy (s
+A puog [Eenuagy (4
+w1 Kdiouo uONVZIUO] (B
+e snpws loA0) (d 8
+i ganun#guod Wy (o
+B [mgie ooy (g 8
+) ((panupiuod) Hupmoqop sy dueq
+
+---
+
+<!-- 100-level/1-first-semester/CHM 101 - General Chemistry/Past Questions/IMG 20210623 WA0005.md -->
+## IMG 20210623 WA0005
+
+> Source: `IMG 20210623 WA0005.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+{ = g J
+s &= ~ e Y
+4 i 2\ i k. 1
+" pAMDUNwmmu;Mm’ ch »M,Q‘éx:ﬁ?—y‘ 1
+o tARCOURT, VRS STATE, MIGERIA !
+3 rll\sYsEMLSTE!IKAM,MTION‘zq" /2018 AC ADEMIC SESSION
+EHM 107 RacricaL sy,
+L lsteuctions Attompt Al Questions. ¢ Time Allowe 4
+Sactlon A.(15 marks) F
+1. Which ofthesefs csserit for Bafty i e QiR
+w Mobile phone, \ {
+b. Cameru v : |
+o Name tog i |
+d Laboratory coat
+2. Which of the listed features is {8 likely to cause SEURINN
+u. Cover shoes \ |
+b. Untied long hair
+¢, Sandals \
+d. Unbuttoned laboratory cont \
+3. Which of these is the upyunprimq,:gm\swmf he meastirement o ioidlve
+a. Test tulie |
+b Test tube holder { p
+¢ Gracluated cylinder \
+| d. Wash bottle \
+4. Whichiof these is the Approprintetem for ’ﬁ,r‘\ tuby
+. Crucitie tagy, %’
+b. Bare hands )
+- v Rig h 5
+L S — — A ’
+5, Which of ihese s Fm&EM 10 drop snrig
+g : =
+b Bagisur pipetie 3
+. Measiting eyliyder R
+d. Volumetrie flask ‘
+6 Which of tese laborttory ftems did you use for 3
+& Annlyticsl balanee: % ]
+b. Centrifige - 0
+< Single-in balange - «
+= Dryin plassares and ol
+
+---
+
+<!-- 100-level/1-first-semester/CHM 101 - General Chemistry/Past Questions/IMG 20210623 WA0006.md -->
+## IMG 20210623 WA0006
+
+> Source: `IMG 20210623 WA0006.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+e N
+s
+(1 g g I
+8 o pradiac i Z
+ilntine flt et S it
+7 ~ Gl etne flost
+N/ Son .
+0. The ol 71855 of sodium hydroxide is 40 gl Wiy z
+srenar> 0.9M solution of the base in 8 250 JREO the base will be mequire
+preps on 250 L volumetic iy . ¥
+w40, bs Cos i pos eki= = Ll G
+|
+10. Which of these s the correct meaning of malarity U R s i e
+Number of raoles per litre of solyent LS it T KR
+b. Number of fioles per kilogram of solution g -
+© Namer o ls i of sl s \¢
+. Number of ol per 250m. ofsoluion
+11, Which of the fowing sublimed during your practical clas A £
+a. Si0: b.NaCl, St 4. NHLC 7 Tans -
+i ae e R <
+s Ke. bom, emg 4 4 s
+13, Filling & yolumeic fask fo mark With cistl] aerplch o Ea
+2 Maing the level of the water in the flask it marking e -
+BN b Adding fhe water zbave the mark o o8
+~ding fhe wwaler unth it reches the merk pofat in e flask =
+~ 3. Adding fhe water belov the mak o
+{4, Wher/you operatcd the spectrometer the cuvet was scd 0 e < a
+\ ) ot the test solbtion during analysis . - -
+\ = 4 4 ! -
+— 5 (30 mans) Al
+3. Sublimason; b E ;‘“,_ sotution, capion )
+Standard sOlHOREE:
+R e B e T
+’3. mﬁngzm);m j"f, perie i S e
+4 ‘V‘“}'l‘ T e stk oD
+i y
+
+---
+
+<!-- 100-level/1-first-semester/CHM 101 - General Chemistry/Past Questions/IMG 20210624 WA0018.md -->
+## IMG 20210624 WA0018
+
+> Source: `IMG 20210624 WA0018.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+BASIC SCIENCES UNIT
+PAMO UNIVERSITY OF MEDICAL SCIENCE (PUMS)
+PORT HARCOURT, RIVERS STATE, NIGERIA
+FIRST SEMESTER EXAMINATION, 2017/2018 ACADEMIC SESSION
+CHM 101- GENERAL CHEMISTRY
+Instruction: Attempt All Questions in Sections A and B, and Any Five Questions in Section
+Time Allowed: 2% hours
+Section A (10 marks
+True or false
+I The atoms of a given element are like in every respect
+iL. Atoms cannot be chemically synthesized,
+Jii. Electrons and protons play important rols during chemical bonding.
+iv. The Raisin Pudding Atomic Model was suggested by James Cadwick. 2
+:i. ::Z;;abxgq. reproducibilty and uspredictability are all attributes of sientific knowledge.
+o Amenini:c;pr:; :;::d.?nd ¢ ruleare usually considered whilst Wing Slectron configuration,
+Vil Wateris a polar ionic compound.
+. Methane is a covalent molecule,
+’ X. Avogadro’s number is the number of elementary entities in a molecule.
+Section B (20 marks)
+Define the following:
+a) Chemistry fie
+b) Subatomic particles
+¢) Atomic numbers
+d) Mass number
+) Core electrons
+f) Cathode rays
+g) Valence electrons
+h) metalloid
+i) Quantum
+j)) electromagnetic spectrum
+k) Mole
+1) Stoichiometry
+m) Mixture
+
+---
+
+<!-- 100-level/1-first-semester/CHM 101 - General Chemistry/Past Questions/IMG 20210704 140607 6.md -->
+## IMG 20210704 140607 6
+
+> Source: `IMG 20210704 140607 6.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+1 Ado= NSRS PAP LA
+BASIC SCIENCES UNIT
+pAMO UNIVERSITY OF MEDICAL SCIENCE (PUMS)
+©ORT HARCOURT, RIVERS STATE, NIGERIA !
+IRST SEMESTER % AMINATION, 2017/2018 ACADEMIC SESSION
+CHM 107- PRACTICAL CHEMISTRY
+attempt All Que: ions Time Allowed: 1.0 Hour
+; W ihe li | features 18 et likely to cause aceident in the laboratory”’
+ese is the appropriate plasswart for the measurement of hquid voiume é
+| ‘.‘VH\"‘\[
+( . “‘y-‘)}‘u ypropriat '\‘1‘?“1\\ |h: H»'}::\‘,‘;‘\‘:‘:l;,\r ‘\\‘Hi:ﬁ!\\r;;:«;
+
+---
+
+<!-- 100-level/1-first-semester/CHM 101 - General Chemistry/Past Questions/IMG 20210704 140613 6.md -->
+## IMG 20210704 140613 6
+
+> Source: `IMG 20210704 140613 6.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+18 ’,,w‘jfvrl‘\:‘;\l o)
+0} Pasn SBAA 134 no 9y} "I332oWol]
+[TRUL 9
+[Se[} a1} Ul jutod S{rewr 9y} sayoea.
+Jupprew B (LM YSB[J T} Ul 1918/ 34
+sorjdurr 192 [[IISIP (A STet 0} XS
+3p 710050 ‘w "q
+/$SBW JO JIUN [ 3} ST
+; Jssepo eonoeid ok Funnp pauwrqns su
+' UOTIOS JO TWOST
+UOTN[OS JO 1)
+‘ uONN[os JO WRI30[D] 19
+JUIAJOS JO a41] Iou
+JAjurejow Jo uruestt 01100 I
+0l P S0 cq
+(NSBlJ oLawIn[oA T OGT B Ut 3seq 24} JO uon
+oy pasinbai aq [[1a 9584 ) [O SSBU 1BYA ‘y,lomfx Ot St 9PIXOJpAY WNIPOS JO SSEU
+§
+
+---
+
+<!-- 100-level/1-first-semester/CHM 101 - General Chemistry/Past Questions/IMG 20210704 140621 5.md -->
+## IMG 20210704 140621 5
+
+> Source: `IMG 20210704 140621 5.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+Define the following (continued)
+
+n) Atomic orbital
+
+o) Electron configuratios
+
+n) Covalent radius
+
+a) lonization energy
+Eletronegativit
+
+| Intermolecular 101¢
+
+vection (
+
+R f] ke the ( thod IV eN iment & 1 outiy
+in) 1y descrit I
+
+2 ulale n irequenc imn | O At X rayv Lat i
+
+---
+
+<!-- 100-level/1-first-semester/CHM 101 - General Chemistry/Past Questions/IMG 20210704 140700 3.md -->
+## IMG 20210704 140700 3
+
+> Source: `IMG 20210704 140700 3.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+2 Iaumedxa) uonn|os prepuels Jo uoneredard ay) FuLmp pasn K
+-
+(,C JuswLdxo uump Furydrom I0J aS0 NOA pIp SWA]I
+JHom aaneuenb Futnp pinbij o sowmnjoa [fews doip « ‘
+BUII0q It s2qn1 159) FUIPUB 10] W dieLid
+« )
+joumjoa pmbij jo juatuain ‘ 1 i
+(AI01RIOOR] 24} Ul JUap!
+INOH ('T 'P8MO)Y duii] ‘ ;
+AMISIAIHD TVOILL) )
+NOISSIS JINIAAYIY 810Z/L10Z8 NOHLVA i ’
+4 VIHZDIN ‘JLVLS SHIA INOJIHYH
+{SWiNd) FINIIDS TYDIGIA 40 A ‘
+vi )
+
+---
+
+<!-- 100-level/1-first-semester/CHM 101 - General Chemistry/Past Questions/IMG 20210704 140706 0.md -->
+## IMG 20210704 140706 0
+
+> Source: `IMG 20210704 140706 0.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+) omol™ . What mass of the base il he Fequirecio AW
+| vumetric {lask?
+. *
+1. Q,;
+Y
+U d. NH4Cl e o4
+d. o
+A 1
+S \ I1RJ RN
+~
+Ooratory Class Was
+\ 1 ATRY T .
+LINTUIR €. 5% Qratic i
+| \ N ] 3 A\
+.} 1. O Wi SOl an ] V1L
+. U LU ) A R LS A8 i % I 1
+MIUUCL i 1MC K il i . > ) >
+1 nbL solution )
+
+---
+
+<!-- 100-level/1-first-semester/CHM 101 - General Chemistry/Past Questions/IMG 2436.md -->
+## IMG 2436
+
+> Source: `IMG 2436.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+?’% . *W{fﬂmé o A ; e A S
+i . T E O yme
+sg S %7&% e T R
+P e : e
+. Iejod oq 03 pres jouedoxd-z Aymy  °p
+a[noa[our Ay} UdFAX0 Jo ssewr Juaorad ayy ST jEYA D
+e ~ ;
+e [ouedoid-g Jo ssew re[nosjowr Ay} SI IBYA  °q ,,
+ouedoid-7 jo IR[NOQ[OW Y] JRYM ,
+F (FHOHOHOHO) [ouedold-g 9%0L Inoqe st [oyooe Suiqquy £
+b* SUWIO}E JUDIQJJIP Y} I0f SAIONLS 1O SIMIT QLA 2
+o : o
+il,*f{?', SUWIOTE JURIAJJIP AU} 10§ uonejou jpds oy Fuisn UONBIMTYUOD UONIA[A AUA  °q
+Fnap ur paurejuod SHUIWI[D JUAIRJJIP JO SWOIR 9 [[© ISIT ‘B
+ff/(A' : . . ‘v vy y ) QD ;
+A?' '(s[:)/v\()q o) sadind jeq) aoueisqns ©) ONIBYIED B SB QUIDIpAUI Ut pasn
+S[EOIAYD OUAYIUAS 1SI1J A1) JO au0 sem (0?HOT * "OSTEN) IBIPAYERRP ydins wnipog 9
+;* A ; Her
+8 IRINULIO) 10Z1[111af oY) Ul [ [N] ‘UOr wnuoWwe 10} SIS JOP SIMIT ) LA, 0
+Eg - < d IR[OULIOJ JOZIILIQJ O} Ul SUQWI[a
+. e=b%=tl oo 50 SUIOg A1) JO S10quint dnoud pue porad a1e Jeym [qE ], AIPOLR Sy U °q
+$ L : S JOZI[1MI) YY) JO SSBU IB[NULIOJ AU} AMB[d[EH B
+i © " S%giouopied SIOY AQ pasn A[UOWILOD IAZI[IMI) ¥ ST YOSYUVHN) ‘areydns wniuowey: ¢ : ;
+Sl . =01 A YT ([ g-0TX6LL'T ¢1) ‘woje udTOIPAY ¥ UL [9AJ] AL i :;w |
+e 0} ¢ = ' U} WOIJ §[[E) UONOI[o UR UDYAL SINOD0 L) ‘sa[nol uf "oatuya AB1oua OUR MRNGIE) * oy i
+% ‘Furpuoq [ROIUAYD JO AL0AY) SIMI a4} JO syutodysiy 3 SUIUNQ ¢
+Loy ‘ an -z W [7'g yo (dusfoaem v sey jey) Al X um Jo [=8 Ut Adu nbaiy oyl l [8) ¢ ,
+. : SBUIPULY AU JO (9) X158 Aur SUIPNO PUE JUILILIDUXD AL OPOLIE.) € : =
+3 | BRUTRESS |
+1,,.’ M’Q.‘.ll}“ luiuaail‘u&l&lut ¥ (L /
+Sapudauonapy (s
+o (drous uolwzwog (b
+i snipws WAy (d
+o onenBYues UL (o
+N (G0 MUY (y
+1 [(ponupues) Hupnopjoy i oubaq
 
 ---
 
@@ -7203,6 +9683,1179 @@ slide appears as the blind reopens). Sound and video: Embedding sound and video 
 clicking the icon during presentation e.g. multimedia events. Other embedded objects. Users can embed different
 types of objects such as links to web pages or other application in a slide presentation.
 43
+
+---
+
+<!-- 100-level/1-first-semester/COS 101 - Introduction to Computer Science/Past Questions/COS101 QA StudyGuide (1).md -->
+## COS 101 Introduction to Computer Science COMPREHENSIVE Q&A STUDY GUIDE
+
+> Source: `COS101 QA StudyGuide (1).pdf` · 32 pages · text 32 · OCR 0
+
+
+## Page 1
+
+COS 101
+Introduction to Computer Science
+COMPREHENSIVE Q&A STUDY GUIDE
+■ Topics Covered ✏■ Question Types
+• Computer Hardware & Software
+• Data Storage & Number Systems • Fill-in-the-blank
+• Computer Generations & Languages • Short answer / Definition
+• Computer Networking & Internet • Subjective explanations
+• World Wide Web, Email, Security • True/False concepts
+• Multimedia & Word Processing • Diagram labeling
+• Spreadsheets & Presentations • Table-format exam highlights
+• Desktop Publishing (DTP) • 150+ exam-style questions
+Created by: Samuell Sunny
+COS 101 – Introduction to Computer Science
+
+## Page 2
+
+■ SECTION 1: INTRODUCTION TO COMPUTERS
+Q1. A ____________ is a separate visible computer machine serving a single person.
+■ Personal Computer (PC)
+■ A personal computer is designed for individual use. It is distinct from mainframes which serve many users
+simultaneously.
+■ EXAM TIP: Know this definition exactly.
+Q2. Technically, a computer is an electronic device that automatically processes _____ in
+accordance with stored instructions and provides results as _____.
+■ Input (data) → Information (output)
+■ Data is raw, unprocessed facts. Information is processed, meaningful data. The computer turns data into
+information.
+■ EXAM TIP: Data vs Information distinction is a common exam question.
+Q3. What are the two main components every computer consists of?
+■ Hardware and Software
+■ Hardware = physical parts you can touch (keyboard, CPU, RAM). Software = programs/instructions you can see
+but not physically touch.
+■ EXAM TIP: Classic definition question.
+Q4. List the four hardware components of a computer system.
+■ Input/Output (I/O), Main Memory, CPU, Secondary Storage
+■ These four work together: Input receives data → CPU processes it → Memory stores it temporarily → Output
+presents results → Secondary storage keeps it permanently.
+■ EXAM TIP: Often asked as 'name the hardware components'.
+Q5. What does I/O stand for, and what is its role?
+■ Input/Output — Input receives programs/data/instructions; Output sends out processed
+information.
+■ Input examples: keyboard, mouse, scanner. Output examples: monitor (softcopy), printer (hardcopy).
+■ EXAM TIP: Know examples of each.
+Q6. What are the two types of output?
+■ Softcopy (displayed on VDU/monitor) and Hardcopy (printed documents from printer/plotter)
+■ Softcopy is temporary (disappears when screen is off). Hardcopy is permanent physical copy.
+■ EXAM TIP: Softcopy vs Hardcopy – frequent exam question.
+Q7. What does VDU stand for?
+■ Visual Display Unit (the monitor/screen)
+■ The VDU is the primary softcopy output device. It displays processed information visually.
+■ EXAM TIP: Know the full form.
+
+## Page 3
+
+Q8. The main memory consists of _____ and _____.
+■ ROM (Read Only Memory) and RAM (Random Access Memory)
+■ ROM is permanent memory with fixed data. RAM is temporary (volatile) working memory that loses data when
+power is off.
+■ EXAM TIP: ROM vs RAM difference is a major exam topic.
+Q9. What are the three types of RAM?
+■ Static RAM (SRAM), Dynamic RAM (DRAM), Double Data RAM (DDRAM/DDR RAM)
+■ SRAM is faster and more expensive. DRAM is slower but cheaper and more common. DDRAM transfers data on
+both clock edges, doubling speed.
+■ EXAM TIP: Know all three types.
+Q10. Instruction and data stored in RAM is described as _____ because of the _____ nature of RAM.
+■ Transient; Volatile
+■ Volatile means the data disappears when power is switched off. This is why we save to secondary storage (hard
+drive) before shutting down.
+■ EXAM TIP: Volatile is a key term.
+Q11. The speed of the main memory is measured in units called _____.
+■ Hertz (Hz) — one cycle per second
+■ Hertz measures how many cycles the system clock completes per second. Higher Hz = faster memory. Common
+units: KHz, MHz, GHz.
+■ EXAM TIP: Know units: 1 KHz=1,000 Hz; 1 MHz=1,000,000 Hz; 1 GHz=1,000,000,000 Hz.
+Q12. What is the CPU and what is its role?
+■ Central Processing Unit — the computational/execution part of the computer (also called the
+processor).
+■ The CPU fetches instructions from RAM, decodes them, and executes them. This is the 'brain' of the computer.
+■ EXAM TIP: CPU = brain of the computer. Know this.
+Q13. List four common processor (CPU) names/brands.
+■ Intel, AMD (Athalon), Motorola, Power PC, Xenon, Itanium
+■ Intel's popular variants include Pentium and Celeron. AMD's Athalon is a well-known competitor to Intel.
+■ EXAM TIP: Intel variants: Pentium, Celeron.
+Q14. Processor speed is measured in _____, which stands for _____.
+■ MIPS — Millions of Instructions Per Second
+■ The higher the MIPS, the faster the processor. Processor speed also doubles approximately every 18 months
+(Moore's Law).
+■ EXAM TIP: MIPS = Millions of Instructions Per Second. Moore's Law = doubles every 18 months.
+Q15. Processors speed doubles approximately every _____ months. What is this trend called?
+■ 18 months — this is known as Moore's Law
+
+## Page 4
+
+■ Gordon Moore (Intel co-founder) observed this trend in 1965. It guided chip development for decades.
+■ EXAM TIP: Moore's Law is a famous named principle — very exam-worthy.
+Q16. What is the computer operation cycle called?
+■ Fetch-Decode-Execute Cycle
+■ 1. FETCH: CPU gets instruction from RAM. 2. DECODE: CPU interprets the instruction. 3. EXECUTE: CPU carries
+out the instruction. This repeats continuously.
+■ EXAM TIP: Know all three steps of the fetch-decode-execute cycle.
+Q17. What are the two types of software?
+■ System Software (e.g., Operating System) and Application Software
+■ System software manages hardware and provides platform for apps (Windows, Linux). Application software
+performs user tasks (Word, Excel, Chrome).
+■ EXAM TIP: Classic question — know examples of each.
+Q18. Without _____ software, a computer cannot function.
+■ Operating System (OPS/OS)
+■ The OS is the most important software. It manages all hardware resources and provides the user interface.
+Without it, the hardware is useless.
+■ EXAM TIP: The OS is the most important software — this is Question 1 on the sample exam!
+Q19. What does GIGO stand for and what does it mean?
+■ Garbage In, Garbage Out — if you input bad data, you get bad output.
+■ This principle reminds us that the quality of computer output depends entirely on the quality of input.
+■ EXAM TIP: Classic computing principle.
+Q20. What is information used for?
+■ Decision Making
+■ The purpose of processing data into information is to support decisions in business, science, education, and daily
+life.
+■ EXAM TIP: Short but common question.
+■ SECTION 2: COMPUTER GENERATIONS
+Q21. What device technology characterized the FIRST generation of computers?
+■ Vacuum Tubes (thermionic valves) and Magnetic Drum Memory
+■ 1st gen computers (mid-1940s–mid-1950s): ENIAC, UNIVAC. Very large, expensive, consumed enormous
+electricity, and generated excessive heat.
+■ EXAM TIP: Vacuum tubes = 1st generation. Examples: ENIAC, UNIVAC.
+Q22. What input/output methods were used in 1st generation computers?
+■ Input: Punched cards and paper tapes; Output: Long printout sheets
+
+## Page 5
+
+■ Programming was done in machine language (0s and 1s) directly. These were the first electronic general-purpose
+computers.
+■ EXAM TIP: Machine language was the programming language of 1st generation.
+Q23. What was the key technological change in the SECOND generation of computers?
+■ Transistors and Diode Valves replaced Vacuum Tubes; Memories changed to Magnetic Cores
+■ Transistors made computers smaller, cheaper, more reliable, and used less power. Period: mid-1950s–mid-1960s.
+Language: Assembly Language.
+■ EXAM TIP: Transistors = 2nd generation. Assembly language emerged.
+Q24. What programming languages began developing in the 2nd generation?
+■ Assembly Language; early versions of COBOL and FORTRAN
+■ Assembly language uses mnemonics (abbreviations) like ADD, SUB, STO instead of pure 0s and 1s, making
+programming easier.
+■ EXAM TIP: COBOL and FORTRAN started in 2nd generation.
+Q25. What was the hallmark of the THIRD generation of computers?
+■ Development of the Integrated Circuit (IC) — semiconductors (transistors on silicon plates)
+■ 3rd gen (mid-1960s–early 1970s): SSI, MSI, LSI technologies. Keyboard input, monitor output. High-level
+languages and time-sharing introduced.
+■ EXAM TIP: IC = Integrated Circuit = 3rd generation hallmark.
+Q26. What does SSI, LSI, and VLSI stand for?
+■ SSI = Small Scale Integration; LSI = Large Scale Integration; VLSI = Very Large Scale Integration
+■ These are all forms of solid-state technology (transistors embedded in silicon chips). VLSI allowed thousands of
+transistors on one chip.
+■ EXAM TIP: These are all solid-state technologies — know the acronyms.
+Q27. What was the key feature of the FOURTH generation of computers?
+■ Microprocessors replaced Integrated Circuits; VLSI technology; GUI and mouse introduced
+■ 4th gen (late 1970s–early 1980s): Low cost, small size, network tools, handheld devices. This is when the personal
+computer era truly began.
+■ EXAM TIP: Microprocessor = 4th generation. Personal computers emerged here.
+Q28. What characterizes the FIFTH generation of computers?
+■ Artificial Intelligence (AI), Parallel Processing, Natural Language Processing, Embedded
+Systems, Nanotechnology
+■ 5th gen is the present/future. Computers are programmed to learn, reason, and exhibit intelligence. Data-driven
+(big data) rather than control-flow.
+■ EXAM TIP: AI = 5th generation. Also: quantum computation, nanotechnology.
+Q29. What is the AI language used in the 5th generation called?
+■ LISP — List Processing Language
+
+## Page 6
+
+■ LISP is one of the oldest high-level programming languages, designed for AI research. It processes symbolic
+information as lists.
+■ EXAM TIP: LISP = AI language of 5th generation.
+Q30. In which generation did control flow change to DATA FLOW?
+■ 5th Generation
+■ Earlier generations (1st–4th) used control flow (step-by-step instruction sequences). 5th gen uses data flow and
+big data paradigms.
+■ EXAM TIP: Data flow gen = 5th generation.
+■ EXAM TABLE: Computer Generations at a Glance
+Gen Period Technology Language Example
+1st Mid-40s–Mid-50s Vacuum Tubes Machine Language ENIAC, UNIVAC
+Assembly, early
+2nd Mid-50s–Mid-60s Transistors, Magnetic Cores IBM 7094
+COBOL/FORTRAN
+High-Level (COBOL,
+3rd Mid-60s–Early 70s Integrated Circuits (IC), SSI/LSI IBM 360
+FORTRAN)
+4th Late 70s–Early 80s Microprocessors, VLSI, GUI C, Pascal, BASIC IBM PC, Apple Mac
+5th 1980s–Present AI, Parallel Processing, Nanotechnology Natural Language, AI (LISP) Modern PCs, AI systems
+■ SECTION 3: GENERATIONS OF COMPUTER LANGUAGES
+Q31. What is a 1st generation computer language?
+■ Machine Language — bits (0s and 1s) that computers understand directly
+■ Machine language is the lowest level. All data in 0s and 1s. Very hard for humans but the only language computers
+actually understand.
+■ EXAM TIP: Machine language = 1st generation language.
+Q32. What are the coding schemes used in machine language?
+■ BCD (Binary Coded Decimal), EBCDIC, and ASCII
+■ These schemes encode letters, numbers, and symbols into binary patterns. ASCII is the most widely used.
+■ EXAM TIP: Know BCD, EBCDIC, ASCII by name.
+Q33. What is a 2nd generation computer language?
+■ Assembly Language — uses mnemonics/abbreviations (ADD, SUB, STO) converted to machine
+code
+■ Assembly language is easier than machine language but still low-level. It varies from computer to computer (not
+portable).
+■ EXAM TIP: Mnemonics like ADD, SUB, STO = Assembly Language.
+Q34. What is a 3rd generation computer language?
+
+## Page 7
+
+■ High-Level Procedural Languages — portable, close to human language (FORTRAN, COBOL,
+Pascal, Python, BASIC)
+■ Procedural languages describe step-by-step how to solve a problem. Must be translated to machine code by a
+compiler or interpreter.
+■ EXAM TIP: FORTRAN, COBOL, Pascal = 3rd gen procedural languages.
+Q35. What is the difference between a COMPILER and an INTERPRETER?
+■ Compiler: converts entire source code to object code (saved and run later). Interpreter:
+converts one statement at a time, no object code saved.
+■ Compiler is faster at runtime (object code reused). Interpreter is easier to debug (shows errors line by line). Python
+uses interpreter; FORTRAN uses compiler.
+■ EXAM TIP: Compiler vs Interpreter — extremely common exam topic.
+Q36. What is a 4th generation computer language?
+■ Problem-Oriented Languages (Very High-Level) — SQL, MS Excel, MS Access, SAP
+■ 4GL requires very little training. Designed for specific problems. Includes query languages and application
+generators.
+■ EXAM TIP: SQL, Excel, Access = 4GL examples.
+Q37. What is an Application Generator?
+■ A tool containing pre-programmed modules that creates program code by selecting the right
+modules (e.g., AutoCodegen, Dreamweaver)
+■ Application generators speed up web/app development by automatically writing code from templates.
+■ EXAM TIP: Dreamweaver is an application generator for web development.
+Q38. What is a 5th generation computer language?
+■ Natural Languages — English, Japanese, German used directly to communicate with
+computers
+■ 5GL aims to allow computers to understand everyday human language. Used heavily in AI and natural language
+processing (NLP).
+■ EXAM TIP: 5GL = Natural language = AI connection.
+Q39. Translators are also called _____.
+■ Compilers
+■ Programs that translate source code (human-written) into object code (machine-executable) are broadly called
+translators.
+■ EXAM TIP: Translators = Compilers (another name).
+Q40. In a compiler, corrections are made _____. In an interpreter, corrections are made _____.
+■ Compiler: before executing the program; Interpreter: as execution is ongoing
+■ This is why debugging with an interpreter is easier — you see the error right when it happens.
+■ EXAM TIP: Key distinction between compiler and interpreter behavior.
+
+## Page 8
+
+■ SECTION 4: CLASSIFICATION OF COMPUTERS
+Q41. What are the three types of computers classified by computing principle?
+■ Analog, Digital, and Hybrid
+■ Analog: continuous data (e.g., speedometer needle). Digital: discrete/binary data (0s and 1s). Hybrid: combines
+both.
+■ EXAM TIP: Analog vs Digital vs Hybrid — know the differences.
+Q42. Give an example each of an Analog and Digital device.
+■ Analog: escalator/elevator, speedometer; Digital: stairway, motion picture frames
+■ Analog is continuous (like a smooth ramp). Digital is discrete (like steps on a staircase).
+■ EXAM TIP: The escalator (analog) vs stairway (digital) analogy is in the course slides.
+Q43. What are the four sizes of computers classified by size and ability?
+■ Super (Maxi), Mainframe (Midi), Mini, Micro (Micro/PC)
+■ Capacity is measured in MIPS. Supercomputers are the fastest and most powerful; Microcomputers (PCs) are
+personal computers.
+■ EXAM TIP: Super → Mainframe → Mini → Micro (decreasing power/size).
+Q44. What is a PIXEL?
+■ Picture Element — the smallest unit of a digital image displayed on a screen
+■ Computer screens display images as grids of pixels. A 1280×1024 screen has 1,280 pixels horizontally and 1,024
+vertically.
+■ EXAM TIP: PIXEL = Picture Element. Very likely exam question.
+Q45. Computer images use a mixture of which three colours? What is this called?
+■ Red, Green, Blue — this is the RGB colour model
+■ Each colour's intensity ranges from 0 to 255. Mixing gives 256×256×256 = 16,777,216 possible colours.
+■ EXAM TIP: RGB = Red, Green, Blue. Colour range: 0–255 per channel.
+Q46. How does a computer store sound?
+■ Digitally — as sequences of numbers sampled thousands of times per second
+■ Analog sound (infinite frequencies) is converted to digital numbers. Playing them back in sequence creates the
+illusion of continuous sound.
+■ EXAM TIP: Sound storage = digital sequences of numbers.
+■ SECTION 5: DATA STORAGE & NUMBER SYSTEMS
+Q47. What does BIT stand for and what values can it hold?
+■ Binary Digit — can hold only 0 or 1
+■ A bit is the smallest unit of data. It represents a two-state electrical signal (off=0, on=1).
+■ EXAM TIP: Bit = Binary Digit. Smallest unit of data.
+
+## Page 9
+
+Q48. A group of 4 bits is called a _____ and a group of 8 bits is called a _____.
+■ Nibble (4 bits); Byte (8 bits)
+■ A byte can store one character (letter, number, symbol). These are the basic building blocks of digital data.
+■ EXAM TIP: Nibble = 4 bits; Byte = 8 bits. Very common question.
+Q49. Fill in: KB = 2___, MB = 2___, GB = 2___, TB = 2___
+■ KB = 2¹■ (1,024 bytes); MB = 2²■; GB = 2³■; TB = 2■■
+■ Note: 1 KB = 1,024 bytes (NOT 1,000). This is because computers work in powers of 2.
+■ EXAM TIP: 1 KB = 1,024 (not 1,000) — this is a trick question!
+Q50. What three ways does a computer store data?
+■ Electrically (CPU, RAM), Magnetically (HDD, floppy, tapes), Optically (CD, DVD with laser)
+■ Different storage media use different physical principles. RAM is electrical (volatile); hard drives are magnetic
+(permanent); CDs are optical.
+■ EXAM TIP: Know which storage type is electrical/magnetic/optical.
+Q51. What number systems are used in designing computers?
+■ Binary (Base 2), Decimal (Base 10), Octal (Base 8), and Hexadecimal (Base 16)
+■ Binary is the computer's native language. Hexadecimal is used by programmers as a shorthand for binary. Decimal
+is what humans use daily.
+■ EXAM TIP: All four number systems — exam favorite.
+Q52. Convert 57 (decimal) to binary.
+■ 111001 in binary
+■ Method: repeatedly divide by 2, record remainders, read from bottom to top. 57÷2=28 R1, 28÷2=14 R0, 14÷2=7
+R0, 7÷2=3 R1, 3÷2=1 R1, 1÷2=0 R1 → 111001
+■ EXAM TIP: Know the long division method for decimal to binary conversion.
+Q53. What does BCD stand for and how many bits does it use?
+■ Binary Coded Decimal — uses 2■ = 6 bits
+■ BCD represents each decimal digit with a 4-bit binary code. It's a communication code used in early computing.
+■ EXAM TIP: BCD = 6 bits; EBCDIC = 8 bits; ASCII = 7 or 8 bits.
+Q54. What does EBCDIC stand for and how many bits does it use?
+■ Extended Binary Coded Decimal Interchange Code — uses 2■ = 8 bits
+■ EBCDIC was developed by IBM for its mainframe computers. It encodes 256 different characters.
+■ EXAM TIP: EBCDIC is an IBM communication code.
+Q55. What does ASCII stand for and how many bits does it use?
+■ American Standard Code for Information Interchange — standard ASCII uses 2■ = 7 bits (128
+characters); extended uses 8 bits
+■ ASCII is the most widely used character encoding. Unicode's first 127 characters are ASCII (called Basic Latin).
+
+## Page 10
+
+■ EXAM TIP: ASCII = 7 bits standard. Unicode includes ASCII as its base.
+Q56. What is Unicode and how does it differ from ASCII?
+■ Unicode is the modern, universal encoding standard using 8-bit and 16-bit encoding (28, 16
+bits) — far more characters than ASCII
+■ Unicode supports virtually all world languages and symbols. ASCII only covers English characters. UTF-8 and
+UTF-16 are Unicode formats.
+■ EXAM TIP: Unicode is the prevailing coding system today.
+■ EXAM TABLE: Communication Codes
+Code Full Name Bits Characters
+BCD Binary Coded Decimal 6 bits (2■) 64
+EBCDIC Extended Binary Coded Decimal Interchange Code 8 bits (2■) 256
+ASCII (old) American Standard Code for Info. Interchange 7 bits (2■) 128
+ASCII
+American Standard Code for Info. Interchange 8 bits (2■) 256
+(standard)
+Unicode Universal Character Set (UTF-8/16/32) 8–32 bits 1M+
+■ SECTION 6: DATA PROCESSING (DP)
+Q57. What is the aim of Data Processing (DP)?
+■ To organise data into meaningful information
+■ Raw data is useless until organised and processed. The result (information) is used for decision-making in
+engineering, science, and business.
+■ EXAM TIP: DP aims = organise data into meaningful information.
+Q58. What are the criteria for Electronic Data Processing (EDP)?
+■ Volume, Time, Accuracy, Precision (repeated/common data)
+■ EDP is chosen when large volumes of data must be processed quickly, accurately, and repeatedly.
+■ EXAM TIP: V-T-A-P: Volume, Time, Accuracy, Precision.
+Q59. What are the five stages in EDP?
+■ Collection/Capture → Verification/Pre-processing → Input → Processing → Output
+■ Data goes through these stages in order. Collection gathers raw data; verification checks it; input enters it;
+processing transforms it; output presents results.
+■ EXAM TIP: Know the 5 stages in order — may be asked to arrange them.
+Q60. What are the techniques used in EDP?
+■ Monoprogramming and Multiprogramming
+■ Monoprogramming: one program at a time. Multiprogramming: multiple programs run concurrently, sharing CPU
+time.
+
+## Page 11
+
+■ EXAM TIP: Mono vs Multi programming.
+Q61. What are the modes of EDP?
+■ Batch Processing, Real-time Processing, Time-sharing, Teleprocessing, Distributed Processing
+■ Batch: processes data in groups at scheduled times. Real-time: immediate processing (e.g., ATM). Time-sharing:
+multiple users share one system.
+■ EXAM TIP: Know all 5 modes of EDP.
+Q62. What are the types of data?
+■ Numeric, Alphabetic, Alphanumeric, Date, Logical, Graphical, Symbolic, Video, Sound, Imagery
+■ Alphanumeric combines letters and numbers (e.g., passwords, addresses). Logical data is true/false or yes/no.
+■ EXAM TIP: Know the full list of data types.
+Q63. A _____ is a line of information about one object in a file.
+■ Record
+■ In a database table, each row is a record. A record contains all the data fields for one entity (e.g., one student's
+name, age, and ID).
+■ EXAM TIP: Record = horizontal row in a table.
+Q64. A _____ is a single piece of data about an entity (e.g., 'Name' or 'Age').
+■ Field
+■ A field is one attribute/characteristic. Multiple related fields make up a record. Multiple records make a file.
+■ EXAM TIP: Field → Record → File hierarchy.
+Q65. A file contains _____.
+■ Records (a group of related records)
+■ The hierarchy is: Character → Field → Record → File → Database.
+■ EXAM TIP: Know the file hierarchy: Character→Field→Record→File.
+Q66. What are the types of file organisation?
+■ Serial, Sequential, Indexed Sequential, Random
+■ Serial: unsorted (like a shopping list). Sequential: sorted by entry order. Indexed: uses a key to find records.
+Random: uses key for direct access.
+■ EXAM TIP: Know all 4 file organisation types.
+■ SECTION 7: COMPUTER NETWORKING
+Q67. What is a LAN and what does it stand for?
+■ Local Area Network — connects computers within a small area (school, office building)
+■ LANs are privately owned, faster, cheaper to build (ethernet cables), and more secure. A WLAN is a wireless LAN.
+■ EXAM TIP: LAN = Local Area Network. Small area, private, fast.
+Q68. What is a WAN and what does it stand for?
+
+## Page 12
+
+■ Wide Area Network — connects computers across large geographical areas (states, countries)
+■ The internet is the largest WAN. WANs are more expensive, require more security, and are collectively owned.
+Made of interconnected LANs.
+■ EXAM TIP: WAN = Wide Area Network. The Internet is the largest WAN.
+Q69. What is a MAN?
+■ Metropolitan Area Network — connects computers within a city/metropolitan area
+■ MANs are bigger than LANs but smaller than WANs. Usually managed by city governments for traffic monitoring
+and similar services.
+■ EXAM TIP: MAN = city-wide network.
+Q70. What is a PAN?
+■ Personal Area Network — serves one individual, connecting personal devices (phone, tablet,
+laptop)
+■ PANs use Bluetooth for short-range wireless communication. Syncing photos between your phone and laptop
+creates a PAN.
+■ EXAM TIP: PAN = personal devices, uses Bluetooth.
+Q71. Both LAN and WAN run as _____ networks.
+■ Decentralised networks
+■ Modern networks are decentralised — no single central point of failure. The internet itself was designed to survive
+nuclear attack by being decentralised.
+■ EXAM TIP: Decentralised = no single control point.
+Q72. What is a Network Topology?
+■ The arrangement/layout of computers and connections in a network (physical or logical)
+■ Topology describes how devices are interconnected. Physical topology = actual cable layout. Logical topology =
+how data flows.
+■ EXAM TIP: Topology = arrangement of network elements.
+Q73. List four types of network topology.
+■ Bus, Star, Ring, Mesh (also Tree/Hierarchical and Hybrid)
+■ Bus: all on one cable. Star: all connected to central hub. Ring: devices in a circle. Mesh: every device connected to
+every other device.
+■ EXAM TIP: Bus, Star, Ring, Mesh are the 4 main topologies.
+Q74. What are the components of a network?
+■ Client Computers, Network Connecting Devices, and Servers
+■ Clients request services. Servers provide them. Connecting devices (switches, routers, hubs, cables) carry data
+between them.
+■ EXAM TIP: 3 components: Clients, Connecting Devices, Servers.
+Q75. What are network connecting devices? List at least 5.
+
+## Page 13
+
+■ Switches, Routers, Hubs, Bridges, Modems, Multiplexers, Repeaters, NIC, Gateways, Cables,
+Fibre Optics
+■ Each has a specific role: Router = finds best path; Switch = connects nodes in same network; Hub = broadcasts to
+all; Modem = analog↔digital conversion.
+■ EXAM TIP: Router, Switch, Hub, Modem, Bridge — know what each does.
+Q76. What is the role of a ROUTER in a network?
+■ A router sends data packets between networks, directing traffic to reach the correct destination
+via the best path
+■ Routers work with routing protocols like OSPF (Open Shortest Path First). A LAN without TCP/IP needs a router
+and gateway to connect to the internet.
+■ EXAM TIP: Router = traffic director between networks.
+Q77. What is the difference between a HUB and a BRIDGE?
+■ Hub: broadcasts data to all connected devices. Bridge: associates/filters traffic and can
+connect multiple LANs.
+■ A hub is 'dumb' — sends to everyone. A bridge is 'smart' — only forwards data to the correct segment.
+■ EXAM TIP: Hub broadcasts; Bridge associates/filters.
+Q78. What is a MULTIPLEXER?
+■ A device that enables many data channels to transfer data using a single communication line
+■ Multiplexers combine multiple signals into one for efficient use of communication bandwidth.
+■ EXAM TIP: Multiplexer = many channels, one line.
+Q79. What is a MODEM and what does it do?
+■ A modem converts signals between analogue and digital forms
+■ MOdulator-DEModulator: converts digital computer signals to analogue for phone lines, and vice versa. Earlier
+modems operated at 56Kb/s.
+■ EXAM TIP: MODEM = MOdulator-DEModulator.
+Q80. What is an IP Address?
+■ Internet Protocol Address — a unique four-part numeric address (e.g., 205.46.117.104)
+identifying each device on a network
+■ Each part ranges 0–255. Think of it like a mailing address for your computer. Helps data get to the right
+destination.
+■ EXAM TIP: IP address = 4 parts, each 0-255.
+Q81. What is a NODE in a network?
+■ A connection point inside a network that receives, sends, creates, and stores data (e.g.,
+computers, printers)
+■ Nodes need an IP address for identification. Any device that can communicate on a network is a node.
+■ EXAM TIP: Nodes = any device on a network.
+Q82. What are the two network architecture types?
+
+## Page 14
+
+■ P2P (Peer-to-Peer) and Client-Server
+■ P2P: both computers are equal, share resources directly, no central server, cheaper. Client-Server: one computer
+requests (client), one provides (server), more expensive but better for large networks.
+■ EXAM TIP: P2P vs Client-Server — know the differences.
+Q83. Communication speed is measured in _____.
+■ Kilobits per second (Kb/s) — also Mbps, Gbps
+■ 1 T1 line = 1.5 Mbps; T3 line = 45 Mbps; Ethernet can reach 12.8 Gbps (ATM). Higher speed = faster data transfer.
+■ EXAM TIP: Know T1=1.5Mbps, T3=45Mbps.
+Q84. What is a protocol in computer networking?
+■ A set of rules/standards governing how data is formatted, transmitted, and received between
+computers
+■ Without agreed protocols, computers couldn't communicate. TCP/IP is the universal internet protocol.
+■ EXAM TIP: Protocol = rules for communication.
+Q85. What is TCP/IP and why is it important?
+■ Transmission Control Protocol/Internet Protocol — the universal language/protocol of the
+internet
+■ TCP/IP sets rules for data formatting and transmission. It identifies individual computers and enables data
+exchange across different systems.
+■ EXAM TIP: TCP/IP = universal language of the internet.
+■ DIAGRAM: Computer Network Components
+NETWORK SERVER
+INTERNET
+ROUTER
+CLIENT 1 CLIENT 3 CLIENT 2
+Fig 1: Basic Network Components — Client-Server Architecture
+■ SECTION 8: INTERNET BASICS
+Q86. What does INTERNET stand for and what is it?
+■ International Network — a global collection of different networks connected in a decentralised
+manner
+■ The internet connects billions of computers worldwide. It is the largest WAN ever created. It was designed to be
+decentralised for resilience.
+
+## Page 15
+
+■ EXAM TIP: Internet = International Network. Largest WAN.
+Q87. To connect to the net using TCP/IP, you need a _____ and a _____.
+■ Router and Gateway
+■ A LAN without TCP/IP requires both a router (to forward packets) and a gateway (to connect to the internet
+backbone).
+■ EXAM TIP: Router + Gateway needed for internet connection.
+Q88. What does ISP stand for and what does it do?
+■ Internet Service Provider — provides physical connections to the internet for customers
+■ ISPs replaced old telephone modems. They offer broadband connections (cable, fibre, DSL). Examples: MTN,
+Airtel, GLO.
+■ EXAM TIP: ISP = Internet Service Provider.
+Q89. What is DNS and what does it stand for?
+■ Domain Name System — translates human-friendly domain names (www.google.com) into IP
+addresses (192.0.2.1)
+■ Without DNS, you'd need to memorize IP addresses. DNS makes the internet user-friendly by converting names to
+numbers automatically.
+■ EXAM TIP: DNS = Domain Name System. Name to IP translation.
+Q90. What are the two parts of a DNS address?
+■ Host Name and Domain Name
+■ In 'student@gmail.com': 'gmail' is the host, '.com' is the domain. In 'www.google.com': 'google' is host, '.com' is
+domain.
+■ EXAM TIP: Host name + domain name = DNS address.
+Q91. What domain extension indicates an educational institution?
+■ .edu (e.g., pamo.edu)
+■ .com = commercial; .edu = educational; .gov = government; .mil = military; .org = non-profit; .net = network/ISP
+■ EXAM TIP: Know all major domain extensions and what they represent.
+Q92. What are new top-level domain extensions?
+■ .info (informational), .biz (business), .name (individuals)
+■ These were added to expand the domain name space. Other top-level domains include .aero (aviation), .coop
+(cooperatives), .museum, .pro (professionals).
+■ EXAM TIP: Know .info, .biz, .name for the exam.
+Q93. What is the World Wide Web (WWW)?
+■ A service/system on the internet using HTTP protocol to access hypertext documents linked by
+hyperlinks
+■ WWW was created in 1989 at CERN (European Particle Physics Laboratory) in Geneva. It is not the same as the
+internet — it's a service on the internet.
+■ EXAM TIP: WWW ≠ Internet. WWW is a service on the internet. Created at CERN, 1989.
+
+## Page 16
+
+Q94. What does HTTP stand for?
+■ Hypertext Transfer Protocol — the protocol used to transmit web pages on the internet
+■ HTTP is the foundation of the World Wide Web. HTTPS adds security (encryption) to HTTP.
+■ EXAM TIP: HTTP = Hypertext Transfer Protocol.
+Q95. What does HTML stand for?
+■ Hypertext Markup Language — the language used to create web pages
+■ HTML uses tags to structure content. A hypertext document links to other documents via hyperlinks.
+■ EXAM TIP: HTML = language for creating web pages.
+Q96. What is a URL?
+■ Uniform Resource Locator — the address used to locate a resource on the internet (e.g.,
+https://www.example.com/page)
+■ URL format: type://address/path. 'type' = server type (http/ftp); 'address' = server address; 'path' = file location.
+■ EXAM TIP: URL = Uniform Resource Locator. Know the format.
+Q97. Copying a page onto a web server is called _____.
+■ POSTING
+■ When a web developer uploads their website files to the web server, they are 'posting' the page.
+■ EXAM TIP: POSTING = uploading to a web server.
+Q98. What is a Web Browser?
+■ A software application designed to find, display, and navigate hypertext documents on the web
+■ Examples: Chrome, Firefox, Opera (GUI browsers). Old text-based browser: Lynx (Unix). GUI browsers use
+point-and-click.
+■ EXAM TIP: Web browser = software to access web pages.
+Q99. What are the two types of web browsers?
+■ 1. Point-and-click (GUI) browsers — e.g., Netscape, Opera, Chrome; 2. Text-based (non-GUI) —
+e.g., old Unix browser
+■ GUI browsers are visual and easy to use. Text-based browsers are command-line only, faster on slow
+connections.
+■ EXAM TIP: GUI vs Text-based browsers.
+Q100. What is a Web Portal?
+■ A free personalised start-up home page hosted by a web content provider (e.g., MSN, Google,
+Yahoo)
+■ Portals provide dynamic content (news, weather, email, search) and can be customised. They save user settings
+as cookies.
+■ EXAM TIP: Web portal provides variety of services — exam question!
+Q101. What is a COOKIE?
+■ A small file with setting information saved on your computer by websites you visit
+
+## Page 17
+
+■ Cookies keep you logged in, remember preferences, and track browsing. They are not harmful programs but can
+raise privacy concerns.
+■ EXAM TIP: Cookie = small file with setting information.
+Q102. What does SPAM mean in internet context?
+■ Spam is the online equivalent of junk mail — unsolicited messages, usually commercial
+■ Spam clogs email inboxes. Sending spam is considered bad netiquette. Spam filters try to block it automatically.
+■ EXAM TIP: Spam = online junk mail.
+Q103. What is NETIQUETTE?
+■ Appropriate online behaviour (internet etiquette) — rules of conduct for internet communication
+■ Key rules: don't 'shout' (all caps), don't flame others, don't send spam, don't hide behind anonymity to misbehave.
+■ EXAM TIP: Netiquette = internet etiquette.
+Q104. What is a FIREWALL?
+■ Hardware, software, or both set up to control access to a network, blocking unauthorised entry
+■ Firewalls inspect incoming and outgoing data packets. If a packet fails security checks, it's blocked. Examples:
+Sophos, Fortigate, SonicWall.
+■ EXAM TIP: Firewall = network gatekeeper/security barrier.
+Q105. What is a PROXY SERVER?
+■ Acts as a second server that hides the actual network server from the internet, inspecting every
+packet entering or leaving
+■ The proxy server is an intermediary. It adds a layer of security and can also cache web pages for faster access.
+■ EXAM TIP: Proxy server acts like a second server — common exam definition.
+Q106. What is an INTRANET?
+■ A LAN or WAN using TCP/IP belonging exclusively to an organization — accessible only to
+employees
+■ An intranet is a private internet for one organization. It uses the same technology as the internet but is protected by
+a firewall.
+■ EXAM TIP: Intranet = private organisational network.
+Q107. What is an EXTRANET?
+■ An intranet that can be accessed by authorised outside users (via valid user ID and password)
+over the internet
+■ An extranet lets partners, suppliers, or telecommuters access organisational resources remotely.
+■ EXAM TIP: Extranet = intranet accessible to outsiders with credentials.
+Q108. What is SSL?
+■ Secure Socket Layer — technology that encrypts data on web pages (URLs begin with https://)
+■ SSL protects sensitive data (passwords, credit cards) during transmission. A padlock icon in the browser indicates
+SSL security.
+
+## Page 18
+
+■ EXAM TIP: SSL = encryption for web. https:// = secure page.
+Q109. What are the three forms of E-commerce?
+■ B2C (Business to Consumer), B2B (Business to Business), C2C (Consumer to Consumer)
+■ Amazon selling to you = B2C. Amazon selling to Walmart = B2B. You selling on eBay to another person = C2C.
+■ EXAM TIP: B2C, B2B, C2C — know examples of each.
+Q110. What are WEB FILTERS used for? Give examples.
+■ Web filters block access to selected websites. Examples: Cyber Patrol, Net Nanny
+■ Web filters are used to protect children from inappropriate content and in organisations to block non-work sites.
+■ EXAM TIP: Cyber Patrol and Net Nanny are web filter examples.
+Q111. What is a META SEARCH ENGINE?
+■ A search engine that queries multiple search engines simultaneously and presents combined,
+deduplicated results
+■ Meta Crawler is the best-known meta search engine. Others: Ask Jeeves, Dogpile, Mamma.
+■ EXAM TIP: Meta Crawler = best-known meta search engine.
+Q112. What are the formats of bitmapped graphics files? List at least 5.
+■ BMP, PICT, TIFF, JPEG, GIF, PNG, MPEG, AVI
+■ BMP = Windows native; JPEG = high quality photos; GIF = 256 colours animations; PNG = web graphics
+alternative; MPEG = video.
+■ EXAM TIP: Know all 8 graphics formats and what they stand for.
+■ EXAM TABLE: Graphics/Multimedia File Formats
+Format Full Name Notes
+Windows native, 256 colours,
+BMP BitMap
+icons/wallpaper
+PICT Picture Apple Mac native format
+TIFF Tagged Image File Format High quality, for printing/editing, Mac+PC
+JPEG Joint Photographic Expert Group High resolution (24-bit), common on web
+GIF Graphic Interchange Format Max 256 colours, animations, web
+PNG Portable Network Graphics Alternative to GIF/JPEG, designed for web
+MPEG Motion Picture Expert Group Video format
+AVI Audio Video Interleave Video container format
+Q113. What is a PLUG-IN application?
+■ A support/helper application that enables a web browser to display multimedia content it
+cannot handle natively
+■ Plug-ins support streaming video and audio. They use buffer-and-play technique to start playing before the entire
+file downloads.
+■ EXAM TIP: Plug-in = helper app for browser multimedia.
+
+## Page 19
+
+Q114. What is STREAMING technology?
+■ Sending audio/video in a continuous stream; the plug-in buffers a portion and plays it while the
+next portion loads
+■ Buffer-and-play allows watching video without waiting for the full download. Netflix, YouTube use streaming.
+■ EXAM TIP: Streaming = buffer-and-play technique.
+Q115. What is a BUFFER in multimedia?
+■ A temporary storage area where a portion of the streamed media is held while the next portion
+loads
+■ The buffer prevents interruptions in playback. Without buffering, video would pause whenever the network slowed
+down.
+■ EXAM TIP: Buffer = temporary holding area for streaming data.
+Q116. What does POP stand for in email?
+■ Post Office Protocol — the protocol used by mail servers to store and deliver email
+■ When you send an email, it's stored on the email server (like a post office) until the recipient retrieves it.
+■ EXAM TIP: POP = Post Office Protocol (email).
+Q117. What is the format of an email address?
+■ username@hostname.domainname (e.g., student@gmail.com)
+■ The '@' symbol separates the username from the domain. The username is your unique identifier; the domain is
+your email provider.
+■ EXAM TIP: @ separates username from domain name.
+■ SECTION 9: MULTIMEDIA APPLICATIONS
+Q118. What is a Multimedia Application?
+■ Interactive software that combines several types of media (text, audio, video, animation,
+images) to convey information
+■ Multimedia makes learning engaging. It is used in education, entertainment, training, and presentations.
+■ EXAM TIP: Multimedia = combining multiple media types interactively.
+Q119. List the six categories of multimedia.
+■ Text, Audio, Video, Animation, Imaging, Podcasts
+■ Modern multimedia applications combine all these. YouTube videos use text, audio, and video; interactive apps
+add animation.
+■ EXAM TIP: Know all 6 categories.
+Q120. What are examples of multimedia in education?
+■ Pre-recorded lectures and PowerPoint presentations
+■ Multimedia education allows students to learn at their own pace. It uses pictures and words for better
+understanding.
+
+## Page 20
+
+■ EXAM TIP: Education multimedia: lectures + PowerPoint.
+Q121. What is the most commonly used multimedia design tool for web?
+■ Flash (Adobe Flash)
+■ Flash allows web designers to create high-quality animation and video that plays directly in a browser without
+external applications.
+■ EXAM TIP: Flash = most common web multimedia tool.
+■ SECTION 10: WORD PROCESSING SOFTWARE
+Q122. What is Word Processing Software?
+■ Productivity software providing tools for creating all kinds of text-based documents with
+professional appearance
+■ Word processors like MS Word allow text, images, charts, sounds, and video in one document. They support
+formatting, spell check, and web publishing.
+■ EXAM TIP: Word processor = software for creating text documents.
+Q123. What is the main editing area in MS Word called?
+■ The Document Area (or Document Window)
+■ The document area is where you type and edit your text. It shows your document as it will appear when printed.
+■ EXAM TIP: Document area = main working space in Word.
+Q124. What does the Menu Bar display?
+■ Drop-down menus or list of commands
+■ The menu bar is at the top of the screen. Clicking a menu item (File, Edit, View...) opens a dropdown with
+commands.
+■ EXAM TIP: Menu bar = drop-down commands.
+Q125. What does the Toolbar display?
+■ Buttons/icons for frequently used commands
+■ Toolbars provide quick access to common commands without going through menus. They can be customised.
+■ EXAM TIP: Toolbar = shortcuts for common commands.
+Q126. What does the Status Bar display?
+■ Information related to the cursor's position in the document (page count, position, keyboard
+key status)
+■ The status bar is at the bottom of the window. It shows current page, total pages, word count, and cursor position.
+■ EXAM TIP: Status bar = document position information.
+Q127. What is WORD WRAP?
+■ The automatic movement of the cursor/text to the next line when it reaches the right edge of the
+screen
+■ Word wrap eliminates the need to press Enter at the end of each line. The text flows automatically.
+
+## Page 21
+
+■ EXAM TIP: Word wrap = automatic line continuation.
+Q128. What is EDITING in word processing?
+■ Changing part of an existing document without retyping the whole document
+■ Editing includes inserting, deleting, copying, cutting, pasting, and moving text.
+■ EXAM TIP: Editing = changing existing document content.
+Q129. What is a BLOCK OF TEXT?
+■ A contiguous group of characters, words, lines, sentences, or paragraphs marked/highlighted
+for editing
+■ To work on a block, highlight it using select command. You can then copy, move, cut, paste, or delete the block.
+■ EXAM TIP: Block = highlighted text ready for editing.
+Q130. What is FORMATTING in word processing?
+■ Controlling the appearance of text, layout of the page, and use of pictures and graphic elements
+■ Formatting makes documents look professional. Good formatting improves readability and visual appeal.
+■ EXAM TIP: Formatting = controlling appearance of text/layout.
+Q131. What are the three categories of formatting?
+■ Character Format, Paragraph Format, Document Format
+■ Character: fonts, size, bold, italics. Paragraph: line spacing, alignment, indentation. Document: margins, page size,
+headers/footers.
+■ EXAM TIP: Know all 3 formatting categories and their elements.
+Q132. What are the four types of paragraph alignment?
+■ Left, Right, Centre, Justify
+■ Left: all lines flush left (most common). Right: flush right. Centre: centred. Justify: both edges flush (like
+newspapers).
+■ EXAM TIP: Left, Right, Centre, Justify — 4 alignment types.
+Q133. A paragraph is created by pressing the _____ key. The cursor moves _____ spaces with the
+Tab key (indenting).
+■ Enter key; 5 spaces
+■ Every time you press Enter, a new paragraph starts. The Tab key indents text by 5 spaces from the left margin.
+■ EXAM TIP: Enter = new paragraph; Tab = indent 5 spaces.
+Q134. What is INDENTING?
+■ Moving text inward from the margin using the Tab key (typically 5 spaces)
+■ Standard paragraph indentation uses the Tab key to move the first line 5 spaces from the left margin.
+■ EXAM TIP: Indent = Tab key, 5 spaces in.
+Q135. What file extension does MS Word use?
+■ .doc (or .docx in newer versions)
+
+## Page 22
+
+■ All Word documents are saved with .doc extension. When sharing documents, both parties need compatible Word
+versions.
+■ EXAM TIP: MS Word extension = .doc
+Q136. What is the UNDO tool used for?
+■ Reverting/restoring deleted or changed text
+■ Undo is one of the most important editing tools. It reverses the last action. Redo reverses an undo.
+■ EXAM TIP: Undo = restore deleted text.
+Q137. What is a STYLE (also called Attribute/Effect) in word processing?
+■ The visual appearance of characters controlled by type style — bold, italics, underline,
+strikethrough, etc.
+■ Styles make text stand out. Bold for emphasis, italics for titles, underline for links. Superscript/subscript for math.
+■ EXAM TIP: Style = attribute/effect controlling character appearance.
+Q138. What is MAIL MERGE?
+■ The process of combining a form letter template with elements from a database to create
+personalised documents
+■ Mail merge is used to send the same letter to hundreds of people with their individual names and addresses filled
+in automatically.
+■ EXAM TIP: Mail merge = form letter + database = personalised letters.
+Q139. What is a TEMPLATE in word processing?
+■ A predesigned document with preset margins, fonts, paragraph formats, headings, and
+graphics — ready to fill in with content
+■ Templates save time by providing pre-formatted layouts. Once a template is used, no manual formatting is needed.
+■ EXAM TIP: Template = predesigned document framework.
+Q140. What is PDF and what are its advantages?
+■ Portable Document Format — preserves layout/fonts/images exactly; content is not easily
+changed; free viewers available
+■ PDFs look the same on any device. Created by Adobe. You can create a PDF using 'Save As' in Word.
+■ EXAM TIP: PDF = Portable Document Format. Layout preserved across devices.
+Q141. To convert a Word document to HTML, you use _____.
+■ Microsoft Script Editor
+■ The Microsoft Script Editor converts Word elements to HTML format for publishing on the web.
+■ EXAM TIP: Word to HTML = Microsoft Script Editor.
+Q142. What is DTP? Give examples of DTP software.
+■ Desktop Publishing Software — gives users power to produce professional documents.
+Examples: Adobe PageMaker, QuarkXPress, Adobe FrameMaker
+■ DTP handles complex page layouts, typography, and print-ready documents. Used by publishers, designers, and
+marketers.
+
+## Page 23
+
+■ EXAM TIP: DTP = Desktop Publishing. Adobe PageMaker is a key example.
+Q143. What is KERNING in DTP?
+■ Spacing between individual letters
+■ Kerning adjusts the space between specific letter pairs for better visual appearance. Tracking is the overall
+character spacing for text blocks.
+■ EXAM TIP: Kerning = individual letter spacing; Tracking = block character spacing.
+■ DIAGRAM: MS Word Interface Components
+Title Bar — Document Name
+Menu Bar — File Edit View Insert Format Tools Table Window Help
+Toolbar — [■] [■] [■■] [✂■] [■] [■] [B] [I] [U] [≡] [≡] [≡]
+Ruler
+Document Area (Main Editing Window)
+Type your document here...
+Status Bar — Page 1 of 1 Words: 0 Col 1 Line 1
+Fig 2: MS Word Interface — Know all labeled components
+■ SECTION 11: SPREADSHEET SOFTWARE
+Q144. What is Spreadsheet Software used for?
+■ Entering, calculating, manipulating, and analysing sets of numbers (from family budgets to
+corporate statements)
+■ Spreadsheets organise numerical data in rows and columns, perform calculations, generate charts, and create
+reports automatically.
+■ EXAM TIP: Spreadsheet = numerical data tool (Excel, formerly Multiplan).
+Q145. A document in a spreadsheet is called a _____ and a collection of related worksheets is called
+a _____.
+■ Worksheet (or Sheet); Workbook
+■ A workbook can contain up to 255 separate worksheets. All related data for a project is usually stored in one
+workbook.
+■ EXAM TIP: Worksheet = single sheet; Workbook = collection of sheets.
+Q146. What is a CELL in a spreadsheet?
+■ The intersection of a row and a column — the smallest unit where data is entered
+■ Cells are identified by column letter + row number (e.g., A1, B3, C10). The active cell is highlighted for data entry.
+■ EXAM TIP: Cell = row + column intersection. E.g., A1, B5.
+
+## Page 24
+
+Q147. What is the size of an MS Excel worksheet?
+■ 1,048,576 rows by 16,384 columns
+■ This is an enormous working area. Columns are labelled A–Z, then AA–ZZ, etc. Rows are numbered 1 onwards.
+■ EXAM TIP: Excel sheet: 1,048,576 rows × 16,384 columns.
+Q148. What are LABELS in a spreadsheet?
+■ Text entries used as headings to describe the content of cells — NOT used in calculations
+■ Labels identify what data is in each row or column. E.g., 'Month', 'Sales', 'Total'. They make the worksheet
+readable.
+■ EXAM TIP: Labels = text headings, not calculated.
+Q149. What are VALUES in a spreadsheet?
+■ Numbers entered directly or results of computations — can be whole numbers, decimals,
+negatives, currency, scientific notation
+■ Values are the data the spreadsheet works with. They can be totalled, averaged, and used in formulas.
+■ EXAM TIP: Values = numbers used in calculations.
+Q150. What is a FORMULA in a spreadsheet?
+■ A mathematical expression that performs calculations based on values in cells (e.g., =B5*0.05)
+■ Formulas start with '=' in Excel. When referenced cell values change, formulas automatically recalculate.
+■ EXAM TIP: Formulas start with '=' and auto-recalculate.
+Q151. What is a FUNCTION in a spreadsheet?
+■ A built-in formula for specialised calculations (e.g., =SUM(D5:F5), =COUNT, =AVERAGE)
+■ Functions save time over writing complex formulas. Arguments inside parentheses are the values the function
+operates on.
+■ EXAM TIP: SUM, COUNT, AVERAGE are common functions.
+Q152. What is a CELL RANGE?
+■ A group of contiguous cells referenced together (e.g., D5:F5 covers D5, E5, F5)
+■ Cell ranges save time. Instead of =SUM(D5,E5,F5), write =SUM(D5:F5). The colon means 'from...to'.
+■ EXAM TIP: Cell range uses ':' notation. E.g., A1:A10.
+Q153. What is WHAT-IF ANALYSIS in a spreadsheet?
+■ Testing how changing a formula, parameter, or value affects the overall result of the worksheet
+■ Example: changing an interest rate to see how it affects monthly loan payments. Useful for financial modelling.
+■ EXAM TIP: What-if = 'what happens if I change this value?'
+Q154. What is GOAL SEEKING in a spreadsheet?
+■ Finding the input value needed for a formula to produce a specific desired result
+■ Example: what interest rate gives me a monthly payment of ■50,000? Goal seek finds the answer automatically.
+■ EXAM TIP: Goal seek = finding the input for a desired output.
+
+## Page 25
+
+Q155. What is SORTING in a spreadsheet?
+■ Arranging data in a specific order (ascending, descending, alphabetical, by date) for easier
+analysis
+■ Sorted data is easier to read and analyse. You can sort by any column as the primary key.
+■ EXAM TIP: Sorting = organising data by criteria.
+Q156. Documents created in MS Excel have file extension _____.
+■ .xls (or .xlsx in newer versions)
+■ Just like Word uses .doc, Excel uses .xls. Both are Microsoft Office proprietary formats.
+■ EXAM TIP: Excel extension = .xls
+Q157. What is the Formula Bar in Excel?
+■ A special bar where you can create or edit data and formulas in the worksheet (shows cell
+contents)
+■ The formula bar displays the actual formula in a cell (not just the result). Click a cell to see its formula here.
+■ EXAM TIP: Formula bar = shows/edits cell content/formulas.
+Q158. In Excel, pressing F4 does _____, and F2 does _____.
+■ F4 = repeats the last command; F2 = activates editing mode for the active cell
+■ Function keys speed up work in Excel. Knowing key shortcuts demonstrates mastery of the application.
+■ EXAM TIP: F4 = repeat last command; F2 = edit cell.
+■ SECTION 12: PRESENTATION SOFTWARE (MS POWERPOINT)
+Q159. What is a Presentation Program?
+■ Software used to produce a series of slides containing text, numbers, graphics, charts, and
+pictures
+■ PowerPoint, Keynote, and Google Slides are examples. Slides serve as visual aids for presenting information to an
+audience.
+■ EXAM TIP: Presentation software = creates slides (e.g., PowerPoint).
+Q160. What is a SLIDE in presentation software?
+■ A single-screen image containing text, numbers, and graphics, often on a colourful background
+■ Slides are like electronic overhead transparencies. Multiple slides arranged in order create a full presentation.
+■ EXAM TIP: Slide = single screen of a presentation.
+Q161. Documents created in MS PowerPoint have file extension _____.
+■ .ppt (or .pptx in newer versions)
+■ PowerPoint files end in .ppt. When sharing, ensure the recipient has compatible software.
+■ EXAM TIP: PowerPoint extension = .ppt
+Q162. What is OUTLINING in presentation software?
+
+## Page 26
+
+■ Organising information to flow logically from one slide to the next
+■ Outlining helps structure the presentation so ideas build on each other and the audience can follow easily.
+■ EXAM TIP: Outlining = logical organisation of slides.
+Q163. What is ANNOTATION in presentations?
+■ A small set of notes prepared by the presenter to accompany slides (speaker notes)
+■ Annotations are visible only to the presenter (not the audience). They help remember key points without reading
+from slides.
+■ EXAM TIP: Annotations = speaker notes.
+Q164. What is ANIMATION in presentation software?
+■ Tools that make text or objects pop up, crawl, or transition onto the screen during a
+presentation
+■ Animated transitions (fades, blinds) create visual interest. Use sparingly — too many effects distract from content.
+■ EXAM TIP: Animation = visual effects for slide transitions.
+Q165. What is a GRADIENT FILL in presentation?
+■ A background effect where colour changes as it moves from one part of a slide to another,
+creating a sense of depth/motion
+■ Gradient fills make presentations more visually dynamic. The colour blend gives an illusion of three-dimensionality.
+■ EXAM TIP: Gradient fill = colour that smoothly transitions across background.
+Q166. How many slides should a good presentation have? How long should it be?
+■ 8–10 slides maximum; about 20 minutes
+■ Good presentations are concise. Each slide should focus on ONE topic with no more than 3–5 bullet points.
+■ EXAM TIP: Max 8-10 slides, ~20 minutes, 3-5 bullet points per slide.
+Q167. Popular SLIDE TRANSITIONS include _____.
+■ Fades (one slide fades out, next appears slowly) and Blinds (like a venetian blind
+opening/closing)
+■ Transitions should enhance presentation flow, not distract. Use the same or complementary transitions throughout.
+■ EXAM TIP: Fade and Blinds are popular PowerPoint transitions.
+■ SECTION 13: DESKTOP PUBLISHING SOFTWARE (DTP)
+Q168. What is Desktop Publishing (DTP) Software?
+■ Software that gives ordinary users the power to produce professional documents and
+publications (layout, typesetting, graphics placement)
+■ DTP is used by publishers, designers, and marketers to create magazines, brochures, books, and marketing
+materials.
+■ EXAM TIP: DTP = professional document production tool.
+Q169. Give three examples of DTP software.
+
+## Page 27
+
+■ Adobe PageMaker, QuarkXPress, Adobe FrameMaker
+■ Adobe PageMaker is the most commonly cited in this course. Adobe InDesign is the modern replacement for
+PageMaker.
+■ EXAM TIP: Adobe PageMaker = DTP example (most cited in course).
+Q170. What are the four design features of DTP?
+■ 1. Type Control (Kerning/Tracking), 2. Graphic Control, 3. Page Layout (Master Pages), 4.
+Prepress Control
+■ Each feature addresses a different aspect of professional publishing. Together they give users full control over
+print output.
+■ EXAM TIP: 4 DTP design features: Type, Graphic, Page Layout, Prepress.
+Q171. What is TRACKING in DTP?
+■ The general setting for character spacing for entire blocks of text (overall text spacing)
+■ Tracking affects all characters in a block evenly. Kerning is for individual letter pairs. Both control text readability.
+■ EXAM TIP: Tracking = block spacing; Kerning = individual letter spacing.
+Q172. What are MASTER PAGES in DTP?
+■ Special pages set aside for defining elements common to all pages (page numbers, headers,
+headings, rules)
+■ Master pages save time by automatically applying common elements to every page of a document.
+■ EXAM TIP: Master pages = template for repeating page elements.
+Q173. What is PREPRESS CONTROL in DTP?
+■ The ability to prepare a document for the printing press, including specifying colours and
+creating colour separations
+■ Colour separations create separate pages for each of the four print colours (CMYK) which combine to create full
+colour.
+■ EXAM TIP: Prepress = preparing document for professional printing.
+■ SECTION 14: COMPUTER VIRUSES & SECURITY
+Q174. What is a Computer Virus?
+■ Malicious software (malware) that spreads between computers and causes damage to data and
+other software
+■ Viruses can disrupt systems, cause data loss, and create leakages. The umbrella term for all malicious software is
+'malware'.
+■ EXAM TIP: Virus = malware that spreads and damages systems.
+Q175. List five types of malware.
+■ Trojan Horse, Spyware, Adware, Ransomware, Worms, Rootkits, Keyloggers
+■ Trojan: disguised as legitimate software. Spyware: monitors your activity. Ransomware: encrypts files and
+demands payment. Worm: self-replicates.
+
+## Page 28
+
+■ EXAM TIP: Know at least 5 types of malware.
+Q176. What is a PAYLOAD of a virus?
+■ The destructive event or prank the malware is programmed to deliver
+■ Programmers write malware and test it to ensure it delivers its payload correctly. Payloads range from displaying
+messages to destroying data.
+■ EXAM TIP: Payload = the harmful action a virus performs.
+Q177. List five signs/features of malware infection.
+■ Slow OS, reduced memory, corrupted files, unusual screen messages, random music/sounds,
+deleted programs, system property changes, OS won't start
+■ These are warning signs your computer may be infected. Act quickly — run antivirus software immediately.
+■ EXAM TIP: Know the signs of malware infection.
+Q178. What are the three main classes of antivirus software?
+■ 1. Malware Signature Antivirus; 2. System Monitoring Antivirus; 3. Machine Learning Antivirus
+■ Signature-based: detects known malware fingerprints. System monitoring: detects unusual behaviour. ML: uses
+algorithms to detect new threats.
+■ EXAM TIP: 3 antivirus classes: Signature, System Monitoring, Machine Learning.
+Q179. List four tips for preventing computer viruses.
+■ Never start with infected removable media; never open unknown email attachments; install and
+update antivirus; scan downloaded programs
+■ Prevention is better than cure. Regular updates ensure your antivirus knows the latest threats.
+■ EXAM TIP: 4 prevention tips: media, email, antivirus, scanning.
+■ SECTION 15: SAMPLE EXAM QUESTION ANSWERS
+The following answers correspond to the exam questions visible in the uploaded exam paper image.
+1. The most important software in the computer is: Operating System (OS/OPS)
+2. Two LANs connected through the Internet: WAN (Wide Area Network)
+3. A stack of protocols is called: Suite (e.g., TCP/IP Suite — 5-layer model)
+4. ASCII, Unicode, EBCDIC are examples of: Communication Codes (character encoding
+schemes)
+5. Connections between computers for exchange of Networking
+services:
+6. Standard protocol for the internet is: TCP/IP (Transmission Control Protocol/Internet
+Protocol)
+7. Web portal provides variety of: Services (news, email, search, weather, etc.)
+8. Internet services for uploading and downloading files is: FTP (File Transfer Protocol)
+9. ___ are files used in saving home page setting from web Cookies
+portal:
+
+## Page 29
+
+10. Parts of email address are: Username and DNS address (hostname +
+domain name)
+11. Proxy server is used as: A second server that hides the actual network
+server (security)
+12. Icon is used to represent what in GUI: Objects/programs (a small graphic representing
+a file, app, or command)
+13. Every web page has a unique address called: URL (Uniform Resource Locator)
+14. Internet is open for use by: Everyone (the general public)
+15. A number to indicate a location in memory chip: Address (Memory Address)
+16. Data transfer rate is measured in: Kilobits per second (Kb/s) / Mbps / Gbps
+17. Web Filters are used to block selected: Sites/Websites
+18. Electronic commerce is doing online: Business (buying and selling)
+19. Example of web filter: Cyber Patrol, Net Nanny
+20. Built-in formula in excel is called: Function (e.g., SUM, AVERAGE, COUNT)
+21. A type of ecommerce: B2C / B2B / C2C
+22. The work of computer servers is to provide: Services (web, database, network, application,
+print services)
+23. Example of a text-based browser: Old Unix browser (connects as its IP address)
+24. A LAN without TCP/IP requires: Router and Gateway to connect to internet
+25. DNS uses ___ to connect to internet: Host name and domain name
+26. Applications that produce professional documents: DTP (Desktop Publishing Software)
+27. Interaction between row and column in excel is called: Cell
+28. Default gateway is an example of: Router
+29. Popular transitions in slide shows are: Fades and Blinds
+30. Organising information to flow logically is called: Outlining
+■ SECTION 16: MASTER EXAM REFERENCE — KEY TERMS &
+DEFINITIONS
+Term Definition / Key Point Category
+Central Processing Unit — computational part of computer; measured in
+CPU Hardware
+MIPS
+Random Access Memory — volatile (loses data when power off); temporary
+RAM Hardware
+storage
+ROM Read Only Memory — permanent, non-volatile; stores firmware Hardware
+MIPS Millions of Instructions Per Second — CPU speed measure Hardware
+Hertz (Hz) One cycle per second — memory speed unit Hardware
+NIC Network Interface Card — connects computer to network Hardware
+
+## Page 30
+
+Modem MOdulator-DEModulator — converts analog↔digital signals Hardware
+OS Operating System — most important software; manages hardware resources Software
+GUI Graphical User Interface — point-and-click visual interface Software
+GIGO Garbage In, Garbage Out — bad input = bad output Software
+Bit Binary Digit — smallest data unit; value 0 or 1 Data
+Byte 8 bits — stores one character Data
+Nibble 4 bits — half a byte Data
+KB Kilobyte = 2¹■ = 1,024 bytes Data
+MB Megabyte = 2²■ bytes Data
+GB Gigabyte = 2³■ bytes Data
+TB Terabyte = 2■■ bytes Data
+ASCII American Standard Code for Info Interchange — 7/8-bit character code Data
+Unicode Universal character encoding — supports all world languages Data
+LAN Local Area Network — small area, fast, private, uses ethernet Network
+WAN Wide Area Network — large area; Internet is largest WAN Network
+MAN Metropolitan Area Network — city-wide network Network
+PAN Personal Area Network — personal devices, uses Bluetooth Network
+IP Address Unique 4-part number (0-255 each) identifying device on internet Network
+DNS Domain Name System — translates names to IP addresses Network
+TCP/IP Universal internet protocol — rules for data transmission Network
+URL Uniform Resource Locator — web address format Internet
+HTTP HyperText Transfer Protocol — protocol for web pages Internet
+HTML HyperText Markup Language — language for creating web pages Internet
+ISP Internet Service Provider — provides internet access Internet
+SSL Secure Socket Layer — encrypts web data (https://) Security
+Firewall Controls network access, blocks unauthorised entry Security
+VPN Virtual Private Network — encrypts data, uses IPSEC Security
+Intranet Private TCP/IP network for one organisation only Internet
+Extranet Intranet accessible to authorised outsiders Internet
+Cookie Small file with setting information from web portals Internet
+Spam Online equivalent of junk mail Internet
+JPEG Joint Photographic Expert Group — high-res photo format Multimedia
+GIF Graphic Interchange Format — 256 colours, animations Multimedia
+PNG Portable Network Graphics — web graphics, alternative to GIF Multimedia
+MPEG Motion Picture Expert Group — video format Multimedia
+BMP BitMap — Windows native image format Multimedia
+
+## Page 31
+
+Plug-in Helper app enabling browser to display multimedia content Multimedia
+.doc MS Word file extension Applications
+.xls MS Excel file extension Applications
+.ppt MS PowerPoint file extension Applications
+PDF Portable Document Format — preserves layout across devices Applications
+DTP Desktop Publishing — professional document production software Applications
+Word Wrap Automatic text movement to next line at screen edge Applications
+Mail Merge Combining form letter with database for personalised docs Applications
+Kerning Spacing between individual letters in DTP Applications
+Tracking Overall character spacing for text blocks in DTP Applications
+■ BONUS: KEY DIAGRAMS FOR EXAM
+■ DIAGRAM: Four Network Topologies
+A) BUS Topology B) STAR Topology C) RING Topology D) MESH Topology
+HUB
+One cable,■all connected Central hub/■switch Circle loop,■no ends Every device■connected
+Fig 3: Network Topologies — Bus (A), Star (B), Ring (C), Mesh (D)
+■ DIAGRAM: Data Hierarchy (File Organisation)
+DATABASE
+→ FILE
+→ RECORD
+→ FIELD
+→ CHARACTER/BIT
+Data Hierarchy: Character → Field → Record → File → Database
+Fig 4: Data Hierarchy — smallest (Character/Bit) to largest (Database)
+
+## Page 32
+
+COS 101 — Introduction to Computer Science
+Comprehensive Q&A Study Guide
+Created by: Samuell Sunny
+All answers verified against COS 101 course slides and lecture notes.
+Covers: Hardware, Software, Generations, Languages, Networking, Internet, Multimedia, Word Processing, Spreadsheets,
+Presentations, DTP
 
 ---
 
@@ -10166,6 +13819,1112 @@ https://www.pwc.com/ng/en/assets/pdf/ip-infringement-ngr-economy.pdf
 
 -
 THANK YOU!
+
+---
+
+<!-- 100-level/1-first-semester/LSI 109 - Use of Library/Past Questions/LSI Practice Questions.md -->
+## 1. What is a library [ it is a building or space where collections of books and print materials are kept to be accessed 
+
+> Source: `LSI Practice Questions.pdf` · 3 pages · text 3 · OCR 0
+
+
+## Page 1
+
+1. What is a library [ it is a building or space where collections of books and print
+materials are kept to be accessed for information dissemination ]
+2. What are the functions of the library [ Teaching, research and learning]
+3. Which library is found in institutions of higher learning [ academic library]
+4. Which libraries are found in secondary school [ school library]
+5. Libraries which have materials that only relates to the environment it is situated
+is known as [ special Libraries]
+6. A library charged with the collection of books and articles relating to the country
+is called [ National library]
+7. Libraries owned and controlled by the state government is called [ public
+libraries]
+8. List factors that can impede good reading habits [ poverty, nonchalant attitude to
+reading, environmental factors and illiteracy]
+9. Updating users of the library on the latest materials is called [ current awareness
+services]
+10. A summary of the information contained in a journal is termed [ abstract]
+11. A compilation of related books, journals and articles is called [ bibliography]
+12. Mention 5 library services [ current awareness service, selective dissemination
+of information, indexing and abstraction, bibliography compilation, printing
+services , referencing ]
+13. Mention sources of information [ laboratory, library and Internet]
+14. What are the divisions of the library [ technical services division and readers
+services division]
+15. What are the units of the readers division [ circulation, research, reference,
+document]
+16. The unit of the library that holds works that are not for continuous reading is [
+reference unit]
+• The units of the technical division are [ acquisition unit, binding unit, cataloguing
+unit, reprographic unit and serials unit]
+17. Control of the library activities is done by [ technical division]
+18. Loaning if books, registering of library users are done by [ circulation unit]
+19. The number that is contained in a boom for administrative purpose is called [
+ascension number]
+20. Call numbers are used for [ retrieval of books]
+21. Copyright protection services are offered by [ Nigerian Copyright commission]
+22. Mention ways of readership promotion [ digitised library, conducive library,
+availability of adequate print and non-print materials, availability of current
+books, subscription to electronic resources]
+23. What are the users perceptions the libraries [ current materials, it should be well
+equipped, available internet services, availability of e-materials, cordial
+relationship between staff and users]
+
+## Page 2
+
+24. When books are on a high demand where are they kept [ reserve unit]
+25. Define an Institution [ an institution is a school of higher learning established by
+law]
+26. The summary of an article in a journal or textbook is called [ abstract]
+27. An abstract that gives a summary of the text is called [ informative abstract]
+28. An abstract that contains year of publication, authors name, , page number of
+information in a journal is called [indicative abstract]
+29. How can books be accessed in a library [ authors name, book title, call
+number/class mark, OPAC]
+30. What is OPAC [ Online public access catalogue]
+31. What is the use of reference(s) [ to source for information]
+32. Why should references ne included in work [ it provides information source /
+states authority , keeps originality, averts copyright infringement, for further
+reading ]
+33. The law that protects copyright is called [ copyright act]
+34. Mention some library crimes [ dog-earing, assault, mutilation, receiving stolen
+books, impersonation, stealing library materials]
+35. What is ISSN [ international standard serial number]
+36. What ISBN [international standard book number]
+37. How are books acquired for a library [ direct purchase from publishers or vendor,
+donation, exchange]
+38. A course of action used to solve a given problem is termed [ policy]
+39. A guideline procedure or legislation that is being used in the dissemination of
+information is called [ information policy]
+40. Journals published by professional bodies are called [ peer review Journals]
+41. A pattern of communication or exchange of ideas and information among
+scholars is called [ scholarly communication ]
+42. The custodian of national heritage is [ National library]
+43. The digital preservation of research works carried out in an institution is called [
+institutional repository]
+44. Mention some importance of institutional repository [ advertises the researcher,
+stands as a proof of research, makes the institution visible, reduces the chances
+of repetition of research works, reduces plagiarism]
+45. Mention some barriers of information accessibility [ language, cost.
+Geographical location, ignorance, professional negligence by librarians]
+46. What are the importance of government documents [ research, assignments,
+scholarships]
+47. Importance of library networking [ resource sharing, reduces cost of subscription
+to online materials]
+48. A person who writes a book after conception of the idea is called [author]
+
+## Page 3
+
+49. A person who compiles works written by different people and publish it as a book
+is called [ editor]
+50. The policy that states that you should not complain when you consent to a
+problem [ Volenti non fit injuria ]
+51. Books that exceed their time of borrowing are called [ overdue books]
+52. What is the qualification of a librarian [ degree in library and information science
+]
+53. Diploma in library science is for which library personnel [ library officer]
+54. Documents or policies from government are called [ government publications]
+55. Institutions or agencies that make and enforce laws for a society is called [
+government]
+56. The judiciary, legislature and executive are called [ arms of government]
+57. What degree of information source are government publications [ primary
+source]
+58. Importance of government publications [ research, projects, assignments,
+scholarships]
+59. Government publications that have been reviewed and written about are what
+sources of information [ secondary sourced]
+60. The two bodies responsible for university accreditation are [ NUC ( national
+universities commission) and the professional bodies of the faculty ]
+61. What are the types of verification [ resource verification ( this is done when the
+facilities for the commencement of the faculty have been put to place) and full
+verification ( happens when the programme has started) ]
+62. Importance of accreditation [ to ascertain the quality of infrastructure and to
+check the availability of current materials]
+63. When was NUC commissioned [1974]
+
+---
+
+<!-- 100-level/1-first-semester/LSI 109 - Use of Library/Past Questions/Use Of Library QA Samuel Sunny.md -->
+## ■ USE OF LIBRARY Comprehensive Q&A Study Guide PAMO University of Medical Sciences
+
+> Source: `Use Of Library QA Samuel Sunny.pdf` · 34 pages · text 34 · OCR 0
+
+
+## Page 1
+
+■ USE OF LIBRARY
+Comprehensive Q&A Study Guide
+PAMO University of Medical Sciences
+Department of Radiography & Radiation Sciences
+Topics Covered:
+✦ Use & Purpose of the Library
+✦ Components of a Library
+✦ Types of Libraries
+✦ Divisions of the University Library
+✦ Services Rendered by the Library
+✦ Library Crimes
+✦ National Information Policy & Censorship
+✦ Sources of Information
+✦ Scholarly Communication Patterns
+✦ Intellectual Property Rights & Copyright
+✦ Citation and Referencing
+✦ Literature Searching
+✦ Electronic Databases
+✦ Roles of Libraries in Society
+✦ Accession Numbers & Classmars
+✦ Past Questions + MCQ Bank
+✦ Master Reference Table
+Created by: Samuel Sunny
+PAMO University of Medical Sciences — 2025/2026
+
+## Page 2
+
+■ TABLE OF CONTENTS
+TOPIC 1 Use of the Library — Purpose & Why We Study It
+TOPIC 2 What Constitutes a Library (Components)
+TOPIC 3 Types of Libraries
+TOPIC 4 University Library Divisions
+TOPIC 5 Services the Library Renders to Users
+TOPIC 6 Library Crimes Committed by Users
+TOPIC 7 National Information Policy & Censorship
+TOPIC 8 Sources of Information (Primary, Secondary, Tertiary)
+TOPIC 9 Scholarly Communication Patterns
+TOPIC 10 Intellectual Property Rights — Copyright
+TOPIC 11 Citation and Referencing
+TOPIC 12 Literature Searching
+TOPIC 13 Electronic Databases
+TOPIC 14 Roles of Libraries in Society
+TOPIC 15 Accession Numbers, Classmars & Recreational Centers
+SECTION A Fill-in-the-Blank Quick Keys (30 items)
+MCQ BANK Multiple-Choice Questions (Past-Style)
+ESSAY Q Essay / Extended Questions
+MASTER TABLE Key Terms, Definitions & Reference Table
+■ USE OF LIBRARY — Samuel Sunny | PAMO University of Medical Sciences Page 2
+
+## Page 3
+
+■ TOPIC 1: USE OF THE LIBRARY — PURPOSE & WHY WE STUDY IT
+■ Subjective Questions & Answers
+Q1. What are the three main reasons a university library is established? ■ LIKELY EXAM Q
+■ Answer: Learning, Teaching, and Research.
+■ Think of the library as the 'brain hub' of a university. Students LEARN there, lecturers TEACH using its
+resources, and scholars RESEARCH new ideas. Every university library exists for these three pillars.
+Q2. What is the difference between print and non-print library materials? ■ LIKELY EXAM Q
+■ Answer: Print refers to hardcover books and study materials (physical/paper-based). Non-print refers
+to e-books, soft copies, and all electronic or digital materials.
+■ Imagine your textbook (print) vs. downloading a PDF on your phone (non-print). The library collects BOTH so
+that all kinds of learners can access information.
+Q3. Why is it important to study the use of a library? ■ LIKELY EXAM Q
+■ Answer: It is important in order to: (1) know the information sources contained in the library, and (2)
+know how to access those resources.
+■ If you don't know what's in the library or how to find it, you can't benefit from it — just like owning a
+smartphone but not knowing how to use it!
+Q4. What are library collections made up of?
+■ Answer: Print and non-print media.
+■ The library isn't just books. It holds CDs, databases, microfilms, e-journals and more — all of it together
+makes up the library's 'collection'.
+Q5. Why do lecturers visit the library?
+■ Answer: To stay up-to-date and expand their knowledge by going through online resources and print
+journals.
+■ Even your professors need to keep learning! They use the library to read the latest research so their teaching
+stays current and relevant.
+■ USE OF LIBRARY — Samuel Sunny | PAMO University of Medical Sciences Page 3
+
+## Page 4
+
+■■ TOPIC 2: WHAT CONSTITUTES A LIBRARY (COMPONENTS)
+■ Subjective Questions & Answers
+Q1. What are the four cardinal components that must be present before a place can be called a
+library? ■ LIKELY EXAM Q
+■ Answer: 1. Building/Space — a place covered with internet services. 2. Collections — books and
+electronic resources. 3. Users — people who use the library. 4. Personnel (Staff) — workers (Librarians,
+Library Officers, Library Assistants).
+■ Remember: B-C-U-P (Building, Collections, Users, Personnel). Without ALL four, it cannot legally or
+academically be called a library. A room full of books with no staff and no users is NOT a library!
+Q2. What are the three categories of library personnel/staff? ■ LIKELY EXAM Q
+■ Answer: 1. Librarians — trained individuals with university degrees in Library Studies. 2. Library
+Officers — diploma holders in Library Sciences. 3. Library Assistants — school certificate (SSCE) holders
+who return books to shelves.
+■ Think of it like a hospital: the Librarian is the 'doctor' (highest trained), the Library Officer is the 'nurse'
+(mid-level), and the Library Assistant is the 'orderly' (ground-level support).
+Q3. How should a library be seen in terms of its primary function? ■ LIKELY EXAM Q
+■ Answer: A library should be seen as an Information Communication Agency whose primary function is
+to: Select, Acquire, Process, and Disseminate information-bearing materials (print and non-print) to all
+levels of users (from primary to university education).
+■ The library is not just a quiet room — it is an ACTIVE information agency. Its job is to collect and share
+knowledge with everyone.
+Q4. What does it mean if an area has collections and space but no users?
+■ Answer: It cannot be called a library. All four components (Building, Collections, Users, and Personnel)
+must be present.
+■ Users are essential. An empty building of books is just a storehouse or archive, not a functioning library.
+■ USE OF LIBRARY — Samuel Sunny | PAMO University of Medical Sciences Page 4
+
+## Page 5
+
+■ TOPIC 3: TYPES OF LIBRARIES
+■ Subjective Questions & Answers
+Q1. What are the six types of library mentioned in the notes? ■ LIKELY EXAM Q
+■ Answer: 1. National Library, 2. Public Library, 3. Academic Library, 4. Special Library, 5. School
+Library, 6. Corporate/Company Library. (The notes specifically highlight National, Public, and Academic.)
+■ Different libraries serve different groups. The National Library serves the whole nation, the Public Library
+serves the general public, and the Academic Library serves students and scholars.
+Q2. What is a National Library and who establishes it? ■ LIKELY EXAM Q
+■ Answer: The National Library is established and funded by the Federal Government. It is the highest
+library in the country and is entrusted with any book about the country that has been published, whether
+the author is a foreigner or not.
+■ Think of it as the country's 'memory keeper.' Any Nigerian publication — fiction, law, science — must have a
+copy there. The Legal Deposit law enforces this.
+Q3. What is a Public Library? What is it historically called? ■ LIKELY EXAM Q
+■ Answer: A Public Library is established by the State Government. It was once referred to as 'the poor
+man's university' because it is open to everyone, free of charge.
+■ Because public libraries are free and open to all, they gave ordinary people access to education before
+university was widely available. Hence, 'poor man's university.'
+Q4. What is an Academic Library? ■ LIKELY EXAM Q
+■ Answer: Academic Libraries are libraries found in institutions of higher learning (universities,
+polytechnics, colleges of education). They are established for the sole purpose of learning, teaching, and
+research.
+■ PAMO's library is an Academic Library! It exists specifically to support your studies, your lecturers' teaching,
+and research conducted at the university.
+Q5. What is Legal Deposit? ■ LIKELY EXAM Q
+■ Answer: Legal Deposit is a law that states that anybody who writes a book must submit three copies to
+the National Library.
+■ It is like a mandatory 'registration fee' for authors — not in money but in copies of their book. This ensures the
+National Library has a record of every published work in the country.
+■ USE OF LIBRARY — Samuel Sunny | PAMO University of Medical Sciences Page 5
+
+## Page 6
+
+Q6. What do ISBN and ISSN stand for? ■ LIKELY EXAM Q
+■ Answer: ISBN = International Standard Book Number (for textbooks). ISSN = International Standard
+Serial Number (for journals/magazines).
+■ ISBN is the unique barcode-like number on every book. ISSN is the equivalent for periodicals like journals
+and newspapers. These numbers help libraries and publishers track publications worldwide.
+■ USE OF LIBRARY — Samuel Sunny | PAMO University of Medical Sciences Page 6
+
+## Page 7
+
+■ TOPIC 4: DIVISIONS OF THE UNIVERSITY LIBRARY
+■ Subjective Questions & Answers
+Q1. What are the two main divisions of a University Library? ■ LIKELY EXAM Q
+■ Answer: 1. Readers Services Division (RSD) — direct contact with users. 2. Technical Services
+Division (TSD) — behind-the-scenes, no direct contact with users.
+■ RSD is the 'front office' (what you see), TSD is the 'back office' (what keeps the library running). Together
+they make the library work.
+Q2. What is the major difference between RSD and TSD? ■ LIKELY EXAM Q
+■ Answer: The RSD enables direct contact with users and librarians, while the TSD works behind the
+scenes and does not have direct contact with users.
+■ RSD staff are at the counter and reference desk helping you. TSD staff are in back rooms cataloguing and
+ordering books — vital work but invisible to most users.
+Q3. List the units/sections that constitute the Readers Services Division (RSD). ■ LIKELY
+EXAM Q
+■ Answer: 1. Circulation Section, 2. Document Section, 3. Reference Section, 4. Special (Africana)
+Section, 5. Serials Section, 6. Electronic Unit.
+■ Each section handles a different type of resource. The Circulation desk handles loans, Reference has
+encyclopedias, Serials has journals, and Africana focuses on African content.
+Q4. What is the function of the Circulation Section? ■ LIKELY EXAM Q
+■ Answer: It is responsible for: (1) Registration of students/users, (2) Borrowing and loaning of books.
+Overdue books are books that have stayed beyond the time they should have been returned.
+■ The Circulation desk is like a library's 'customer service' counter. You register there, borrow books there, and
+return them there.
+Q5. What is the Document Section?
+■ Answer: It is where government books and external resource books like newspapers, books on federal
+affairs, and other related books are kept.
+■ This section is like a government archive within the library — perfect for law, policy, and government-related
+research.
+■ USE OF LIBRARY — Samuel Sunny | PAMO University of Medical Sciences Page 7
+
+## Page 8
+
+Q6. What is the Reference Section and what kind of books are found there? ■ LIKELY EXAM Q
+■ Answer: The Reference Section deals with voluminous books like encyclopedias, Bible, Quran,
+atlases, etc. These books are NOT for continuous reading — they are used for detailed, authoritative
+background information on topics. They are meant for enquiries only, and cannot be borrowed.
+■ Reference books are the 'heavy artillery' of information. You can't borrow a Bible or an encyclopedia — you
+consult them in the library for deep, reliable background info.
+Q7. What does the Special (Africana) Section deal with?
+■ Answer: It deals with everything concerning African countries — culture, history, politics, and people of
+Africa.
+■ This is a treasure trove for African history and cultural studies. If you're researching anything African, this is
+where you start.
+Q8. What does the Serials Section handle?
+■ Answer: It deals with newspapers (both e-newspapers and hardcopies) and journals of various kinds.
+■ Journals publish cutting-edge research, and newspapers document daily events. The Serials section keeps
+all of these up to date and accessible.
+Q9. List the sections under the Technical Services Division. ■ LIKELY EXAM Q
+■ Answer: 1. Acquisition Section, 2. Cataloguing and Classification Section, 3. Binding Section.
+■ TSD is all about getting books, organizing them (cataloguing/classifying), and preserving them (binding).
+Without TSD, the library would have no system.
+Q10. What does the Acquisition Section do and what are their three sources for acquiring
+books? ■ LIKELY EXAM Q
+■ Answer: The Acquisition Section is in charge of purchasing books and other required resources for the
+library. The three sources are: (1) Direct purchase from publishers or vendors/suppliers, (2) Gift and
+Exchange, (3) Donations.
+■ Think of the Acquisition Section as the library's 'procurement department.' They decide what books to buy
+and how to get them — through purchase, gifts, or exchanges with other institutions.
+Q11. What happens in the Cataloguing and Classification Section? ■ LIKELY EXAM Q
+■ Answer: When books are acquired, they are first stamped (for proof of ownership and security). Then
+cataloguing reads all books to determine intellectual content and classifies them accordingly. The
+accession number is recorded in a register. Classification makes retrieval easier.
+■ Cataloguing is like giving every book an 'address.' Without it, finding a specific book in a library of thousands
+would be impossible.
+■ USE OF LIBRARY — Samuel Sunny | PAMO University of Medical Sciences Page 8
+
+## Page 9
+
+Q12. What does the Binding Section do?
+■ Answer: The Binding Section deals with old, weak books that need to be rebound to elongate their
+lifespan/span.
+■ Old books get torn with use. The Binding Section repairs and strengthens them — it is the library's 'hospital'
+for damaged books.
+Q13. What are the four ways to search for books in the library? ■ LIKELY EXAM Q
+■ Answer: 1. Author's Name, 2. Title of the book, 3. Subject of the book, 4. OPAC (Online Public Access
+Catalogue).
+■ OPAC is the digital version of the old card catalog. You can search by author, title, or subject — just like
+Googling but specifically for your library's collection.
+Q14. What does OPAC stand for? ■ LIKELY EXAM Q
+■ Answer: OPAC stands for Online Public Access Catalogue.
+■ OPAC is the digital system libraries use so users can search for books themselves on a computer, rather
+than asking a librarian every time.
+Q15. What is an overdue book? ■ LIKELY EXAM Q
+■ Answer: An overdue book is a library book that has stayed beyond the expected return date / beyond
+the time it should have been returned.
+■ Just like returning a borrowed item late to a friend, overdue books carry a fine or penalty. Libraries charge
+these to encourage timely returns so other users can access the books.
+■ USE OF LIBRARY — Samuel Sunny | PAMO University of Medical Sciences Page 9
+
+## Page 10
+
+■■ TOPIC 5: SERVICES THE LIBRARY RENDERS TO USERS
+■ Subjective Questions & Answers
+Q1. What is an Inter-Library Loan (ILL)? ■ LIKELY EXAM Q
+■ Answer: An Inter-Library Loan is when a user needs a particular book that his/her university library
+does not have, and it is available in a neighbouring library. The library writes to the neighbouring library to
+borrow the book for the user and return it back on the set date. There must be a Memorandum of
+Agreement (MOA) — a written agreement — between the two libraries.
+■ Think of ILL as 'borrowing from a neighbour.' If PAMO's library doesn't have a book you need, they can
+officially request it from another university library on your behalf.
+Q2. What is Photocopying Services in a library and why is it mandatory? ■ LIKELY EXAM Q
+■ Answer: It is mandatory for every university/academic library to have a photocopying machine. This is
+because some books cannot be loaned out of the library, so the library photocopies the part a user needs.
+■ Reference books (encyclopedias, etc.) can't leave the library. But you can photocopy the relevant pages.
+This service ensures you can take information home without removing the book.
+Q3. What is Compilation of Bibliographies?
+■ Answer: The library provides a compilation of books a user needs for various researches.
+■ The librarian creates a reading list/bibliography tailored to a research topic — saving researchers time by
+pointing them to all relevant materials at once.
+Q4. What is the Clipping Service?
+■ Answer: The library can compile various photocopies of the pages of various books the user needs and
+sends it to them in a bundle.
+■ Clipping is like a 'package deal' — the library bundles together relevant pages from multiple sources and
+delivers them to you.
+Q5. What is Reference Services?
+■ Answer: The librarian helps to show the library user specific reference books that contain authoritative
+information that the user needs.
+■ The reference librarian is your personal research guide. They don't just point — they actively help you find
+the most reliable and relevant sources.
+■ USE OF LIBRARY — Samuel Sunny | PAMO University of Medical Sciences Page 10
+
+## Page 11
+
+Q6. What is Indexing and Abstracting? ■ LIKELY EXAM Q
+■ Answer: Abstracting is a summary of an article or a textbook. Index is a summary of a journal or a text.
+There are two types of abstracts: (1) Informative Abstracts — everything important has been summarised
+(key points; no need for looking at the full work). (2) Indicative Abstracts — a pointer to where you can get
+more information.
+■ An abstract is like a movie trailer — it gives you enough to decide if you want to read the full work.
+Informative abstracts save time because they contain all the key points, while indicative abstracts just point you
+to where more info is.
+Q7. What is the difference between an Informative and Indicative Abstract? ■ LIKELY EXAM Q
+■ Answer: Informative Abstract: Contains all the key points summarised — saves time and energy, no
+need to read the original text. Indicative Abstract: Is a pointer to where you can get more information —
+similar to an index.
+■ Informative = tells you everything (self-contained). Indicative = tells you where to look (a signpost). Both are
+useful, but informative abstracts are more comprehensive.
+Q8. What is an Index in library terms?
+■ Answer: An Index is a pointer to more information — same as an Indicative Abstract.
+■ An index is like the index at the back of a textbook — it doesn't give you all the information but tells you
+exactly where to find it.
+Q9. What is the tearing or harming of library books called? ■ LIKELY EXAM Q
+■ Answer: It is called MUTILATION.
+■ Mutilation = deliberately damaging library property. This is a library crime. 'Dogearing' (folding the corner of a
+book page) is also considered mutilation.
+Q10. What is folding the corner of a book page called? ■ LIKELY EXAM Q
+■ Answer: It is called DOGEARING.
+■ Dogearing damages the book's pages over time. Use a bookmark instead — it's respectful to other users
+who will need the book after you.
+■ USE OF LIBRARY — Samuel Sunny | PAMO University of Medical Sciences Page 11
+
+## Page 12
+
+■■ TOPIC 6: LIBRARY CRIMES COMMITTED BY USERS
+■ Subjective Questions & Answers
+Q1. What is a crime in the context of a library? ■ LIKELY EXAM Q
+■ Answer: A crime is an offense against a written law of an institution or an individual.
+■ Library rules are written laws. Breaking them — stealing a book, impersonating a student — is a crime, just
+like breaking national law, with consequences.
+Q2. List five library crimes committed by users. ■ LIKELY EXAM Q
+■ Answer: 1. Stealing of Library Books (Theft) — in most academic institutions the student will be let go
+(expelled) or charged to court. 2. Receiving of Library Books (Receiving stolen books). 3. Impersonation
+— use of other people's names or IDs to infiltrate a library; the ID card may be seized. 4. Assault — verbal
+or physical assault is unacceptable. 5. Mutilation/Dogearing — folding, tearing, defacing, and mishandling
+of library books.
+■ Just like crimes in society, library crimes have consequences. Remember SRIAM: Stealing, Receiving,
+Impersonation, Assault, Mutilation.
+Q3. What happens to a student who steals a library book? ■ LIKELY EXAM Q
+■ Answer: In most academic institutions, the student will be let go (expelled) or charged to court.
+■ Book theft is taken very seriously. It denies other students access to resources. The punishment can be as
+severe as expulsion or criminal charges.
+Q4. What does impersonation mean as a library crime?
+■ Answer: Impersonation involves using other people's names or IDs to infiltrate a library. It is
+unacceptable and may result in the ID card being seized.
+■ Using someone else's student ID to borrow books under their name is fraud — it can result in both persons
+facing disciplinary action.
+Q5. What are the problems people give for not visiting the library? ■ LIKELY EXAM Q
+■ Answer: 1. Books are obsolete (outdated). 2. Poor cooling system (no AC). 3. Poor internet facilities. 4.
+Insufficient sitting capacity.
+■ These are real complaints students make. Libraries that modernise — update books, add WiFi, improve
+comfort — see higher usage. The solution to obsolete books is 'weeding' (removing outdated materials).
+■ USE OF LIBRARY — Samuel Sunny | PAMO University of Medical Sciences Page 12
+
+## Page 13
+
+■■ TOPIC 7: NATIONAL INFORMATION POLICY & CENSORSHIP
+■ Subjective Questions & Answers
+Q1. What is National Information Policy (NIP)? ■ LIKELY EXAM Q
+■ Answer: National Information Policy are legislations, rules, and procedures that regulate the use and
+creation of information.
+■ NIP is like the 'rulebook' a government uses to control how information is created, shared, and accessed in a
+country. It balances openness with national security.
+Q2. What does the Freedom of Information Act state? ■ LIKELY EXAM Q
+■ Answer: The Freedom of Information Act states that we have a right to information about parastatals
+(government bodies). It states that we have the right to go anywhere and request for information.
+■ The FOI Act is powerful — it means citizens can legally request government documents. But there's a
+limitation: if the information is a security risk or scandalous, it will not be released.
+Q3. What are the qualities information must have according to NIP? ■ LIKELY EXAM Q
+■ Answer: Information must be timely, accurate, and useful in solving a problem.
+■ TAU — Timely, Accurate, Useful. These three qualities ensure that information actually serves its purpose.
+Outdated or wrong information can mislead users.
+Q4. What is the essence/purpose of NIP? ■ LIKELY EXAM Q
+■ Answer: The essence of NIP is to ensure that there is peace and security regarding information.
+■ NIP prevents information from being used to cause harm or national insecurity. It balances the public's right
+to know with the need for national security.
+Q5. What is Censorship in the context of a library? ■ LIKELY EXAM Q
+■ Answer: Censorship is removing books that the library does not necessarily need from the list of books
+the library wants to buy or purchase.
+■ Note: In this context, censorship is about selection/acquisition decisions — removing irrelevant or
+inappropriate books from purchase lists. It is NOT the same as government censorship of free speech.
+Q6. What is the limitation to the Freedom of Information Act?
+■ Answer: The limitation states that if the information requested is a security risk (or scandalous), it will
+not be released.
+■ Even though you have a right to information, national security takes precedence. Sensitive military or state
+secrets are protected from public release.
+■ USE OF LIBRARY — Samuel Sunny | PAMO University of Medical Sciences Page 13
+
+## Page 14
+
+■ TOPIC 8: SOURCES OF INFORMATION
+■ Subjective Questions & Answers
+Q1. How many main sources of information are there? Name them. ■ LIKELY EXAM Q
+■ Answer: There are 3 main sources: 1. Primary Sources, 2. Secondary Sources, 3. Tertiary Sources.
+■ Remember PST — Primary, Secondary, Tertiary. Each level is one step further removed from the original
+creation of the information.
+Q2. What are Primary Sources of information? ■ LIKELY EXAM Q
+■ Answer: Primary Sources are the direct, undiluted sources of information. Examples: papers from
+seminars, conferences and workshops; documents emanating from government agencies; reports from
+technical experiments and projects. These information are unadulterated and untampered with, and very
+accurate.
+■ Primary = original and unfiltered. Think of a scientist publishing their own experiment results — that's a
+primary source. It goes directly from the creator to you.
+Q3. What are Secondary Sources of information? ■ LIKELY EXAM Q
+■ Answer: Secondary Sources are papers or information citing various authors. The information is NOT
+direct — it has moved from the original source (primary) to another person before getting to the end
+person who will use it. Examples: articles based on government reports, opinionated arguments, or
+articles on various matters (e.g., newspaper analysis, textbooks).
+■ Secondary = someone commenting on primary information. A textbook that summarizes research papers is
+secondary. It's reliable but once removed from the original.
+Q4. What are Tertiary Sources of information? ■ LIKELY EXAM Q
+■ Answer: Tertiary Sources are information coming from sources that have been filtered to fit the needs
+of the users. Examples: encyclopedias, etc. (Note: The lecturer also stated that information from tertiary
+sources are more reliable than the rest, though this is debated.)
+■ Tertiary sources compile and distill information from many secondary and primary sources. An encyclopedia
+is a classic tertiary source — it gives you a summary of a topic from many sources.
+■ USE OF LIBRARY — Samuel Sunny | PAMO University of Medical Sciences Page 14
+
+## Page 15
+
+■ TOPIC 9: SCHOLARLY COMMUNICATION PATTERNS
+■ Subjective Questions & Answers
+Q1. What are Scholarly Communication Patterns? ■ LIKELY EXAM Q
+■ Answer: These are ways or channels where research output and scholars make their findings known to
+all those who are concerned.
+■ It's how researchers 'announce' their discoveries to the academic world. Without communication, great
+research would be hidden and useless.
+Q2. How do communication patterns help in academics? ■ LIKELY EXAM Q
+■ Answer: Communication patterns help in expanding the frontiers of knowledge. They can be published
+in the form of: Journals, Textbook format, Seminars, and Talk Shows.
+■ Knowledge grows when researchers share. Journals and seminars are the main highways by which new
+discoveries travel from one researcher's desk to the world.
+Q3. What are academics referred to as?
+■ Answer: Academics are referred to as intellectual commodities.
+■ Knowledge and research outputs are called 'intellectual commodities' because they have value — just like
+gold or oil — but in the currency of ideas.
+■ USE OF LIBRARY — Samuel Sunny | PAMO University of Medical Sciences Page 15
+
+## Page 16
+
+©■ TOPIC 10: INTELLECTUAL PROPERTY RIGHTS — COPYRIGHT
+■ Subjective Questions & Answers
+Q1. What is Copyright? ■ LIKELY EXAM Q
+■ Answer: Copyright is a legal right granted to an author entailing that no one can reproduce his writing
+or book without his prior permission.
+■ Copyright = the author's shield. Once you write something original, it is automatically yours. No one can copy,
+print, or sell your work without your permission.
+Q2. What is the exception to copyright called, and what does it mean? ■ LIKELY EXAM Q
+■ Answer: The exception to copyright is called FAIR USE. It means that if you are using the book for
+reference or research purposes, you are allowed to use the book as long as you recognise/credit the
+author.
+■ Fair Use is the 'student's exemption.' You can quote a copyrighted text in your assignment as long as you cite
+the author — you don't need to pay or seek permission for academic use.
+Q3. What is Copyright Law? ■ LIKELY EXAM Q
+■ Answer: Copyright Law is a law that protects the rights of authors, preventing others from reproducing
+or distributing their works without their permission.
+■ Copyright law gives legal teeth to copyright. If someone violates your copyright, you can take them to court
+under this law.
+Q4. What is Plagiarism? ■ LIKELY EXAM Q
+■ Answer: Plagiarism is a case where you copy another person's work while claiming ownership of it.
+■ Plagiarism = intellectual theft. Copying someone's essay and submitting it as your own is plagiarism. In
+universities, this can lead to expulsion or a failing grade.
+Q5. What are the conditions (requirements) for enjoying copyright benefits? ■ LIKELY EXAM
+Q
+■ Answer: 1. Originality — proof of ownership (the work must be your own creation). 2. Time and Energy
+must be spent working on the work. 3. It must be in a fixed format — i.e., it must have already been
+published and must have all the necessary conditions to acquire copyright (i.e., ISBN, SEAL).
+■ You can't copyright an idea — only the fixed, original expression of an idea. You must have created it
+yourself, worked on it, and formally published it.
+■ USE OF LIBRARY — Samuel Sunny | PAMO University of Medical Sciences Page 16
+
+## Page 17
+
+Q6. What are the remedies available for a copyrighted author? ■ LIKELY EXAM Q
+■ Answer: 1. Injunction from the Court — power to invite the copyrighter (violator) to court; must be
+accompanied by a police officer not below the rank of ASP. 2. Damages — the court tells the copyrighter
+to pay the copyrighted author for all psychological and mental damages (special and general damages).
+3. Account of Profit — the court orders the copyrighter to pay for the profits made from the pirated work. 4.
+Delivery Up — all items used by the copyrighter are delivered to the original author.
+■ IDAD — Injunction, Damages, Account of profit, Delivery up. These are your four legal weapons as an author
+against someone who pirates your work.
+■ USE OF LIBRARY — Samuel Sunny | PAMO University of Medical Sciences Page 17
+
+## Page 18
+
+■ TOPIC 11: CITATION AND REFERENCING
+■ Subjective Questions & Answers
+Q1. What is Citation? ■ LIKELY EXAM Q
+■ Answer: Citation means quoting someone's work. Whenever you are writing or working on a literary
+work, you must have an authoritative background by citing someone else's work. At the end of the work,
+you must write out all the authors consulted in the process of writing that work.
+■ Citing = giving credit where it's due. When you use someone's idea in your essay, you must acknowledge
+them. This is academic integrity.
+Q2. What are the uses/essence of Citation and Referencing? ■ LIKELY EXAM Q
+■ Answer: 1. Further Studies — mentioning the name of various authors consulted enables the people
+who access your work to read more extensively. 2. It avoids copyright infringement. 3. It gives credit to the
+author (it avoids plagiarism).
+■ Citation is like leaving a trail of breadcrumbs — it guides future researchers to your sources, avoids legal
+issues, and shows academic honesty.
+Q3. What are the two types of Referencing? ■ LIKELY EXAM Q
+■ Answer: 1. Bibliography — listing the authors consulted in alphabetical order at the end of the work. 2.
+Normal Referencing — the authors consulted are written in the order they were mentioned in the book, at
+the end of the book.
+■ Bibliography = A to Z order. Normal Referencing = order of appearance. Choose the format your institution
+requires and be consistent throughout your work.
+■ USE OF LIBRARY — Samuel Sunny | PAMO University of Medical Sciences Page 18
+
+## Page 19
+
+■ TOPIC 12: LITERATURE SEARCHING
+■ Subjective Questions & Answers
+Q1. What is Literature Searching? ■ LIKELY EXAM Q
+■ Answer: Ways and manners of sorting and seeking for materials — both printed and non-printed — to
+carry out your research is called Literature Searching.
+■ Literature searching is the academic skill of hunting for relevant information before writing a paper or report.
+It's more than Googling — it involves systematic use of databases, journals, and library resources.
+Q2. What are the four things to consider before conducting a literature search? ■ LIKELY
+EXAM Q
+■ Answer: 1. Background information about the study. 2. Key issues involved in the study. 3. Relevant
+information/resources for the course of study. 4. How current are the materials to be used.
+■ Before you search, PLAN. Knowing your background, key issues, relevant sources, and currency of materials
+will make your search more focused and productive.
+Q3. What must you be careful about when writing after gathering information? ■ LIKELY
+EXAM Q
+■ Answer: After gathering all the information from various sources, you need to be careful about
+paragraphing your work. Each point should have a different paragraph, and you should place each point
+in terms of importance.
+■ Good academic writing requires structure. Each paragraph = one main idea. Order your ideas from most to
+least important (or most to least recent).
+Q4. What are the steps involved when writing/presenting research? ■ LIKELY EXAM Q
+■ Answer: 1. Paragraph structure — each point in its own paragraph in order of importance. 2. Evaluate
+your work — look out for relevant and irrelevant points; the first paragraph should show the background
+information and purpose. 3. There must be a Conclusion — bringing all the facts and issues raised in your
+work. 4. Recommendation. 5. Citation and Referencing — to make sure you would not be charged with
+plagiarism. N/B: Your background of study is your blueprint.
+■ PECRC — Paragraphs, Evaluation, Conclusion, Recommendation, Citation. Your background of study sets
+the tone for everything — it is your research 'blueprint.'
+■ USE OF LIBRARY — Samuel Sunny | PAMO University of Medical Sciences Page 19
+
+## Page 20
+
+■ TOPIC 13: ELECTRONIC DATABASES
+■ Subjective Questions & Answers
+Q1. What are Electronic Databases? ■ LIKELY EXAM Q
+■ Answer: Electronic databases are the information you get through electronic format and NOT in print
+form.
+■ Think of electronic databases as the digital library. Platforms like PubMed, JSTOR, or Google Scholar are
+examples — they give you access to thousands of journals electronically.
+Q2. Why are Electronic Databases important? ■ LIKELY EXAM Q
+■ Answer: There is a paramount shift from print to electronic databases. Information is more reliable and
+using them keeps you updated. They make sharing of information easier, more reliable, convenient
+(up-to-date), and faster. Different people have access to the same information at the same time, and the
+information is accurate, reliable, timely, and up-to-date.
+■ ARTUF — Accurate, Reliable, Timely, Up-to-date, Fast. These are the five advantages of electronic
+databases over print materials.
+Q3. Why is Library Science important? (Reasons for studying it) ■ LIKELY EXAM Q
+■ Answer: 1. To navigate library settings. 2. To know how to access information in the library. 3. To know
+the currency of data in databases. 4. To know the type of database in use.
+■ Library Science is a practical skill. Without it, you'd walk into a library full of resources and not know how to
+find what you need. It's the map to the information treasure.
+■ USE OF LIBRARY — Samuel Sunny | PAMO University of Medical Sciences Page 20
+
+## Page 21
+
+■ TOPIC 14: ROLES OF LIBRARIES IN SOCIETY
+■ Subjective Questions & Answers
+Q1. What are the roles of libraries in society? ■ LIKELY EXAM Q
+■ Answer: 1. Conservation of Knowledge — keeping information safe and secured for future use. 2.
+Dissemination of Information — making information available to all who need it. 3. Educational Function
+— making academic activities easy by acquiring a variety of books relating to the needs of users. 4.
+Transmission of Culture — authors and historians document cultures and ways of life; the library makes
+these works available, helping to transmit culture from one generation to another. 5. Recreational Center
+— providing entertainment and leisure reading.
+■ CDERT — Conservation, Dissemination, Education, Recreation, Transmission of Culture. The library plays a
+role in EVERY aspect of society — from preserving the past to educating the present.
+Q2. What does the Conservation of Knowledge role involve? ■ LIKELY EXAM Q
+■ Answer: Right from time immemorial, the library has been ensuring that the information stored within it
+is safe and secured. The results of various findings and research stored in the library are preserved for
+future use.
+■ Without conservation, ancient medical texts, historical records, and scientific discoveries would be lost.
+Libraries are humanity's long-term memory.
+Q3. What does the Transmission of Culture role mean? ■ LIKELY EXAM Q
+■ Answer: Some of our cultures are gradually diminishing and moving out of existence. As a means to
+keep those cultures for a longer time, authors and historians document these cultures and ways of life,
+while the library makes these works available. The library has helped us to transmit culture from one
+generation to another.
+■ Without libraries, the Igbo oral traditions, Yoruba proverbs, or Ijaw history could disappear. Libraries preserve
+culture for generations not yet born.
+■ USE OF LIBRARY — Samuel Sunny | PAMO University of Medical Sciences Page 21
+
+## Page 22
+
+■ TOPIC 15: ACCESSION NUMBERS, CLASSMARKS & RECREATIONAL
+CENTER
+■ Subjective Questions & Answers
+Q1. What is an Accession Number? ■ LIKELY EXAM Q
+■ Answer: An Accession Number is the number assigned to a book according to how it has been
+acquired by the library. E.g., 2026/001 is the first book the library acquired in 2026.
+■ Think of the Accession Number as a book's 'admission number' into the library — just like your own
+matriculation number when you joined PAMO.
+Q2. What is a Classmark? ■ LIKELY EXAM Q
+■ Answer: A Classmark is the number assigned to a book according to the department or course that
+uses the book.
+■ The Classmark is the book's 'home address' on the shelf — it groups books by subject/department so similar
+books are shelved together for easy finding.
+Q3. What is the Recreational Center function of a library?
+■ Answer: The Recreational Center is one of the roles of the library in society. It provides recreational
+reading and leisure materials — not all library content is academic; some is for relaxation and
+entertainment.
+■ Not everything in the library is serious! Novels, magazines, and fun reading materials serve the mental health
+and relaxation of library users.
+■ USE OF LIBRARY — Samuel Sunny | PAMO University of Medical Sciences Page 22
+
+## Page 23
+
+✏■ SECTION A: FILL-IN-THE-BLANK QUICK KEYS (1–30)
+■ These are high-frequency exam-style questions. Master them!
+Q1. The three reasons a university library is established are ___. ■
+■ Answer: Learning, Teaching, and Research.
+■ These are the three purposes every university library is built to serve.
+Q2. Print refers to ___ while non-print refers to ___. ■
+■ Answer: Hardcover books and study materials; E-books and soft-copy/digital materials.
+■ Physical = print. Digital/electronic = non-print. Both are part of a library's collection.
+Q3. The two main divisions of a university library are ___ and ___. ■
+■ Answer: Readers Services Division (RSD) and Technical Services Division (TSD).
+■ RSD deals with users; TSD works behind the scenes.
+Q4. The major difference between RSD and TSD is that RSD enables ___. ■
+■ Answer: Direct contact with users and librarians.
+■ RSD = front-facing. TSD = back-end operations.
+Q5. Books in the reference section are not meant for continuous use — examples include ___. ■
+■ Answer: Encyclopedia, Bible, Quran, Atlas, etc.
+■ Reference books are consulted in the library; they cannot be borrowed out.
+Q6. When library books stay beyond the expected return date, they are known as ___ books. ■
+■ Answer: Overdue books.
+■ Overdue = late return. Libraries charge fines for overdue books.
+Q7. The section of the library that deals with newspapers, journals, and periodicals is called ___. ■
+■ Answer: Serials Section.
+■ Serials = anything published in series/intervals — journals, newspapers, magazines.
+Q8. For an ILL to happen, there must be a ___ between the two libraries. ■
+■ Answer: Memorandum of Agreement (MOA).
+■ The MOA is a formal written agreement between the two institutions for the loan.
+■ USE OF LIBRARY — Samuel Sunny | PAMO University of Medical Sciences Page 23
+
+## Page 24
+
+Q9. The tearing or harming of library books is called ___. ■
+■ Answer: Mutilation.
+■ Any deliberate damage to library materials is mutilation — a library crime.
+Q10. Folding the corner of a book page is called ___. ■
+■ Answer: Dogearing.
+■ Use a bookmark! Dogearing is considered a form of mutilation.
+Q11. ___ is removing books the library does not need from the purchase list. ■
+■ Answer: Censorship (Weeding).
+■ Weeding/Censorship = the process of culling unwanted or outdated books from acquisition plans.
+Q12. The Freedom of Information Act states that we have the right to information about ___. ■
+■ Answer: Parastatals (government bodies).
+■ FOI Act = citizens' right to request information from government agencies.
+Q13. National Information Policy consists of ___, ___, and ___ that regulate information. ■
+■ Answer: Legislations, rules, and procedures.
+■ NIP = the legal and procedural framework for information management in a country.
+Q14. The three main sources of information are ___, ___, and ___. ■
+■ Answer: Primary, Secondary, and Tertiary.
+■ PST — remember this order from most direct to most filtered.
+Q15. Primary sources are ___ and ___ sources of information. Examples include ___. ■
+■ Answer: Direct, undiluted; papers from seminars, conferences, government documents.
+■ Primary = straight from the creator. No one has filtered or interpreted it yet.
+Q16. Two types of abstracts are ___ and ___. ■
+■ Answer: Informative and Indicative.
+■ Informative = complete summary. Indicative = pointer to more info.
+Q17. The three reasons for stamping a book when it enters the library are ___ and ___. ■
+■ Answer: Proof of ownership and Security purposes.
+■ Stamps also contain the accession number — recorded in the register.
+■ USE OF LIBRARY — Samuel Sunny | PAMO University of Medical Sciences Page 24
+
+## Page 25
+
+Q18. The three categories of library staff are ___, ___, and ___. ■
+■ Answer: Librarian, Library Officer, and Library Assistant.
+■ Degree → Diploma → School Certificate. Each has a different role.
+Q19. ___ is a legal right granted to an author entailing that no one can reproduce his work without
+permission. ■
+■ Answer: Copyright.
+■ Copyright protects an author's intellectual and creative work from unauthorized use.
+Q20. The exception to copyright is called ___, which allows students to use materials for ___
+purposes. ■
+■ Answer: Fair Use; reference or research.
+■ Fair Use = the student and researcher's safety net, as long as the author is credited.
+Q21. Copying another person's work while claiming ownership is called ___.
+■ Answer: Plagiarism.
+■ Plagiarism = academic/intellectual theft. It is heavily penalised in academic institutions.
+Q22. Citation and referencing avoid ___ and ___ infringement.
+■ Answer: Plagiarism; copyright.
+■ Always cite your sources to protect yourself legally and ethically.
+Q23. The two types of referencing are ___ (alphabetical order) and ___ (order of mention).
+■ Answer: Bibliography; Normal Referencing.
+■ Check what style your lecturer or department requires — APA, MLA, Harvard, etc.
+Q24. Literature Searching is defined as ___.
+■ Answer: Ways and manners of sorting and seeking for materials (printed and non-printed) to carry out
+research.
+■ It's the systematic process of finding reliable sources before writing a research paper.
+Q25. SDI stands for ___.
+■ Answer: Selective Dissemination of Information — a library service that alerts users to newly added or
+updated materials in their area of interest.
+■ SDI is a personalized alerting service. The library notifies you when new relevant materials arrive.
+■ USE OF LIBRARY — Samuel Sunny | PAMO University of Medical Sciences Page 25
+
+## Page 26
+
+Q26. OPAC stands for ___ and is used to ___.
+■ Answer: Online Public Access Catalogue; search for books in the library by author, title, or subject.
+■ OPAC replaced the old physical card catalog. It is the digital way to locate books.
+Q27. The Acquisition Section uses three methods: ___, ___, and ___.
+■ Answer: Direct purchase from publishers/vendors; Gift and Exchange; Donations.
+■ Libraries don't just buy — they also receive donated books and exchange publications.
+Q28. Vandalism is defined as ___.
+■ Answer: Intentional destruction or damage of library property.
+■ Vandalism goes beyond mutilation — it includes defacing, breaking equipment, and destroying facilities.
+Q29. An Accession Number is ___. Example: 2026/001 means ___.
+■ Answer: The number assigned to a book based on how it was acquired by the library; it was the first
+book acquired in 2026.
+■ Accession numbers are sequential — they tell you the order and year of acquisition.
+Q30. The Classmark is the number assigned to a book based on ___.
+■ Answer: The department or course that uses the book.
+■ Classmarks group books by subject — making it easy to find all books in one field together.
+■ USE OF LIBRARY — Samuel Sunny | PAMO University of Medical Sciences Page 26
+
+## Page 27
+
+■ MCQ BANK: MULTIPLE-CHOICE QUESTIONS (Past-Style)
+■ Correct answers are shown in BOLD RED. Work through each question before checking.
+Q1. Which library service involves a library borrowing a book from another institution to
+satisfy a user's specific request? ■ LIKELY EXAM Q
+A) Selective Dissemination of Information (SDI)
+B) Inter-Library Loan
+C) Referral Services
+D) Technical Services
+■ Inter-Library Loan (ILL) specifically involves borrowing materials from another institution when your own
+library does not have them. An MOA must exist between the two libraries.
+Q2. According to the notes, what does 'Mutilation' of a library book refer to? ■ LIKELY EXAM
+Q
+A) Stealing the book from the shelf
+B) Failing to return a book on the due date
+C) Cutting out pages, tearing, defacing, or mishandling a book
+D) Replacing a new book with an old one
+■ Mutilation = any physical damage to library books. This includes tearing pages, writing in books, defacing,
+and dogearing.
+Q3. The 'Legal Deposit Law' requires authors/publishers to send copies of their books to
+which institution? ■ LIKELY EXAM Q
+A) The State Library
+B) The Academic Library of their choice
+C) The National Library
+D) The Ministry of Education
+■ The Legal Deposit law mandates that THREE copies of every published work must be sent to the National
+Library — which is the highest library in the country.
+Q4. What is the primary difference between a Bibliography and Normal Referencing? ■ LIKELY
+EXAM Q
+A) Bibliography is for journals; Referencing is for books
+B) Bibliography is in alphabetical order; Referencing is in order of use/mention
+C) Bibliography lists only cited works; Referencing lists all consulted works
+D) There is no difference — they are the same
+■ Bibliography = A-Z alphabetical order. Normal Referencing = order the authors were mentioned in the book.
+Both list authors but in different orders.
+■ USE OF LIBRARY — Samuel Sunny | PAMO University of Medical Sciences Page 27
+
+## Page 28
+
+Q5. Which of the following is considered a Tertiary source of information? ■ LIKELY EXAM Q
+A) A research journal article
+B) A report from a government conference
+C) An encyclopedia or bibliography of bibliographies
+D) A letter written by a historical figure
+■ Tertiary sources compile and filter information from secondary sources. Encyclopedias, indexes, and
+directories are classic examples.
+Q6. The Acquisition Section of a library is primarily responsible for: ■ LIKELY EXAM Q
+A) Shelving books for users
+B) Purchasing and acquiring new materials
+C) Cataloging books into the classification system
+D) Providing internet facilities to students
+■ Acquisition = getting books into the library through purchase, gifts, or exchange. Once acquired, books go to
+the Cataloguing Section for processing.
+Q7. What does OPAC stand for? ■ LIKELY EXAM Q
+A) Online Personal Access Catalogue
+B) Open Public Access Computer
+C) Online Public Access Catalogue
+D) Organised Public Acquisition Centre
+■ OPAC is the digital catalog system libraries use. Users can search by author, title, or subject to locate books.
+Q8. Which section of the Readers Services Division deals with voluminous reference books
+that cannot be borrowed? ■ LIKELY EXAM Q
+A) Circulation Section
+B) Serials Section
+C) Africana Section
+D) Reference Section
+■ The Reference Section holds encyclopedias, atlases, Bibles, etc. These books are for in-library consultation
+only — they cannot be taken home.
+■ USE OF LIBRARY — Samuel Sunny | PAMO University of Medical Sciences Page 28
+
+## Page 29
+
+Q9. A student uses another student's ID to borrow a book. This is known as which library
+crime? ■ LIKELY EXAM Q
+A) Theft
+B) Mutilation
+C) Impersonation
+D) Vandalism
+■ Using another person's identity to access library services is impersonation — a library crime that can result in
+the ID being seized.
+Q10. The Freedom of Information Act gives citizens the right to request information from: ■
+LIKELY EXAM Q
+A) Private companies only
+B) Parastatals and government bodies
+C) Any individual anywhere
+D) Only the university library
+■ The FOI Act specifically applies to government bodies (parastatals). However, information can be withheld if
+it poses a security or national risk.
+Q11. Which of the following is NOT a reason people give for not visiting the library? ■ LIKELY
+EXAM Q
+A) Books are obsolete
+B) Poor internet facilities
+C) The library is too expensive
+D) Insufficient sitting capacity
+■ From the notes, the reasons given are: obsolete books, poor cooling system, poor internet, and insufficient
+seating. Cost of entry was NOT mentioned.
+Q12. Copyright law protects an author by preventing others from: ■ LIKELY EXAM Q
+A) Reading their book
+B) Reproducing or distributing their work without permission
+C) Citing their work in research
+D) Reviewing their work publicly
+■ Copyright specifically prevents REPRODUCTION and DISTRIBUTION without permission. Reading, citing,
+or reviewing are allowed — copying and selling is not.
+■ USE OF LIBRARY — Samuel Sunny | PAMO University of Medical Sciences Page 29
+
+## Page 30
+
+Q13. What is the role of the Binding Section in the Technical Services Division?
+A) Purchasing new books for the library
+B) Classifying books by subject
+C) Repairing and rebinding old, weak books
+D) Stamping books for ownership proof
+■ The Binding Section is the library's 'repair workshop.' It extends the life of damaged or worn books by
+rebinding them.
+Q14. Academic libraries are primarily established for: ■ LIKELY EXAM Q
+A) Entertainment and leisure
+B) Serving the general public free of charge
+C) Learning, teaching, and research in higher institutions
+D) Storing government documents
+■ Academic libraries serve institutions of higher learning. Their sole purpose is to support teaching, learning,
+and research within the institution.
+Q15. Which remedy allows the court to order all items used by a copyright infringer to be
+handed to the original author? ■ LIKELY EXAM Q
+A) Damages
+B) Injunction
+C) Account of Profit
+D) Delivery Up
+■ Delivery Up = all pirating equipment and materials are handed to the rightful owner. This 'disarms' the
+infringer completely.
+■ USE OF LIBRARY — Samuel Sunny | PAMO University of Medical Sciences Page 30
+
+## Page 31
+
+■ ESSAY / EXTENDED QUESTIONS
+1. Electronic Databases vs. Print Materials
+Question: Electronic databases are described as a 'paramount shift' from print. Explain THREE
+advantages of electronic databases over printed materials.
+Suggested Answer: 1. Up-to-date and reliable — information in electronic databases is regularly updated,
+ensuring currency. 2. Multiple simultaneous access — different people can access the same information at
+the same time, unlike a single physical book. 3. Faster and more convenient — searching electronically is
+faster, and the information is accessible from anywhere with internet access. (Also acceptable: Accurate,
+Timely, Shareable.)
+2. Fair Use and Its Importance for Students
+Question: Define 'Fair Use' in the context of Copyright law and explain why it is important for
+students.
+Suggested Answer: Fair Use is an exception to copyright law which states that as a student or researcher,
+you can have permission to use an author's work as long as you quote or give recognition to the author, the
+title of the book, and the year the book was published. It is important for students because it allows them to
+reference and build on existing knowledge for academic/research purposes without violating copyright law
+— as long as proper acknowledgment is given.
+3. Library Crimes and Conservation of Knowledge
+Question: Discuss how library crimes (theft, mutilation, etc.) affect the 'Conservation of
+Knowledge' role of the library.
+Suggested Answer: The Conservation of Knowledge role ensures that information is safely preserved for
+future generations. Library crimes directly undermine this: (a) Theft removes books from the library
+permanently, denying future users access. (b) Mutilation (tearing pages, dogearing) destroys the physical
+integrity of books, rendering them incomplete or unusable. (c) Vandalism damages infrastructure. When
+books are stolen or damaged, the library's mission to preserve knowledge for future use is compromised —
+irreplaceable texts may be lost forever.
+4. Improving Library Usage (Practical Problem-Solving)
+Question: A library has obsolete books, poor internet facilities, and insufficient seating. Propose
+THREE modern solutions library management could implement to encourage more visits.
+Suggested Answer: 1. Weeding — systematically remove obsolete, outdated, and damaged books and
+replace them with current, relevant editions. This addresses the 'obsolete books' complaint. 2. Investment in
+Digital Infrastructure — upgrade Wi-Fi, subscribe to online databases (e.g., JSTOR, PubMed), and increase
+the number of computers. This addresses the 'poor internet' problem. 3. Facility Upgrade — expand seating
+capacity, improve air conditioning/cooling systems, and create study pods or group study rooms.
+Comfortable, modern spaces attract more users.
+■ USE OF LIBRARY — Samuel Sunny | PAMO University of Medical Sciences Page 31
+
+## Page 32
+
+■ MASTER REFERENCE TABLE — KEY TERMS & DEFINITIONS
+All definitions sourced from your lecture notes. ■ = Likely exam definition.
+TERM DEFINITION (from notes) ■
+Library An Information Communication Agency whose function is to select, acquire, ■
+process, and disseminate information-bearing materials (print and non-print) to all
+levels of users.
+National Library The highest library in the country, established and funded by the Federal ■
+Government. Entrusted with all publications about/in the country.
+Public Library Established by the State Government. Historically called 'the poor man's ■
+university.' Open and free to all.
+Academic Library Libraries in institutions of higher learning (universities, polytechnics), established ■
+for learning, teaching, and research.
+RSD (Readers Services Division of the university library that enables direct contact with users and ■
+Division) librarians.
+TSD (Technical Services Division of the university library that works behind the scenes, with no direct ■
+Division) contact with users.
+Circulation Section Responsible for student registration and the borrowing/loaning of books. ■
+Reference Section Holds voluminous books (encyclopedias, atlases, etc.) for in-library use only — ■
+not for continuous reading; for detailed, authoritative enquiries.
+Serials Section Deals with newspapers (print and electronic) and journals of various kinds.
+Africana Section Deals with everything concerning African countries — history, culture, politics.
+Acquisition Section In charge of purchasing and acquiring books and resources for the library via ■
+direct purchase, gifts, or exchange.
+Cataloguing & Section that reads acquired books to determine intellectual content and classifies ■
+Classification them for easy retrieval. Books are stamped for ownership proof.
+Binding Section Deals with old, weak books that need to be rebound to extend their lifespan.
+OPAC Online Public Access Catalogue — the digital search system used to find books ■
+by author, title, or subject.
+Accession Number Number assigned to a book based on order and date of acquisition. E.g., ■
+2026/001 = 1st book acquired in 2026.
+Classmark Number assigned to a book based on the department or course that uses it. ■
+Overdue Book A library book that has stayed beyond the expected/set return date. ■
+Inter-Library Loan (ILL) When a user needs a book not available in their library; the library borrows it from ■
+another institution under a Memorandum of Agreement.
+Mutilation The act of tearing, cutting out pages, defacing, folding, or mishandling library ■
+books. A library crime.
+Dogearing Folding the corner of a book page. Considered a form of mutilation. ■
+Legal Deposit A law requiring every author/publisher to submit three copies of a published work ■
+to the National Library.
+ISBN International Standard Book Number — unique identifier for textbooks. ■
+■ USE OF LIBRARY — Samuel Sunny | PAMO University of Medical Sciences Page 32
+
+## Page 33
+
+TERM DEFINITION (from notes) ■
+ISSN International Standard Serial Number — unique identifier for journals/serials. ■
+Copyright A legal right granted to an author preventing others from reproducing or ■
+distributing their work without permission.
+Fair Use Exception to copyright allowing students/researchers to use an author's work for ■
+academic/research purposes, as long as the author is properly credited.
+Plagiarism Copying another person's work while claiming ownership of it. ■
+Bibliography A list of all authors consulted during a work, arranged in alphabetical order at the ■
+end of the work.
+Citation Quoting or acknowledging someone's work when writing a literary or academic ■
+piece.
+Normal Referencing Listing authors consulted in the order they were mentioned in the book, at the end
+of the work.
+National Information Policy Legislations, rules, and procedures that regulate the use and creation of ■
+(NIP) information in a country.
+Freedom of Information States that citizens have the right to information about government bodies ■
+Act (parastatals), with limitations for security risks.
+Censorship (Library Removing books the library does not need from its acquisition/purchase list. ■
+Context)
+Literature Searching Ways and manners of sorting and seeking materials (print and non-print) to carry ■
+out research.
+Primary Source Direct, undiluted source of information — from the original creator (seminars, ■
+conference papers, government documents).
+Secondary Source Information that has moved from the original (primary) source to another person ■
+before reaching the end user. Not direct.
+Tertiary Source Information from sources filtered to fit user needs — e.g., encyclopedias, indexes. ■
+Scholarly Communication Ways or channels through which researchers and scholars share their findings
+Pattern with the academic community.
+Informative Abstract A type of abstract containing all the key points summarised — saves time and ■
+energy; no need to consult original text.
+Indicative Abstract A type of abstract that points to where more information can be found — similar to ■
+an index.
+Electronic Database Information accessed through electronic format, not in print form — reliable, ■
+up-to-date, accessible to many simultaneously.
+SDI Selective Dissemination of Information — a library service that alerts users to ■
+newly acquired or updated materials relevant to their interests.
+Weeding The removal of obsolete, outdated, or irrelevant books from the library's collection ■
+to maintain relevance and space.
+Vandalism Intentional destruction or damage of library property — a library crime. ■
+Impersonation Using another person's name or ID to access library services — a library crime ■
+that may result in ID seizure.
+■ USE OF LIBRARY — Samuel Sunny | PAMO University of Medical Sciences Page 33
+
+## Page 34
+
+■ Created by: Samuel Sunny | PAMO University of Medical Sciences | Department of Radiography & Radiation
+Sciences | 2025/2026
+This study guide is compiled from lecture notes for academic use only. All definitions are sourced from class notes.
+■ USE OF LIBRARY — Samuel Sunny | PAMO University of Medical Sciences Page 34
 
 ---
 
@@ -18104,6 +22863,272 @@ Satellites motion and orbits Cont.
 
 ---
 
+<!-- 100-level/1-first-semester/PHY 101 - General Physics/Past Questions/Phy I0i Ca22.md -->
+## BASIC SCIENCES UNIT
+
+> Source: `Phy I0i Ca22.docx` · 2 sections · text 2 · OCR 0
+
+
+## Section 1
+
+BASIC SCIENCES UNIT
+PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT
+FIRST CONTINUOUS ASSESSMENT, 2021/2022 ACADEMIC SESSION
+COURSE CODE AND TITLE: PHY101 (General Physics 1): TIME: 30 minutes
+INSTRUCTION: SHADE CIRCLE THE CORRECT ANSWERS
+NAME-------------------------------------------------------------------------------------------------------
+DEPARTMENT ----------------------------------- ---------------MAT NO:-------------------------------
+Suppose that the acceleration a, of a particle moving in circle of radius r with uniform velocity v is proportional to the rn and v m. Use the dimensional analysis to determine the power n and m.
+n = - 1, m = 2. (B) n = 2, m =1 ( c) n = 2, m = 3 (d) n = 1 , m = 3
+2. Two vectors are given by and. What is (a) 8i -3j (b) 2i -4j (c) 5 (d) 11
+3. Two masses of 3 kg and 5 kg are connected by a light string that passes over a smooth pulley. What is the acceleration of each mass (g = 9.8 m/s2). (a) 10m/s2 (b) 0. 1 m/s2 (c) 2.45m/s2 (d) 5.2m/s2
+4. Given two vectors A = i + 2j – 3k and B = 2i – 3j + 4k. Find 3A + 2B. (a) 7i+12k + 17k (b) 7i – k (c) 3i + j+ k (d) 5j + 2k
+5. A car follower had a displacement (S) given by S = 240t4 – 500t3 + 280t2 millimeters. Determine the acceleration after 0.5 seconds. (a) -0.22 m/s2 (b) 0.025 m/s2 (c) 2.78m/s2 (d) - 3.3m/s2
+6. A projectile is launched with a speed of 50 ms-1 at an angle 400 above the horizontal. Ignoring the effects of air resistance determined the maximum height achieved by the projectile and its horizontal range (take g = 9.8m/s2). (a) 52. 7m and 251.2m. (b) 305.2m and 26 m (c ) 26m and 202m (d) 120m and 260m
+7. A body of mass 2kg moving with a velocity of 5m/s collides with a stationary body of mass 0.5kg. If the two bodies moves together after the impact, calculate their common velocity. (a) 2.4m/s (b) 3m/s (c) 4.0 m/s (d) 5.2m/s
+8. A 900kg cannon fires 100kg shells with muzzle velocity of 75m/s. Calculate the recoil velocity of the cannon relative to the ground. (a) 6.2 m/s (b) 3.3 m/s (c ) 4.55 m/s (d) -8.33m/s
+9. A block of mass 50g is suspended from a metre stick at the 15cm mark. The metre stick which has a uniform density will balance in the horizontal position if a pivot is placed at the 37cm mark. What is the mass of the metre stick? (a) 84.62 kg (b) 42.3kg (c) 100 kg (d) 20 kg
+
+## Section 2
+
+10. Candela is the SI unit of a) Charge b) Luminous intensity c) Power d) Refractive index 11. The prefix pico is equal to (a) 10-6 (b) 10-12 c) 1012 (d) 10-18
+12. One radian is equal to. a) 67.3o (b) 57.3o (c) 87.3o (d) 60o
+13 which of the following is not correct (a) pressure decreases with depth of liquid (b) pressure in different liquids at the same depth varies with density. (C) Pressure at any point in a liquid acts equally in all directions (d) pressure at the same depth within the same liquid is the same
+14. Consider a system of four particles with masses, 2kg, 4kg, 6kg and 8kg each at distances of 1m, 2m, 3m and 4m respectively from an axis. What is the moment of inertial about this axis (a) 250 kgm2 (b) 200kgm2 (c) 125.4kgm2 (d) 20.0kgm2
+15. A mass of 2kg attached to the end of a vertical wire of length 2m and diameter 2mm extend the wire by 1mm. what is the young’s modulus of the wire (a) 1.2x109 Nm-2 (b) 1.3x108 Nm-2 (c) 1.3x1010 Nm-2 (d) 4.2x109 Nm-2
+
+---
+
+<!-- 100-level/1-first-semester/PHY 101 - General Physics/Past Questions/PHY101 Solutions.md -->
+## PHY101 - General Physics 1
+
+> Source: `PHY101 Solutions.docx` · 5 sections · text 5 · OCR 0
+
+
+## Section 1
+
+PHY101 - General Physics 1
+Complete Step-by-Step Solutions (Like You're 5!)
+PAMO University of Medical Sciences, Port Harcourt | 2021/2022
+Question 1 – Finding Powers Using Dimensional Analysis
+🧠 What does this question mean?
+A particle moves in a circle. Its acceleration 'a' depends on radius 'r' and velocity 'v'. We want to find WHICH POWERS (n and m) make the equation dimensionally correct.
+Think of it like a recipe: a = r^n × v^m. We need to find the right amounts (n and m) so both sides balance!
+Solution:
+Step 1: Write down the dimensions of each quantity:
+• Acceleration [a] = m/s² = LT⁻²
+• Radius [r] = m = L
+• Velocity [v] = m/s = LT⁻¹
+Step 2: Write the dimensional equation: [a] = [r]ⁿ × [v]ᵐ
+LT⁻² = Lⁿ × (LT⁻¹)ᵐ
+LT⁻² = Lⁿ × Lᵐ × T⁻ᵐ
+LT⁻² = L^(n+m) × T^(-m)
+Step 3: Match the powers on both sides:
+For T: -2 = -m → m = 2
+For L: 1 = n + m → 1 = n + 2 → n = -1
+✅ ANSWER: (a) n = -1, m = 2
+🎉 Think of dimensions like Lego blocks — both sides must use the exact same blocks! 🧱
+Question 2 – Dot Product of Two Vectors
+🧠 What does this question mean?
+We have two vectors: a = 2i + 3j and b = 4i − j. The dot product (a·b) multiplies matching components and adds them up!
+Think of it like two friends who each have an x-walk and y-walk. The dot product is how much they 'agree' on direction.
+Solution:
+Step 1: Write the vectors:
+a = 2i + 3j (x=2, y=3)
+b = 4i − j (x=4, y=−1)
+Step 2: Use formula: a·b = (ax)(bx) + (ay)(by)
+a·b = (2)(4) + (3)(−1)
+a·b = 8 + (−3)
+a·b = 5
+✅ ANSWER: (c) 5
+🎉 The dot product is like asking two arrows: how much do you point the same way? 🎯
+Question 3 – Atwood's Machine (Two Masses on a Pulley)
+🧠 What does this question mean?
+Two masses (3 kg and 5 kg) hang from either side of a rope over a pulley. The heavy one goes down, the light one goes up. What's the acceleration?
+Think of it like a seesaw — the heavier kid goes down faster!
+Solution:
+Step 1: Identify the masses: m1 = 3 kg, m2 = 5 kg, g = 9.8 m/s²
+Step 2: Use Atwood's machine formula:
+a = (m2 − m1) × g / (m1 + m2)
+Step 3: Plug in the numbers:
+a = (5 − 3) × 9.8 / (5 + 3)
+
+## Section 2
+
+a = 2 × 9.8 / 8
+a = 19.6 / 8
+a = 2.45 m/s²
+✅ ANSWER: (c) 2.45 m/s²
+🎉 Imagine the 5 kg kid pulling the 3 kg kid up a slide. The difference in weight causes the motion! 🎢
+Question 4 – Vector Operations (3A + 2B)
+🧠 What does this question mean?
+Given A = i + 2j − 3k and B = 2i − 3j + 4k. We need to calculate 3A + 2B.
+It's just like regular algebra but for each direction (x=i, y=j, z=k) separately!
+Solution:
+Step 1: Multiply: 3A = 3(i + 2j − 3k) = 3i + 6j − 9k
+Step 2: Multiply: 2B = 2(2i − 3j + 4k) = 4i − 6j + 8k
+Step 3: Add them together component by component:
+i: 3 + 4 = 7
+j: 6 + (−6) = 0
+k: −9 + 8 = −1
+Result: 7i + 0j − k = 7i − k
+✅ ANSWER: (b) 7i − k
+🎉 It's like mixing paint — i, j, k are different colors that don't mix with each other! 🎨
+Question 5 – Finding Acceleration from Displacement Equation
+🧠 What does this question mean?
+S = 240t⁴ − 500t³ + 280t² mm. At t = 0.5 s, what is the acceleration?
+To find acceleration: differentiate S twice! First gives velocity, second gives acceleration.
+Solution:
+Step 1: First derivative (velocity): dS/dt = 960t³ − 1500t² + 560t
+Step 2: Second derivative (acceleration): d²S/dt² = 2880t² − 3000t + 560
+Step 3: Substitute t = 0.5:
+a = 2880(0.5)² − 3000(0.5) + 560
+a = 2880(0.25) − 1500 + 560
+a = 720 − 1500 + 560
+a = −220 mm/s² = −0.22 m/s²
+✅ ANSWER: (a) −0.22 m/s²
+🎉 Differentiation is like asking: 'how fast is the speed changing?' — like feeling your car accelerate! 🚗💨
+Question 6 – Projectile Motion
+🧠 What does this question mean?
+A ball is launched at 50 m/s at 40° angle. How HIGH does it go and how FAR does it travel?
+Think of throwing a ball — it goes up, curves, then comes back down!
+Solution:
+Step 1: Find vertical & horizontal components:
+Vy = 50 × sin(40°) = 50 × 0.6428 = 32.14 m/s
+Vx = 50 × cos(40°) = 50 × 0.7660 = 38.30 m/s
+Step 2: Maximum height: H = Vy² / (2g)
+H = (32.14)² / (2 × 9.8) = 1033 / 19.6 = 52.7 m
+Step 3: Horizontal range: R = Vx × (2Vy/g)
+Time of flight = 2 × 32.14 / 9.8 = 6.56 s
+R = 38.30 × 6.56 = 251.2 m ≈ 251.2 m
+
+## Section 3
+
+✅ ANSWER: (a) 52.7 m and 251.2 m
+🎉 A projectile is like a superhero jumping off a building — up first, then swooop down! 🦸
+Question 7 – Conservation of Momentum (Collision)
+🧠 What does this question mean?
+A 2 kg block moving at 5 m/s hits a stationary 0.5 kg block. They stick together. What's their speed?
+Momentum is like a 'push quantity' — it must be conserved (total before = total after)!
+Solution:
+Step 1: Law of conservation of momentum: m1×v1 + m2×v2 = (m1+m2)×v_final
+Step 2: m1 = 2 kg, v1 = 5 m/s, m2 = 0.5 kg, v2 = 0
+Step 3: Solve:
+2 × 5 + 0.5 × 0 = (2 + 0.5) × v
+10 = 2.5 × v
+v = 10 / 2.5 = 4 m/s
+✅ ANSWER: (c) 4.0 m/s
+🎉 It's like two ice skaters hugging mid-slide — they move together but slower! 🛼🤗
+Question 8 – Cannon Recoil (Newton's 3rd Law + Momentum)
+🧠 What does this question mean?
+A 900 kg cannon fires a 100 kg shell at 75 m/s. How fast does the cannon recoil (kick back)?
+Think of it like jumping off a skateboard — the skateboard goes backwards when you jump forward!
+Solution:
+Step 1: Total initial momentum = 0 (everything at rest)
+Step 2: After firing: momentum of shell + momentum of cannon = 0
+m_shell × v_shell + m_cannon × v_cannon = 0
+Step 3: Solve:
+100 × 75 + 900 × v = 0
+7500 + 900v = 0
+v = −7500/900 = −8.33 m/s
+✅ ANSWER: (d) −8.33 m/s (negative = opposite direction to shell)
+🎉 BOOM! 💥 The cannon goes one way, the shell goes the other — just like rocket science!
+Question 9 – Metre Stick Balancing (Torque/Moments)
+🧠 What does this question mean?
+A 50g block hangs at the 15cm mark. The stick balances at the 37cm mark. The stick's weight acts at its midpoint (50cm mark). Find the stick's mass!
+Think of a seesaw — for it to balance, the turning forces (torques) on both sides must be equal!
+Solution:
+Step 1: Pivot is at 37 cm. Block hangs at 15 cm.
+Block's distance from pivot = 37 − 15 = 22 cm
+Step 2: Stick's center (50 cm mark) is at distance = 50 − 37 = 13 cm from pivot
+Step 3: Balance condition: Torque(block) = Torque(stick)
+m_block × d_block = m_stick × d_stick
+50g × 22 cm = m_stick × 13 cm
+1100 = m_stick × 13
+m_stick = 1100/13 = 84.6 g ≈ 84.62 g
+✅ ANSWER: (a) 84.62 g
+
+## Section 4
+
+🎉 It's like a seesaw — a lighter kid can balance a heavier one by sitting FARTHER from the center! ⚖️
+Question 10 – SI Units: Candela
+🧠 What does this question mean?
+What does Candela measure? Simple knowledge question!
+Step 1: The Candela (cd) is the SI unit of LUMINOUS INTENSITY
+Step 2: It measures how bright a light source is in a particular direction
+Step 3: Other SI base units: Ampere (current), Kelvin (temperature), Mole (amount of substance)
+✅ ANSWER: (b) Luminous Intensity
+🎉 Candela sounds like 'candle' — because it literally came from the brightness of one candle! 🕯️
+Question 11 – Metric Prefix: Pico
+🧠 What does this question mean?
+What power of 10 does the prefix 'pico' represent?
+Step 1: Common prefixes to remember:
+Mega (M) = 10⁶
+Kilo (k) = 10³
+Milli (m) = 10⁻³
+Micro (μ) = 10⁻⁶
+Nano (n) = 10⁻⁹
+Pico (p) = 10⁻¹²
+Step 2: So pico = 10⁻¹²
+✅ ANSWER: (b) 10⁻¹²
+🎉 Memory trick: 'MKNMUP' — My Kite Never Moved, Used Pico! Just kidding, just memorize pico = 10⁻¹² 😄
+Question 12 – Radians to Degrees
+🧠 What does this question mean?
+Convert 1 radian to degrees!
+Step 1: Key formula: 360° = 2π radians
+Step 2: Therefore: 1 radian = 360° / (2π) = 180° / π
+Step 3: Calculate: 180 / 3.14159 = 57.296° ≈ 57.3°
+✅ ANSWER: (b) 57.3°
+🎉 A radian is the angle where the arc length equals the radius — like a perfect pizza-to-crust ratio! 🍕
+Question 13 – Which Statement About Pressure is WRONG?
+🧠 What does this question mean?
+We need to find the FALSE statement about liquid pressure.
+Step 1: Let's check each option:
+(a) 'Pressure DECREASES with depth' — this is WRONG! Pressure INCREASES with depth!
+(b) Pressure at same depth varies with density — TRUE (P = ρgh)
+(c) Pressure acts equally in all directions — TRUE (Pascal's principle)
+(d) Pressure at same depth in same liquid is same — TRUE
+Step 2: Option (a) is the incorrect/false statement
+✅ ANSWER: (a) Pressure DECREASES with depth — this is WRONG (it actually increases!)
+🎉 Deep water = MORE pressure! That's why submarines have thick walls. Go deeper = more squeeze! 🌊🐬
+Question 14 – Moment of Inertia of 4 Particles
+🧠 What does this question mean?
+4 particles with masses 2, 4, 6, 8 kg are at distances 1, 2, 3, 4 m from an axis. Find the total moment of inertia!
+Moment of inertia is like the rotational version of mass — how hard it is to spin something!
+Solution:
+
+## Section 5
+
+Step 1: Formula: I = Σ(mr²) — multiply each mass by its distance squared, then add them all
+Step 2: Calculate each:
+I₁ = 2 × 1² = 2 × 1 = 2 kg·m²
+I₂ = 4 × 2² = 4 × 4 = 16 kg·m²
+I₃ = 6 × 3² = 6 × 9 = 54 kg·m²
+I₄ = 8 × 4² = 8 × 16 = 128 kg·m²
+Step 3: Total: I = 2 + 16 + 54 + 128 = 200 kg·m²
+✅ ANSWER: (b) 200 kg·m²
+🎉 Imagine spinning kids on a merry-go-round — the farther they sit from the center, the harder it is to spin! 🎡
+Question 15 – Young's Modulus of a Wire
+🧠 What does this question mean?
+A 2 kg mass is attached to a wire of length 2 m and diameter 2 mm. The wire stretches 1 mm. Find Young's modulus!
+Young's modulus measures how 'stiff' a material is — like comparing rubber vs steel!
+Solution:
+Step 1: Identify values:
+Length L = 2 m, Diameter d = 2 mm = 0.002 m, Radius r = 0.001 m
+Extension ΔL = 1 mm = 0.001 m
+Mass m = 2 kg, Force F = mg = 2 × 9.8 = 19.6 N
+Step 2: Cross-sectional area: A = πr² = π × (0.001)² = 3.14 × 10⁻⁶ m²
+Step 3: Stress = F/A = 19.6 / (3.14 × 10⁻⁶) = 6.24 × 10⁶ Pa
+Step 4: Strain = ΔL/L = 0.001 / 2 = 5 × 10⁻⁴
+Step 5: Young's Modulus E = Stress / Strain
+E = 6.24 × 10⁶ / 5 × 10⁻⁴ = 1.248 × 10¹⁰ ≈ 1.3 × 10¹⁰ Nm⁻²
+✅ ANSWER: (c) 1.3 × 10¹⁰ Nm⁻²
+🎉 Young's modulus is like asking: 'How stubborn is this material about being stretched?' Steel = very stubborn! 💪
+🎓 ALL 15 QUESTIONS SOLVED! You're a Physics Star! ⭐
+Remember: Physics is just the universe telling us how it works — one equation at a time! 🌍
+
+---
+
 <!-- 100-level/2-second-semester/BIO 102 - General Biology II/Handouts/FUNGI BIO102 StudyGuide.md -->
 ## ■ FUNGI BIO 102 · Complete Study Guide PAMO University of Medical Sciences
 
@@ -21670,7 +26695,7 @@ If leaves experience water stress, ABA amounts increases, causing the stomata to
 <!-- 100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 4 Intro To Animal Phyla.md -->
 ## INTRODUCTION TO ANIMAL DIVERSITY Diversity has to do with the different variety or forms of animals in existence (smalle
 
-> Source: `BL 4 Intro To Animal Phyla.pptx` · 22 pages · text 22 · OCR 0
+> Source: `.BL 4 Intro To Animal Phyla.pptx` · 22 pages · text 22 · OCR 0
 
 
 ## Page 1
@@ -21726,7 +26751,7 @@ In most cases tissue are organized into organ systems
 ## Page 6
 
 This means that their distribution of body parts is balanced along an axis.
-Additional characteristics include the number of tissue layers formed during development the presence or absence of an internal body cavity,
+Additional characteristics include the number of tissue layers formed during development, the presence or absence of an internal body cavity,
 and other features of embryological development, such as the origin of the mouth and anus.
 Animals are primarily classified according to morphological and developmental characteristics, such as a body plan.
 One of the most prominent features of the body plan of true animals is that they are morphologically symmetrical.
@@ -21780,6 +26805,7 @@ Evolution of Body cavity
 Third key evolution in the animal body plan
 Efficient organ system was not done until cavities emerged
 Cavities are for supporting organs, distributing materials and fostering complex interactions
+Cavities are fluid-filled spaces that protects and house the internal organs.
 The presence of the cavity allows digestive tracts to be larger and longer
 Longer passage allows for storage of undigested food, longer exposure to enzymes for complete digestion
 
@@ -21788,6 +26814,7 @@ Longer passage allows for storage of undigested food, longer exposure to enzymes
 Such arrangement allows the animal to eat well and then hide during the digestive period limiting exposure
 Flexible tube within digestive arrangement enabling freedom of movement
 Body cavities also provide good space for the gonads to expand enabling accumulation of many egg and sperm cells
+Gonads are responsible for producing gametes (egg and sperm) and sex hormones.
 Such storage capacity enable diverse modification of breeding styles among phyla
 Large number of gametes can be stored and released when conditions are favourable
 
@@ -22734,6 +27761,279 @@ Larval sponges are mainly free swimming and settle on suitable substrate into ad
 ## Page 19
 
 Fig 1. Anatomy of the sponge and chaonocytes
+
+---
+
+<!-- 100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 6 Thallophytes (1) 1749228695960.md -->
+## DIVERSITY OF ORGANISMS IN PLANTS Plants are all living things that are not animals growing in a place and capable of abs
+
+> Source: `.BL 6 Thallophytes (1) 1749228695960.pptx` · 37 pages · text 37 · OCR 0
+
+
+## Page 1
+
+DIVERSITY OF ORGANISMS IN PLANTS
+Plants are all living things that are not animals growing in a place and capable of absorbing water and minerals eg trees, grasses, ferns, and mosses.
+Key characteristic of plants is the protection of their embryo which is essential for survival on terrestrial environment
+Plants also have multicellular haploid and diploid phases with complexity showing greater embryo protection
+
+## Page 2
+
+Classification of Plant Kingdom
+Considerations for classifying plants
+Presence of a well-differentiated body in plants
+presence or absence of specialized conducting tissues for transport
+Non vascular plants (mosses, liverworts and hornworts) lack vascular tissues
+Vascular plants have conducting tissues (xylem and phloem) and the ability to bear seeds
+Based on embryo protection, Seedless vascular (ferns) plants have less embryo protection than seeds of gymnosperms (Conifer and Cycads) and angiosperms
+
+## Page 3
+
+Lower plants or Cryptogams (non seed plants)
+Division – Thallophyta
+They are the lowest group of plants
+Have no well-differentiated body structure (No roots, stem and leaves).
+They have no flower and bear no fruits
+They are mainly aquatic
+They are commonly called algae, Examples include Spirogyra and Ulothrix, Chlamydomonas.
+
+## Page 4
+
+Example - Algae
+They are mostly aquatic and occur in water (freshwater and marine)
+Aquatic algae live as free floating or attached to substratum
+They also occur in soils
+Algae exist as spores
+Have no specialized conducting tissues except in large algae where the membranous nature assist in conducting water.
+Some algae are flagellated while others are not
+
+## Page 5
+
+Four major body forms of algae
+Unicellular – They occur singly but when held together by cytoplasmic strand – colonial
+Eg of unicellular algae are Chlorella (non-flagellated), Chlamydomonas (flagellated)
+Colonial – Formed due to cell division which result in many cells clustered together.
+Filamenteous – When the algal cluster is linear in formation
+Membranous – When the algal formation leaves the linear and begin to branch out or form branches
+
+## Page 6
+
+On the basis of colour / pigment, algae could be classed as follows
+Cyanophyceae (Blue-green algae)
+Chlorophyceae (green algae)
+Rhodophyceae (Red algae)
+Phaeophyceae (brown algae)
+
+## Page 7
+
+Fig. C: Spirogyra sp
+Fig. A: Chlamydomonas sp
+Fig. B: Closterium sp
+
+## Page 8
+
+Typical example for study is Chlamydomonas sp
+Taxonomy
+Kingdom – plantae
+Division – Chlorophyta
+Class – Chlorophyceae
+Order – Volvocales
+Family – Chlamydomonaceae
+Genus – Chlamydomonas
+Species – Chlamydomonas sp
+
+## Page 9
+
+Fig. 1: Chlamydomonas sp
+
+## Page 10
+
+Chlamydomonas is unicellular algae.
+Thallus is spherical to oblong in shape but some species are ovoid.
+The organism is a bit pointed towards the anterior side and broader towards the posterior side.
+It has a cellulose cell wall which encloses the protoplasm.
+The protoplasm consists of cytoplasm and a centrally located nucleus.
+Anterior pointed end consists of an apical papilla.
+Two flagella are present on the anterior part of the cell.
+
+## Page 11
+
+At the base of each flagellum is present a basal granule or blepharoplast.
+Both flagella may be equal in size
+Below the basal granules are present two contractile vacuoles which are excretory in function.
+Chloroplast is present as a cup-shaped structure in most of the species.
+Each chloroplast encloses a single pyrenoid (body of starch formation).
+Many volutin granules are present in the cytoplasm.
+
+## Page 12
+
+Has an orange coloured eyespot or stigma that has photoreceptive function.
+Neuromotor Apparatus of Chlamydomonas:
+It is also known as flagellar apparatus.
+(i) Two blepharoplasts connected by a fibre called paradesmose
+(ii) One of the blepharoplasts remains connected to the centrosome of the nucleus by a descending thread called rhizoplast
+(iii) Intranuclear or extranuclear centrosome is also connected with the nucleolus by a fibril.
+
+## Page 13
+
+Fig. 2: Neuromotor apparatus of Chlamydomonas
+
+## Page 14
+
+Reproduction
+Asexual
+Flagella withdrawn and cell content start to divide
+Two daughter cells formed
+The two daughter cells through further division form eight cells
+Young Chlamydomonas cells eventually released
+
+## Page 15
+
+Fig 4. Asexual reproduction in Chlamydomonas - zoospores
+
+## Page 16
+
+The zoospores are liberated from the parent cell or zoosporangium by rupture of the cell wall.
+The zoospores are identical to the parent cell in structure but smaller in size.
+The zoospores simply enlarge to become mature Chlamydomonas.
+Under favourable conditions the formation of zoospores can take place every 25 hours.
+
+## Page 17
+
+Asexual - Aplanospores:
+Aplanospores formation takes place slightly under unfavorable conditions e.g in C. caudata.
+The parent cell loses flagella and protoplast rounds off and secretes a thin wall outside
+Stages- (A) Parent cell, (B) Aplanospore formation (C) Hypnospore.
+These non-motile structures are called aplanospores.
+When conditions become favourable, aplanospores may germinate either directly or divide to produce zoospores
+
+## Page 18
+
+Asexual - Hypnospores:
+Occurs in extreme unfavorable conditions
+the protoplast develops thick wall and the structure developed is called Hypnospore e.g., in C. nivalis.
+The hypnospores also germinate like aplanospores on approach of favourable conditions.
+Some green algae produce nonmotile spores called aplanospores while others produce zoospores, which lack true cell walls and bear one or more flagella.
+
+## Page 19
+
+Stages
+Fig 5. Aplanospores and Hypnospores
+These flagella allow zoospores to swim to favourable environment, whereas aplanospores rely on passive transport by water currents.
+
+## Page 20
+
+Palmella-Stage of Chlamydomonas:
+It is a temporary phase in the life cycle resembling the alga Palmella .
+Under unfavourable conditions, the cells become non-motile by loosing their flagella.
+Fig 3: Palmella stage of Chlamydomonas
+
+## Page 21
+
+Fig 6: Palmella formation
+
+## Page 22
+
+The palmella stage is formed under unfavorable conditions such as shortage of water, excess of salts etc.
+The protoplast of parent cell divides to make many daughter protoplasts but they do not form zoospores.
+The parent cell wall gelatinizes to make mucilaginous sheath around daughter protoplasts.
+The daughter protoplasts also develop gelatinous wall around themselves but do not develop flagella.
+
+## Page 23
+
+These protoplast segments are called palmellospores and the whole structure resembles the algae - Palmella.
+The division of these protoplast ultimately forms amorphous colony with indefinite number of spores and it is called palmella stage
+When favourable conditions return the gelatinous wall is dissolved, palmellospores develop flagella, and the spores are released to make new thalli.
+
+## Page 24
+
+Sexual Reproduction:
+The sexual reproduction in Chlamydomonas can be isogamous, anisogamous or oogamous.
+The thallus can be homothallic i.e., both types of gametes are produced in same thallus e.g. C. media or can be heterothallic i.e. gametes come from different parents
+The gametes may be naked and called gymnogametes e.g C. debaryana or covered by cell wall and called calyptogametes e.g. C. media.
+
+## Page 25
+
+Isogamy:
+Most of the Chlamydomonas species are isogamous in nature.
+In isogamy fusion is between gametes which are similar in size, shape and structure.
+These gametes are morphologically similar but physiologically different
+In many isogamous species the vegetative cells may directly function as gametes without undergoing any division
+
+## Page 26
+
+This fusion is called hologamy.
+The thalli shed their walls and function as gametes.
+The two gametes come close to each other by their anterior ends and later fusion proceeds to lateral sides.
+The fusion product is quadri flagellate and bi-nucleate structure with two pyrenoids and two eye spots.
+
+## Page 27
+
+Fig.7: Sexual Reproduction- Isogamy
+
+## Page 28
+
+Anisogamy:
+In anisogamy the gametes are unequal in size.
+The male gametes or microgametes are smaller while the female gametes or macrogametes are larger e.g in C. braunii
+The macrogametes are formed in female gametangium in which the protoplast divides to make 2 to 4 gametes
+
+## Page 29
+
+The microgametes are formed in male gametangium where the protoplast divides to make 8-16 gametes.
+The microgametes are more active than the macrogametes.
+The microgametes come close and fuse with the macrogamete
+After fusion a diploid zygote is formed.
+The zygote secretes a thick wall and transforms into zygospore
+
+## Page 30
+
+Fig. 8: Anisogamy in Chlamydomonas
+Female
+Male
+
+## Page 31
+
+Fig. 8: Anisogamy Contd.
+
+## Page 32
+
+Oogamy:
+Oogamous sexual reproduction takes place in C. coccifera and C. ooganum.
+The vegetative thallus functioning as female cell withdraws its flagella and directly functions as non-motile macrogamete or egg.
+The female gamete contains many pyrenoids.
+The microgametes are formed by divisions of protoplast as in anisogamy
+
+## Page 33
+
+The microgamete unites with the female gamete anteriorly.
+The contact wall between the two dissolves.
+After plasmogamy and karyogamy a diploid zygote is formed
+The zygote secretes a thick wall and transforms into zygospore.
+
+## Page 34
+
+Fig. 9. Oogamy in Chlamydomonas
+
+## Page 35
+
+Zygote/Zygospore:
+The zygote is resting diploid spore.
+The zygote secretes a thick wall which is smooth or ornamented.
+The zygote accumulates large amount of oils and starch.
+The zygospores are red in colour due to the presence of haematochrome.
+The zygospore survives long period of unfavorable conditions and germinates on approach of favourable season.
+
+## Page 36
+
+I
+Its diploid nucleus divides by meiosis to make four haploid nuclei.
+The four daughter protoplasts, each with one haploid nucleus, form four haploid zoospores (meiospores)
+Fig. 10. Oogamy in Chlamydomonas Contd
+
+## Page 37
+
+Fig.9: Chlamydomonas – Life cycle
 
 ---
 
@@ -27699,6 +32999,3998 @@ Cervical cancer
 
 ---
 
+<!-- 100-level/2-second-semester/BIO 102 - General Biology II/Past Questions/Bio 102 2nd Test. Q A.md -->
+## SLIDRA • SAMUELL SUNNY Zoology Subjective Q&A Study Guide
+
+> Source: `Bio 102 2nd Test. Q A.pdf` · 48 pages · text 48 · OCR 0
+
+
+## Page 1
+
+SLIDRA • SAMUELL SUNNY
+Zoology Subjective
+Q&A Study Guide
+Protists, Invertebrates & Chordata — Exam-Style Question & Answer Edition
+632 Subjective Questions & Model Answers
+
+## Page 2
+
+Table of Contents
+CILIOPHORA (CILIATES) 41 questions
+APICOMPLEXA & MALARIA (PLASMODIUM) 40 questions
+PARAZOA — THE SPONGES (PORIFERA) 22 questions
+GENERAL PROTISTA 87 questions
+EUMETAZOA — CNIDARIA 47 questions
+EUMETAZOA — PLATYHELMINTHES (FLATWORMS) 64 questions
+NEMATODA (ROUND WORMS) 37 questions
+MOLLUSCA 66 questions
+ANNELIDA (SEGMENTED WORMS) 50 questions
+ARTHROPODA 51 questions
+CHORDATA — GENERAL FEATURES 59 questions
+FISHES 33 questions
+AMPHIBIANS 35 questions
+Appendix — Trees, Charts & Glossary visual summary
+How to use this guide: Each topic opens with key-fact boxes summarizing classifications and structures worth memorizing, followed by exam-
+style subjective questions with full model answers. Cover the answer and test yourself before checking — that's how these stick for the real
+exam.
+
+## Page 3
+
+CILIOPHORA (CILIATES)
+Q1 Describe the cellular organization of ciliates and their mode of nutrition.
+Answer: Ciliates are unicellular organisms and are heterotrophic in their mode of nutrition.
+Q2 How are cilia arranged on the body of a ciliate?
+Answer: Cilia are arranged longitudinally or in spirals over the surface of the organism.
+Q3 What structures anchor the cilia beneath the cell membrane and why are they important?
+Answer: Cilia are anchored to microtubules beneath the cell membrane, which makes the cell surface firm.
+Q4 What is produced by the coordinated beating of cilia?
+Answer: The beating of cilia produces motion, allowing the organism to move through its environment.
+Q5 What function do cilia serve when modified into mouth parts?
+Answer: When modified into mouth parts, cilia are used for feeding, directing food particles toward the cell mouth.
+Q6 Name and describe the tough but flexible outer covering of ciliates.
+Answer: The outer covering is called the pellicle; it is tough yet flexible, giving the cell a defined but adaptable shape.
+MORPHOLOGY OF PARAMECIUM
+Key structures: contractile vacuole (osmoregulation), radiating canals (feed the vacuole), trichocysts (defense, beneath pellicle), oral groove
+(channels food to the cell mouth), gullet (passage to food vacuole formation), anal pore (waste expulsion), ectoplasm (outer, denser
+cytoplasm), endoplasm (inner, fluid cytoplasm).
+Q7 What structure in Paramecium regulates water balance, and how does it work?
+Answer: The contractile vacuole regulates water balance by collecting and expelling excess water from the cell.
+Q8 What channels carry fluid into the contractile vacuole?
+Answer: Radiating canals carry fluid into the contractile vacuole before it is expelled.
+Q9 What are trichocysts and what is their function?
+Answer: Trichocysts are threadlike structures located beneath the pellicle of Paramecium that are used for defense.
+Q10 Describe the pathway food takes from entry to vacuole formation in Paramecium.
+Answer: Food enters through the oral groove, which leads it into the cell mouth; it then passes through the gullet, where food vacuoles
+eventually form.
+Q11 How does Paramecium expel waste?
+Answer: Waste is expelled from Paramecium through the anal pore.
+Q12 Differentiate between the ectoplasm and endoplasm of Paramecium.
+Answer: The ectoplasm is the outer, denser layer of cytoplasm, while the endoplasm is the inner, more fluid layer.
+NUCLEI OF CILIATES
+Ciliates possess two nucleus types: the micronucleus (diploid, divides by meiosis, undergoes genetic recombination, involved in sexual
+reproduction) and the macronucleus (derived from the micronucleus, contains multiple genome copies in small DNA pieces, divides by
+elongation and constriction, and handles routine functions like mRNA production).
+Q13 What two types of nuclei do ciliates possess?
+Answer: Ciliates possess micronuclei and macronuclei.
+Q14 What is the ploidy of the micronucleus, and how does it divide?
+Answer: The micronucleus is diploid and divides by meiosis.
+Q15 What role does the micronucleus play in genetic diversity?
+Answer: The micronucleus undergoes genetic recombination, contributing to genetic diversity.
+Q16 Where does the macronucleus originate from?
+Answer: The macronucleus is derived from the micronucleus.
+
+## Page 4
+
+Q17 How is DNA organized within the macronucleus?
+Answer: The macronucleus has multiple copies of the genome, with the DNA divided into small pieces.
+Q18 By what process does the macronucleus divide?
+Answer: The macronucleus divides by elongation and constriction.
+Q19 What is the functional role of the macronucleus in the cell?
+Answer: The macronucleus is involved in routine cell functions, such as producing mRNA for protein synthesis, growth, and
+regeneration.
+Q20 Name the two main types of vacuoles found in ciliates and their functions.
+Answer: Ciliates form food vacuoles for ingesting and digesting food, and contractile vacuoles for regulating water balance.
+Q21 Describe the process of feeding in ciliates, beginning with the gullet.
+Answer: During feeding, food enters the gullet, which is lined with cilia that help draw the food particles inward.
+Q22 What substances digest food within the food vacuole?
+Answer: Food in the food vacuole is digested by enzymes and hydrochloric acid.
+Q23 How does a ciliate eliminate waste after digestion?
+Answer: Digested material is absorbed, and the food vacuole empties its waste through the cytoproct.
+Q24 Describe the nature of the cytoproct.
+Answer: The cytoproct is an exocytotic vesicle that appears periodically for waste removal.
+Q25 How do ciliates reproduce asexually?
+Answer: Ciliates reproduce asexually by transverse fission of the parent cell, producing two identical daughter cells.
+CONJUGATION IN PARAMECIUM (SEXUAL REPRODUCTION)
+Sequence: (1) meiosis of micronuclei produces haploid nuclei; (2) haploid nuclei are exchanged through a cytoplasmic bridge between two
+conjugating cells; (3) exchanged nuclei fuse with the resident nucleus to form a new diploid micronucleus; (4) after separation, the old
+macronucleus disintegrates; (5) the new micronucleus divides by mitosis, producing identical micronuclei; (6) one remains a micronucleus
+while the other develops into a new macronucleus after DNA replication.
+Q26 What is the term for sexual reproduction in Paramecium?
+Answer: Sexual reproduction in Paramecium is called conjugation.
+Q27 What happens during conjugation between two Paramecium individuals?
+Answer: Two individuals of different genetic make-up temporarily join together (conjugate) and exchange genetic material.
+Q28 What is produced when the micronuclei undergo meiosis during conjugation?
+Answer: Meiosis of the micronuclei produces several haploid nuclei.
+Q29 How are haploid nuclei exchanged between conjugating individuals?
+Answer: The haploid nuclei are exchanged through a cytoplasmic bridge connecting the two cells.
+Q30 What happens after the haploid nuclei fuse in each conjugating cell?
+Answer: The new nuclei fuse with the existing micronucleus to form new diploid micronuclei in each individual.
+Q31 What happens to the macronucleus after conjugation?
+Answer: After conjugation, the old macronucleus disintegrates.
+Q32 What occurs to the new micronucleus following conjugation?
+Answer: The new micronucleus undergoes mitosis, producing identical micronuclei in each cell.
+Q33 What becomes of the identical micronuclei formed after conjugation?
+Answer: One remains a micronucleus, while the other develops into a new macronucleus after DNA replication.
+Q34 How many asexual divisions must progeny undergo before they can conjugate again?
+Answer: Progeny must undergo about 50 asexual divisions before they are able to conjugate.
+
+## Page 5
+
+Q35 For how many generations can Paramecium divide before dying if sexual reproduction does not occur?
+Answer: Paramecium can divide for up to 500 to 700 generations before dying without sexual reproduction.
+Q36 What is lost after about 600 asexual reproductions that affects mate recognition?
+Answer: After about 600 asexual reproductions, Paramecium loses the protein molecule around the gullet that helps it recognize mates.
+Q37 What is the first step of conjugation in Paramecium?
+Answer: The first step of conjugation is meiosis of the micronuclei.
+Q38 What happens to the extra micronuclei after meiosis, aside from the one that undergoes mitosis?
+Answer: After meiosis, one micronucleus undergoes mitosis while the remaining micronuclei disintegrate.
+Q39 What do the two conjugating cells exchange following mitosis of the micronucleus?
+Answer: The two conjugating cells exchange micronuclei.
+Q40 What happens to the macronuclei and micronuclei after the conjugating cells separate?
+Answer: After separation, the macronuclei disintegrate while the micronuclei fuse.
+Q41 How does the new macronucleus form after conjugation?
+Answer: The new macronucleus forms from dividing micronuclei.
+
+## Page 6
+
+APICOMPLEXA & MALARIA (PLASMODIUM)
+Q42 By what other common name are apicomplexans known?
+Answer: Apicomplexans are commonly called Sporozoans.
+Q43 Describe the general nature of sporozoans and how they are transmitted.
+Answer: Sporozoans are non-motile, spore-forming parasites of animals, and their spores are small, infective, and transmitted from host
+to host.
+Q44 What structural feature distinguishes Apicomplexans?
+Answer: Apicomplexans are distinguished by a unique arrangement of fibrils, microtubules, vacuoles, and other organelles at one end of
+the cell, forming the apical complex.
+Q45 Name the key genus that is a member of the Apicomplexa group and causes malaria.
+Answer: The key member of the Apicomplexa group is Plasmodium.
+Q46 Name the four species of Plasmodium that infect humans.
+Answer: The four species are P. falciparum, P. malariae, P. ovale, and P. vivax.
+Q47 What type of reproduction do sporozoans exhibit in their complex life cycle?
+Answer: Sporozoans have complex life cycles involving sexual and asexual reproduction.
+Q48 Name the secretory organelles of the apical complex besides the rhoptries.
+Answer: The apical complex includes secretory organelles known as micronemes and rhoptries.
+Q49 What are the polar rings of the apical complex composed of?
+Answer: The polar rings are composed of microtubules.
+Q50 What structure lies within the polar rings in some Apicomplexan species?
+Answer: A structure called the conoid lies within the polar rings.
+Q51 What is the function of the products contained in the rhoptries, micronemes, and dense granules?
+Answer: These organelles contain products required for motility, invasion, and establishment of the parasite within the host.
+PLASMODIUM LIFE CYCLE SUMMARY
+Mosquito bite → sporozoites injected → liver invasion (asexual division) → merozoites released → infect RBCs (cause fever/chills) → some
+merozoites become gametocytes → taken up by mosquito → sexual reproduction in mosquito gut → zygote → oocyst → sporozoites migrate to
+salivary gland → cycle repeats.
+Q52 Describe fertilization in the sexual reproduction phase of Plasmodium.
+Answer: Sexual reproduction involves fertilization of a large female gamete by a small, flagellated male gamete.
+Q53 What does the zygote resulting from fertilization in Plasmodium become?
+Answer: The zygote becomes an oocyst.
+Q54 What are the haploid spores called that arise from meiotic divisions within the oocyst?
+Answer: These haploid spores are called sporozoites.
+Q55 How is Plasmodium spread from person to person?
+Answer: Plasmodium is spread from person to person by the bite of the Anopheles mosquito.
+Q56 What does the mosquito inject along with its saliva that prevents blood clotting?
+Answer: The mosquito injects an anticoagulant that prevents blood clotting.
+Q57 What infective stage does the mosquito inject into the person's bloodstream?
+Answer: The mosquito injects sporozoites into the bloodstream.
+Q58 Where does the malaria parasite go after entering the blood, and what happens there?
+Answer: The parasite travels to the liver, where it quickly divides asexually.
+
+## Page 7
+
+Q59 What is formed after division of the parasite in the liver, and what do these do?
+Answer: Merozoites are formed, which invade more liver cells and spread through the bloodstream.
+Q60 What do merozoites attack in the bloodstream, and with what effect?
+Answer: Merozoites attack red blood cells, causing them to enlarge and eventually rupture.
+Q61 What causes the cycle of fever and chills experienced by malaria patients?
+Answer: The release of toxic substances upon rupture of red blood cells causes the cycle of fever and chills.
+Q62 How often does the malaria fever cycle typically repeat?
+Answer: The fever cycle repeats every 48, 72, or more hours, depending on the Plasmodium species.
+Q63 What do merozoites form when Plasmodium enters its sexual reproduction phase?
+Answer: Merozoites form gametocytes when Plasmodium enters sexual reproduction.
+Q64 What are gametocytes capable of producing?
+Answer: Gametocytes are cells capable of producing gametes.
+Q65 Where do gametocytes actually produce gametes?
+Answer: Gametocytes only produce gametes inside the mosquito, not within their human hosts.
+Q66 What forms in the gut of the mosquito from male and female gametocytes?
+Answer: In the mosquito gut, male and female gametocytes form sperm and egg cells.
+Q67 What do the sperm and egg cells unite to form in the mosquito gut?
+Answer: The sperm and egg cells unite to form a zygote in the mosquito gut.
+Q68 What does the zygote in the mosquito gut eventually differentiate into?
+Answer: The zygote eventually differentiates into an oocyst.
+Q69 What does mitotic division within the mosquito's oocyst produce?
+Answer: Mitotic division within the oocyst produces many sporozoites.
+Q70 Where do oocysts migrate to within the mosquito vector before infecting a new host?
+Answer: Oocysts migrate to the salivary gland of the mosquito vector.
+Q71 What disease is caused by Plasmodium?
+Answer: Plasmodium is the causative agent of malaria.
+Q72 According to WHO, who makes up most of the malaria deaths worldwide?
+Answer: According to WHO, most of those who die from malaria are children.
+Q73 What insecticide did mosquitoes develop resistance to, reducing chances of vector elimination?
+Answer: Strains of mosquito resistant to the insecticide DDT emerged, reducing the possibility of eliminating the vector.
+Q74 What kind of concerns did the use of DDT raise?
+Answer: The use of DDT raised environmental concerns.
+Q75 What problem has emerged with early antimalarial drugs?
+Answer: Strains of Plasmodium resistant to early drugs have appeared, leading to more infections.
+Q76 Why are three different antibodies needed against Plasmodium during its life cycle?
+Answer: The three stages of the Plasmodium life cycle produce three different antigens, each sensitive to different antibodies.
+Q77 Besides sweating, chills, and fever, what organ becomes enlarged and tender in malaria?
+Answer: An enlarged and tender spleen is also a symptom of malaria.
+Q78 What can death from malaria result from besides anaemia and kidney failure?
+Answer: Death from malaria may also result from brain damage.
+
+## Page 8
+
+Q79 How may malaria be brought under control in an infected individual?
+Answer: Malaria may be brought under control by the immune system or by drugs.
+Q80 Why are some persons naturally resistant to malaria?
+Answer: Some persons may be genetically resistant to malaria, while others develop immunity over time.
+Q81 Besides eliminating the vector and producing drugs, what other approach is used in malaria eradication efforts?
+Answer: Eradication efforts also include the development of vaccines.
+
+## Page 9
+
+PARAZOA — THE SPONGES (PORIFERA)
+Q82 What phylum do sponges belong to, and how are they described in terms of cellular organization?
+Answer: Sponges belong to the phylum Porifera and are complex multicellular parazoans.
+Q83 What key features do sponges lack that other animals possess?
+Answer: Sponges lack tissues, organs, and definite symmetry.
+Q84 Describe how the cells in a sponge's body relate to one another.
+Answer: The body of a sponge is made up of different cells that are loosely coordinated with each other, rather than being organized
+into true tissues.
+Q85 Where are sponges found, and are they colonial or solitary?
+Answer: Both marine and freshwater species of sponges exist, and most sponges are colonial.
+Q86 Describe the two body forms mentioned for sponges.
+Answer: Some sponges have a low encrusting form, as low as the substratum they stand on, while others are erect and bilobed.
+Q87 Compare the lifestyle of adult sponges to their larvae.
+Answer: Adult sponges are sessile, while their larvae are mainly free-living and free-swimming.
+SPONGE BODY LAYERS
+Choanocytes (collar cells) line the body cavity/chambers and use flagella to draw in water. The epithelial cells bound the outer body and can
+contract to close pores. The mesohyl is a gelatinous, protein-rich middle layer that acts as an endoskeleton and contains amoeboid cells,
+spicules, and spongin fibres.
+Q88 What are the special cells lining the entire sponge body cavity called, and what is their function?
+Answer: These are choanocytes (collar cells); their beating flagella draw water through the sponge.
+Q89 Where do choanocytes occur besides lining the body cavity?
+Answer: Choanocytes also occur in special chambers within the sponge.
+Q90 What cell type bounds the outer body of a sponge?
+Answer: The sponge body is bounded by flattened epithelial cells.
+Q91 What happens to the pores of a sponge when the epithelia contract due to touch?
+Answer: Contraction of the epithelia can close the pores.
+Q92 Describe the mesohyl and its function in sponges.
+Answer: The mesohyl is a gelatinous, protein-rich layer between the choanocyte layer and the epithelia; it acts as a type of endoskeleton,
+helping maintain the sponge's tubular shape.
+Q93 What are the openings called through which water, food, oxygen, and nutrients enter a sponge?
+Answer: These openings are called pores.
+Q94 Through what structure do water and waste products leave a sponge?
+Answer: Water and waste leave through the osculum.
+Q95 What kind of cells are found within the mesohyl of a sponge?
+Answer: Amoeboid cells are found within the mesohyl.
+Q96 Name the two skeletal materials sponges may produce and describe them.
+Answer: Sponges may have calcium carbonate needles called spicules, or fibres of a tough protein called spongin.
+Q97 What function do spicules or spongin fibres serve?
+Answer: Spicules or spongin give rigidity to the body of the sponge.
+Q98 Describe the feeding process in sponges from water entry to exit.
+Answer: Beating of choanocyte flagella draws water in through many pores; plankton and small organisms are filtered from the water,
+and the filtered water exits through the osculum.
+
+## Page 10
+
+Q99 What structure does a choanocyte resemble, and what organelle does it possess?
+Answer: A choanocyte resembles a protist and has a flagellum.
+Q100 What does the collective beating of many choanocyte flagella accomplish?
+Answer: Each choanocyte flagellum beats independently, but collectively they create pressure that forces water out of the osculum, also
+bringing in food and oxygen and removing waste products.
+Q101 How do sponges reproduce asexually?
+Answer: Sponges reproduce asexually by fragmentation, where part of the organism is chopped off to produce a new organism.
+Q102 Describe sexual reproduction in sponges.
+Answer: Sexual reproduction occurs by the fusion of egg and sperm cells.
+Q103 What is the lifestyle of larval sponges before they settle?
+Answer: Larval sponges are mainly free-swimming and settle on a suitable substrate to begin adult life.
+
+## Page 11
+
+GENERAL PROTISTA
+Q104 Describe the general diversity and distribution of protists.
+Answer: Protists are a very diverse group of organisms that are widely distributed, ranging from microscopic to macroscopic in size.
+Q105 What levels of cellular organization exist within Protista?
+Answer: Protista contains unicellular, colonial, and multicellular groups.
+Q106 Name the organelles of movement found among different protists.
+Answer: Movement in protists is achieved via organelles such as pseudopodial, cilial, or flagella formations.
+Q107 Why do many protists form cysts?
+Answer: Many protists form cysts in order to survive harsh environments.
+Q108 Define a cyst as it relates to protist biology.
+Answer: A cyst is a dormant form of the cell with a resistant outer covering.
+Q109 What structures may cover the membrane of some protists besides a plasma membrane?
+Answer: Some protists have shells or glassy secretions covering their membrane.
+MODES OF NUTRITION IN PROTISTS
+Phototrophs make their own food; heterotrophs obtain food from other organisms. Heterotrophs are subdivided into phagotrophs (holozoic
+feeders, which ingest visible food particles into food vacuoles/phagosomes) and osmotrophs (saprozoic feeders, which absorb food in soluble
+form).
+Q110 Distinguish between phototrophic and heterotrophic protists.
+Answer: Some protists are phototrophs that make their own food, while others are heterotrophs that obtain food from other sources.
+Q111 What are heterotrophic protists that ingest visible particles of food called?
+Answer: These are called phagotrophs, or holozoic feeders.
+Q112 Into what structures do phagotrophs ingest food particles?
+Answer: Phagotrophs ingest food particles into intracellular vesicles called food vacuoles or phagosomes.
+Q113 What happens within the food vacuole after ingestion?
+Answer: Enzymes fuse with the food within the vacuole and digest it.
+Q114 What are heterotrophic protists that ingest food in soluble form called?
+Answer: These are called osmotrophs, or saprozoic feeders.
+REPRODUCTIVE STRATEGIES IN PROTISTS
+Binary fission: near-equal splitting of the cell. Budding: an unequal split producing a smaller progeny that grows to adult size. Schizogony
+(multiple fission): several nuclear divisions precede division into several individuals. Sexual reproduction: fusion of two gametes to form a
+zygote.
+Q115 What is the predominant mode of reproduction in protists?
+Answer: Protists typically reproduce asexually, though sexual reproduction occurs in some cases.
+Q116 Define binary fission as it occurs in protists.
+Answer: Binary fission is the splitting of a cell nearly into two equal halves.
+Q117 Describe budding as a mode of reproduction.
+Answer: In budding, the progeny that breaks off is considerably smaller than the parent cell and then grows to adult size.
+Q118 What is schizogony, and how does it produce multiple individuals?
+Answer: Schizogony is multiple fission preceded by several nuclear divisions, giving rise to several individuals at once.
+Q119 Describe sexual reproduction in protists.
+Answer: Sexual reproduction in protists involves the fusion of two gametes to form a zygote.
+
+## Page 12
+
+MAJOR PROTIST GROUPS
+Rhizopoda (pseudopodia, e.g. Amoeba); Actinopoda (glassy skeleton, needle-like pseudopodia, e.g. Radiolarians); Foraminifera (rigid shells,
+protoplasmic streaming, e.g. Forams); Sarcomastigophora/Zoomastigophora (heterotrophic flagellates, e.g. Trypanosomes); Ciliophora
+(ciliates, two nuclei, fixed shape); Apicomplexa (nonmotile, spore-forming, e.g. Plasmodium).
+Q120 To which protist group do Amoeba belong, and how do they move?
+Answer: Amoeba belong to the group Rhizopoda and move by means of pseudopodia.
+Q121 Describe Actinopoda, e.g. Radiolarians, and their characteristic structures.
+Answer: Actinopoda, such as Radiolarians, have a glassy skeleton and needle-like pseudopodia.
+Q122 Describe the Foraminifera and give an example.
+Answer: Foraminifera, e.g. Forams, have rigid shells and exhibit protoplasmic streaming.
+Q123 To which phylum do heterotrophic, unicellular flagellates such as Trypanosomes belong?
+Answer: Trypanosomes belong to the phylum Sarcomastigophora (Zoomastigophora).
+Q124 Describe the defining features of the Ciliophora.
+Answer: Ciliophora are heterotrophic, unicellular ciliates with a fixed shape, two nuclei, and complex organelles.
+Q125 Describe the defining features of the Apicomplexa.
+Answer: Apicomplexans (Sporozoans) are nonmotile, spore-forming protists whose apical end contains a complex mass of organelles.
+Q126 Where are Amoebae found, and are all species free-living?
+Answer: Amoebae are widely distributed in soil, fresh, and salt water globally; some are parasitic, while others are free-living.
+Q127 How do Amoebae mainly reproduce?
+Answer: Amoebae reproduce mainly via binary fission.
+Q128 What do Amoebae lack in terms of structure and reproduction?
+Answer: Amoebae lack a cell wall, flagella, and sexual reproduction.
+Q129 How do Amoebae move and feed using cytoplasmic streaming?
+Answer: Amoebae move by means of pseudopodia formed through cytoplasmic streaming, and they also engulf food this way.
+Q130 What proteins make up the microfilaments associated with amoeboid movement?
+Answer: The microfilaments are made of actin and myosin.
+Q131 What survival structure may some Amoebae form?
+Answer: Some Amoebae may form a resistant cyst.
+ENTAMOEBA HISTOLYTICA AND AMOEBIC DYSENTERY
+Causative species of amoebic dysentery: Entamoeba histolytica. Its cyst resists digestion in the host; mitotic division inside gives rise to four,
+eight, or more cells; primary site is the intestine but it can spread to the liver; cysts leave the body in faeces and are transmitted via water,
+food, or flies. Symptoms: abdominal discomfort and diarrhea. Control: sanitation and hygiene.
+Q132 Which species of Amoeba is responsible for amoebic dysentery?
+Answer: Entamoeba histolytica is responsible for amoebic dysentery.
+Q133 What allows the cyst of Entamoeba histolytica to survive passage through the host?
+Answer: The cyst of Entamoeba histolytica resists digestion in the host.
+Q134 What happens through mitotic division inside the Entamoeba cyst?
+Answer: Mitotic division inside the cyst gives rise to four, eight, or more cells.
+Q135 What is the primary site of Entamoeba infection, and where else can it spread?
+Answer: The primary site is the intestine, but the infection can spread into the liver and other parts of the body.
+Q136 How are cysts of Entamoeba released and transmitted?
+Answer: Cysts are released in faeces and transmitted via water, food, or flies.
+
+## Page 13
+
+Q137 What are the symptoms of amoebic dysentery?
+Answer: Symptoms include abdominal discomfort and slight diarrhea or more.
+Q138 How can amoebic dysentery be controlled?
+Answer: It can be controlled through good sanitation and hygiene.
+Q139 What material do Radiolarians secrete for their exoskeleton?
+Answer: Radiolarians secrete a glassy exoskeleton made of silica.
+Q140 What symmetry does the Radiolarian exoskeleton typically give the organism?
+Answer: The exoskeleton gives Radiolarians a distinct shape and symmetry, mainly radial.
+Q141 How do pseudopodia extend outward in Radiolarians?
+Answer: Pseudopodia extrude outward along spiky projections.
+Q142 What supports the cytoplasmic projections in Radiolarians?
+Answer: These projections are supported by microtubules.
+Q143 Describe the general habitat and nutrition of Foraminifera.
+Answer: Foraminifera are heterotrophic marine protists of different sizes.
+Q144 What are the pore-studded shells of Foraminifera called?
+Answer: These shells are called tests.
+Q145 What materials may Foram tests be made of?
+Answer: Foram tests may be made of organic and inorganic substances, such as sand and calcium carbonates.
+Q146 What colours may Foram shells display?
+Answer: Foram shells may appear red, yellow-brown, or salmon in colour.
+Q147 Are all Forams free-floating?
+Answer: Some Forams are free-floating, while others are attached to substrates.
+Q148 Can a foram test be single-chambered?
+Answer: A foram test may be single or multi-chambered.
+Q149 What is the cytoplasmic body emerging from the foram test's opening called?
+Answer: This structure is called the podia.
+Q150 What functions do podia serve in Forams?
+Answer: Podia are used for swimming and feeding.
+Q151 Describe the life cycle pattern of Forams.
+Answer: The life cycle of Forams is complex, showing alternation of generations.
+Q152 Why are foram tests useful to geologists?
+Answer: Foram tests can persist for long periods and are used as geological markers.
+Q153 How are patterns of foram occurrence used in industry?
+Answer: Patterns of foram occurrence are sometimes used in searching for oil-bearing strata.
+Q154 Describe the Zoomastigophora and their variability.
+Answer: Zoomastigophora is the class of unicellular, heterotrophic, highly variable flagellates.
+Q155 What is the range in the number of flagella found among zoomastigotes?
+Answer: The number of flagella varies from one to thousands.
+Q156 Where do some zoomastigotes live symbiotically, and what do they help digest?
+Answer: Some occur in the gut of termites and other wood-eating insects, where enzymes they possess help digest wood.
+
+## Page 14
+
+Q157 What do members of the order kinetoplastids, such as Trypanosoma and Crithidia, cause in domestic animals?
+Answer: These kinetoplastids are pathogens of domestic animals.
+Q158 What disease do Trypanosomes cause?
+Answer: Trypanosomes cause sleeping sickness (Trypanosomiasis).
+Q159 What disease does Theileria parva cause, and in what animals?
+Answer: Theileria parva causes East Coast fever in cattle and domestic buffalo.
+Q160 Where does Leishmaniasis occur most commonly?
+Answer: Leishmaniasis occurs mostly in the tropics.
+Q161 What organism causes Chagas disease (American trypanosomiasis)?
+Answer: Chagas disease is caused by Trypanosoma cruzi.
+Q162 How is Leishmaniasis transmitted?
+Answer: Leishmaniasis is transmitted by sand flies.
+Q163 What is a key symptom of trypanosomiasis?
+Answer: A key effect of trypanosomiasis is extreme fatigue.
+Q164 What does Leishmaniasis cause on the skin?
+Answer: Leishmaniasis causes skin sores and deep eroding lesions.
+Q165 Name the biting insect vectors of trypanosomes.
+Answer: Vectors include biting insects such as tsetse flies and assassin bugs.
+Q166 How do trypanosome diseases affect livestock farming?
+Answer: These diseases hamper efforts to raise cattle to meet protein requirements.
+Q167 Why is control of trypanosome infection difficult?
+Answer: Control is difficult because only one of several antigen genes is expressed at a time.
+Q168 How do trypanosomes in the tsetse fly evade the host immune system over time?
+Answer: They evolve genetic mechanisms for constantly changing the antigenic nature of their protective glycoprotein coat.
+Q169 What advantage does antigenic variation give trypanosomes?
+Answer: Antigenic variation allows trypanosomes to evade antibodies produced by the host.
+Q170 Where do trypanosomes multiply and develop after being ingested by a tsetse fly?
+Answer: They multiply and develop in the gut and salivary gland of the fly.
+Q171 Is the trypanosome infective while in the fly's gut?
+Answer: In the gut of the fly, the trypanosome is non-infective.
+Q172 What maintains the infectivity of Trypanosomes during their reproductive cycles?
+Answer: Rearrangement of antigen genes during reproductive cycles maintains their infectivity.
+Q173 What protects trypanosomes from host antibodies once they reach the salivary gland?
+Answer: On reaching the salivary gland, trypanosomes acquire a thick coat of glycoprotein antigens that protect them from host
+antibodies.
+Q174 What happens to the coat of trypanosomes when they are taken up again by flies?
+Answer: When taken up again by flies, trypanosomes shed their coat.
+Q175 Describe one control measure against tsetse flies involving fly releases.
+Answer: One control measure involves releasing sterilized flies to impede population reproduction.
+Q176 Describe the traps used against tsetse flies.
+Answer: Traps are dark in colour, scented like cows, and poisoned with insecticides.
+
+## Page 15
+
+GIARDIA LAMBLIA
+Causes Giardiasis (Hiker's Diarrhea); order Diplomonads; found in ponds, streams, and city drinking water; infects about 40 species of animals
+plus humans; lives in the upper small intestine; motile form cannot survive outside the host; spread as a football-shaped cyst resistant to
+chlorine/iodine but killed above 65°C; cysts survive up to two months in cool water; three species exist; filtration must remove particles down
+to 1 micrometer; boiling water is effective; dogs readily contract and spread it.
+Q177 What disease does Giardia lamblia cause?
+Answer: Giardia lamblia causes Giardiasis, also known as Hiker's Diarrhea.
+Q178 In what order is Giardia classified?
+Answer: Giardia is a flagellate protist in the order Diplomonads.
+Q179 Where is Giardia found in the environment?
+Answer: Giardia occurs globally in ponds, streams, and has also been found in city drinking water supplies.
+Q180 How many species of animals, including humans, does Giardia infect?
+Answer: Giardia infects about 40 species of wild and domesticated animals, plus humans.
+Q181 What symptoms can Giardia infection cause, aside from being asymptomatic in some?
+Answer: Symptomatic individuals may exhibit nausea, cramps, vomiting, and diarrhea.
+Q182 Where in the human body does Giardia live?
+Answer: Giardia lives in the upper small intestine.
+Q183 Can the motile form of Giardia survive outside a host?
+Answer: No, the motile form of Giardia cannot survive outside the host.
+Q184 Describe the dormant transmission stage of Giardia.
+Answer: Giardia is spread in the faeces of infected individuals as a dormant, football-shaped cyst.
+Q185 How long can Giardia cysts survive in cool waters like mountain streams?
+Answer: Giardia cysts can survive in cool waters for up to two months.
+Q186 Are Giardia cysts resistant to chemical disinfectants, and what kills them?
+Answer: Cysts are relatively resistant to chlorine and iodine but are killed at temperatures above 65°C.
+Q187 How many species of Giardia exist?
+Answer: Three species of Giardia exist, with many strains.
+Q188 What filtration standard should drinking water meet to control Giardia?
+Answer: Filtering drinking water to control Giardia should remove particles up to 1 micrometer in diameter.
+Q189 What simple household method is effective in controlling Giardia in drinking water?
+Answer: Boiling drinking water is also effective in controlling Giardia.
+Q190 Which domestic animal readily contracts and spreads Giardia, and should be controlled?
+Answer: Dogs readily contract and spread Giardia and should be controlled from wild movement.
+
+## Page 16
+
+EUMETAZOA — CNIDARIA
+Q191 What group of animals is excluded from Eumetazoa besides sponges?
+Answer: Eumetazoa include all animals except sponges (parazoans) and a few others called placozoans.
+Q192 What features characterize Eumetazoans?
+Answer: Eumetazoans possess neurons, a true tissue system, and show embryo development.
+Q193 What is the first key transition in body plan evolved by Radiata?
+Answer: Radiata are animals that have evolved the first key transition in body plan, which is tissue formation.
+Q194 Name the two distinct cell layers found in the embryo of Radiata.
+Answer: Radiata have two distinct embryonic cell layers called the ectoderm and endoderm.
+Q195 What structures typically develop from the ectoderm in Radiata?
+Answer: The epidermis and nervous system typically develop from the ectoderm.
+Q196 What develops from the endoderm in Radiata?
+Answer: The gastrodermis develops from the endoderm.
+Q197 Describe the mesoglea and its location.
+Answer: The mesoglea is the gelatinous layer containing muscles, found between the ectoderm and endoderm.
+Q198 Which groups of Radiata have evolved true body symmetry?
+Answer: Radiata with true body symmetry include Cnidaria, Ctenophora, and Bilateria.
+Q199 Describe the habitat and general body composition of Cnidarians.
+Answer: Cnidarians are mainly marine, though a few are freshwater; they are described as sessile and basically gelatinous in
+composition.
+Q200 How do Cnidarians capture their prey?
+Answer: Cnidarians are carnivores that capture prey using tentacles.
+Q201 Name the two body forms exhibited by Cnidarians.
+Answer: The two body forms are polypoid and medusoid.
+Q202 Describe the shape and typical attachment of a polyp.
+Answer: Polyps are cylindrical in shape and usually found attached to a substrate.
+Q203 Can polyps exist in groups, or are they always solitary?
+Answer: Polyps may be solitary or colonial.
+Q204 In which direction does the mouth of a polyp face relative to the substrate?
+Answer: In polyps, the mouth faces away from the substrate.
+Q205 What kind of skeleton may polyps possess?
+Answer: Polyps may have a calcareous internal and external skeleton.
+Q206 Describe the shape and lifestyle of the medusa form.
+Answer: Medusae are free-living and umbrella-shaped.
+Q207 In which direction does the mouth face in a medusa, and what surrounds it?
+Answer: In medusae, the mouth faces downward with tentacles hanging from it.
+Q208 Why are Scyphozoan medusae commonly called jellyfish?
+Answer: They are called jellyfish because of their thick, jelly-like mesoglea.
+Q209 How may polyps reproduce to give rise to another polyp or medusa?
+Answer: Polyps may reproduce by budding to give another polyp or medusa.
+
+## Page 17
+
+Q210 How do medusae reproduce?
+Answer: Medusae reproduce sexually.
+Q211 What free-swimming larvae arise from fertilized eggs in Cnidarians?
+Answer: Fertilized eggs give rise to free-swimming, multicellular, ciliated larvae called planulae.
+Q212 What advancement do Cnidarians show over sponges in terms of digestion?
+Answer: Cnidarians show internal extracellular digestion of food, an advancement over sponges.
+Q213 Where does digestion take place in Cnidarians?
+Answer: Digestion takes place within a gut cavity, rather than within individual cells.
+Q214 What happens to food after enzymes break it down in the gut cavity?
+Answer: Enzymes released in the gut cavity break down food, which is later absorbed or engulfed by phagocytosis.
+Q215 What advantage does extracellular digestion give Cnidarians in terms of food size?
+Answer: Extracellular fragmentation, phagocytosis, and intracellular digestion allow Cnidarians to feed on food larger than a single cell.
+Q216 How are Cnidarian muscles coordinated?
+Answer: Cnidarian muscles are coordinated by nets of nerves.
+Q217 What do nerve nets represent in terms of nervous system evolution?
+Answer: Nerve nets represent the simplest form of nervous system found in multicellular organisms.
+Q218 What organ systems do Cnidarians lack?
+Answer: Cnidarians have no blood vessels, respiratory, or excretory organs.
+CNIDOCYTES AND NEMATOCYSTS
+Cnidocytes are cells unique to Cnidarians, each containing a powerful stinging structure called the nematocyst. The nematocyst has a
+threadlike tube with spines used for prey capture and defense, discharged by water pressure — one of the fastest cellular processes known.
+Nematocysts can penetrate hard shells (e.g. crabs) and some contain toxic, stinging proteins.
+Q219 What are the specialized cells unique to Cnidarians called?
+Answer: These specialized cells are called cnidocytes.
+Q220 What powerful structure is found within each cnidocyte?
+Answer: Within each cnidocyte is a structure called the nematocyst.
+Q221 Describe the structure of the nematocyst and its functions.
+Answer: The nematocyst has a threadlike tube with spines used to attack prey and also for defense.
+Q222 What triggers the discharge of a nematocyst?
+Answer: Nematocyst discharge is triggered by water pressure.
+Q223 How fast is nematocyst discharge compared to other cellular processes?
+Answer: Nematocyst discharge is one of the fastest cellular processes known.
+Q224 Can nematocysts penetrate hard exoskeletons?
+Answer: Yes, nematocysts can penetrate the hard shells of crabs.
+Q225 What effect do toxic proteins in some nematocysts have?
+Answer: Some nematocysts contain toxic proteins that cause a stinging sensation.
+Q226 Name the four classes of Cnidaria.
+Answer: The four classes are Hydrozoa, Scyphozoa, Cubozoa, and Anthozoa.
+Q227 Describe the habitat and organization of Hydrozoans, giving an example.
+Answer: Hydrozoans are mostly marine and colonial, e.g. Obelia.
+Q228 What luminescent trait do most Hydrozoans display?
+Answer: Most Hydrozoans are bioluminescent.
+
+## Page 18
+
+Q229 Describe the common freshwater Hydra and its lifecycle stage.
+Answer: Hydra has no medusa stage and lives only as a polyp.
+Q230 Describe the appearance of Scyphozoans.
+Answer: Scyphozoans (jellyfish) are transparent and translucent marine organisms.
+Q231 Describe the polypoid stage in Scyphozoa.
+Answer: In Scyphozoa, the polypoid stage is very small and simple.
+Q232 What special cells help propel Scyphozoans through the water?
+Answer: Scyphozoans have special epitheliomuscular cells that form a muscular ring to help propel the organism.
+Q233 Describe the body form and polyp stage of Cubozoans (box jellyfish).
+Answer: Cubozoans are box-shaped medusae with inconspicuous polyps.
+Q234 Describe the predatory behavior and danger of box jellyfish.
+Answer: Box jellyfish are strong swimmers and voracious predators of fish, with potentially fatal stings.
+Q235 Describe the size and diversity of the class Anthozoa.
+Answer: Anthozoa (sea anemones, corals) is the largest class of Cnidarians.
+Q236 What symbiotic relationship do some Anthozoans have, and with what benefit?
+Answer: Some Anthozoans are symbionts with algae that supplement their nutrition, e.g. corals.
+Q237 Describe the life cycle stages of Anthozoans.
+Answer: Anthozoans have no medusa stage; the fertilised egg develops from planula directly to polyp.
+
+## Page 19
+
+EUMETAZOA — PLATYHELMINTHES (FLATWORMS)
+Q238 What is the second key transition in animal body plan evolved by Bilateria?
+Answer: The bilateria are characterised by the second key transition in animal body plan, called bilateral symmetry.
+Q239 What advantage does bilateral symmetry give to body organization?
+Answer: Bilateral symmetry allows animals to achieve a high level of specialization in their body parts.
+Q240 How many embryonic layers do Bilaterians possess?
+Answer: Bilaterians have three embryonic layers.
+Q241 To what phylum do flatworms belong?
+Answer: Flatworms belong to the phylum Platyhelminthes.
+Q242 How are flatworms described in terms of body cavity, and why?
+Answer: Flatworms are the simplest bilaterians and are described as acoelomates, since they lack a body cavity.
+Q243 What is the only internal cavity present in the flatworm body?
+Answer: The flatworm body is solid and lacks an internal cavity except for the digestive tract.
+Q244 Describe the general body shape of flatworms.
+Answer: Flatworms are ribbon-shaped and dorso-ventrally flattened.
+Q245 What structural feature distinguishes flatworms as more complex than cnidarians?
+Answer: Flatworms have organs and a definite head.
+Q246 Are most flatworm species parasitic or free-living?
+Answer: Most flatworm species are parasitic, while others are free-living.
+Q247 How do free-living flatworms move?
+Answer: Free-living flatworms move with the aid of cilia on the ventral surface.
+Q248 Describe the gut opening in flatworms that have a digestive cavity.
+Answer: Flatworms with a digestive cavity have an incomplete gut with only one opening.
+Q249 What limitation does this incomplete gut impose on flatworms?
+Answer: Because of their incomplete gut, flatworms cannot feed, digest, and eliminate wastes simultaneously.
+Q250 What role does muscular contraction play in flatworm feeding?
+Answer: Muscular contraction in the gut helps ingest and tear food particles.
+Q251 What functions does the branched, extended gut of flatworms serve?
+Answer: The branched gut serves for both digestion and transport of food.
+Q252 How do cells lining the flatworm gut engulf food particles?
+Answer: Cells lining the gut engulf food particles by phagocytosis.
+Q253 How do tapeworms obtain nutrients, given they lack a digestive system?
+Answer: Tapeworms, being parasitic and lacking a digestive system, absorb nutrients directly via their body walls.
+Q254 What is the excretory organ of flatworms called, and what feature does it have?
+Answer: The excretory organ is the flame cell, which is lined with cilia.
+Q255 Describe how flame cells remove waste from the body.
+Answer: In flame cells, cilia move water and wastes into tubules that leave via pores between epidermal cells.
+Q256 What system do flatworms lack, similar to sponges and cnidarians?
+Answer: Flatworms, like sponges and cnidarians, also lack a circulatory system.
+
+## Page 20
+
+Q257 How do flatworm cells manage to obtain oxygen and nutrients without a circulatory system?
+Answer: Flatworm cells remain within diffusion distance for O2 and nutrients due to their thin, branched gut and flat, thin bodies.
+Q258 Describe the simplest nervous system found in some flatworms.
+Answer: Some flatworms have a simple nervous system called a nerve net, similar to cnidarians.
+Q259 What type of nervous system do other, more advanced flatworms possess?
+Answer: Other flatworms have longitudinal nerve cords.
+Q260 What sensory structures help some flatworms distinguish light conditions?
+Answer: Some flatworms have eyespots with light-sensitive cells that help distinguish dark and light.
+Q261 Describe the typical mode of reproduction and fertilization in flatworms.
+Answer: Most flatworms are hermaphroditic, with internal fertilisation.
+Q262 How do some free-living flatworms lay their eggs, and how do they hatch?
+Answer: Some free-living flatworms lay fertilised eggs in cocoons, which hatch into small adults.
+Q263 Describe asexual reproduction observed in some flatworms.
+Answer: Some flatworms exhibit asexual reproduction by dividing into two or more parts, each regenerating into an adult.
+Q264 Name the three classes of Platyhelminthes.
+Answer: The three classes are Turbellaria, Trematoda, and Cestoda.
+Q265 Which class contains the only free-living flatworms, and give an example.
+Answer: Turbellaria contains the only free-living flatworms, e.g. the freshwater planaria.
+Q266 What is the genus of common freshwater planaria?
+Answer: The genus is Dugesia.
+Q267 To what class do parasitic flatworms known as flukes belong?
+Answer: Flukes belong to the class Trematoda.
+Q268 What allows trematodes to resist their host's defenses?
+Answer: Trematodes have epithelial layers resistant to digestive enzymes and the immune response of their hosts.
+Q269 What features do adult trematodes lack compared to free-living flatworms?
+Answer: Adult trematodes lack an eyespot and cilia, unlike free-living flatworms.
+Q270 By what means do flukes attach to their host?
+Answer: Flukes attach to their host by means of suckers, anchors, or hooks.
+Q271 What kind of organism is the final host of a fluke almost always?
+Answer: The final host of a fluke is almost always a vertebrate.
+Q272 What organism serves as the intermediate host for fluke larvae?
+Answer: Fluke larvae occur in snails as an intermediate host.
+LIFE CYCLE OF CLONORCHIS SINENSIS (LIVER FLUKE)
+Egg (with miracidium) → ingested by snail → sporocyst → rediae → cercariae → bore into fish muscle → metacercariae in cyst → eaten by
+human → excyst in intestine → migrate to bile duct → mature adult (may live 15–30 years). Heavy infestation can cause cirrhosis and death.
+Q273 Name the important liver fluke that infects humans.
+Answer: The important liver fluke is Clonorchis sinensis.
+Q274 Where in the human body does Clonorchis sinensis live?
+Answer: Clonorchis sinensis lives in the bile passage of the liver.
+Q275 Is self-fertilisation or cross-fertilisation typical in Clonorchis sinensis?
+Answer: Clonorchis sinensis is hermaphroditic, but cross fertilisation occurs.
+
+## Page 21
+
+Q276 What kind of larva do the eggs of Clonorchis contain?
+Answer: The eggs contain a ciliated larva called the miracidium.
+Q277 What happens when miracidia are ingested by snails in water?
+Answer: Miracidia are ingested by snails and transform into a sporocyst within the snail.
+Q278 What are the elongated, non-ciliated larvae produced within the sporocyst called?
+Answer: These larvae are called rediae.
+Q279 What do rediae develop into?
+Answer: Rediae develop into tadpole-like larvae called cercariae.
+Q280 What happens when cercariae bore into fish muscle?
+Answer: Cercariae bore into the muscle of fish, lose their tail, and form metacercariae within a cyst.
+Q281 What happens when humans eat fish infected with metacercariae?
+Answer: When humans eat infected fish, the cyst dissolves in the intestine and the young fluke migrates to the bile duct and matures.
+Q282 How long may a liver fluke live within a human host?
+Answer: A liver fluke may live for 15 to 30 years.
+Q283 What can heavy infestation of the liver by flukes cause?
+Answer: Heavy infestation may cause cirrhosis and death.
+Q284 What genus of flukes causes Schistosomiasis?
+Answer: The genus is Schistosoma.
+Q285 How does Schistosoma evade the host's immune system?
+Answer: Schistosoma worms coat themselves with the host's antigens, making them immunologically invisible.
+Q286 How can Schistosomiasis be controlled?
+Answer: Control includes good sanitation and proper cooking of food.
+Q287 What organ does a tapeworm use to attach itself to its host?
+Answer: Tapeworms attach using a specialised organ called the scolex.
+Q288 How do tapeworms differ from flukes in obtaining food?
+Answer: Unlike flukes, tapeworms absorb food through their skin, rather than a digestive tract.
+Q289 What do tapeworms lack, aside from a digestive cavity?
+Answer: Tapeworms lack digestive cavities and enzymes.
+Q290 Describe the three zones into which a tapeworm's body is divided.
+Answer: The tapeworm body is divided into the scolex, neck, and proglottids.
+Q291 Describe the neck region of a tapeworm.
+Answer: The neck of a tapeworm is unsegmented.
+Q292 Where are proglottids formed in a tapeworm?
+Answer: Proglottids are formed in an actively growing zone at the base of the neck.
+Q293 What do proglottids near the end of the tapeworm body contain?
+Answer: Proglottids near the end form mature eggs.
+Q294 Where do fertilisation and zygote formation occur along the tapeworm body?
+Answer: Eggs are fertilised and zygotes form in the last segments.
+Q295 What structures does the scolex of a tapeworm bear?
+Answer: The scolex bears many suckers and also hooks.
+
+## Page 22
+
+Q296 What is each proglottid considered functionally?
+Answer: Each proglottid is a complete hermaphroditic unit.
+Q297 What is the scientific name of the beef tapeworm?
+Answer: The beef tapeworm is scientifically called Taenia saginata.
+Q298 Where does Taenia saginata occur as a juvenile?
+Answer: It occurs as a juvenile in the muscular tissue of cattle (beef).
+Q299 How long may a mature adult beef tapeworm reach?
+Answer: A mature adult beef tapeworm may reach 10 m in length or more.
+Q300 How do humans acquire beef tapeworm infection?
+Answer: Humans acquire the infection by consuming infected beef.
+Q301 What condition results from severe tapeworm infection spreading to tissues and the brain?
+Answer: This condition is called cysticercosis.
+
+## Page 23
+
+NEMATODA (ROUND WORMS)
+Q302 What is the third key transition in body plan among Bilaterians, and which worms lack it?
+Answer: The third key transition is an internal body cavity, which is absent in solid worms (acoelomates).
+Q303 What kind of skeleton does the pseudocoel serve as?
+Answer: The pseudocoel serves as a hydrostatic skeleton.
+Q304 How does the pseudocoel improve movement compared to acoelomates?
+Answer: Muscles of pseudocoelomates work against the skeleton, making movement more efficient compared to acoelomates.
+Q305 What performs the function of a circulatory system in pseudocoelomates?
+Answer: Pseudocoelomates lack a defined circulatory system; this function is performed by fluid within the pseudocoel.
+Q306 Describe the general diversity and distribution of nematodes.
+Answer: Roundworms are numerous, ubiquitous, and diverse, found in freshwater, marine, and moist soils.
+Q307 What organisms do nematodes commonly parasitize?
+Answer: Nematodes are parasites of plants and animals.
+Q308 Describe the general body symmetry and segmentation of nematodes.
+Answer: Nematodes are bilaterally symmetrical and unsegmented in body.
+Q309 What covers the nematode body, and what happens to it during growth?
+Answer: The nematode body is covered with a flexible, thick cuticle that is molted for growth.
+Q310 What structure do nematodes lack compared to some other worms, despite having longitudinal muscle?
+Answer: Nematodes have longitudinal muscle below the epidermis that pulls against the cuticle for motion, but they lack cilia.
+Q311 Where are hairlike sensory organs located in nematodes?
+Answer: Hairlike sensory organs are located near the mouth.
+Q312 What piercing organ is found in the mouth of nematodes?
+Answer: The mouth of nematodes has a piercing organ called the stylet.
+Q313 How many cells make up the body of adult C. elegans?
+Answer: C. elegans consists of exactly 959 cells.
+Q314 What makes C. elegans a uniquely useful model organism?
+Answer: C. elegans is the only animal with completely known cellular anatomy.
+Q315 What does the pseudocoel separate in the nematode body?
+Answer: The pseudocoel separates the endoderm-lined gut from the rest of the body.
+Q316 Describe the direction of food flow through the nematode digestive tract.
+Answer: The nematode digestive tract is one-way, with food entering through the mouth and leaving via the anus.
+Q317 How does food enter the nematode mouth?
+Answer: Food enters due to the sucking action of the muscular pharynx.
+Q318 What allows nematodes to conserve water and live on land?
+Answer: Nematodes have an excretory duct that permits them to conserve water and live on land.
+Q319 What cells are used for excretion in nematodes?
+Answer: Flame cells are used for excretion in nematodes.
+Q320 How are undigested materials removed from nematodes?
+Answer: Undigested materials are removed through the anus.
+
+## Page 24
+
+Q321 Describe the reproductive mode and sex distribution in nematodes.
+Answer: Reproduction in nematodes is sexual, and sexes are separate.
+Q322 Why are nematodes useful for genetic studies?
+Answer: Nematode development is simple, and adults mature within a few days with few cells, making them useful for genetic studies.
+Q323 What disease is the most serious affecting nematode-parasitized hosts, and what causes it?
+Answer: The most serious disease is Trichinosis, caused by Trichinella species.
+Q324 Where do Trichinella worms live within their host?
+Answer: Trichinella worms live in the intestine of pigs.
+Q325 What happens after Trichinella penetrate the intestinal wall?
+Answer: They migrate to muscles, forming a cyst that protects them.
+Q326 How do humans become infected with Trichinosis?
+Answer: Humans are infected by eating undercooked or raw pork infected with cysts.
+Q327 How do male and female nematodes differ from each other?
+Answer: Male and female nematodes differ in size, tail morphology, and reproductive structures.
+Q328 Which sex of nematode is generally larger?
+Answer: Female nematodes are generally larger and wider than males.
+Q329 How long can adult female nematodes grow in certain species?
+Answer: Adult females can grow up to 11 inches long in certain species.
+Q330 Describe the tail of male nematodes and its function.
+Answer: The tail of male nematodes is typically curved or bent to help them grasp the female during mating.
+Q331 Describe the tail of female nematodes.
+Answer: Female nematode tails are straight and tapered, ending in a pointed shape.
+Q332 What needle-like organs do male nematodes use to transfer sperm?
+Answer: Males possess needle-like organs called spicules, used to open the female's vulva and transfer sperm.
+Q333 What lateral extensions assist males in holding the female during copulation?
+Answer: These are called the bursa or caudal alae.
+Q334 What organs make up the female nematode reproductive system?
+Answer: The female system is composed of ovaries, oviducts, seminal receptacles, uterus, and vagina.
+NEMATODE REPRODUCTIVE TERMS
+Oviparous: females that lay eggs. Viviparous: females that give birth to live larvae. Ovoviviparous: females that lay eggs that hatch
+immediately.
+Q335 What term describes nematode females that lay eggs?
+Answer: Such females are described as oviparous.
+Q336 What term describes nematode females that give birth to live larvae?
+Answer: Such females are described as viviparous.
+Q337 What term describes nematode females whose eggs hatch immediately upon laying?
+Answer: Such females are described as ovoviviparous.
+Q338 What do female nematodes release to attract males?
+Answer: Female nematodes release pheromones to attract males, facilitating mating.
+
+## Page 25
+
+MOLLUSCA
+Q339 What significant evolutionary advance is the coelom, and what does it allow?
+Answer: The evolution of the coelom is a significant advance in animal body structure, allowing the development of complex tissues and
+organs.
+Q340 What size advantage does a coelom give animals compared to acoelomates?
+Answer: A coelom allows animals to grow to larger sizes than acoelomates.
+Q341 Which two phyla were among the earliest coelomates?
+Answer: Molluscs and Annelids were among the earliest coelomates.
+MOLLUSC SHELL STRUCTURE
+Outer horny layer: rich in protein, protects the underlying layers from erosion. Middle layer: densely packed crystals of calcium carbonate.
+Inner layer: thickens as the animal grows and is where pearls form when foreign objects lodge between the mantle and inner shell.
+Q342 What is the outer horny layer of a mollusc shell rich in?
+Answer: The outer horny layer is rich in protein.
+Q343 What does the horny outer layer protect against?
+Answer: It protects the two underlying calcium-rich layers from erosion.
+Q344 What is the middle layer of a mollusc shell composed of?
+Answer: The middle layer consists of densely packed crystals of calcium carbonate.
+Q345 What happens to the inner shell layer as the mollusc grows, and what does it contain?
+Answer: The inner shell layer, which contains pearls, thickens as the animal grows.
+Q346 How do pearls form in molluscs?
+Answer: Pearls form when a foreign object, like sand, becomes lodged between the mantle and the inner shell.
+Q347 Besides food, what other product are molluscs useful for producing?
+Answer: Molluscs are also useful for the production of jewelry.
+Q348 Give one negative impact of molluscs on human-made structures.
+Answer: Molluscs can damage boats, docks, and pilings.
+Q349 Name an invasive mollusc species.
+Answer: The zebra mussel is an example of an invasive mollusc species.
+Q350 How large is Mollusca as an animal phylum?
+Answer: Mollusca is the second largest phylum of animals.
+Q351 What kind of symmetry do molluscs display?
+Answer: Molluscs are bilaterally symmetrical.
+Q352 Where are the digestive, excretory, and reproductive organs concentrated in a mollusc?
+Answer: These organs are concentrated in the visceral mass.
+Q353 What structure always contains the visceral hump of gastropods?
+Answer: The visceral hump is always contained within the shell.
+Q354 What is the mantle, and by what other name is it known?
+Answer: A significant part of the visceral hump consists of the mantle, also called the pallial cavity.
+Q355 What is the muscular structure used for movement, attachment, or food capture in molluscs?
+Answer: Molluscs have a muscular foot.
+Q356 How do squids move?
+Answer: Squids move by squeezing water out of the mantle cavity.
+
+## Page 26
+
+Q357 Describe the mantle's location and general structure.
+Answer: The mantle is a heavy fold of tissue wrapped around the body.
+Q358 What respiratory function can the mantle serve, and what structures does it contain?
+Answer: The mantle may act as lungs or contain gills used to capture O2 from water.
+Q359 What does the mantle secrete in snails?
+Answer: In snails, the mantle secretes an outer shell for protection.
+Q360 What unique rasping tongue structure is found within the mouth of a snail?
+Answer: Within the mouth is a unique rasping tongue called the radula.
+Q361 What predatory feeding technique do some molluscs use on prey?
+Answer: Some molluscs are predators that can drill a hole into their prey.
+Q362 How do many molluscs locate their prey?
+Answer: Many molluscs locate prey using chemosensory structures.
+Q363 Describe the circulatory system typical of most molluscs.
+Answer: Most molluscs have a three-chambered heart and an open circulatory system.
+Q364 Describe the roles of the three chambers of the mollusc heart.
+Answer: Two chambers bring aerated blood from the gills, and the third pumps it to other tissues.
+Q365 Where is the coelom confined in molluscs?
+Answer: In molluscs, the coelom is confined to a small cavity around the heart.
+Q366 What are the tubular structures that gather wastes from the coelom in molluscs called?
+Answer: These are called nephridia.
+Q367 How is waste removed after nephridia discharge it into the mantle cavity?
+Answer: Waste is removed by the pumping action of the gills.
+Q368 What is the open, cilia-lined funnel of a mollusc nephridium called?
+Answer: This funnel is called the nephrostome.
+Q369 What happens to sugar, salt, and water as they pass through the nephridia walls?
+Answer: They are reabsorbed by the walls of the nephridia and returned to the body for osmotic balance.
+Q370 How do nephridia of coelomates compare in efficiency to flame cells of acoelomates?
+Answer: Nephridia are more efficient than the flame cells of acoelomates.
+Q371 What excretory advancement did molluscs pioneer among animals?
+Answer: Molluscs were among the first animals to develop an efficient excretory system.
+Q372 Are all molluscs strictly separate-sexed?
+Answer: Molluscs have distinct males and females, but a few hermaphrodites exist.
+Q373 What type of fertilization is common among hermaphroditic molluscs?
+Answer: Cross fertilization is common among hermaphroditic molluscs.
+Q374 Give an example of molluscs that change sex during their lifetime.
+Answer: Some mollusc species, such as sea slugs and oysters, change from one sex to another.
+Q375 How does fertilization differ between aquatic and terrestrial molluscs?
+Answer: Most aquatic molluscs use external fertilisation, while terrestrial gastropods use internal fertilisation.
+Q376 What is the free-swimming larval stage common to marine molluscs called?
+Answer: This larval stage is called the Trochophore, which swims by cilia.
+
+## Page 27
+
+Q377 What larval stage follows the trochophore in molluscs?
+Answer: The Veliger larva follows the trochophore stage.
+Q378 What structures does the Veliger larva begin to develop?
+Answer: The Veliger larva has the beginnings of foot, shell, and mantle.
+Q379 What benefit does the drifting of trochophore and veliger larvae provide?
+Answer: Drift of these larvae helps in mollusc dispersion.
+CLASSES OF MOLLUSCA
+Polyplacophora (Chitons): 8 overlapping plates, herbivores. Gastropoda: snails/slugs, undergo torsion, creeping foot. Bivalvia:
+clams/oysters/scallops, two hinged shells, filter feeders, no head or radula. Cephalopoda: octopuses/squids, jet propulsion, closed circulatory
+system, chromatophores.
+Q380 Describe the shape and habitat of chitons.
+Answer: Chitons are marine molluscs, oval in shape.
+Q381 How many overlapping calcareous plates do chitons have?
+Answer: Chitons have eight overlapping calcareous plates.
+Q382 How do chitons move, given their unsegmented body?
+Answer: Chitons move with a flat foot surrounded by a groove or mantle cavity.
+Q383 What is the typical feeding habit of chitons?
+Answer: Chitons are mainly herbivores.
+Q384 In what habitats are gastropods (snails and slugs) found?
+Answer: Gastropods are found in marine, freshwater, and terrestrial habitats.
+Q385 Describe the head structures of a gastropod.
+Answer: Gastropods have a creeping foot and a head with tentacles and eyes.
+Q386 What developmental process, unique to gastropods, causes their body to twist?
+Answer: This process is called torsion.
+Q387 Besides predators and herbivores, what other feeding role can gastropods play?
+Answer: Gastropods may also be scavengers.
+Q388 Where are the naked gills of nudibranchs located, unlike other gastropods?
+Answer: Nudibranchs have naked gills on their dorsal surface instead of in the mantle cavity.
+Q389 What defensive adaptation do nudibranchs derive from Cnidarians?
+Answer: Nudibranchs can extract nematocysts from Cnidarians onto the surface of their gills for defense.
+Q390 How are the two shells of a bivalve, such as clams, connected?
+Answer: Bivalves have two lateral shells hinged with a ligament.
+Q391 What does the mantle secrete in bivalves?
+Answer: In bivalves, the mantle secretes the shells and ligaments.
+Q392 What structures allow bivalves to filter water through their bodies?
+Answer: Bivalves have siphons that allow them to filter water through their body.
+Q393 Describe the gill structure of bivalves.
+Answer: Bivalve gills have filaments and blood vessels.
+Q394 What is the typical feeding lifestyle of bivalves?
+Answer: Bivalves are mainly sessile filter feeders.
+Q395 What head structures do bivalves lack?
+Answer: Bivalves lack a distinct head or radula.
+
+## Page 28
+
+Q396 Describe the shape and functions of the bivalve foot.
+Answer: Bivalves have a wedge-shaped foot adapted for creeping, burrowing, cleansing, or anchoring the organism.
+Q397 To which class do octopuses and squids belong?
+Answer: Octopuses and squids belong to class Cephalopoda.
+Q398 How are cephalopods generally described in terms of lifestyle?
+Answer: Cephalopods are active marine predators.
+Q399 How do cephalopods swim?
+Answer: Cephalopods swim by jet propulsion.
+Q400 What adaptations do cephalopod tentacular feet have for seizing prey?
+Answer: Cephalopod tentacular feet have hooks and adhesives for seizing prey.
+Q401 Which organ system is most well-developed among cephalopods compared to other molluscs?
+Answer: Cephalopods have the most well-developed nervous system among molluscs.
+Q402 Describe the visual capability of cephalopods.
+Answer: Cephalopods have elaborate eyes.
+Q403 Describe the circulatory system and shell status of most cephalopods.
+Answer: Most cephalopods have a closed circulatory system and lack external shells.
+Q404 What structures enable most cephalopods to change colour?
+Answer: Most cephalopods have chromatophores that enable them to change colour to suit their backgrounds.
+
+## Page 29
+
+ANNELIDA (SEGMENTED WORMS)
+Q405 Define segmentation as it applies to annelid body structure.
+Answer: Segmentation is a body built with repeated units from a series of similar segments.
+Q406 Which animals were the first segmented animals to evolve?
+Answer: The Annelids were the first segmented animals to evolve.
+Q407 What advantage does segmentation give in terms of body control?
+Answer: Segmentation has the advantage of controlling individual units or groups of units precisely.
+Q408 What kinds of functions may different annelid segments perform?
+Answer: Different segments may perform functions like respiration, reproduction, excretion, and nutrition.
+Q409 Are all annelids aquatic?
+Answer: Some annelids are aquatic, while others are terrestrial organisms.
+Q410 What are the internal partitions within annelid segments called?
+Answer: These internal partitions are called septa.
+Q411 What kinds of organs does each annelid segment contain?
+Answer: Each segment has excretory and locomotor organs.
+Q412 What role does fluid within each segment play in annelid movement?
+Answer: Fluid within each segment creates a hydrostatic skeleton for rigidity.
+Q413 How do muscles within each segment effect movement?
+Answer: Muscles within each segment push against the coelom to effect movement.
+Q414 Can annelid segments contract and expand together, or separately?
+Answer: Annelid segments can contract and expand independently.
+Q415 What is modified in the anterior region of annelids?
+Answer: The anterior region is modified to have sensory organs, such as light-sensitive cells and elaborate eyes with lenses.
+Q416 What does each annelid segment contain besides excretory organs?
+Answer: Each segment contains a set of excretory organs and a nerve centre.
+Q417 What two systems connect annelid segments to one another?
+Answer: Segments are connected by the circulatory and nervous systems.
+Q418 Describe the type of circulatory system found in annelids.
+Answer: Annelids have a closed circulatory system that takes blood from segment to segment.
+Q419 In what structures does blood flow in annelids?
+Answer: Blood flows within veins and enclosed arteries.
+Q420 What coordinating structure serves as the annelid brain?
+Answer: A well-developed cerebral ganglion serves interiorly as the brain, coordinating segment activities.
+Q421 What kind of nerve connects the ganglia in each segment to the brain?
+Answer: A ventral nerve connects the ganglia in each segment and the brain.
+Q422 Describe the overall path of the annelid digestive system.
+Answer: The digestive system is a tube running from mouth to anus, suspended within the coelom.
+Q423 Name the portions that make up the annelid gut.
+Answer: Portions include the pharynx, esophagus, crop, gizzard, and intestines.
+
+## Page 30
+
+Q424 How does contraction of circular muscles and coelomic fluid effect annelid segment movement?
+Answer: Contraction of circular muscles and squeezing of coelomic fluid makes a segment elongate and get thinner to effect motion.
+Q425 What returns an annelid segment to its original shape after elongation?
+Answer: Contraction of the longitudinal muscles returns the segment to shape.
+Q426 What bristle-like structures do most annelid worms use for movement?
+Answer: Most annelids have bristles called setae, used for anchoring and pulling during movement.
+Q427 Besides using setae, how else can polychaetes move?
+Answer: Polychaetes have setae but can also swim.
+Q428 How does the circulatory system of annelids compare to that of most molluscs and arthropods?
+Answer: Unlike most molluscs and arthropods, annelids have a closed circulatory system.
+Q429 How do annelids mainly carry out gas exchange, given most lack lungs and gills?
+Answer: Gas exchange in annelids is mainly via the body surface, since most lack lungs and gills.
+Q430 Describe the earthworm's blood-pumping vessels.
+Answer: Earthworms have five pulsating vessels on each side that serve as a heart for pumping blood.
+Q431 What are the ciliated, funnel-shaped excretory structures of annelids called?
+Answer: These structures are called nephridia.
+Q432 How do nephridia remove wastes collected from the coelom?
+Answer: Nephridia collect wastes and remove them from the body through the coelom by excretory tubes.
+CLASSES OF ANNELIDA
+Polychaeta: free-living marine worms (lugworms, clamworms) with parapodia, well-developed heads, external fertilization. Oligochaeta:
+earthworms, fewer/no setae, no parapodia or distinct head, hermaphroditic, cocoon fertilization. Hirudinea: leeches, mostly freshwater,
+dorsoventrally flattened, external parasites with suckers, cross fertilisation via clitellum.
+Q433 Name the class of free-living, mainly marine annelids such as lugworms and clamworms.
+Answer: This class is Polychaeta.
+Q434 In what environment do polychaetes typically live?
+Answer: Polychaetes live in tubes and burrows of sand and mud.
+Q435 Compare deposit feeding and filter feeding among polychaetes.
+Answer: Some polychaetes are deposit feeders that get food from the mud, while others are filter feeders that sieve food from the water.
+Q436 What sensory features do polychaetes have on their well-developed heads?
+Answer: Polychaetes have well-developed heads with sense organs and eyes.
+Q437 What are the paired, seta-bearing appendages used for swimming and burrowing in polychaetes called?
+Answer: These appendages are called parapodia.
+Q438 What additional function do the cilia on the polychaete epidermis serve, besides respiration?
+Answer: The cilia also aid in feeding.
+Q439 Describe the sexes and fertilization pattern in polychaetes.
+Answer: In polychaetes, sexes are separate and fertilization is external.
+Q440 Why do polychaetes produce gametes directly from germ cells?
+Answer: They produce gametes directly from germ cells because they lack permanent gonads.
+Q441 What is the larval stage that develops into an adult polychaete called?
+Answer: This larval stage is called the Trochophore larva.
+Q442 How do oligochaetes such as earthworms differ structurally from polychaetes?
+Answer: Oligochaetes have fewer or no setae, no parapodia, and no distinct head.
+
+## Page 31
+
+Q443 What passes through the straight gut of earthworms?
+Answer: Earthworms take in soil and organic materials that pass through their straight gut.
+Q444 Why do earthworms lack eyes?
+Answer: Earthworms lack eyes due to their underground lifestyle.
+Q445 Are earthworms hermaphroditic or separate-sexed, unlike polychaetes?
+Answer: Unlike polychaetes, earthworms are hermaphrodites.
+Q446 What structure secretes the mucus that binds earthworms together during mating?
+Answer: The clitellum secretes mucus that binds earthworms during mating.
+Q447 Where does fertilisation of the earthworm egg take place?
+Answer: Fertilisation takes place within the cocoon.
+Q448 To what class do leeches belong?
+Answer: Leeches belong to the class Hirudinea.
+Q449 In what habitat are most leeches found?
+Answer: Leeches are mostly freshwater, with few marine and terrestrial species.
+Q450 Describe the body shape of a leech.
+Answer: Leeches are described as dorsoventrally flattened (flattened from top to bottom).
+Q451 What reproductive structure do leeches develop, and what fertilization method do they use?
+Answer: Leeches develop a clitellum during the breeding season and use cross fertilisation.
+Q452 How does the leech coelom differ from that of other annelid classes?
+Answer: Unlike other annelid classes, the leech coelom is continuous, rather than divided by septa.
+Q453 Do leeches typically have setae?
+Answer: Leeches have no setae, except in one species.
+Q454 How are leeches used medically?
+Answer: Leeches are medically used to remove excess blood after certain surgery.
+
+## Page 32
+
+ARTHROPODA
+Q455 How is phylum Arthropoda regarded in terms of animal success?
+Answer: Phylum Arthropoda is considered the most successful phylum of animals.
+Q456 What are fused segments forming functional groups in arthropods called?
+Answer: These fused segments are called tagmata.
+Q457 What is the process of fusing different segments into one unit called?
+Answer: This process is called Tagmatisation.
+Q458 Into what three main regions is the arthropod body divided?
+Answer: The arthropod body is mainly divided into head, thorax, and abdomen.
+Q459 Describe the nature of arthropod appendages.
+Answer: Arthropod appendages are jointed.
+Q460 Give examples of how individual arthropod appendages may be modified.
+Answer: Appendages may be modified into antennae for sensing, mouthparts for chewing, or legs for walking.
+Q461 What two materials make up the arthropod exoskeleton?
+Answer: The exoskeleton is made of chitin and protein.
+Q462 What does the exoskeleton provide a place of attachment for?
+Answer: The exoskeleton provides a place of attachment for muscles.
+Q463 Why are most arthropods relatively small in size?
+Answer: Because the exoskeleton must be thick enough to bear muscles, most arthropods are relatively small in size.
+Q464 Besides protecting against predators and injury, what else does the exoskeleton prevent?
+Answer: The exoskeleton also protects arthropods from water loss.
+Q465 What problem do terrestrial arthropods suffer from due to their exoskeleton?
+Answer: Terrestrial arthropods suffer from temperature variation.
+Q466 What is the shedding of the outer skeleton in arthropods called?
+Answer: This process is called molting, or ecdysis.
+Q467 What controls molting in arthropods?
+Answer: Molting is controlled by hormones.
+Q468 Why do arthropods hide during molting?
+Answer: During molting, arthropods hide due to increased vulnerability.
+ARTHROPOD EYES
+Compound eyes are made of independent units called ommatidia, each covered with a lens and linked to a light-sensitive core called the
+rhabdom. Apposition eyes are found mostly in day-active insects (bees, butterflies); superposition eyes are found mostly in night-active insects
+(moths). Ocelli are simple, single-lens eyes found in other arthropod groups, used to distinguish light from darkness.
+Q469 What are the independent visual units of the arthropod compound eye called?
+Answer: These units are called ommatidia.
+Q470 What structure is each ommatidium linked to internally?
+Answer: Each ommatidium is covered with a lens and linked to a light-sensitive central core called the rhabdom.
+Q471 What type of compound eyes are found mostly in day-active insects like bees and butterflies?
+Answer: These are called apposition eyes.
+Q472 What type of compound eyes are found mostly in night-active insects like moths?
+Answer: These are called superposition eyes.
+
+## Page 33
+
+Q473 What are the simple, single-lens eyes seen in other arthropod groups called?
+Answer: These are called ocelli.
+Q474 What is the function of ocelli?
+Answer: Ocelli function to separate light from darkness.
+Q475 Describe the type of circulatory system found in arthropods.
+Answer: Arthropods have an open circulatory system.
+Q476 Where does blood flow within arthropods?
+Answer: Blood flows through cavities between internal organs.
+Q477 Where is the arthropod heart located, and what shape does it have?
+Answer: The longitudinal, tube-like heart runs near the dorsal surface of the thorax and abdomen.
+Q478 What happens when the arthropod heart contracts?
+Answer: Contraction of the heart makes blood flow toward the head region.
+Q479 How does blood return to the arthropod heart after it relaxes?
+Answer: Relaxation of the heart returns blood to it via valves.
+Q480 Describe the arrangement of the arthropod nervous system's ganglia.
+Answer: Arthropods have a double chain of segmented ganglia running ventrally.
+Q481 How is the arthropod brain formed?
+Answer: Arthropods have three fused pairs of ganglia forming the brain interiorly.
+Q482 Can arthropods perform basic activities without the brain?
+Answer: Yes, much of arthropod activity, such as movement and feeding, is controlled by the ventral ganglia even without the brain.
+Q483 Which system do terrestrial insects rely on more than the circulatory system for O2 delivery?
+Answer: Terrestrial insects and other Uniramia depend more on the respiratory system than the circulatory system to deliver O2 to
+tissues.
+Q484 What system do insects use for respiration?
+Answer: Insects use the tracheal system for respiration.
+Q485 Into what smaller structures does the trachea branch to distribute oxygen?
+Answer: The trachea branches into small tracheoles that distribute O2 to parts of the body.
+Q486 What are the external holes through which air enters the trachea called?
+Answer: These are called spiracles, which have control valves.
+Q487 What key adaptation for land invasion involves the closing of the spiracle?
+Answer: Closing of the spiracle to control water loss was a key adaptation to land invasion.
+Q488 What additionally helps increase gas flow in and out of the trachea in some insects?
+Answer: Muscle contraction also helps increase gas flow in and out of the trachea.
+Q489 What structures do many spiders use for respiration, contained within a chamber?
+Answer: Many spiders use leaflike plates within a chamber called book lungs.
+Q490 Why are book lungs especially helpful, in terms of surface area?
+Answer: Book lungs help increase the surface area for respiration, especially in aquatic organisms.
+Q491 Can book lungs operate together with another respiratory structure?
+Answer: Book lungs may operate alongside the trachea.
+Q492 What structures do aquatic insects use for respiration?
+Answer: Aquatic insects use a variety of gills for respiration.
+
+## Page 34
+
+Q493 What are the main excretory organs in arthropods?
+Answer: The main excretory organs are the Malpighian tubules.
+Q494 From what part of the digestive tract do Malpighian tubules project?
+Answer: Malpighian tubules are slender projections from the digestive tract at the mid or hind gut.
+Q495 What happens as fluid passes through the Malpighian tubules?
+Answer: Fluid passes through the tubules to and from the blood, where they are bathed.
+Q496 What nitrogenous waste is eliminated via Malpighian tubules?
+Answer: Nitrogenous wastes are precipitated as uric acid (guanine) and eliminated.
+Q497 What happens to water and salt in the hind gut and rectum?
+Answer: More water and salt are reabsorbed by the hind gut and rectum for reuse.
+Q498 How did Malpighian tubules facilitate land invasion by arthropods?
+Answer: Malpighian tubules facilitated land invasion by reabsorbing water.
+CLASSES OF ARTHROPODA
+Arachnida (spiders), Merostomata (horseshoe crabs), Pycnogonida (sea spiders), Crustacea (copepods, crabs), Chilopoda (centipedes),
+Diplopoda (millipedes), Insecta (insects).
+Q499 Name the arthropod class that includes spiders.
+Answer: This class is Arachnida.
+Q500 Name the arthropod class that includes horseshoe crabs.
+Answer: This class is Merostomata.
+Q501 Name the arthropod class that includes sea spiders.
+Answer: This class is Pycnogonida.
+Q502 Name the arthropod class that includes copepods and crabs.
+Answer: This class is Crustacea.
+Q503 Name the arthropod class that includes centipedes.
+Answer: This class is Chilopoda.
+Q504 Name the arthropod class that includes millipedes.
+Answer: This class is Diplopoda.
+Q505 Name the arthropod class that includes insects.
+Answer: This class is Insecta.
+
+## Page 35
+
+CHORDATA — GENERAL FEATURES
+Q506 What groups make up phylum Chordata besides the vertebrates?
+Answer: Phylum Chordata comprises the vertebrates together with the sea squirts and lancelets.
+Q507 What group of animals are the closest relatives of chordates in the animal kingdom?
+Answer: Chordates are deuterostome coelomates, with echinoderms as their closest relations.
+Q508 Name three key characteristics used to define chordates.
+Answer: Chordates are characterized by a notochord, jointed appendages, and segmentation.
+Q509 Where is the hollow nerve cord located in chordates?
+Answer: The hollow nerve cord is located beneath the dorsal surface.
+Q510 What does the hollow nerve cord differentiate into in vertebrates?
+Answer: In vertebrates, the hollow nerve cord differentiates into the brain and spinal cord.
+Q511 What is the flexible rod present in chordates called?
+Answer: This flexible rod is called the notochord.
+Q512 Where and when does the notochord form during development?
+Answer: The notochord forms on the dorsal side of the primitive gut in the early embryo.
+Q513 Where is the notochord located relative to the nerve cord?
+Answer: The notochord is located below the nerve cord.
+Q514 What structure may displace the notochord for life in vertebrates?
+Answer: In vertebrates, the notochord may be displaced for life by the vertebral column.
+Q515 What structures connect the pharynx in all vertebrate embryos?
+Answer: Pharyngeal pouches connect the pharynx and are present in all vertebrate embryos.
+Q516 What do pharyngeal pouches provide evidence of?
+Answer: Pharyngeal pouches provide evidence of aquatic ancestry.
+Q517 What do pharyngeal pouches become in animals with gills?
+Answer: Pharyngeal pouches become slits in animals with gills.
+Q518 What single pair of pharyngeal pouches persists in adult humans, and what does it become?
+Answer: In adult humans, pharyngeal pouches are lost except for one pair, which becomes the Eustachian tube.
+Q519 What does the Eustachian tube connect?
+Answer: The Eustachian tube is a narrow passage connecting the pharynx to the middle ear cavity.
+Q520 What function does the Eustachian tube serve?
+Answer: The Eustachian tube permits equalization of pressure on each side of the eardrum.
+Q521 What is the tail extending beyond the anus in chordates called?
+Answer: This tail is called the postanal tail.
+Q522 At what stage is the postanal tail clearly seen in chordates?
+Answer: The postanal tail is clearly seen at the embryonic stage.
+Q523 To what subphylum do non-vertebrate tunicate chordates belong?
+Answer: Non-vertebrate tunicate chordates belong to subphylum Urochordata.
+Q524 Describe the habitat and adult body form of tunicates.
+Answer: Tunicates are mainly marine, with sessile and colonial adults.
+
+## Page 36
+
+Q525 Which life stage of a tunicate possesses a notochord and nerve cord?
+Answer: Only the larva has a notochord and nerve cord.
+Q526 Is segmentation present in adult tunicates?
+Answer: There is no segmentation in adult tunicates.
+Q527 What role do cilia play in the tunicate pharynx?
+Answer: The tunicate pharynx has plenty of cilia that aid in filter feeding.
+Q528 What traps small food particles in tunicates?
+Answer: Small food particles are trapped in mucous secreted by the endostyle.
+Q529 What does the larva of a tunicate resemble, and what does it demonstrate?
+Answer: The larva resembles a tadpole and shows basic chordate features.
+Q530 What tough sac do tunicates secrete, and what is it made of?
+Answer: Tunicates secrete a tough sac called the tunic, made of cellulose.
+Q531 Why is it difficult to discern the evolutionary relationship of adult tunicates?
+Answer: The tunic covers the animal's body, making it difficult to discern their evolutionary relationship at the adult stage.
+Q532 To what subphylum do lancelets belong?
+Answer: Lancelets belong to subphylum Cephalochordata.
+Q533 Describe the general body form and habitat of lancelets.
+Answer: Lancelets are scaleless, fishlike, marine chordates.
+Q534 To what genus do most lancelets belong, and what was its former name?
+Answer: Lancelets mostly belong to the genus Branchiostoma, formerly Amphioxus.
+Q535 How long does the notochord persist along the dorsal nerve cord in lancelets?
+Answer: In lancelets, the notochord runs the length of the dorsal nerve cord up till adult life.
+Q536 How do lancelets typically position themselves in their habitat?
+Answer: Lancelets are mostly buried in muddy sand with their anterior part protruding.
+Q537 Describe the muscle arrangement in lancelets.
+Answer: Lancelet muscles show a series of discrete blocks.
+Q538 What structures do lancelets possess many of, related to respiration and feeding?
+Answer: Lancelets have many pharyngeal slits.
+Q539 Describe the lancelet's skin.
+Answer: Lancelet skin is one cell layer thick and lacks pigments.
+Q540 How do lancelets feed?
+Answer: Lancelets feed by ciliary action.
+Q541 What adaptation do the gill slits in lancelets provide?
+Answer: Gill slits provide an exit for water, an adaptation for filter feeding.
+Q542 What structures does the oral hood of lancelets bear, and where do they project?
+Answer: The oral hood bears tentacles that project beyond the mouth.
+Q543 What is the distinctive excretory feature of lancelets called?
+Answer: This distinctive excretory feature is called solenocytes.
+Q544 What distinguishes vertebrates as chordates?
+Answer: Vertebrates are chordates with a distinct vertebral column and spinal cord.
+
+## Page 37
+
+Q545 How do vertebrates differ from tunicates and lancelets besides the vertebral column?
+Answer: Vertebrates differ mainly in the vertebral column and head.
+Q546 What replaces the notochord in vertebrates, and what does it protect?
+Answer: In vertebrates, the notochord is replaced by a series of bones called the vertebral column, protecting the dorsal nerve cord.
+Q547 How are vertebrates described due to their well-differentiated head, skull, and brain?
+Answer: Vertebrates are described as craniate chordates.
+Q548 What transient embryonic structure develops on the crest of the neural tube in vertebrates?
+Answer: This structure is called the Neural Crest.
+Q549 What does the neural crest give rise to, in terms of the nervous system?
+Answer: The neural crest gives rise to most of the peripheral nervous system.
+Q550 Besides the peripheral nervous system, what other structures arise from neural crest cells?
+Answer: Neural crest cells also give rise to smooth muscle cells of the cardiovascular system, pigment cells in the skin, craniofacial
+bones, cartilage, and connective tissue.
+Q551 What organs in vertebrates differ from those of other chordates?
+Answer: Organs such as the liver, kidney, and endocrine glands differ from those of other chordates.
+Q552 What is the vertebrate endoskeleton mostly made of?
+Answer: The vertebrate endoskeleton is mostly made of cartilage or bone.
+Q553 What does a strong endoskeleton make possible?
+Answer: A strong endoskeleton makes possible great size and extraordinary power of movement.
+Q554 Which organ forms first in all chordates, followed by which structure?
+Answer: In all chordates, the first organ to form is the notochord, followed by the dorsal nerve cord.
+STAGES OF VERTEBRATE DEVELOPMENT
+Fertilization (fusion of haploid gametes) → Cleavage (division of zygote into many cells) → Gastrulation (formation of primary germ layers) →
+Neurulation (formation of notochord and dorsal nerve cord) → Neural Crest stage (gives rise to diverse structures) → Organogenesis
+(formation of body organs from germ layers).
+Q555 What stage of vertebrate development involves fusion of haploid gametes?
+Answer: This stage is called Fertilization.
+Q556 What stage involves division of the zygote into many cells?
+Answer: This stage is called Cleavage.
+Q557 What is the formation of the primary germ layers called?
+Answer: This process is called Gastrulation.
+Q558 What is the formation of the notochord and dorsal nerve cord called?
+Answer: This process is called Neurulation.
+Q559 At what stage do neural crest cells give rise to different vertebrate structures?
+Answer: This is called the Neural Crest stage.
+Q560 What is the formation of body organs from the three germ layers called?
+Answer: This process is called Organogenesis.
+Q561 In what environments are vertebrates found?
+Answer: Vertebrates are found on land, in air, and in water.
+Q562 How many classes of vertebrates exist in total?
+Answer: Eight classes of vertebrates exist in total.
+
+## Page 38
+
+Q563 How are the eight vertebrate classes divided between fish and land-dwelling tetrapods?
+Answer: Of the eight classes, four are fishes and four are land-dwelling tetrapods.
+Q564 Which vertebrates were the first to appear?
+Answer: Fishes were the first vertebrates to appear.
+
+## Page 39
+
+FISHES
+Q565 Where are fish gills located?
+Answer: Fish gills are located at the back of the pharynx.
+Q566 What are fish gills made of, and why?
+Answer: Fish gills are made of filaments rich in blood vessels, for extraction of dissolved oxygen.
+Q567 In what direction does water flow relative to blood flow across fish gills?
+Answer: Water flows via the mouth to the gills in a direction opposite to the flow of blood.
+Q568 What is the fish vertebral column made of?
+Answer: Fish have a vertebral column made of bone or cartilage.
+Q569 What encases the fish brain?
+Answer: In fish, the brain is fully encased by the cranium.
+Q570 Describe the pattern of blood circulation in fish.
+Answer: Fish have a single loop blood circulation: heart, gills, body, and back to the heart.
+Q571 How does the fish heart pump blood?
+Answer: The fish heart is like a muscular tube pump that contracts in sequence.
+Q572 What nutritional deficiency do fish have regarding amino acids?
+Answer: Fish are unable to synthesize aromatic amino acids.
+BONY FISH ADAPTATIONS
+Success attributed to: swim bladder (buoyancy control via gas-filled sac), lateral lines (sensory organs detecting water movement), scales, and
+gill covers/fins.
+Q573 To what features is the success of bony fishes attributed?
+Answer: Their success is attributed to the swim bladder, lateral lines, scales, and gill cover/fins.
+Q574 What does the swim bladder allow fish to do, despite having bones heavier than cartilage?
+Answer: The swim bladder allows fish to be buoyant irrespective of bones heavier than cartilage.
+Q575 Describe the swim bladder and its regulatory function.
+Answer: The swim bladder is a gas-filled sac that allows fish to regulate buoyant density and suspend at any depth effortlessly.
+Q576 What gases fill the swim bladder through gas exchange?
+Answer: Gas exchange fills the swim bladder with O2 and N2 from the blood.
+Q577 In which group of fishes are lateral lines fully developed?
+Answer: Lateral lines are fully developed in bony fishes.
+Q578 Describe the structure and location of lateral lines.
+Answer: Lateral lines are a series of sensory organs projecting into a canal beneath the skin surface along the body length.
+Q579 What structures in the fish mouth help capture prey?
+Answer: The mouth has teeth to capture prey.
+Q580 What is the fish throat cavity called?
+Answer: The fish throat cavity is called the pharynx.
+Q581 What does the fish stomach secrete?
+Answer: The fish stomach secretes digestive enzymes.
+Q582 Where does most digestion and absorption take place in fish?
+Answer: Digestion and absorption mainly take place in the small intestine.
+
+## Page 40
+
+Q583 Where is bile from the fish liver stored?
+Answer: Bile secreted by the liver is stored in the gall bladder.
+Q584 What other organ in fish also secretes digestive enzymes besides the stomach?
+Answer: The pancreas also secretes digestive enzymes.
+Q585 How do undigested materials exit the fish digestive system?
+Answer: Undigested materials exit via the anus.
+Q586 What waste products does the fish circulatory system remove, besides CO2?
+Answer: The circulatory system removes metabolic wastes such as CO2 and NH3.
+Q587 What does the large surface area of fish gills enable?
+Answer: The large surface area enables efficient and rapid gas exchange.
+Q588 What does the fish nervous system include, besides the brain?
+Answer: The nervous system includes the brain and the spinal cord.
+Q589 What do spinal nerves in fish connect?
+Answer: Spinal nerves connect the spinal cord with internal organs and muscles.
+Q590 What organs produce eggs and sperm cells in fish reproduction?
+Answer: Eggs and sperm are produced by the ovaries and testes respectively.
+Q591 What is the predominant mode of fertilization in fish?
+Answer: Fertilization in fish is mainly external.
+Q592 Do all fish lay eggs?
+Answer: No, some fish may bear young ones alive instead of laying eggs.
+CLASSES OF FISH
+Myxini (jawless fish, e.g. hagfish), Cephalaspidomorphi (lampreys), Chondrichthyes (cartilaginous fish: sharks, skates, rays), Osteichthyes
+(dominant class of bony fishes).
+Q593 To what class do jawless fish, such as hagfish, belong?
+Answer: Jawless fish belong to class Myxini.
+Q594 To what class do lampreys belong?
+Answer: Lampreys belong to class Cephalaspidomorphi.
+Q595 To what class do cartilaginous fish such as sharks, skates, and rays belong?
+Answer: Cartilaginous fish belong to class Chondrichthyes.
+Q596 What is the dominant class of bony fishes?
+Answer: The dominant class of bony fishes is Osteichthyes.
+Q597 Name the four classes of tetrapods.
+Answer: The four classes of tetrapods are Amphibia, Reptilia, Aves, and Mammalia.
+
+## Page 41
+
+AMPHIBIANS
+Q598 From what group of animals are amphibians descended?
+Answer: Amphibians are descendants of fishes.
+Q599 What is the change from aquatic larval form to terrestrial adult in amphibians called?
+Answer: This change is called metamorphosis.
+Q600 Describe the texture of amphibian skin, and what it lacks.
+Answer: Amphibian skin is moist and thin, with no scales.
+Q601 Describe amphibian feet, where present.
+Answer: Amphibian feet, if present, have no claws but are webbed.
+Q602 What structures do most amphibians use for respiration?
+Answer: Most amphibians use gills, lungs, and skin for respiration.
+Q603 Where are amphibian eggs usually laid, given they lack shells or membranes?
+Answer: Amphibian eggs lack multicellular membranes or shells and are usually laid in moist places.
+Q604 What is the predominant mode of fertilization in amphibians?
+Answer: Fertilization in amphibians is commonly external.
+Q605 Which amphibian group lacks legs, unlike most amphibians?
+Answer: Amphibian legs enable adaptation to land, except in caecilians, which lack them.
+Q606 What is respiration through amphibian skin, supplementing lung use, called?
+Answer: This is called cutaneous respiration.
+Q607 What limitation do most amphibian lungs have?
+Answer: Most amphibians have lungs but with poorly developed internal surface area.
+Q608 What veins improve blood pumping to the heart and tissues in amphibians?
+Answer: Pulmonary veins improve pumping of blood to the heart and further to the tissues.
+Q609 Describe the amphibian heart's ability to separate blood types.
+Answer: Amphibians have a partially divided heart that prevents mixing of aerated and non-aerated blood, though not well demarcated.
+Q610 Describe the chamber structure of the amphibian heart.
+Answer: Amphibians have a three-chambered heart with two atria and one ventricle.
+Q611 How is mixing of oxygenated and deoxygenated blood minimized in the amphibian heart?
+Answer: Mixing is minimized due to the timing of contractions between the atria.
+Q612 What is the amphibian circulatory arrangement called?
+Answer: This arrangement is called an incomplete double circulatory system.
+Q613 Into what two separate loops is amphibian circulation divided?
+Answer: Circulation is divided into pulmonary and systemic loops.
+Q614 What does pulmonary circulation carry, and where?
+Answer: Pulmonary circulation takes deoxygenated blood from the heart to the lungs.
+Q615 What does systemic circulation carry, and what does it return?
+Answer: Systemic circulation takes oxygenated blood from the heart to muscles and other organs and brings deoxygenated blood back
+to the heart.
+Q616 How does the amphibian double-loop circulation compare to that of bony fish?
+Answer: The amphibian double-loop circulation is a significant improvement over the single loop of bony fish.
+
+## Page 42
+
+Q617 How do larval and adult amphibians differ in respiration?
+Answer: Larval amphibians use gills for respiration, while adults use both pulmonary and cutaneous respiration.
+Q618 What is the typical diet of most amphibians?
+Answer: Most amphibians are carnivores, feeding on arthropods, fish, and others.
+Q619 List the organs of the amphibian digestive system.
+Answer: The digestive system includes the mouth, pharynx, esophagus, stomach, liver, gall bladder, small intestine, large intestine,
+cloaca, and anus.
+Q620 What is the main excretory organ in amphibians?
+Answer: The main excretory organ is the kidney.
+Q621 How does nitrogenous waste excretion differ between larval and adult amphibians?
+Answer: Larval amphibians mostly excrete ammonia (NH3), while adults convert it to urea to help conserve water.
+Q622 How does the size of an amphibian brain compare to that of a similarly-sized fish?
+Answer: An amphibian brain is about the same size as that of a similar-sized fish.
+Q623 What sense organs do larval amphibians also use?
+Answer: Larval amphibians also use lateral lines as sense organs.
+Q624 What cells fertilize egg cells in amphibian reproduction?
+Answer: Sperm cells fertilize egg cells in amphibian reproduction.
+Q625 Where does fertilization of amphibian eggs typically occur?
+Answer: Amphibian eggs are fertilized externally.
+Q626 What do fertilized amphibian eggs develop into, in sequence?
+Answer: Fertilized eggs develop into tadpoles and then into adults.
+Q627 During which season does amphibian breeding typically occur?
+Answer: Amphibian breeding occurs during the wet season.
+Q628 What behavior, besides mating itself, is also seen in amphibians as part of reproduction?
+Answer: Courtship is also seen in amphibians as part of reproduction.
+ORDERS OF AMPHIBIA
+Anura: frogs and toads, tailless. Urodela (Caudata): salamanders, elongated bodies with long tails. Apoda (Gymnophiona): caecilians,
+burrowing, legless, worm-like.
+Q629 Name the three main orders of amphibians.
+Answer: The three main orders are Anura, Urodela (Caudata), and Apoda (Gymnophiona).
+Q630 To which order do frogs and toads without tails belong?
+Answer: Frogs and toads belong to the order Anura.
+Q631 To which order do salamanders with elongated bodies and long tails belong?
+Answer: Salamanders belong to the order Urodela (Caudata).
+Q632 To which order do burrowing, legless, worm-like amphibians belong?
+Answer: These amphibians belong to the order Apoda (Gymnophiona).
+
+## Page 43
+
+APPENDIX A — Visual Classification Trees
+Use these branching trees to see how each group fits into the bigger picture — a very common source of "classify/place this organism" exam
+questions.
+Animal Kingdom — Body Plan Overview
+Protista — Major Groups
+Body Cavity Evolution (Complexity Ladder)
+
+## Page 44
+
+Classes of Cnidaria Classes of Platyhelminthes
+Classes of Mollusca Classes of Annelida
+
+## Page 45
+
+Classes of Arthropoda
+Chordata — Subphyla & Vertebrate Classes
+
+## Page 46
+
+APPENDIX B — Plasmodium (Malaria) Life Cycle Flow
+APPENDIX C — Phylum Comparison Chart
+Phylum Symmetry Body Cavity Nervous System Respiration
+Porifera None (asymmetrical) None None None
+Cnidaria Radial None (gut cavity only) None (nerve net only) Diffusion
+Platyhelminthes Bilateral None (acoelomate) Nerve net / nerve cords Diffusion
+Nematoda Bilateral Pseudocoelomate Simple nerve cords Diffusion / cuticle
+Mollusca Bilateral Coelomate (reduced) Ganglia + nerve cords Gills / mantle
+Annelida Bilateral Coelomate (segmented) Cerebral ganglion + ventral nerve Body surface
+Arthropoda Bilateral Coelomate (reduced) Brain + ventral ganglia chain Trachea / gills / book lungs
+Chordata Bilateral Coelomate Dorsal hollow nerve cord + brain Gills / lungs / skin
+
+## Page 47
+
+APPENDIX D — Key Names & Definitions Glossary
+The most exam-likely terms across every topic in this guide — quiz yourself by covering the right-hand column.
+CILIOPHORA & APICOMPLEXA
+Pellicle Tough but flexible outer covering of ciliates that maintains cell shape.
+Contractile vacuole Organelle that regulates water balance by expelling excess water.
+Trichocysts Threadlike defensive structures beneath the pellicle of Paramecium.
+Conjugation Sexual reproduction process in Paramecium involving exchange of micronuclei between two cells.
+Macronucleus Nucleus with multiple genome copies that handles routine cell functions (e.g. mRNA production).
+Micronucleus Diploid nucleus involved in genetic recombination and sexual reproduction.
+Apical complex Unique arrangement of organelles (rhoptries, micronemes, conoid) at one end of Apicomplexans, used for host
+invasion.
+Sporozoite Infective spore stage of Plasmodium injected by mosquitoes into humans.
+Merozoite Stage of Plasmodium released from liver cells that invades red blood cells.
+Gametocyte Plasmodium stage that produces gametes, but only inside the mosquito.
+PROTISTA & SPONGES
+Cyst Dormant form of a protist cell with a resistant outer covering, used to survive harsh conditions.
+Phagotroph Heterotrophic protist that ingests visible food particles (holozoic feeder).
+Osmotroph Heterotrophic protist that absorbs food in soluble form (saprozoic feeder).
+Schizogony Multiple fission preceded by several nuclear divisions, producing several individuals at once.
+Choanocyte Collar cell lining the sponge body cavity; its flagellum draws water through the sponge.
+Mesohyl Gelatinous, protein-rich middle layer of a sponge that acts as an endoskeleton.
+Osculum Large opening through which water and waste leave a sponge.
+Spicule / Spongin Skeletal materials (calcium carbonate needles / protein fibres) that give rigidity to sponges.
+CNIDARIA & PLATYHELMINTHES
+Nematocyst Stinging, thread-like structure within a cnidocyte, used for prey capture and defense.
+Polyp Sessile, cylindrical Cnidarian body form, mouth facing away from the substrate.
+Medusa Free-swimming, umbrella-shaped Cnidarian body form, mouth facing downward.
+Mesoglea Gelatinous layer containing muscle, found between ectoderm and endoderm.
+Planula Free-swimming, ciliated larval form of Cnidarians.
+Acoelomate Animal lacking a body cavity (e.g. flatworms); body is solid except for the gut.
+Flame cell Ciliated excretory cell of flatworms that moves water and waste into excretory tubules.
+Scolex Attachment organ (with suckers/hooks) at the head of a tapeworm.
+Proglottid Segment of a tapeworm body containing reproductive organs; forms near the neck and matures with eggs toward
+the tail.
+Miracidium / Cercaria Larval stages of a liver fluke: miracidium (ciliated, hatches in water) and cercaria (tadpole-like, infects fish).
+NEMATODA, MOLLUSCA & ANNELIDA
+Pseudocoelomate Animal with a false body cavity (not fully lined by mesoderm), e.g. roundworms.
+Cuticle Flexible, thick outer covering of nematodes, molted for growth.
+Coelom True, mesoderm-lined body cavity allowing complex organ development; found in molluscs, annelids, arthropods,
+chordates.
+Radula Rasping, tooth-covered tongue-like structure used for feeding in most molluscs.
+Mantle Heavy fold of tissue wrapped around a mollusc's body that secretes the shell.
+Nephridia Tubular excretory structures found in molluscs and annelids that filter coelomic fluid.
+Trochophore Free-swimming, ciliated larval stage common to marine molluscs and polychaete annelids.
+Segmentation (Metamerism) Body plan built from repeated similar segments, first seen in annelids.
+
+## Page 48
+
+Setae Bristle-like structures used by annelids for anchoring and movement.
+Clitellum Reproductive structure in earthworms and leeches that secretes mucus for mating/cocoon formation.
+ARTHROPODA
+Exoskeleton Rigid external covering made of chitin and protein that supports and protects arthropods.
+Ecdysis (Molting) Shedding of the exoskeleton to allow growth, controlled by hormones.
+Tagmatisation Fusion of body segments into functional units (tagmata) such as head, thorax, abdomen.
+Ommatidia Individual visual units making up an arthropod's compound eye.
+Spiracles External openings that allow air into the tracheal respiratory system of insects.
+Malpighian tubules Main excretory organs of arthropods; remove nitrogenous waste as uric acid.
+Book lungs Leaflike respiratory structures used by many spiders, increasing surface area for gas exchange.
+CHORDATA, FISH & AMPHIBIANS
+Notochord Flexible dorsal supporting rod present in all chordate embryos; replaced by the vertebral column in vertebrates.
+Pharyngeal pouches Paired embryonic structures connecting to the pharynx, evidence of chordates' aquatic ancestry.
+Postanal tail Tail extending beyond the anus, a defining chordate feature seen clearly at the embryonic stage.
+Neural crest Transient embryonic cell population giving rise to the peripheral nervous system, pigment cells, and craniofacial
+cartilage/bone.
+Swim bladder Gas-filled sac in bony fish used to regulate buoyancy at any depth.
+Lateral line Sensory organ system in fish (and larval amphibians) that detects water movement and pressure changes.
+Cutaneous respiration Gas exchange occurring through the moist skin, important in amphibians.
+Incomplete double circulation Amphibian circulatory arrangement with separate pulmonary and systemic loops but incomplete separation of
+oxygenated/deoxygenated blood.
+Metamorphosis Transformation from an aquatic larval form (tadpole) to a terrestrial adult in amphibians.
+Tetrapod Four-limbed vertebrate; the four tetrapod classes are Amphibia, Reptilia, Aves, and Mammalia.
+
+---
+
+<!-- 100-level/2-second-semester/BIO 102 - General Biology II/Past Questions/Biology Exam. Subjectivedocx.md -->
+## Biology Exam: Short-Answer Subjective Questions and Answers
+
+> Source: `Biology Exam. Subjectivedocx.docx` · 12 sections · text 12 · OCR 0
+
+
+## Section 1
+
+Biology Exam: Short-Answer Subjective Questions and Answers
+Pteridophytes (BL 8 PTERIDOPHYTES NEW.pptx)
+Question: Why is the sporophyte stage more dominant than the gametophyte in pteridophytes? Answer: The sporophyte stage is more dominant because it is larger, longer-lived, and independent, while the gametophyte (prothallus) is small and short-lived, relying on the sporophyte for reproduction.
+Question: Name one advancement of pteridophytes over bryophytes and explain its significance. Answer: Pteridophytes have vascular bundles, which allow efficient transport of water and nutrients, enabling them to grow taller and adapt better to terrestrial environments than bryophytes.
+Question: How does the prothallus function in the reproduction of Nephrolepis? Answer: The prothallus is the gametophyte stage that produces antheridia and archegonia, where male and female gametes are formed, leading to fertilization and the growth of a new sporophyte.
+Question: What is the role of the strobilus in Selaginella’s reproductive cycle? Answer: The strobilus is a cone-like structure that contains sporangia, which produce microspores and megaspores, initiating the gametophyte phase of Selaginella’s life cycle.
+Question: How does heterospory in Selaginella represent an advancement over Nephrolepis? Answer: Heterospory in Selaginella produces distinct microspores and megaspores, leading to specialized male and female gametophytes, which is more advanced than the homospory in Nephrolepis, as it enhances reproductive efficiency.
+Question: What is the significance of vascular bundles in pteridophytes? Answer: Vascular bundles enable efficient water and nutrient transport, allowing pteridophytes to grow larger and support complex structures compared to non-vascular bryophytes.
+Question: How do rhizomes contribute to the perennial nature of Nephrolepis? Answer: Rhizomes are underground stems that store nutrients and produce new leaves annually, enabling Nephrolepis to survive as a perennial plant.
+Question: What is the function of the sorus in Nephrolepis? Answer: The sorus, located on the adaxial leaf surface, contains sporangia that produce spores, which are released to initiate the gametophyte phase.
+Question: Why is Selaginella considered more advanced than Nephrolepis in reproduction? Answer: Selaginella’s heterosporous reproduction, with separate microspores and megaspores, allows for specialized gametophytes, improving reproductive success compared to Nephrolepis’s homospory.
+Question: How does the gametophyte of Selaginella depend on the sporophyte? Answer: In Selaginella, the gametophyte starts developing within the sporangium of the sporophyte, relying on it for nutrients until it matures outside.
+Spermatophytes (BL 5-Spermatophytes.pptx)
+Question: What is the key difference between gymnosperm and angiosperm seeds? Answer: Gymnosperm seeds are naked and not enclosed in an ovary, while angiosperm seeds are protected within an ovary that develops into a fruit.
+Question: Briefly explain the significance of double fertilization in angiosperms. Answer: Double fertilization in angiosperms results in the formation of a zygote and endosperm, providing a nutritive tissue that supports embryo development.
+
+## Section 2
+
+Question: How do needle leaves in Pinus aid in its adaptation to terrestrial environments? Answer: Needle leaves are narrow, waterproof, and reduce transpiration, helping Pinus conserve water in dry terrestrial environments.
+Question: What is one evolutionary advancement of angiosperm flowers over gymnosperm cones? Answer: Angiosperm flowers attract pollinators like insects, enhancing pollination efficiency compared to the wind-pollinated cones of gymnosperms.
+Question: How does the endosperm in angiosperms differ from the reproductive strategy in gymnosperms? Answer: Angiosperms form endosperm through double fertilization to nourish the embryo, while gymnosperms rely on female gametophyte tissue for embryo nutrition.
+Question: Why are scaly leaves in Pinus considered an adaptation to land? Answer: Scaly leaves reduce water loss by minimizing surface area, aiding Pinus in surviving dry terrestrial conditions.
+Question: What role does the carpel play in angiosperm reproduction? Answer: The carpel, consisting of stigma, style, and ovary, facilitates pollination and protects the ovule, which develops into a seed after fertilization.
+Question: How does insect pollination in angiosperms contribute to their evolution? Answer: Insect pollination increases reproductive success by ensuring targeted pollen transfer, driving the evolution of diverse and conspicuous flowers in angiosperms.
+Question: What is the function of the perianth in angiosperms? Answer: The perianth, consisting of petals and sepals, attracts pollinators and protects the reproductive organs of the flower.
+Question: How do anthers in angiosperms differ from microsporangia in gymnosperms? Answer: Anthers in angiosperms are united structures containing pollen sacs, while gymnosperm microsporangia are separate and produce pollen with a prothallus, which angiosperms lack.
+Introduction to Animal Diversity (BL 4 Intro to animal phyla.pptx)
+Question: What is the main difference between endotherms and ectotherms? Answer: Endotherms maintain a constant body temperature regardless of external conditions, while ectotherms’ body temperature varies with the environment.
+Question: How does bilateral symmetry improve mobility in animals? Answer: Bilateral symmetry allows for streamlined movement and cephalization, enabling animals to move efficiently and coordinate sensory organs for navigation.
+Question: Why is the evolution of a coelom significant for bilaterians? Answer: The coelom provides space for complex organ systems, supports larger body sizes, and allows for independent movement of the gut and body wall.
+Question: What is the key difference in blastopore fate between protostomes and deuterostomes? Answer: In protostomes, the blastopore becomes the mouth, while in deuterostomes, it becomes the anus.
+Question: How does segmentation benefit locomotion in annelids? Answer: Segmentation allows independent movement of body segments, improving flexibility and efficiency in locomotion for annelids.
+Question: What is one advantage of lacking cell walls in animals? Answer: Lacking cell walls allows animal cells to be flexible, forming tissues like muscles and nerves that enable active movement.
+
+## Section 3
+
+Question: How does cephalization enhance the survival of bilaterians? Answer: Cephalization concentrates sensory organs and nervous tissue in the head, improving food detection, mate location, and predator avoidance.
+Question: Why are most animal phyla found in the sea rather than on land? Answer: The sea provides a stable environment with abundant resources, supporting greater diversity of animal phyla compared to the harsher terrestrial conditions.
+Question: What is the significance of the gastrula stage in animal embryonic development? Answer: The gastrula stage forms the digestive system and embryonic layers (ectoderm, endoderm, mesoderm), which differentiate into adult tissues.
+Question: How does the open circulatory system differ from the closed circulatory system in bilaterians? Answer: An open circulatory system pumps blood into body cavities to bathe tissues, while a closed system confines blood in vessels for faster, more efficient flow.
+Protista (BL 5 Protista.pptx)
+Question: How do cysts help protists survive harsh conditions? Answer: Cysts are dormant, resistant structures that protect protists from extreme temperatures, desiccation, or lack of nutrients until conditions improve.
+Question: What is the difference between phagotrophs and osmotrophs in protists? Answer: Phagotrophs ingest visible food particles into vacuoles for digestion, while osmotrophs absorb soluble nutrients through their cell surface.
+Question: How does Amoeba use pseudopodia for movement and feeding? Answer: Amoeba uses pseudopodia, formed by cytoplasmic streaming, to move by extending its body and to engulf food particles via phagocytosis.
+Question: Why are foraminiferan tests useful as geological markers? Answer: Foraminiferan tests are durable and fossilize well, with distinct patterns used to identify geological strata and locate oil-bearing formations.
+Question: How do Trypanosomes evade the host’s immune system? Answer: Trypanosomes change their surface glycoprotein antigens frequently, preventing the host’s antibodies from effectively targeting them.
+Question: What is the role of flagella in Sarcomastigophora? Answer: Flagella in Sarcomastigophora, like Trypanosomes, enable movement and, in some cases, assist in locating hosts or food.
+Question: How does Giardia lamblia spread to new hosts? Answer: Giardia lamblia spreads through cysts released in the feces of infected hosts, which contaminate water or food and infect new hosts upon ingestion.
+Question: What is one control measure for amoebic dysentery caused by Entamoeba histolytica? Answer: Good sanitation, such as proper water treatment and hygiene, limits the spread of Entamoeba histolytica cysts.
+Question: How do radiolarians use their glassy exoskeleton? Answer: Radiolarians’ glassy silica exoskeleton provides structural support and radial symmetry, with pseudopodia extending along it for feeding and movement.
+Question: Why is the life cycle of Foraminifera considered complex? Answer: Foraminifera exhibit alternation of generations, with sexual and asexual phases, and their tests vary between single and multi-chambered forms.
+Ciliophora and Apicomplexa (BL 6 Ciliophora.pptx)
+
+## Section 4
+
+Question: What are the roles of micronuclei and macronuclei in Paramecium? Answer: Micronuclei handle genetic recombination and meiosis during reproduction, while macronuclei manage routine cell functions like protein synthesis.
+Question: What is the purpose of conjugation in Paramecium? Answer: Conjugation allows Paramecium to exchange genetic material, increasing genetic diversity and enhancing adaptability.
+Question: How does Plasmodium spread malaria through its life cycle? Answer: Plasmodium sporozoites are injected by mosquitoes into human blood, multiply in the liver, and infect red blood cells, causing malaria symptoms.
+Question: How do ciliates like Paramecium use their gullet for feeding? Answer: The gullet, lined with cilia, directs food particles into food vacuoles where enzymes digest them for absorption.
+Question: What is the function of the apical complex in Apicomplexa? Answer: The apical complex, with organelles like rhoptries and micronemes, aids in host cell invasion during parasitism.
+Question: How do ciliates regulate water balance? Answer: Ciliates use contractile vacuoles to expel excess water, maintaining osmotic balance in their unicellular structure.
+Question: What is the significance of the pellicle in ciliates? Answer: The pellicle is a tough, flexible covering that maintains cell shape while allowing movement via cilia.
+Question: How does the life cycle of Plasmodium involve both humans and mosquitoes? Answer: Plasmodium undergoes asexual reproduction in human liver and blood cells, and sexual reproduction in mosquitoes, completing its cycle.
+Question: Why is malaria control challenging? Answer: Malaria control is challenging due to insecticide-resistant mosquitoes and drug-resistant Plasmodium strains.
+Question: What is one symptom of malaria caused by Plasmodium? Answer: A common symptom of malaria is recurring fever and chills caused by the rupture of infected red blood cells.
+Eumetazoa (BL 7 Eumatazoans.pptx)
+Question: What is the main difference between polyp and medusa forms in Cnidarians? Answer: Polyps are cylindrical and sessile with an upward-facing mouth, while medusas are free-swimming, umbrella-shaped with a downward-facing mouth.
+Question: How do nematocysts aid Cnidarians in feeding or defense? Answer: Nematocysts, within cnidocytes, discharge spines or toxins to capture prey or deter predators, aiding feeding and defense.
+Question: How is digestion in Cnidarians an advancement over sponges? Answer: Cnidarians digest food extracellularly in a gut cavity, allowing them to process larger food particles compared to sponges’ intracellular digestion.
+Question: Why is hermaphroditism advantageous for flatworms? Answer: Hermaphroditism allows flatworms to self-fertilize or cross-fertilize, increasing reproductive success in sparse populations.
+Question: What is one control measure to prevent the spread of liver fluke infections? Answer: Proper cooking of fish prevents ingestion of liver fluke cysts, reducing infection risk.
+Question: How does the nerve net in Cnidarians function? Answer: The nerve net coordinates muscle contractions for movement and feeding, providing a simple nervous system without a brain.
+
+## Section 5
+
+Question: What is the role of the mesoglea in Cnidarians? Answer: The mesoglea, a gelatinous layer between ectoderm and endoderm, provides structural support and houses muscle fibers in Cnidarians.
+Question: How do tapeworms absorb nutrients without a digestive system? Answer: Tapeworms absorb nutrients directly through their body walls from the host’s intestine, relying on the host’s digested food.
+Question: What is the significance of the scolex in tapeworms? Answer: The scolex, with suckers and hooks, anchors the tapeworm to the host’s intestine, ensuring it remains in place for nutrient absorption.
+Question: How does the life cycle of Schistosoma differ from other flukes? Answer: Schistosoma’s life cycle involves snails as intermediate hosts and humans as final hosts, with cercariae penetrating skin to cause infection.
+Pseudocoelomates and Coelomates (BL 8 Nematods Molluscs.pptx)
+Question: How does the pseudocoel aid nematode movement? Answer: The fluid-filled pseudocoel acts as a hydrostatic skeleton, allowing nematodes to move by contracting longitudinal muscles against it.
+Question: How does the digestive tract of nematodes differ from flatworms? Answer: Nematodes have a complete digestive tract with a mouth and anus, allowing continuous feeding, unlike flatworms’ incomplete gut.
+Question: Why is the coelom in molluscs important for organ development? Answer: The coelom provides space for complex organs to develop and function independently, supporting larger and more specialized body structures.
+Question: How does the nephridia in molluscs improve upon the flame cells of flatworms? Answer: Nephridia are more efficient, reabsorbing nutrients and water for osmotic balance, unlike flame cells, which primarily excrete water and wastes.
+Question: What is the role of the radula in gastropod feeding? Answer: The radula, a rasping tongue, scrapes or tears food, enabling gastropods to feed as herbivores, carnivores, or scavengers.
+Question: How does the mantle contribute to mollusc physiology? Answer: The mantle secretes shells, houses gills or lungs, and aids in waste removal, supporting protection and respiration.
+Question: Why is the closed circulatory system in cephalopods advantageous? Answer: The closed circulatory system in cephalopods allows faster and more efficient blood flow, supporting their active predatory lifestyle.
+Question: How do chitons adapt to their marine environment? Answer: Chitons have eight overlapping calcareous plates for protection and a flat foot for clinging to rocky substrates in marine environments.
+Question: What is the significance of the trochophore larva in molluscs? Answer: The trochophore larva enables dispersal in aquatic molluscs, allowing them to colonize new areas before developing into adults.
+Question: How do bivalves use their siphons for feeding? Answer: Bivalves use siphons to filter water, trapping plankton and organic particles on their gills for feeding.
+Bacteria
+Q: Why are bacteria considered the earliest forms of life on Earth?
+
+## Section 6
+
+A: Bacteria are considered the earliest forms of life because fossil evidence shows they existed about 3.5 billion years ago, much earlier than eukaryotes.
+Q: Differentiate between Archaebacteria and Eubacteria.
+A: Archaebacteria have unique lipids in their membranes, lack peptidoglycan in their cell walls, and have genes resembling eukaryotes. Eubacteria have peptidoglycan in their cell walls and include common bacteria (germs).
+Q: Explain why Gram staining is important in bacterial classification.
+A: Gram staining helps to classify bacteria into Gram-positive (thick peptidoglycan, stain purple) and Gram-negative (thin peptidoglycan, stain pink). It also guides treatment with antibiotics.
+Q: What are the adaptive features of thermophiles, halophiles, and methanogens?
+A: Thermophiles survive high temperatures (up to 110°C), halophiles thrive in high salt concentrations, and methanogens live in anaerobic conditions producing methane.
+Q: Describe the role of cyanobacteria in eutrophication.
+A: Cyanobacteria cause eutrophication by excessive growth due to nutrient input, leading to oxygen depletion when they die and decompose, harming aquatic life.
+Q: Outline three methods of genetic recombination in bacteria.
+A: The three methods are: Transformation (uptake of external DNA), Conjugation (DNA transfer via pilus), and Transduction (DNA transfer by viruses).
+Q: What is the structural difference between Gram-positive and Gram-negative bacteria cell walls?
+A: Gram-positive bacteria have a thick peptidoglycan layer that retains Gram stain, while Gram-negative bacteria have a thin peptidoglycan layer plus an outer lipid membrane.
+Q: Mention two beneficial roles of Escherichia coli in the human intestine.
+A: Escherichia coli produces vitamin K and helps in digestion by breaking down food in the intestine.
+Q: Explain the importance of endospores in bacterial survival.
+A: Endospores allow bacteria to survive harsh conditions (heat, drought, chemicals) by forming a resistant dormant structure until conditions improve.
+Q: Give two examples each of bacterial diseases caused by food contamination and tick bites.
+A: Food contamination: Cholera (Vibrio cholerae), Salmonella poisoning (Salmonella). Tick bites: Lyme disease (Borrelia burgdorferi), Rocky Mountain spotted fever (Rickettsia rickettsii).
+Fungi
+Q: State two structural features that distinguish fungi from plants.
+A: Fungi have cell walls made of chitin (not cellulose) and store food as glycogen instead of starch.
+Q: What is the role of chitin in fungal cell walls?
+A: Chitin provides rigidity and strength to fungal cell walls, protecting against environmental stress.
+Q: Define mycelium and explain its importance to fungi.
+A: Mycelium is a mass of hyphae visible to the naked eye; it absorbs nutrients from the environment.
+Q: Differentiate between septate and coenocytic hyphae.
+A: Septate hyphae are divided by cross-walls (septa), while coenocytic hyphae lack septa and have continuous cytoplasm with many nuclei.
+Q: What is dimorphism in fungi? Give one example.
+
+## Section 7
+
+A: Dimorphism is the ability of fungi to exist in two forms depending on the environment. Example: Histoplasma capsulatum grows as mycelium in soil but as unicellular yeast in humans.
+Q: Explain how yeast reproduces asexually.
+A: Yeast reproduces by budding, where a small part of the parent cell pinches off to form a new cell.
+Q: Distinguish between the three major fungal phyla with examples.
+A:Zygomycota: coenocytic hyphae, reproduce by zygospores (e.g., Rhizopus). Basidiomycota: septate hyphae, form basidiospores (e.g., mushrooms). Ascomycota: saclike asci with ascospores (e.g., yeast).
+Q: What is the role of mycorrhizae in plants?
+A: Mycorrhizae enhance nutrient absorption (e.g., phosphates) for plants and receive sugars from the plant in return.
+Q: Differentiate between lichens and mycorrhizae.
+A: Lichens are associations between fungi and algae/cyanobacteria, while mycorrhizae are associations between fungi and plant roots.
+Q: Mention two ways fungi are useful in the food industry.
+A: Fungi are used in bread (yeast fermentation), wine/beer production, cheese making (Penicillium), and edible mushrooms.
+Why are bryophytes called “amphibians of the plant kingdom”?
+Mention two ways bryophytes differ from algae.
+State two features by which bryophytes resemble pteridophytes.
+What is meant by alternation of generations?
+Name the three classes of bryophytes with one example each.
+Differentiate between archegonium and antheridium.
+What is the protonema in mosses?
+State one adaptation of Marchantia for gas exchange.
+What key feature distinguishes plants from animals?
+Define non-vascular plants with two examples.
+Name the four major pigment-based classes of algae.
+Give two examples of filamentous algae.
+What is the function of pyrenoid in Chlamydomonas?
+Differentiate between isogamy and anisogamy.
+What is the Palmella stage in Chlamydomonas?
+Write one difference between gymnosperms and angiosperms.
+Define a virus.
+Who crystallized the tobacco mosaic virus?
+Give two reasons why viruses are considered non-living.
+What is the role of the capsid in viruses?
+Differentiate between DNA virus and RNA virus.
+What is meant by host range of a virus?
+Give two examples of human viral diseases.
+What are viroids?
+State one difference between a viroid and a prion.
+Why are viruses called obligate intracellular parasites?
+Chordates and Vertebrates (BL9 vertebrata.pptx and BL10 chordate fish Amphibians NEW.pptx)
+Question: What are the four key characteristics of chordates? Answer: Chordates have a hollow dorsal nerve cord, a notochord, pharyngeal slits, and a postanal tail at some stage in their life cycle.
+Question: How does the notochord function in chordates? Answer: The notochord is a flexible rod that provides support and is located below the nerve cord; in vertebrates, it is often replaced by the vertebral column.
+
+## Section 8
+
+Question: What is the significance of pharyngeal slits in chordates? Answer: Pharyngeal slits connect the pharynx and allow water flow for filter feeding or gas exchange; in humans, they form structures like the Eustachian tube.
+Question: Describe the features of tunicates (Urochordata). Answer: Tunicates are marine, sessile adults with a cellulose tunic; only larvae have a notochord and nerve cord, and adults filter feed using cilia and mucus.
+Question: How do lancelets (Cephalochordata) differ from tunicates? Answer: Lancelets retain the notochord and dorsal nerve cord into adulthood, have segmented muscles, and filter feed while buried in sand, unlike tunicates where these features are larval-only.
+Question: What distinguishes vertebrates from other chordates? Answer: Vertebrates have a vertebral column replacing the notochord and a distinct head with a skull and brain (craniates).
+Question: Explain the role of the neural crest in vertebrates. Answer: The neural crest develops on the neural tube and gives rise to peripheral nervous system components, pigment cells, craniofacial bones, and other structures.
+Question: Why is the endoskeleton advantageous for vertebrates? Answer: The endoskeleton, made of cartilage or bone, provides strength for large size and powerful movement while growing with the animal.
+Question: What are the basic characteristics of fishes? Answer: Fishes have gills for oxygen extraction, a vertebral column, single-loop circulation, fins, scales, swim bladders (in some), and lateral lines.
+Question: Describe the digestive system of fishes. Answer: The fish digestive system includes a mouth with teeth, pharynx, esophagus, stomach for enzyme secretion, small intestine for absorption, liver and pancreas for digestion, and anus for waste exit.
+Question: How does the circulatory system work in fishes? Answer: Fishes have a single-loop system where blood is pumped from the heart to gills for oxygenation, then to the body, and back to the heart.
+Question: What is the function of gills in fish respiration? Answer: Gills have filaments rich in blood vessels for efficient oxygen extraction from water and carbon dioxide release.
+Question: How do fishes reproduce? Answer: Most fishes produce eggs and sperm externally fertilized; some bear live young, with ovaries and testes producing gametes.
+Question: Name the superclasses of fishes and give examples. Answer: Agnatha (jawless, e.g., hagfish, lampreys), Chondrichthyes (cartilaginous, e.g., sharks, rays), and Osteichthyes (bony fishes).
+Question: What adaptations do amphibians have for land? Answer: Amphibians have legs for movement, lungs and cutaneous respiration, and a partially divided heart to separate oxygenated and deoxygenated blood.
+Question: Describe metamorphosis in amphibians. Answer: Amphibians change from aquatic gill-breathing larvae to terrestrial lung-breathing adults through metamorphosis.
+Question: How does the circulatory system of amphibians differ from fishes? Answer: Amphibians have a double-loop system (pulmonary and systemic) and a three-chambered heart, unlike the single-loop system in fishes.
+
+## Section 9
+
+Question: What is cutaneous respiration in amphibians? Answer: Cutaneous respiration involves gas exchange through the moist, thin skin, supplementing lungs.
+Question: Explain reproduction in amphibians. Answer: Amphibians reproduce sexually with external fertilization; eggs develop into tadpoles, then adults, often during wet seasons with courtship.
+Question: Name the three main orders of amphibians and their features. Answer: Anura (tailless frogs/toads), Urodela (tailed salamanders), Apoda (legless, worm-like caecilians).
+Question: What is the role of the endostyle in tunicates? Answer: The endostyle secretes mucus to trap food particles during filter feeding in tunicates.
+Question: How do solenocytes function in lancelets? Answer: Solenocytes are excretory cells in lancelets that filter wastes, suggesting their ancient chordate lineage.
+Question: What is the swim bladder in bony fishes? Answer: The swim bladder is a gas-filled sac that regulates buoyancy, allowing fishes to suspend at any depth.
+Question: Why can't fishes synthesize aromatic amino acids? Answer: Fishes lack the metabolic pathway for aromatic amino acids, leading to nutritional deficiency if not obtained from diet.
+Question: How does the lateral line system work in fishes? Answer: The lateral line is a sensory canal detecting water movements and vibrations for navigation and prey detection.
+Reptiles (BL11 Reptilia.pptx)
+Question: What are the general characteristics of reptiles? Answer: Reptiles are cold-blooded tetrapods with scaly skin, internal fertilization, amniotic eggs, and ectothermic metabolism.
+Question: Why are reptiles successful on land? Answer: Reptiles have amniotic eggs, watertight skin with keratin, efficient lungs, and uric acid excretion to conserve water.
+Question: Describe the layers of the amniotic egg in reptiles. Answer: The amniotic egg has amnion (fluid sac), yolk sac (food), allantois (waste/respiration), chorion (protection), albumen (water/protein), and a shell.
+Question: How does watertight skin benefit reptiles? Answer: Watertight skin with keratin and lipids prevents water loss and protects against injuries in terrestrial environments.
+Question: What is the circulatory system like in reptiles? Answer: Reptiles have a double-loop system with a three-chambered heart (partially divided ventricle) in most, or four-chambered in crocodiles.
+Question: How do reptiles regulate body temperature? Answer: As ectotherms, reptiles bask to absorb heat or seek shade; some bypass lungs to conserve energy or raise temperature.
+Question: Describe respiration in reptiles. Answer: Reptiles use lungs with alveoli for gas exchange; rib cage expansion draws in air, and some snakes have one active lung.
+Question: What is the nervous system of reptiles? Answer: Reptiles have a brain, spinal cord, large optic lobes for vision, good hearing, and Jacobson's organ for odor detection.
+Question: Explain the three reproductive patterns in reptiles. Answer: Oviparity (lay shelled eggs), ovoviviparity (eggs hatch inside or soon after laying), viviparity (live birth with placenta).
+
+## Section 10
+
+Question: Name the four living orders of reptiles and their features. Answer: Chelonia (shelled turtles/tortoises), Rhynchocephalia (tuataras with spiny crest), Squamata (lizards/snakes with detachable tails), Crocodilia (thick-skinned crocodiles/alligators).
+Question: What is brumation in reptiles? Answer: Brumation is a dormant state during cold weather with no eating and reduced metabolism.
+Question: How do crocodilians shunt blood during submergence? Answer: Crocodilians shunt blood from lungs to stomach/organs to extend underwater time while waiting for prey.
+Question: Why is the septum in reptile hearts important? Answer: The septum partially divides the ventricle, reducing mixing of oxygenated and deoxygenated blood for efficiency.
+Question: What role does the allantois play in reptile eggs? Answer: The allantois stores wastes and facilitates gas exchange as the embryo's lung.
+Question: How do snakes detect sound without a tympanum? Answer: Snakes detect ground vibrations through their jawbones, compensating for the lack of a tympanum.
+Birds (Aves) (BL12 Aves.pptx)
+Question: What are the key characteristics of birds? Answer: Birds have feathers, wings, lightweight skeletons, endothermic metabolism, beaks, efficient respiration, and lay amniotic eggs.
+Question: Describe the structure of bird feathers. Answer: Feathers are made of keratin with a central vane, barbs, barbules, and hooks for interlocking; types include down for insulation and flight feathers.
+Question: How is the bird skeleton adapted for flight? Answer: The skeleton is lightweight with hollow bones, fused for rigidity, a large sternum for muscle attachment, and air sacs penetrating bones.
+Question: What is the advantage of endothermic metabolism in birds? Answer: Endothermy provides energy for flight and maintains high body temperature (40-41°C) through rapid metabolism, supported by efficient systems.
+Question: Explain the digestive system of birds. Answer: Birds have a beak, crop for storage, proventriculus for enzymes, gizzard for grinding, and intestines for absorption; no teeth.
+Question: How does the excretory system in birds conserve weight? Answer: Birds lack a bladder, excrete uric acid (concentrated), and kidneys filter wastes directly to the cloaca, reducing weight for flight.
+Question: Describe the unique respiratory system of birds. Answer: Birds have lungs connected to air sacs for continuous oxygen flow; air sacs store air and reduce density without gas exchange.
+Question: What is the circulatory system like in birds? Answer: Birds have a four-chambered heart separating oxygenated and deoxygenated blood, with rapid heartbeat for high metabolic demands.
+Question: How do birds reproduce? Answer: Birds are oviparous, laying hard-shelled eggs in nests; parents incubate using brood patches, and provide care to precocial or altricial young.
+Question: Name some orders of birds and examples. Answer: Anseriformes (ducks), Strigiformes (owls), Psittaciformes (parrots), Falconiformes (hawks), Passeriformes (songbirds), Sphenisciformes (penguins).
+
+## Section 11
+
+Question: What is the role of air sacs in birds? Answer: Air sacs facilitate continuous air flow through lungs for efficient oxygen supply and extend into bones to reduce weight.
+Question: Why do birds molt feathers? Answer: Molting replaces worn feathers to maintain flight efficiency, insulation, and appearance.
+Question: How does the large cerebellum benefit birds? Answer: The large cerebellum coordinates flight movements and balance.
+Question: What is migration in birds? Answer: Migration is seasonal movement between habitats for breeding or food, guided by navigation instincts.
+Question: How do precocial and altricial young differ? Answer: Precocial young are active soon after hatching from many eggs; altricial are helpless, from fewer eggs, requiring extended parental care.
+Mammals (BL13 Summary of Mammals.pptx)
+Question: What are the key characteristics of mammals? Answer: Mammals are endothermic vertebrates with hair/fur, mammary glands for milk, placenta (in most), heterodont teeth, and a four-chambered heart.
+Question: How does endothermy benefit mammals? Answer: Endothermy maintains constant high body temperature through metabolism, supported by hair, efficient circulation, and respiration.
+Question: What is the role of the placenta in mammals? Answer: The placenta connects mother and fetus, supplying food, oxygen, water, and removing wastes.
+Question: Describe mammalian teeth specialization. Answer: Mammals have heterodont dentition with incisors for biting, canines for tearing, premolars/molars for grinding, matching diverse diets.
+Question: Why is a completely divided heart important for mammals? Answer: The four-chambered heart separates oxygenated and deoxygenated blood, enabling efficient oxygen delivery for high metabolism.
+Question: What is milk's composition and purpose? Answer: Milk contains water, proteins, lactose, fats, minerals (e.g., calcium); it nourishes young with energy (750 kcal/L) and prevents dehydration.
+Question: How does the single jaw bone distinguish mammals? Answer: Mammals have a single lower jaw bone, unlike reptiles' multiple, aiding fossil identification.
+Question: Describe the three groups of mammals. Answer: Monotremes (egg-laying, e.g., platypus), Marsupials (pouched, short gestation, e.g., opossums), Placentals (long gestation with placenta).
+Question: Name some orders of placental mammals and examples. Answer: Rodentia (mice), Primates (humans), Carnivora (dogs), Chiroptera (bats), Cetacea (whales), Proboscidea (elephants).
+Question: What is the advantage of hair in mammals? Answer: Hair insulates against heat loss and provides camouflage for protection.
+Question: How do monotremes differ from other mammals? Answer: Monotremes lay eggs, have a cloaca, and are primitive, unlike viviparous marsupials and placentals.
+Question: Why do marsupials have short gestation? Answer: Marsupials give birth to underdeveloped young that complete development in a pouch, nourished by milk.
+Question: What evolutionary advantage do heterodont teeth provide? Answer: Heterodont teeth allow specialized feeding, enabling mammals to exploit diverse food sources.
+Question: How do mammary glands function? Answer: Mammary glands, modified sweat glands, produce nutritious milk for young, located on thorax or abdomen.
+
+## Section 12
+
+Question: Why did mammals replace dinosaurs? Answer: Mammals' endothermy, diverse adaptations, and ability to exploit niches post-extinction allowed them to thrive as large land vertebrates.
+ANSWERS 91-116
+91. They require water for reproduction like amphibians, hence called amphibians of the plant kingdom.
+92. Bryophytes have multicellular sex organs and alternation of generations, while algae generally lack these.
+93. Both have multicellular gametangia and show alternation of generations.
+94. It is the regular alternation between a haploid gametophyte generation and a diploid sporophyte generation.
+95. Bryopsida (Mosses, e.g., Funaria), Hepaticae (Liverworts, e.g., Marchantia), Anthocerotopsida (Hornworts, e.g., Anthoceros).
+96. Archegonium is female sex organ producing one egg; antheridium is male sex organ producing many sperm.
+97. It is the juvenile, filamentous stage formed after spore germination in mosses.
+98. Presence of air chambers with fixed pores for gas exchange.
+99. Plants have cell walls, photosynthetic ability, and embryo protection unlike animals.
+100. Plants without xylem and phloem, e.g., mosses, liverworts.
+101. Cyanophyceae (blue-green), Chlorophyceae (green), Rhodophyceae (red), Phaeophyceae (brown).
+102. Examples: Spirogyra, Ulothrix.
+103. Pyrenoid stores starch and assists in photosynthesis.
+104. Isogamy: gametes similar in size/shape; Anisogamy: gametes unequal in size.
+105. A temporary non-motile mucilaginous stage formed under unfavorable conditions.
+106. Gymnosperms have naked seeds; angiosperms have seeds enclosed in fruit.
+107. A virus is a non-living infectious particle made of nucleic acid and protein coat.
+108. Wendell Stanley in 1935.
+109. They cannot reproduce outside host; they lack cellular structures like ribosomes.
+110. It protects viral nucleic acid and helps in attachment to host.
+111. DNA viruses replicate via host DNA machinery; RNA viruses often use reverse transcription or direct translation.
+112. It is the specific range of host cells a virus can infect.
+113. Examples: HIV (AIDS), Variola virus (Smallpox).
+114. Viroids are small circular RNA molecules without protein coat causing plant diseases.
+115. Viroids are RNA only; prions are misfolded proteins without nucleic acid.
+116. Because they can only replicate inside living host cells.
+
+---
+
+<!-- 100-level/2-second-semester/BIO 102 - General Biology II/Past Questions/Fungi Questions.md -->
+## Technical Subjective Questions
+
+> Source: `Fungi Questions.docx` · 4 sections · text 4 · OCR 0
+
+
+## Section 1
+
+Technical Subjective Questions
+Explain the unique structural and nutritional differences that distinguish fungi from other organisms.
+Describe the role of chitin in the cell walls of fungi.
+How do fungi secrete enzymes and absorb nutrients?
+Compare the energy storage methods of fungi and other animals.
+Discuss the ecological importance of saprophytic fungi.
+What are hyphae, and how do they contribute to the structure of fungi?
+Describe the structure and function of mycelium in fungi.
+Explain the significance of septate and coenocytic hyphae.
+What is dimorphism in fungi? Provide an example.
+How do fungi reproduce asexually? Describe the various methods.
+Explain the asexual reproduction process of Rhizopus.
+How do conidia differ from sporangiospores in asexual reproduction?
+Describe the budding process in yeast.
+Compare the structures involved in asexual reproduction of Penicillium and Rhizopus.
+Describe the process of sexual reproduction in fungi.
+Explain the concept of mating types in fungi and their role in sexual reproduction.
+How does the ability to reproduce both sexually and asexually confer an adaptive advantage to fungi?
+What are the three major phyla of fungi, and how are they classified?
+Describe the life cycle of Zygomycota fungi.
+Explain the role of rhizoids in Zygomycota.
+What are basidia, and how do they function in the reproductive process of Basidiomycota?
+Describe the structure and function of basidiocarps in Basidiomycota.
+Explain the life cycle of Basidiomycota fungi.
+How do Ascomycota fungi reproduce sexually? Describe the process.
+Explain the role of asci and ascospores in the reproductive cycle of Ascomycota.
+What are Deuteromycota, and why are they referred to as fungi imperfecti?
+Describe the symbiotic relationship between mycorrhizae and plant roots.
+How do lichens represent a symbiotic relationship? Describe the roles of each partner.
+Explain the ecological significance of lichens in soil production.
+Discuss the various diseases caused by fungi in humans.
+How do fungi cause allergies, and what are the symptoms?
+Describe the conditions under which Candida albicans can flourish and cause infections.
+Explain the impact of dimorphic fungi on human health.
+What are the dangers of consuming poisonous mushrooms like Amanita sp.?
+Describe the industrial applications of fungi, including the production of antibiotics.
+Explain the role of Saccharomyces cerevisiae in genetic engineering.
+How is ethanol produced using yeast, and what are its applications?
+Describe the importance of fungi in the food industry.
+Explain the role of fungi in the production of citric and gluconic acids.
+Discuss the significance of fungi in the production of vitamin B2.
+How do Basidiomycetes attack grains and cause wheat rust?
+Fill-in-the-Blank Questions
+Fungi are classified in their own kingdom because they differ from other organisms in structure, method of reproduction, and _______.
+Fungi are _________, non-photosynthetic, multicellular heterotrophs.
+
+## Section 2
+
+The filaments of fungi are called _______.
+The cell walls of hyphae contain ________, a complex polysaccharide.
+Fungi store energy in the form of ________, similar to animals.
+The mass of hyphae visible to the naked eye is called _______.
+Hyphae that are divided by cross-sections of cells are called _______ hyphae.
+Hyphae that lack septa are referred to as _______.
+Some fungi exhibit a phenomenon called ________, where they change form in response to the environment.
+Asexual reproduction in fungi involves the production of thousands of genetically identical _______.
+_______ carry sporangium, which contain sporangiospores.
+Fungi that produce spores without the protection of an enclosing sac are called _______.
+Yeast reproduce asexually by a process called _______.
+In Rhizopus, the hyphae that anchor the mold and penetrate it are called _______.
+The fused gametangia in Zygomycota form a thick-walled structure called _______.
+In Basidiomycota, the clublike reproductive structures produced during sexual reproduction are called _______.
+The above-ground spore-bearing structure in Basidiomycota is called _______.
+The saclike compartments that contain sexually produced spores in Ascomycota are called _______.
+The female gametangium in Ascomycota is called _______.
+The male gametangium in Ascomycota is called _______.
+The visible cuplike structures formed by intertwined hyphae in Ascomycota are called _______.
+Fungi that do not have a sexual stage are grouped into _______.
+The symbiotic association between fungus and plant roots is called _______.
+Lichens represent a symbiotic relationship between a fungus and a _______.
+Fungi that attack tissues of both plants and animals cause _______.
+The yeast found in the mouth, intestine, and vaginal tract is called _______.
+_______ fungi can cause serious disease to internal organs.
+The poison produced by some species of Aspergillus that causes liver cancer is called _______.
+The fungal genus _______ is used to produce antibiotics like penicillin.
+These questions should comprehensively cover the entirety of the text on fungi.
+4o
+is the whole text covered
+ChatGPT
+The initial set of 70 questions aimed to cover the broad aspects of the text, but to ensure comprehensive coverage, here are additional questions that delve deeper into the specifics mentioned in the text:
+Additional Technical Subjective Questions
+Describe the structure and function of septa in fungi.
+How does Histoplasma capsulatum exhibit dimorphism, and what disease does it cause in humans?
+Explain the role of sporangia in the life cycle of Rhizopus.
+Compare the roles of sporangiophores and conidiophores in fungal reproduction.
+Describe the fragmentation process in asexual reproduction of fungi.
+Explain how yeast colonies resemble those of bacteria.
+What is the role of fungi in nutrient recycling in nature?
+How do fungi contribute to the formation of soil through lichens?
+
+## Section 3
+
+Discuss the different types of mycorrhizae and their benefits to plants.
+Explain the process of conjugation in the sexual reproduction of Zygomycota.
+How do basidiocarps form in Basidiomycota fungi?
+Describe the conditions under which zygosporangia in Zygomycota become dormant.
+Explain the significance of dikaryotic cells in the reproductive cycle of Basidiomycota.
+Describe the reproductive process in Ascomycota from ascogonium and antheridium to ascospores.
+Discuss the industrial importance of cortisone production by fungi.
+How do fungi contribute to the production of citric and gluconic acids?
+Explain the role of fungi in the production of food products like cheese and soy sauce.
+Describe the ecological roles of different types of lichens (crustose, fruticose, foliose).
+How do fungi affect agricultural productivity through diseases like wheat rust?
+Explain the impact of aflatoxins on human health and food safety.
+Additional Fill-in-the-Blank Questions
+_______ are eukaryotic, non-photosynthetic, multicellular heterotrophs.
+The tangled mass of filaments that grow on bread and other foods is called _______.
+The complex polysaccharide found in fungal cell walls is _______.
+The largest organism in the world, a fungus that lives underground, is called _______.
+The phenomenon where fungi change their form in response to the environment is called _______.
+In Rhizopus, the hyphae that grow across the bread are called _______.
+The sexual reproductive structure containing the nuclei of mating types in Zygomycota is called _______.
+The fused gametangia in Zygomycota become dormant structures called _______.
+The above-ground spore-bearing structure in Basidiomycota is known as _______.
+The rows of gills on the underside of a mushroom cap are lined with _______.
+In Basidiomycota, the clublike reproductive structures are called _______.
+The saclike structures in Ascomycota where spores develop are known as _______.
+The tube that enables the crossing of nuclei from the antheridium to the ascogonium in Ascomycota is called _______.
+The visible cuplike structures formed by intertwined hyphae in Ascomycota are called _______.
+Fungi that do not exhibit a sexual stage are placed in the group _______.
+The symbiotic relationship between a fungus and photosynthetic algae in lichens provides the fungus with _______.
+The acids produced by fungi in lichens decompose rocks to make _______ available.
+The shrublike lichens that may grow up to 1.5m are called _______.
+The fungal infection characterized by ring-shaped lesions on the skin is known as _______.
+The yeast Candida albicans can cause infections when the balance of microbes is disrupted by _______.
+Dimorphic fungi grow as mold on the ground but become _______ when they infect humans.
+The poison produced by Aspergillus species that can lead to liver cancer is called _______.
+The fungus _______ produces vitamin B2, an important nutritional supplement.
+In genetic engineering, Saccharomyces cerevisiae is used to produce the _______ vaccine.
+
+## Section 4
+
+Fungi that cause wheat rust are classified under the phylum _______.
+The life cycle of Zygomycota includes both _______ and _______ reproductive phases.
+The process where hyphae produce sporangia bearing numerous haploid sporangiospores is part of the _______ phase.
+In the sexual phase of Zygomycota, plus and minus haploid mating types conjugate to form a _______.
+The dikaryotic hyphae in Basidiomycota develop into a _______ that emerges above the ground.
+The eight haploid nuclei in Ascomycota develop into _______ that are released into the environment.
+
+---
+
+<!-- 100-level/2-second-semester/BIO 102 - General Biology II/Past Questions/Q&A Bacteria.md -->
+##  What unique component do Archaebacteria have in their cell membranes?
+
+> Source: `Q&A Bacteria.docx` · 6 sections · text 6 · OCR 0
+
+
+## Section 1
+
+ What unique component do Archaebacteria have in their cell membranes?
+Unusual lipids
+ _____ bacteria convert H₂ and CO₂ into methane and live in anaerobic conditions.
+Methanogenic
+ Name the process where a bacterial cell takes in DNA from its external environment.
+Transformation
+ What are the self-replicating loops of DNA found in some bacterial species called?
+Plasmids
+ Which bacteria can fix atmospheric nitrogen and are important for plants?
+Rhizobium
+ _____ is the bacterium that causes tooth decay by producing acid.
+Streptococcus mutans
+ What is the primary structural difference between Gram-positive and Gram-negative bacteria?
+Cell wall composition
+ Name the dormant structures produced by some Gram-positive bacteria under harsh conditions.
+Endospores
+ In what type of environments are methanogens typically found?
+Anaerobic environments
+ Which nitrogen-fixing bacterium forms symbiotic relationships with legumes?
+Rhizobium
+ What environments do thermoacidophiles thrive in?
+High temperatures and high acidity
+ _____ bacteria are known for their corkscrew-like movement.
+Spirochetes
+ What structures do bacteria use for attachment and genetic exchange?
+Pili
+ What type of bacteria extract energy by oxidizing inorganic compounds?
+Chemolithotrophic bacteria
+ What laboratory technique is used to classify bacteria based on their cell wall composition?
+Gram staining
+ Name the three common shapes of Eubacteria.
+Cocci, bacilli, and spirilla
+ What photosynthetic bacteria can fix atmospheric nitrogen and thrive in nutrient-rich waters?
+Cyanobacteria
+ _____ are photosynthetic bacteria that can cause eutrophication in water bodies.
+Cyanobacteria
+ Which bacteria are known for their ability to live in high salt concentrations?
+Halophiles
+ What is the purpose of bacterial endospores?
+To withstand harsh conditions
+ How do Gram-positive bacteria appear under a microscope after Gram staining?
+Purple
+ Name the process where two bacteria bind and transfer genetic material.
+Conjugation
+ Which bacteria are Gram-negative and can inhabit the human intestine?
+Escherichia coli
+ _____ bacteria live symbiotically with plants and help fix nitrogen.
+Rhizobium
+ What structure in bacteria is responsible for regulating the movement of materials in and out of the cell?
+Cell membrane
+ What are the short hair-like structures used by bacteria for attachment called?
+Fimbriae
+ Which bacteria use sunlight for energy and lack a membrane-bound nucleus?
+Cyanobacteria
+ Name the process where a virus transfers DNA from one bacterium to another.
+Transduction
+ What is the name given to salt-loving bacteria?
+Halophiles
+ Which bacteria convert milk to yogurt by producing lactic acid?
+Lactobacillus
+ What type of bacteria can survive without oxygen and are found in anaerobic environments?
+Anaerobic bacteria
+ Name the bacteria that produce antibiotics and chemicals to inhibit other microbes.
+Streptomyces
+ What type of bacteria have an outer membrane that protects them against antibiotics?
+Gram-negative bacteria
+
+## Section 2
+
+ _____ are the protein structures that help bacteria attach to hosts and transfer genetic material.
+Pili
+ What do you call bacteria that feed on dead and decaying matter?
+Saprophytes
+ Which photosynthetic bacteria are known for their jelly-like substance and colony formation?
+Cyanobacteria
+ Name the bacteria that can oxidize ammonia to form nitrite and harvest the resulting energy.
+Nitrosomonas
+ What component in the bacterial cell membrane catalyzes cellular respiration?
+Enzymes
+ What type of bacteria have internal foldings called thylakoids for photosynthesis?
+Cyanobacteria
+ Which bacteria are known for living in extremely acidic areas with high temperatures?
+Thermoacidophiles
+ Name the bacterium that inhabits the human intestine and aids in food digestion and vitamin K production.
+Escherichia coli
+ What structural component helps bacteria attach to surfaces and protect against harsh conditions?
+Glycocalyx
+ Which bacteria cause syphilis and are known for their corkscrew motion?
+Treponema pallidum
+ Name the bacteria that inhabit the intestinal tract of animals and can cause food poisoning.
+Salmonella
+ What term describes bacteria that can live in both aerobic and anaerobic conditions?
+Facultative anaerobes
+ What is the primary substance making up the cell wall of Eubacteria?
+Peptidoglycan
+ Name the two major kingdoms into which bacteria are classified.
+Eubacteria and Archaebacteria
+ Which bacteria are known to thrive in the Dead Sea?
+Halophiles
+ What are the thick outer coverings produced by some Gram-positive bacteria to withstand harsh conditions called?
+Endospores
+ Which enzyme is found in the thylakoids of photosynthetic bacteria?
+RuBisCO
+ Name the bacteria that can cause botulism.
+Clostridium botulinum
+ _____ is the bacterium that causes tuberculosis.
+Mycobacterium tuberculosis
+ What is the shape of Streptococcus bacteria?
+Spherical (coccus)
+ Which bacterium is used as a model organism in genetic studies and inhabits the human intestine?
+Escherichia coli
+ Name the process where bacteria move using wave-like contractions through slime.
+Gliding motility
+ Which structure contains the genetic information inherited from past generations in bacteria?
+Chromosome
+ What bacteria are responsible for eutrophication due to their ability to fix atmospheric nitrogen?
+Cyanobacteria
+ Name the aerobic, photosynthetic, autotrophic bacteria mentioned in Table 1.
+Cyanobacteria
+ What is the role of the bacterial capsule and slime layer?
+Protection against desiccation and phagocytosis, and aids in adhesion to surfaces
+ Name the group of bacteria that include species responsible for food poisoning and vitamin K production.
+Enteric bacteria (e.g., Salmonella and Escherichia coli)
+ What is the metabolic process used by methanogens to produce energy?
+Methanogenesis
+ Which bacteria are known to inhabit hydrothermal vents?
+Thermoacidophiles
+ What is the major distinguishing feature of Archaebacteria compared to Eubacteria?
+
+## Section 3
+
+Unique lipids in their cell membrane and absence of peptidoglycan in their cell wall
+ Name the bacteria that cause Lyme disease.
+Borrelia burgdorferi
+ What is the function of bacterial pili in genetic recombination?
+Facilitate the transfer of DNA between bacteria during conjugation
+ Which bacteria are described as producing a fuzzy coat or sticky sugars called glycocalyx?
+Bacteria with capsules
+ Name the bacteria responsible for converting ammonia to nitrite.
+Nitrosomonas
+ What is the role of heterocysts in cyanobacteria?
+Nitrogen fixation
+ Which bacteria produce lactic acid and are found in the oral cavity and gastrointestinal tract?
+Lactobacilli
+ Name the antibiotic that inhibits RNA synthesis and is used against some Gram-positive and Gram-negative bacteria.
+Rifampicin
+ What is the primary mode of transmission for cholera?
+Contaminated water or food
+ Which bacteria are known for their ability to inhibit the growth of disease-causing bacteria in the gastrointestinal tract?
+Lactobacilli
+ What type of bacteria have unusual lipids in their cell membrane and introns in their DNA?
+Archaebacteria
+ Name the bacteria that move using a corkscrew motion and can be either aerobic or anaerobic.
+Spirochetes
+ Which group of bacteria includes the enteric bacteria and nitrogen-fixing bacteria?
+Proteobacteria
+ What laboratory technique is useful in identifying bacteria based on their reaction to stains?
+Gram staining
+ Name the bacteria that are capable of extracting energy from oxidizing iron salts in freshwater.
+Gallionella
+ What is the primary metabolic activity of Lactobacilli found on teeth?
+Fermentation of sugars to produce lactic acid
+ Which bacteria have an outer membrane made of lipids and sugars that protect them from antibiotics?
+Gram-negative bacteria
+ Name the process where bacteria produce methane in anaerobic conditions.
+Methanogenesis
+ What are the Gram-negative, spiral-shaped bacteria mentioned in Table 1?
+Spirochetes
+ Which antibiotic inhibits cell wall synthesis and is used as a skin ointment?
+Bacitracin
+ What term describes bacteria that thrive in environments with high temperatures and acidity?
+Thermoacidophiles
+ Name the bacteria that cause strep throat.
+Streptococcus pyogenes
+ Which bacteria are described as gliding and some being nonmotile in Table 1?
+Cyanobacteria
+ What type of bacteria can use sunlight for energy and are encased in a jelly-like substance?
+Cyanobacteria
+ Name the bacteria that can convert milk to yogurt by producing lactic acid.
+Lactobacillus
+ Which bacteria are known for forming colonies and having specialized cells for fixing atmospheric nitrogen?
+Cyanobacteria
+ What is the role of plasmids in bacteria?
+Carry additional genetic information that can provide advantages such as antibiotic resistance
+ Name the structure in bacteria that protects against drying and harsh chemicals.
+Endospore
+What are the major groups of Proteobacteria mentioned in the text?
+
+## Section 4
+
+Enteric bacteria, chemoautotrophic bacteria, nitrogen-fixing bacteria
+Name the bacteria that are responsible for causing food poisoning and are mentioned in the text.
+Salmonella
+What structure helps bacteria withstand harsh environmental conditions such as heat and drought?
+Endospores
+Which bacteria are known to live in the intestinal tracts of humans and cows and produce methane?
+Methanogens
+Name the process by which bacteria produce ATP using salt.
+Halophiles use salt to generate ATP
+What structural component is common to all prokaryotic cells, including bacteria?
+Cell wall
+Which bacteria are Gram-negative and use a corkscrew motion for movement?
+Spirochetes
+Name the bacteria that cause Rocky Mountain spotted fever.
+Rickettsia rickettsii
+What type of bacteria are known for producing chemicals that inhibit the growth of other microbes?
+Actinomycetes
+Which bacteria are known for their thick peptidoglycan layer in their cell wall?
+Gram-positive bacteria
+What is the function of the bacterial cytoplasm?
+Contains DNA, ribosomes, and organic compounds required to carry out life processes
+Name the bacteria that inhabit hot springs and volcanic vents.
+Thermoacidophiles
+Which bacteria can cause tetanus?
+Clostridium tetani
+What structural component do Gram-negative bacteria have that Gram-positive bacteria lack?
+Outer membrane
+Name the bacteria that can cause cholera and its primary affected area in the human body.
+Vibrio cholerae; intestine
+What do obligate aerobes require for survival?
+Oxygen
+Name the bacteria that inhabit salt lakes and use salt to generate ATP.
+Halophiles
+Which type of bacteria can live with or without oxygen?
+Facultative anaerobes
+Name the bacteria responsible for causing syphilis.
+Treponema pallidum
+What is the primary nutritional mode of heterotrophic bacteria?
+Using organic matter for nutrition
+Name the bacteria that can convert atmospheric nitrogen into a form usable by plants.
+Rhizobium
+Which structure in bacteria contains the enzymes important for cellular respiration?
+Cell membrane
+Name the bacteria that are described as rod-shaped and aerobic in Table 1.
+Cyanobacteria
+What type of bacteria have a jelly-like substance and cling together in colonies?
+Cyanobacteria
+Name the bacteria that cause Lyme disease and their mode of transmission.
+Borrelia burgdorferi; tick bite
+What is the role of bacterial flagella?
+Movement
+Name the Gram-positive bacteria that produce antibiotics and are found in the soil.
+Actinomycetes
+Which bacteria are known for their ability to move by gliding through slime?
+Cyanobacteria
+What is the primary function of bacterial ribosomes?
+Protein synthesis
+Name the bacteria that can oxidize chemicals in minerals for energy.
+Chemotrophs
+What process do bacteria use to fix nitrogen in the roots of legumes?
+Symbiotic nitrogen fixation
+Name the bacteria responsible for producing vitamin K in the human intestine.
+Escherichia coli
+Which bacteria are known for inhabiting extremely acidic and high-temperature environments?
+Thermoacidophiles
+
+## Section 5
+
+What type of bacteria are known for their ability to convert milk to yogurt?
+Lactic acid bacteria (Lactobacilli)
+Name the bacteria that cause dental caries (tooth decay).
+Streptococcus mutans, Streptococcus sanguis, Streptococcus salivarius
+What is the primary metabolic process of aerobic bacteria?
+Cellular respiration
+Name the bacteria that live symbiotically with legumes and produce fixed nitrogen.
+Rhizobium
+Which bacteria have an outer capsule that helps them attach to surfaces and protect against harsh conditions?
+Bacteria with glycocalyx
+Name the bacteria that can cause strep throat and their mode of transmission.
+Streptococcus pyogenes; person-to-person via sneeze, cough, or direct contact
+What type of bacteria are known for their unusual lipids in their cell membrane?
+Archaebacteria
+Name the bacteria that produce methane and live in anaerobic conditions.
+Methanogens
+Which bacteria are described as having a fuzzy coat or sticky sugars called glycocalyx?
+Bacteria with capsules
+What is the primary role of bacterial chromosomes?
+Carry genetic information inherited from past generations
+Name the bacteria that inhibit the growth of disease-causing bacteria in the gastrointestinal tract.
+Lactobacilli
+Which bacteria are described as being able to fix atmospheric nitrogen and thrive in nutrient-rich waters?
+Anabaena (a cyanobacterium)
+Name the bacteria that can cause tuberculosis and their primary affected area in the human body.
+Mycobacterium tuberculosis; lungs
+What type of bacteria are known for their ability to thrive in high salt concentrations?
+Halophiles
+Name the process where bacteria exchange genetic material through a conjugation bridge.
+Conjugation
+Which bacteria are known for their ability to move using wave-like contractions through slime?
+Cyanobacteria
+What is the primary role of bacterial endospores?
+Protect the cell against harsh environments
+Name the bacteria that can cause botulism and their primary affected area in the human body.
+Clostridium botulinum; nerves
+Which bacteria are described as forming colonies and having specialized cells for fixing atmospheric nitrogen?
+Cyanobacteria
+Name the bacteria that produce antibiotics and chemicals to inhibit other microbes in the soil.
+Actinomycetes
+What type of bacteria are known for their ability to move using a corkscrew motion?
+Spirochetes
+Name the bacteria that are responsible for causing food poisoning and their primary affected area in the human body.
+Salmonella; intestine
+ What process occurs when a bacterial cell takes in DNA from its external environment?
+Transformation
+ What must the genetic donor in bacterial conjugation have for the process to occur?
+Specialized plasmids and pilus
+ What is the passage gateway for genetic material called during bacterial conjugation?
+Conjugation bridge
+ During conjugation, what happens to the plasmids before the bacteria detach?
+The plasmids replicate, and one copy is given to the recipient.
+ How does a virus obtain a fragment of DNA from a host and transfer it to another bacterium?
+Transduction
+
+## Section 6
+
+ Which pathogen causes botulism?
+Clostridium botulinum
+ How is cholera transmitted?
+Contaminated water
+ Which bacteria are responsible for dental caries (tooth decay)?
+Streptococcus mutans, sanguis, and salivarius
+ What area of the body is affected by gonorrhea?
+Urethra, fallopian tubes, epididymis
+ What is the mode of transmission for Lyme disease?
+Tick bite
+ What bacterium causes Rocky Mountain spotted fever?
+Rickettsia rickettsii
+ How is Salmonella food poisoning transmitted?
+Contaminated water and food
+ Which bacteria cause strep throat?
+Streptococcus pyogenes
+ What is the mode of transmission for tuberculosis?
+Person to person by coughs
+ What area of the body is affected by tetanus?
+Nerves at synapses
+ What is the mechanism of action of penicillin?
+Inhibits cell wall synthesis
+ Which bacteria are targeted by ampicillin?
+Broad spectrum
+ What is the use of bacitracin, and what type of bacteria does it target?
+Inhibits cell wall synthesis; used as skin ointment; Gram-positive bacteria
+ What is the mechanism of action of tetracycline?
+Inhibits protein synthesis
+ Which bacteria are targeted by streptomycin?
+Gram-negative bacteria, tuberculosis
+ What infections are treated with sulfa drugs?
+Bacterial meningitis, urinary tract infections
+ What is the mechanism of action of rifampin?
+Inhibits RNA synthesis
+ Which bacteria are targeted by quinolines?
+Urinary tract infections
+ What is the method of DNA transfer in transformation?
+Across the cell wall and cell membrane of the recipient
+ How is DNA transferred in bacterial conjugation?
+Through a conjugation bridge between the two cells
+ What is the method of DNA transfer in transduction?
+By virus
+ Can plasmids be transferred during transformation?
+Yes
+ Is chromosomal transfer likely during transduction?
+No
+ Can antibiotic resistance be acquired through conjugation?
+Yes
+ Which bacteria are targeted by cephalosporin?
+Gram-positive bacteria
+ What is the mechanism of action of quinolines?
+Inhibits DNA synthesis
+ What disease does Clostridium tetani cause?
+Tetanus
+ Which bacteria affect the upper respiratory tract, blood, and skin and are transmitted via sneezes, coughs, or direct contact?
+Streptococcus pyogenes (Strep throat)
+ What is the role of a conjugation bridge in bacterial conjugation?
+Passage gateway for genetic material
+ Which type of bacteria can inhibit the growth of disease-causing bacteria in the gastrointestinal tract?
+Lactobacilli
+
+---
+
+<!-- 100-level/2-second-semester/BIO 102 - General Biology II/Past Questions/Q&A Bryophytes.md -->
+## Which group of bryophytes contains species that have a thallus body structure with air chambers and fixed pores?
+
+> Source: `Q&A Bryophytes.docx` · 6 sections · text 6 · OCR 0
+
+
+## Section 1
+
+Which group of bryophytes contains species that have a thallus body structure with air chambers and fixed pores?
+Liverworts.
+Describe the role of rhizoids in bryophytes.
+Rhizoids anchor the plant to the substrate and absorb water.
+What distinguishes the sporophyte stage of bryophytes from that of pteridophytes?
+Bryophytes lack true vascular tissues, and their sporophyte is dependent on the gametophyte.
+How do liverworts reproduce asexually?
+By the release of gemmae from gemma cups.
+What is the primary mode of nutrition for the hornwort sporophyte?
+The sporophyte is photosynthetic and obtains nutrients through stomata and from the gametophyte.
+Define 'protonema' and its role in the life cycle of mosses like Funaria.
+Protonema is the juvenile form that develops from spores, eventually forming the leafy gametophore.
+What evolutionary advancement do bryophytes have over algae?
+Possession of archegonium, multicellular antheridia, and distinct alternation of generations.
+Explain the significance of multicellular gametangia in bryophytes.
+They produce and protect gametes, enabling sexual reproduction.
+What structures in mosses are analogous to leaves in higher plants?
+Leaf-like structures arranged around a stem-like axis.
+How does the fertilization process occur in bryophytes?
+Sperm cells swim through water to reach and fertilize the egg in the archegonium.
+Describe the sporophyte phase in bryophytes and its relationship to the gametophyte.
+The sporophyte grows from the zygote, is partially enclosed in gametophyte tissue, and relies on it for nutrients.
+Which bryophyte group has flattened, ribbon-shaped bodies known as thalli?
+Liverworts.
+What is the function of the sporangium in bryophytes?
+It produces and releases spores through meiosis.
+In which class of bryophytes is the sporophyte embedded in the gametophyte tissue for nutrition?
+Hornworts.
+What characteristic feature of moss leaves distinguishes them from true leaves?
+Moss leaves are typically one cell thick except at the midrib.
+Identify the structural difference between the gametophyte and sporophyte stages in bryophytes.
+The gametophyte is photosynthetic and free-living, while the sporophyte is dependent on the gametophyte.
+Explain the process of spore germination in Funaria.
+Spores germinate into protonema, which then forms buds that develop into leafy gametophytes.
+What is a common feature of the rhizoids in liverworts?
+They absorb water vertically and extract moisture horizontally.
+Describe the process of asexual reproduction in Marchantia.
+Through the formation and release of gemmae from gemma cups.
+How do bryophytes differ from pteridophytes in terms of vascular tissues?
+Bryophytes lack true vascular tissues.
+What type of environment is essential for the reproduction of bryophytes?
+Moist environments.
+Explain the role of the archegonium in bryophytes.
+It produces and houses the egg cell.
+Which bryophyte class includes species that can reproduce asexually by fragmentation?
+Liverworts and mosses.
+What is the structure at the tip of the leafy gametophyte in mosses where gametangia form?
+
+## Section 2
+
+The apex.
+Describe the significance of the diploid zygote in bryophytes.
+It develops into the sporophyte stage through mitosis.
+What are the male and female reproductive structures in Funaria called?
+Antheridia (male) and archegonia (female).
+How does the sporophyte in hornworts contribute to its growth and reproduction?
+It is photosynthetic and has stomata for gas exchange.
+What happens to the sporangium in mosses when spores are ready to be released?
+The tip may pop off to release the spores.
+What is the main function of the midrib in moss leaves?
+Provides structural support.
+Name the three major classes of bryophytes.
+Bryopsida (Mosses), Hepaticae (Liverworts), Anthoceropsida (Hornworts).
+Explain the process of sexual reproduction in liverworts.
+Similar to mosses, involving the fusion of gametes produced in antheridia and archegonia.
+What structural adaptation allows hornworts to perform photosynthesis efficiently?
+Each cell usually has a single large chloroplast.
+How is nutrient absorption facilitated in liverworts?
+Through rhizoids and air chambers with pores.
+What are gemma cups and their function in liverworts?
+Structures that produce and release gemmae for asexual reproduction.
+Describe the structure of Marchantia's antheridiophore.
+It has a flat circular lobe.
+How does the archegoniophore in Marchantia differ from the antheridiophore?
+It has a green smooth disc projected into disc rays.
+In Funaria, what is the protonema stage?
+A filamentous, branched structure that gives rise to the leafy gametophore.
+What reproductive method is common in both mosses and liverworts?
+Sexual reproduction through gametangia and asexual reproduction through fragmentation or gemmae.
+How does the gametophyte of Funaria differ from its protonema?
+The gametophyte is leafy and upright, while the protonema is a creeping filament.
+What is the significance of the alternation of generations in bryophytes?
+It ensures genetic diversity and adaptation to varying environments.
+What type of cells are involved in absorbing water in bryophytes?
+Rhizoid cells.
+Describe the reproductive organs found in the gametophyte of Funaria.
+Antheridia (male) and archegonia (female) are located on different branches of the same plant.
+How do hornworts differ from other bryophytes in terms of sporophyte structure?
+Their sporophytes are long and slender, resembling broom handles.
+What is the main photosynthetic structure in liverworts?
+The thallus.
+In what way is the sporophyte phase of bryophytes less prominent than the gametophyte phase?
+The sporophyte is dependent on the gametophyte for nutrients and is often partially enclosed by it.
+What are the specialized structures that facilitate gas exchange in liverworts?
+Fixed pores in air chambers.
+What is the life cycle stage of Funaria that follows spore release?
+Protonema formation.
+How do Marchantia plants typically grow?
+They are dichotomously branched and ribbon-shaped.
+What is the relationship between the gametophyte and sporophyte in bryophytes?
+The sporophyte depends on the gametophyte for nutrition.
+
+## Section 3
+
+What role does the zygote play in the bryophyte life cycle?
+It divides by mitosis to form the sporophyte.
+Explain the function of antheridia in bryophytes.
+They produce and release sperm cells.
+What is the function of the sporangium in Funaria?
+It produces and releases haploid spores through meiosis.
+Describe the role of chloroplasts in hornwort cells.
+They perform photosynthesis, providing energy for the sporophyte.
+How do bryophytes contribute to soil formation?
+Their decay adds organic matter to the soil.
+What structural feature is shared by mosses and liverworts that is absent in algae?
+Multicellular antheridia and archegonia.
+In liverworts, what structure supports sexual reproduction?
+Gametangia formed on gametophytes.
+Why are liverwort pores considered less advanced than stomata?
+They cannot close to regulate gas exchange.
+How is nutrient uptake achieved in Marchantia?
+Through two sets of rhizoids, one for water absorption and one for moisture extraction.
+What phase of the bryophyte life cycle is involved in spore production?
+The sporophyte phase.
+How does the dependency of the sporophyte on the gametophyte impact bryophyte reproduction?
+It limits the independence and growth of the sporophyte, making the gametophyte more dominant in the life cycle.
+What unique feature do hornwort sporophytes have that is also found in higher plants?
+Stomata.
+How do Marchantia plants achieve moisture extraction from the environment?
+Through rhizoids that run parallel to the thallus.
+Describe the reproductive strategy of Funaria that involves different branches for male and female organs.
+Funaria is monoecious and autoecious, with male organs (antheridia) on the main branch and female organs (archegonia) on side branches.
+What is the main role of the sporophyte phase in the life cycle of bryophytes?
+To produce and release spores.
+Which bryophyte class has a sporophyte that resembles tiny green broom handles?
+Hornworts (Anthoceropsida).
+What is the defining characteristic of the protonema stage in mosses like Funaria?
+It is a filamentous, branched structure that develops from germinated spores.
+What distinguishes the gemma cups of Marchantia from other reproductive structures?
+They contain gemmae for asexual reproduction, which are dispersed by water.
+Explain the significance of a haploid number of chromosomes in the gametophyte stage of bryophytes.
+It ensures genetic diversity through sexual reproduction.
+In what way do liverworts' air chambers differ from stomata in higher plants?
+Liverwort air chambers have fixed pores that cannot close.
+What is the primary photosynthetic organ in Marchantia?
+The thallus.
+Describe the process by which Funaria produces spores.
+Spore mother cells in the sporangium undergo meiosis to produce haploid spores.
+How do bryophytes like Marchantia achieve asexual reproduction?
+Through the formation and dispersal of gemmae.
+What is the main structural difference between the juvenile form and adult form of Funaria?
+
+## Section 4
+
+The juvenile form (protonema) is filamentous and creeping, while the adult form (leafy gametophore) is upright and leafy.
+Which class of bryophytes includes species that can have a flattened, ribbon-shaped body with a midrib?
+Liverworts (Hepaticae).
+Describe the ecological significance of bryophytes in terrestrial environments.
+They contribute to soil formation and provide habitat for microorganisms.
+How does the sporangium release spores in mosses like Funaria?
+The tip of the sporangium pops off to release the spores.
+What is the function of archegonia in bryophytes?
+To produce and house the egg cell.
+In the life cycle of bryophytes, what follows after spore germination?
+Formation of protonema (in mosses) or direct development into gametophyte (in liverworts).
+What characteristic allows liverworts like Marchantia to perform gas exchange efficiently?
+Air chambers with fixed pores.
+How does the sporophyte of hornworts obtain nutrients?
+Through photosynthesis and from the gametophyte tissue.
+Describe the structure and function of rhizoids in Marchantia.
+Vertical rhizoids absorb water, while horizontal rhizoids extract moisture.
+What are the reproductive organs of Funaria and their arrangement on the plant?
+Antheridia (male) on the main branch and archegonia (female) on side branches.
+What is the role of the midrib in moss leaves?
+Provides structural support to the leaf.
+How does the structure of hornwort cells differ from that of other bryophytes?
+Hornwort cells usually have a single large chloroplast.
+What is the process of sexual reproduction in liverworts?
+Fusion of gametes produced in antheridia and archegonia, similar to mosses.
+What evolutionary advancement do bryophytes have that is absent in algae?
+Alternation of generations with distinct gametophyte and sporophyte stages.
+Describe the main structural components of the gametophyte in mosses like Funaria.
+Leaf-like structures arranged alternately around a stem-like axis, with rhizoids for anchorage and water absorption.
+What is the primary difference in the reproductive strategy of Funaria compared to Marchantia?
+Funaria undergoes a protonema stage before developing into a gametophyte.
+How does the sporophyte phase contribute to the life cycle of bryophytes?
+It produces spores that will germinate into new gametophytes.
+What feature of hornwort sporophytes makes them similar to higher plants?
+Presence of stomata.
+Describe the role of the sporangium in the bryophyte life cycle.
+It is where meiosis occurs to produce haploid spores.
+How do liverworts like Marchantia achieve asexual reproduction?
+Through the formation and dispersal of gemmae.
+What is the function of the archegoniophore in Marchantia?
+It bears the archegonia (female reproductive organs).
+Explain the process of spore germination in liverworts.
+Spores germinate directly into a new gametophyte.
+What distinguishes the thallus of Marchantia from other bryophytes?
+It is a flat, ribbon-shaped structure with a midrib.
+How do mosses like Funaria contribute to soil formation?
+
+## Section 5
+
+Their decay adds organic matter to the soil.
+Describe the significance of the alternation of generations in bryophytes.
+It ensures genetic diversity and adaptability through sexual and asexual reproduction.
+What are the main differences between liverworts and mosses in terms of structure and reproduction?
+Liverworts often have thalli and fixed pores, while mosses have leafy structures and protonema stages.
+How do bryophytes achieve nutrient uptake in the absence of true roots?
+Through rhizoids that absorb water and nutrients.
+Describe the process of sexual reproduction in Funaria. - Male and female gametes are produced in antheridia and archegonia, respectively, leading to fertilization and zygote formation.
+What is the ecological role of bryophytes in their habitats? - They provide habitat for microorganisms and contribute to soil formation.
+How does the sporophyte phase of liverworts like Marchantia obtain nutrients? - It is embedded in the gametophyte tissue for nutrient uptake.
+Describe the reproductive organs of Marchantia and their arrangement on the plant. - Antheridiophore with flat circular lobes and archegoniophore with green smooth discs.
+What feature of liverworts enhances their gas exchange capability? - Air chambers with fixed pores.
+How does the gametophyte stage of Funaria differ from its sporophyte stage? - The gametophyte is photosynthetic and independent, while the sporophyte is dependent and produces spores.
+What structural feature allows hornworts to perform photosynthesis efficiently? - Each cell usually has a single large chloroplast.
+Explain the process of asexual reproduction in bryophytes like liverworts. - Through fragmentation, gemmae, or other vegetative methods.
+What is the primary photosynthetic structure in hornworts? - The sporophyte.
+How do bryophytes differ from higher plants in terms of vascular tissues? - Bryophytes lack true vascular tissues.
+Describe the life cycle stage that follows spore release in mosses like Funaria. - Formation of protonema.
+What is the function of antheridia in bryophytes? - To produce and release sperm cells.
+How do Marchantia plants achieve sexual reproduction? - Through the production of gametes in antheridia and archegonia.
+What structural adaptation do mosses have for water absorption? - Rhizoids.
+Explain the significance of the diploid zygote in bryophyte reproduction. - It develops into the sporophyte through mitosis.
+Describe the ecological importance of liverworts. - They contribute to soil formation and provide habitat for microorganisms.
+What feature distinguishes the sporophyte of hornworts from other bryophytes? - It is photosynthetic and has stomata.
+How does the structure of the thallus in Marchantia enhance its function? - It is dorsoventrally flattened for efficient photosynthesis and nutrient absorption.
+What is the primary mode of reproduction in bryophytes like liverworts and mosses? - Both sexual and asexual reproduction.
+
+## Section 6
+
+Describe the significance of multicellular antheridia and archegonia in bryophytes. - They protect and produce gametes, facilitating sexual reproduction.
+How does the dependency of the sporophyte on the gametophyte impact bryophyte reproduction? - It limits the sporophyte's growth
+
+---
+
+<!-- 100-level/2-second-semester/BIO 102 - General Biology II/Past Questions/Q&A Fungi.md -->
+##  Describe the symbiotic relationship in lichens.
+
+> Source: `Q&A Fungi.docx` · 18 sections · text 18 · OCR 0
+
+
+## Section 1
+
+ Describe the symbiotic relationship in lichens.
+Answer: Lichens represent a symbiotic relationship between a fungus and a photosynthetic algae. The algae provide sugar through photosynthesis, while the fungus provides moisture, shelter, and anchorage.
+ What are mycorrhizae, and what benefits do they provide to plants?
+Answer: Mycorrhizae are a symbiotic association between fungi and plant roots. The fungi absorb and concentrate phosphates and other ions for the plant and provide a secondary root system, while receiving sugars synthesized by the plant.
+ What is the role of chitin in fungi, and how does it compare to other organisms?
+Answer: Chitin is a complex polysaccharide found in the cell walls of fungi, providing structural strength. It is not found in bacteria, protists, or other microbes but is present in insects.
+ Explain the process of asexual reproduction in Rhizopus.
+Answer: In Rhizopus, asexual reproduction involves the production of spores within sporangia on sporangiophores. The sporangia rupture to release spores that can germinate in favorable conditions to form new mycelia.
+ How does the presence of septa in hyphae affect fungal structure?
+Answer: Septa are cross-walls that divide the hyphae into cells, creating septate hyphae. They provide structural support and compartmentalize the hyphae, which can aid in damage control and allow for different functions in separate sections.
+ Compare the sexual reproduction mechanisms of Zygomycota and Ascomycota.
+Answer: In Zygomycota, sexual reproduction involves the formation of zygospores through the fusion of gametangia from two different mating types. In Ascomycota, sexual reproduction involves the formation of ascospores within sac-like asci after the fusion of gametangia and subsequent meiosis.
+ What are the defining characteristics of fungi in the Basidiomycota phylum?
+Answer: Basidiomycota are known for producing clublike reproductive structures called basidia during sexual reproduction. They often form basidiocarps, such as mushrooms, which have gills lined with basidia that produce basidiospores.
+ Describe the phenomenon of dimorphism in fungi, giving an example.
+Answer: Dimorphism in fungi refers to the ability to change form in response to environmental conditions. For example, Histoplasma capsulatum grows as mycelium in the environment but becomes unicellular in humans, where it can cause disease.
+ What is the significance of glycogen storage in fungi?
+Answer: Fungi store energy in the form of glycogen, similar to animals. This allows them to survive periods without nutrients by utilizing stored energy.
+ Explain the role of rhizoids in Zygomycota fungi.
+Answer: Rhizoids are hyphae that anchor Zygomycota fungi to their substrate and penetrate it, releasing digestive enzymes that break down organic material to absorb nutrients.
+ How do fungi contribute to nutrient cycling in ecosystems?
+
+## Section 2
+
+Answer: Most fungi are saprophytic, feeding on dead organic matter and decomposing it. This process recycles nutrients back into the ecosystem, making them available for other organisms.
+ What is the function of conidiophores in asexual reproduction of fungi?
+Answer: Conidiophores are specialized hyphae that produce conidia (asexual spores) without the protection of a sporangium. These spores can disperse and germinate to form new fungal colonies.
+ How does the structure of mycelium benefit fungi?
+Answer: Mycelium, a mass of hyphae, increases the surface area for nutrient absorption. Its extensive network allows fungi to efficiently exploit the substrate for nutrients.
+ Describe the life cycle of Zygomycota fungi, highlighting both asexual and sexual phases.
+Answer: In the asexual phase, hyphae produce sporangia bearing haploid sporangiospores, which germinate to form new hyphae. In the sexual phase, plus and minus mating types conjugate, forming a heterokaryotic zygosporangium that undergoes karyogamy and meiosis to produce diploid zygote.
+ What are basidiospores, and how are they formed in Basidiomycota?
+Answer: Basidiospores are sexually produced spores formed on the basidia of Basidiomycota. Two nuclei in a basidium fuse to form a diploid zygote, which undergoes meiosis to produce four haploid basidiospores.
+ Explain how fungi can reproduce through fragmentation.
+Answer: In fragmentation, a septate hyphae dries and shatters, releasing individual cells that can act as spores. These cells germinate to form new hyphae and mycelia.
+ What role do fungi play in the food industry?
+Answer: Fungi are used in the production of various foods, such as cheeses (Penicillium), beer, and wine (Saccharomyces), and soy products. They also produce citric and gluconic acids used in food processing.
+ What are the differences between crustose, fruticose, and foliose lichens?
+Answer: Crustose lichens form a layer on surfaces like rocks and trees. Fruticose lichens are shrublike and can grow up to 1.5 meters. Foliose lichens live on flat surfaces, forming mat-like growths with tangled bodies.
+ Describe the process of budding in yeast.
+Answer: In yeast, budding involves a part of the yeast cell pinching off to produce an offspring. The new bud grows and eventually separates from the parent cell to form a new yeast cell.
+ What are the ecological roles of fungi as decomposers?
+Answer: As decomposers, fungi break down dead organic matter, recycling nutrients and contributing to soil formation and nutrient availability in ecosystems.
+ How do fungi in the Ascomycota phylum reproduce sexually?
+Answer: In Ascomycota, sexual reproduction involves the formation of gametangia, with the female gametangium called ascogonium and the male called antheridium. Dikaryotic hyphae grow from the ascogonium, intertwine with monokaryotic hyphae to form ascocarps, where asci develop and produce ascospores.
+
+## Section 3
+
+ What is the significance of dikaryotic cells in fungi?
+Answer: Dikaryotic cells contain two nuclei from different mating types, which allows for genetic recombination and diversity. These cells are often found in the reproductive structures of fungi.
+ Explain the function of volutin granules in fungi.
+Answer: Volutin granules store phosphate and energy, acting as a reserve that fungi can use during periods of nutrient scarcity.
+ What is the importance of Penicillium in the pharmaceutical industry?
+Answer: Penicillium produces penicillin, a widely used antibiotic that revolutionized medicine by effectively treating bacterial infections.
+ How do fungi contribute to the production of industrial chemicals?
+Answer: Fungi such as Rhizopus are used in the chemical transformation of specific compounds to produce drugs like cortisone, which is used to reduce joint swelling and treat inflammatory conditions.
+ Describe the structure and function of a mycelium.
+Answer: Mycelium is a mass of hyphae that forms the vegetative part of a fungus. It spreads extensively through the substrate, providing a large surface area for nutrient absorption and enabling the fungus to exploit its environment effectively.
+ What are the distinguishing features of yeast colonies compared to bacterial colonies?
+Answer: Yeast colonies are unicellular and resemble bacterial colonies in appearance. However, yeast cells are eukaryotic and larger than bacterial cells, and they reproduce by budding.
+ How do fungi such as Armillaria occupy large areas?
+Answer: Armillaria can form extensive underground mycelial networks that spread over large areas, allowing them to exploit vast amounts of substrate and nutrients.
+ Explain the adaptive advantage of fungi being able to reproduce both sexually and asexually.
+Answer: The ability to reproduce both sexually and asexually allows fungi to rapidly colonize favorable environments through asexual reproduction and to generate genetic diversity and adaptability through sexual reproduction during unfavorable conditions.
+ What is the role of histoplasmosis-causing fungi in human disease?
+Answer: Fungi such as Histoplasma capsulatum can cause histoplasmosis, a severe respiratory disease that can spread to other organs. The fungi grow as mycelium in the environment and as unicellular forms in humans.
+ How do fungi produce citric acid and its significance in the food industry?
+Answer: Fungi such as Aspergillus produce citric acid through fermentation processes. Citric acid is widely used in the food industry as a preservative and flavoring agent in soft drinks, candies, and other products.
+ What are the characteristics of the fungal group Deuteromycota?
+Answer: Deuteromycota, do not have a sexual stage
+ What is the composition of the cell walls in fungi, and how does it differ from that in plants?
+Answer: The cell walls of fungi contain chitin, whereas plant cell walls contain cellulose.
+
+## Section 4
+
+ Explain the term 'dimorphism' in the context of fungi.
+Answer: Dimorphism in fungi refers to the ability of some fungi to change their form in response to environmental conditions, such as growing as mycelium on the ground and as unicellular organisms in humans.
+ What is the primary storage form of energy in fungi, and how is it similar to that in animals?
+Answer: Fungi store energy in the form of glycogen, similar to animals.
+ Describe the role of mycorrhizae in plant-fungi symbiotic relationships.
+Answer: Mycorrhizae is a symbiotic association where the fungus absorbs and concentrates phosphates and other ions for the plant roots, providing a secondary root system, while the plant provides sugars synthesized through photosynthesis.
+ Which fungal phylum is known for its production of zygospores, and what is the significance of this structure?
+Answer: The phylum Zygomycota is known for producing zygospores, which are thick-walled, dormant structures formed by the fusion of gametangia from different mating types, allowing the fungus to survive unfavorable conditions.
+ Identify the type of asexual reproduction in yeast and describe the process.
+Answer: Yeast reproduces asexually through budding, where a part of the yeast cell pinches off to produce an offspring.
+ How do fungi like Penicillium reproduce asexually, and what structures are involved?
+Answer: Penicillium reproduces asexually by forming conidia, which are spores not enclosed in a sac, carried on a stalk called a conidiophore.
+ What is the significance of chitin in fungal cell walls, particularly in terms of their ecological roles?
+Answer: Chitin provides structural strength to fungal cell walls, enabling fungi to decompose tough organic materials and play a crucial role as decomposers in ecosystems.
+ Explain how lichens contribute to soil formation.
+Answer: Lichens contribute to soil formation by secreting acids that decompose rocks, making minerals available, and contributing organic matter as they grow and die.
+ Describe the structure and function of mycelium in fungi.
+Answer: Mycelium is a mass of hyphae visible to the naked eye, which grows at the tips and increases in size, playing a key role in nutrient absorption and decomposition.
+ What are the main characteristics that differentiate coenocytic hyphae from septate hyphae?
+Answer: Coenocytic hyphae lack septa (cross-walls) and contain continuous cytoplasm with multiple nuclei, whereas septate hyphae have septa dividing the hyphae into distinct cells.
+ Explain the symbiotic relationship found in mycorrhizae and its benefits to both partners.
+Answer: In mycorrhizae, the fungus absorbs and concentrates nutrients like phosphates for the plant, while the plant supplies sugars to the fungus, benefiting both organisms through nutrient exchange.
+ How do fungi such as Histoplasma capsulatum exhibit dimorphism, and what are the implications for human health?
+
+## Section 5
+
+Answer: Histoplasma capsulatum grows as mycelium in soil and as a unicellular form in humans, where it can cause severe respiratory diseases similar to tuberculosis.
+ What is the role of glycogen in fungi, and how does it compare to its role in animals?
+Answer: Glycogen serves as an energy storage molecule in fungi, similar to its role in animals, providing a readily available energy source for metabolic processes.
+ What are the reproductive structures called that are found on the gills of mushrooms, and what is their function?
+Answer: The reproductive structures on the gills of mushrooms are called basidia, and they function to produce basidiospores through meiosis for sexual reproduction.
+ How do fungi like Rhizopus reproduce sexually, and what structures are involved in this process?
+Answer: Rhizopus reproduces sexually through conjugation, where hyphae of compatible mating types form gametangia, which fuse to form a zygosporangium that produces zygospores.
+ Explain the process of fragmentation in fungal asexual reproduction.
+Answer: Fragmentation occurs when a septate hypha dries and shatters, releasing individual cells that can act as spores and grow into new mycelia.
+ What are the main characteristics of fungi that belong to the phylum Ascomycota?
+Answer: Ascomycota fungi have septate or unicellular hyphae, produce spores in sac-like asci, and can reproduce asexually through conidia or budding.
+ Describe the role of enzymes in the nutritional process of fungi.
+Answer: Fungi secrete enzymes onto their nutrient sources to externally digest organic material, then absorb the digested nutrients through their cell walls.
+ What adaptations allow fungi like Armillaria to occupy large areas, and how does this benefit the organism?
+Answer: Armillaria can occupy large areas through extensive mycelial networks underground, allowing it to access and decompose a vast amount of organic material for nutrients.
+ How do spores contribute to the dispersal and survival of fungi in different environments?
+Answer: Spores are produced in large quantities and can be dispersed widely by wind, water, or animals, allowing fungi to colonize new environments and survive unfavorable conditions.
+ Explain the importance of fungi in nutrient recycling in ecosystems.
+Answer: Fungi decompose dead organic matter, releasing nutrients back into the soil, which are then available for uptake by plants and other organisms, playing a vital role in nutrient cycling.
+ What is the structure called that Penicillium uses to produce its asexual spores?
+Answer: Penicillium uses a conidiophore to produce asexual spores called conidia.
+ How do the hyphae of fungi differ in their growth compared to the cells of plants?
+Answer: Hyphae grow at their tips, continuously extending and branching to explore new substrates, unlike plant cells, which divide and differentiate in situ.
+
+## Section 6
+
+ What is the ecological role of saprophytic fungi?
+Answer: Saprophytic fungi decompose dead organic matter, recycling nutrients and maintaining soil health.
+ Describe the symbiotic relationship between fungi and algae in lichens.
+Answer: In lichens, fungi provide moisture, shelter, and anchorage to algae, while algae provide carbohydrates produced through photosynthesis, benefiting both partners.
+ How do mycorrhizal fungi enhance the nutrient uptake of plants?
+Answer: Mycorrhizal fungi increase the surface area for nutrient absorption, allowing plants to access water and minerals more efficiently.
+ What are the distinguishing features of Basidiomycota compared to other fungal phyla?
+Answer: Basidiomycota produce basidiospores on basidia, have septate hyphae, and often form large fruiting bodies like mushrooms.
+ Explain the process of budding in yeast reproduction.
+Answer: In budding, a new yeast cell forms as a small outgrowth of the parent cell, enlarges, and eventually detaches to become an independent organism.
+ What is the significance of chitin in the cell walls of fungi, especially regarding their structural integrity?
+Answer: Chitin provides rigidity and strength to fungal cell walls, protecting them from environmental stress and allowing them to penetrate tough organic materials.
+ How do fungi like Histoplasma capsulatum change their form in response to temperature?
+Answer: Histoplasma capsulatum grows as mycelium at lower temperatures in the environment but switches to a unicellular form at higher temperatures in the human body.
+ What are the structural components of a mushroom, and what are their functions?
+Answer: A mushroom consists of a stalk (supports the cap) and a cap (houses the gills), where basidia produce basidiospores for reproduction.
+ Describe the sexual reproduction process in Ascomycota fungi.
+Answer: Sexual reproduction in Ascomycota involves the fusion of hyphae from two mating types to form dikaryotic hyphae, which produce asci containing ascospores through meiosis.
+ What role do enzymes play in the external digestion process of fungi?
+Answer: Enzymes break down complex organic materials into simpler molecules that fungi can absorb through their cell walls.
+ How do mycorrhizal associations benefit both fungi and plants?
+Answer: Mycorrhizal associations enhance nutrient and water uptake for plants, while fungi receive
+ What is the primary polysaccharide found in the cell walls of fungal hyphae?
+Answer: Chitin.
+ Describe the role of mycorrhizae in plant-fungi symbiosis.
+Answer: Mycorrhizae absorb and concentrate phosphates and other ions for the plant roots, providing a secondary root system, while the fungi receive sugar synthesized by the plant.
+ Explain the phenomenon of dimorphism in fungi, providing an example.
+Answer: Dimorphism is the ability of some fungi to change their form in response to the environment. For example, Histoplasma capsulatum grows as mycelium on the ground and unicellularly in humans, causing disease.
+
+## Section 7
+
+ What type of spores are produced on conidiophores?
+Answer: Conidia.
+ How do fungi such as Rhizopus stolonifer reproduce sexually?
+Answer: They reproduce sexually through conjugation, where two compatible mating types' hyphae touch, form gametangia, which fuse to create a zygosporangium that becomes dormant until favorable conditions arise.
+ Identify the primary ecological role of saprophytic fungi.
+Answer: Saprophytic fungi feed on dead organic matter, acting as important recyclers of material in nature.
+ Compare the reproductive structures involved in sexual reproduction in Basidiomycota and Ascomycota.
+Answer: In Basidiomycota, sexual reproduction involves basidia that produce basidiospores, while in Ascomycota, it involves asci that produce ascospores.
+ What type of asexual reproduction involves yeast producing offspring by pinching off part of the cell?
+Answer: Budding.
+ Describe the structure and function of septate and coenocytic hyphae.
+Answer: Septate hyphae have cross-walls (septa) dividing the cells, while coenocytic hyphae lack septa, forming a continuous cytoplasmic mass with multiple nuclei.
+ What are the advantages of fungi being able to reproduce both sexually and asexually?
+Answer: Asexual reproduction allows rapid colonization under favorable conditions, while sexual reproduction promotes genetic diversity, enhancing survival in changing environments.
+ Name the fungal phylum known for its club-like reproductive structures.
+Answer: Basidiomycota.
+ What is the function of rhizoids in fungi like Rhizopus stolonifer?
+Answer: Rhizoids anchor the fungus to the substrate and secrete digestive enzymes to break down organic material for nutrient absorption.
+ What is the significance of glycogen storage in fungi?
+Answer: Glycogen storage allows fungi to store energy, similar to animals, ensuring energy availability when needed.
+ How do fungi such as Penicillium reproduce asexually?
+Answer: Penicillium reproduces asexually by producing conidia on conidiophores.
+ Explain how fungi contribute to human industries, giving specific examples.
+Answer: Fungi are used to produce antibiotics like penicillin, chemicals like cortisone, and are involved in food production such as cheese and bread making.
+ Identify a dimorphic fungus that causes respiratory disease in humans.
+Answer: Histoplasma capsulatum.
+ What are lichens, and how do they benefit their environment?
+Answer: Lichens are symbiotic associations between a fungus and photosynthetic algae or cyanobacteria. They contribute to soil formation by decomposing rocks and providing nutrients.
+ Describe the life cycle of Zygomycetes, focusing on the sexual phase.
+Answer: In the sexual phase, plus and minus mating types conjugate to form a heterokaryotic zygosporangium, which undergoes karyogamy to form a diploid zygote. The zygote then produces sporangia that release haploid spores.
+ How do fungi like Saccharomyces cerevisiae contribute to the food industry?
+Answer: Saccharomyces cerevisiae is used in baking bread, fermenting grapes for wine, and fermenting grains for beer.
+
+## Section 8
+
+ What are the symptoms and causative fungi of athlete’s foot and ringworm?
+Answer: Athlete’s foot causes fluid-filled blisters, scaly skin, and itching, and is caused by Trichophyton sp. Ringworm causes ring-shaped skin lesions and is caused by Microsporum and Trichophyton species.
+ Explain the significance of basidiocarps in Basidiomycota fungi.
+Answer: Basidiocarps are above-ground fruiting bodies that produce and release basidiospores, which are essential for the sexual reproduction of Basidiomycota fungi.
+ What is the function of the gills in mushrooms?
+Answer: The gills contain basidia that produce basidiospores, which are released into the environment for reproduction.
+ How do mycelium and hyphae contribute to the growth and reproduction of fungi?
+Answer: Mycelium, a mass of hyphae, increases the surface area for nutrient absorption. Hyphae grow at their tips, extending the mycelium and producing reproductive structures.
+ Name the reproductive structure that carries sporangiospores in Rhizopus.
+Answer: Sporangiophores carry sporangia, which contain sporangiospores.
+ What causes dimorphic fungi to change form when infecting humans?
+Answer: Changes in temperature and environment trigger dimorphic fungi to shift from mycelial growth to unicellular growth, enabling infection in humans.
+ Describe the process of karyogamy in the sexual reproduction of fungi.
+Answer: Karyogamy is the fusion of two haploid nuclei to form a diploid zygote, occurring after the fusion of hyphae from different mating types.
+ What are the distinguishing features of fungi in the phylum Ascomycota?
+Answer: Ascomycota fungi are characterized by saclike asci that contain sexually produced ascospores and often reproduce asexually through conidia or budding.
+ Explain the role of spores in fungal reproduction and dispersal.
+Answer: Spores are reproductive units that can be produced sexually or asexually. They are dispersed by air, water, or animals, allowing fungi to colonize new environments.
+ How do fungi such as Aspergillus produce toxins harmful to humans?
+Answer: Aspergillus species produce aflatoxins, which can contaminate grains and peanuts, leading to liver cancer in humans when ingested.
+ What type of fungi is used in the production of blue cheese and how?
+Answer: Penicillium species are used in blue cheese production by inoculating the cheese with spores, which grow and develop the characteristic blue veins and flavor.
+ How do fungal diseases such as candidiasis occur in humans?
+Answer: Candidiasis occurs when the balance of Candida albicans with other microbes is disrupted, often due to antibiotic use, pregnancy, or illness, allowing overgrowth and infection.
+ Describe the formation and function of zygosporangia in Zygomycota fungi.
+Answer: Zygosporangia form when hyphae of compatible mating types conjugate. They produce and release spores under favorable conditions, ensuring survival and reproduction.
+ What is the significance of dikaryotic cells in Basidiomycota fungi?
+
+## Section 9
+
+Answer: Dikaryotic cells contain two distinct nuclei, which eventually fuse during sexual reproduction to form zygotes, leading to genetic diversity in Basidiomycota fungi.
+ How do fungi contribute to the decomposition process in ecosystems?
+Answer: Fungi decompose dead organic matter by secreting enzymes that break down complex molecules, recycling nutrients back into the ecosystem.
+ Explain the role of ascocarps in Ascomycota fungi.
+Answer: Ascocarps are fruiting bodies that contain asci, where sexual spores (ascospores) are produced and released for reproduction.
+ What adaptations allow fungi to thrive in diverse environments?
+Answer: Fungi adapt through mechanisms such as dimorphism, production of resistant spores, symbiotic relationships, and the ability to utilize various organic substrates for nutrition.
+ Describe the role of basidiospores in the life cycle of Basidiomycota fungi.
+Answer: Basidiospores are produced by basidia and released into the environment. They germinate under favorable conditions to form new mycelia, continuing the fungal life cycle.
+ How do fungi like Rhizopus stolonifer anchor themselves to substrates?
+Answer: Rhizoids, specialized hyphae, anchor the fungus to substrates and secrete enzymes to digest organic material, facilitating nutrient absorption.
+ What are lichens, and how do they form?
+Answer: Lichens are symbiotic associations between a fungus and a photosynthetic partner (algae or cyanobacteria). They form through mutualistic interactions, providing benefits such as shelter, moisture, and nutrients.
+ Explain the importance of mycorrhizae in plant-fungi interactions.
+Answer: Mycorrhizae enhance nutrient and water absorption for plants through the fungal hyphae, while the fungus receives carbohydrates from the plant, promoting mutualistic growth.
+ What is the role of ergosterol in fungal cell membranes?
+Answer: Ergosterol is a key component of fungal cell membranes, providing structural integrity and fluidity, and is a target for antifungal drugs.
+ Identify the asexual reproductive structure found in molds like Penicillium.
+Answer: Conidiophores are specialized hyphae that produce asexual spores called conidia.
+ How do zygospores differ from other fungal spores?
+Answer: Zygospores are thick-walled, resistant spores formed by the fusion of gametangia in Zygomycota fungi, capable of surviving adverse conditions.
+ Describe the process of plasmogamy in fungal sexual reproduction.
+Answer: Plasmogamy is the fusion of the cytoplasm from two different mating types' hyphae, leading to a dikaryotic stage with two distinct nuclei in each cell.
+ What is the significance of secondary metabolites produced by fungi?
+Answer: Secondary metabolites, such as antibiotics and toxins, provide ecological advantages by inhibiting competitors and predators, and have various applications in medicine and industry.
+ How do fungi like Candida albicans become pathogenic in humans?
+Answer: Candida albicans become pathogenic when the host's immune system is compromised or the microbial balance is disrupted, leading to overgrowth and infection.
+
+## Section 10
+
+ What role do basidiocarps play in the reproduction of Basidiomycota fungi?
+Answer: Basidiocarps are fruiting bodies that produce and release basidiospores, facilitating sexual reproduction and dispersal of the fungi.
+ Explain the ecological importance of saprophytic fungi.
+Answer: Saprophytic fungi decompose dead organic matter, recycling nutrients and contributing to the breakdown and renewal of organic material in ecosystems.
+ Describe the life cycle of Ascomycota fungi, focusing on the sexual phase.
+Answer: In the sexual phase, haploid mycelia fuse to form a dikaryotic stage, followed by karyogamy to produce diploid asci, which undergo meiosis and mitosis to form ascospores.
+ How do fungi such as Penicillium contribute to antibiotic production?
+Answer: Penicillium species produce penicillin, a natural antibiotic that inhibits bacterial cell wall synthesis, used to treat bacterial infections.
+ What is the significance of hyphal branching in fungi?
+Answer: Hyphal branching increases the surface area for nutrient absorption, allowing fungi to efficiently exploit their substrate and grow extensively.
+ How do fungi like Aspergillus produce aflatoxins, and what are the effects on humans?
+Answer: Aspergillus species produce aflatoxins as secondary metabolites, contaminating food crops. Aflatoxins are carcinogenic, causing liver damage and cancer in humans when ingested.
+ Explain the role of zygosporangia in the survival of Zygomycota fungi.
+Answer: Zygosporangia are thick-walled structures that protect and store zygospores, allowing fungi to survive adverse conditions and germinate when conditions become favorable.
+ What are the characteristics of coenocytic hyphae, and how do they differ from septate hyphae?
+Answer: Coenocytic hyphae lack cross-walls, forming a continuous cytoplasmic mass with multiple nuclei, whereas septate hyphae have cross-walls dividing the cells.
+ How do fungi like Saccharomyces cerevisiae contribute to the fermentation process in food production?
+Answer: Saccharomyces cerevisiae ferments sugars, producing carbon dioxide and alcohol, used in baking, brewing, and wine-making to leaven bread and produce alcoholic beverages.
+ What is the role of soredia in lichen reproduction?
+Answer: Soredia are asexual reproductive structures in lichens, consisting of fungal hyphae wrapped around algal cells, which can disperse and form new lichen thalli.
+ Describe the process of asexual spore formation in molds like Rhizopus.
+Answer: Asexual spores (sporangiospores) form within sporangia on sporangiophores. When mature, the sporangia release the spores, which disperse and germinate into new hyphae.
+ Explain the mutualistic relationship between mycorrhizal fungi and plant roots.
+Answer: Mycorrhizal fungi form symbiotic associations with plant roots, enhancing water and nutrient uptake for the plant, while the plant provides carbohydrates to the fungi.
+ What adaptations allow fungi to colonize a wide range of environments?
+Answer: Fungi adapt through diverse reproductive strategies, production of resistant spores, symbiotic relationships, and enzymatic capabilities to decompose various organic materials.
+
+## Section 11
+
+ How do fungi contribute to the decomposition of lignin in woody plants?
+Answer: Fungi secrete lignin-degrading enzymes that break down lignin, a complex polymer in wood, allowing them to decompose and recycle woody plant material.
+ Describe the role of asci in the sexual reproduction of Ascomycota fungi.
+Answer: Asci are saclike structures that undergo meiosis and mitosis to produce ascospores, which are released to initiate new fungal colonies, ensuring genetic diversity and reproduction.
+ What are the benefits and potential risks of consuming fungi like mushrooms?
+Answer: Edible mushrooms provide nutritional benefits, such as vitamins and minerals, but some mushrooms are toxic and can cause poisoning or death if ingested.
+ Explain the significance of spore dispersal mechanisms in fungi.
+Answer: Spore dispersal mechanisms, such as wind, water, and animal vectors, allow fungi to colonize new environments, increasing their range and genetic diversity.
+ How do fungi like Claviceps purpurea affect crops and human health?
+Answer: Claviceps purpurea infects rye and produces ergot alkaloids, causing ergotism in humans, characterized by hallucinations, gangrene, and convulsions.
+ What is the ecological role of endophytic fungi in plants?
+Answer: Endophytic fungi live inside plant tissues, often providing benefits such as enhanced resistance to pests and diseases, improved growth, and stress tolerance.
+ Describe the structure and function of sporangiophores in Zygomycota fungi.
+Answer: Sporangiophores are specialized hyphae that produce sporangia, which contain asexual sporangiospores. They facilitate spore dispersal for reproduction.
+ How do fungi like Candida albicans adapt to the human body to cause infection?
+Answer: Candida albicans can switch between yeast and hyphal forms, adhere to host tissues, and evade the immune system, allowing it to colonize and cause infection.
+ What are the distinguishing features of fungi in the phylum Basidiomycota?
+Answer: Basidiomycota fungi have club-shaped basidia that produce basidiospores, and their fruiting bodies (basidiocarps) include mushrooms, puffballs, and shelf fungi.
+ Explain the role of hyphal anastomosis in fungal colony formation.
+Answer: Hyphal anastomosis is the fusion of hyphae from different mycelia, allowing for the exchange of genetic material, nutrients, and organelles, promoting colony integration and growth.
+ How do fungi contribute to the production of biofuels?
+Answer: Fungi produce enzymes that break down plant biomass into fermentable sugars, which can be converted into biofuels such as ethanol, providing a renewable energy source.
+ Describe the process of sexual spore formation in Ascomycota fungi.
+Answer: Sexual spore formation involves the fusion of haploid mycelia, formation of dikaryotic hyphae, karyogamy to produce diploid asci, and meiosis followed by mitosis to produce ascospores.
+ What are the potential benefits and drawbacks of using fungi in bioremediation?
+
+## Section 12
+
+Answer: Fungi can degrade pollutants and toxins, aiding in environmental cleanup, but their effectiveness depends on environmental conditions and the nature of the contaminants.
+ Explain the role of pheromones in fungal reproduction.
+Answer: Pheromones are chemical signals released by fungi to attract compatible mating partners, facilitating sexual reproduction and genetic exchange.
+ How do fungi like Trichophyton cause dermatophytosis in humans?
+Answer: Trichophyton species infect keratinized tissues such as skin, hair, and nails, causing dermatophytosis (ringworm) characterized by itching, redness, and scaling.
+ What is the ecological significance of fungi in nutrient cycling?
+Answer: Fungi decompose organic matter, releasing nutrients back into the soil, supporting plant growth and maintaining ecosystem health.
+ Describe the role of clamp connections in Basidiomycota fungi.
+Answer: Clamp connections are hyphal structures that ensure the proper distribution of nuclei during cell division in dikaryotic hyphae, maintaining genetic stability.
+ How do fungi like Rhizopus reproduce asexually through sporangia?
+Answer: Rhizopus produces asexual sporangiospores within sporangia on sporangiophores. When mature, the sporangia release spores that germinate into new hyphae.
+ What adaptations enable fungi to degrade complex organic compounds like cellulose and lignin?
+Answer: Fungi produce specialized enzymes, such as cellulases and ligninases, that break down complex organic compounds into simpler molecules for absorption.
+ Explain the mutualistic relationship between fungi and algae in lichens.
+Answer: The fungus provides structure and protection, while the algae perform photosynthesis, producing carbohydrates that sustain both partners.
+ What are the advantages of fungal dimorphism for pathogenic fungi?
+Answer: Dimorphism allows pathogenic fungi to adapt to different environments, switching between yeast and hyphal forms to optimize growth and infection.
+ Describe the life cycle of Basidiomycota fungi, focusing on the sexual phase.
+Answer: The sexual phase involves the fusion of haploid mycelia to form dikaryotic hyphae, karyogamy to produce diploid basidia, and meiosis to form basidiospores.
+ How do fungi like Aspergillus niger contribute to industrial processes?
+Answer: Aspergillus niger produces enzymes like amylases and citric acid, used in food processing, pharmaceuticals, and biofuel production.
+ What is the significance of fungal endophytes in agriculture?
+Answer: Fungal endophytes enhance plant growth, improve resistance to pests and diseases, and increase stress tolerance, benefiting agricultural productivity.
+ Explain the role of conidiophores in the asexual reproduction of Ascomycota fungi.
+Answer: Conidiophores are specialized hyphae that produce asexual conidia, which disperse and germinate into new mycelia, facilitating rapid colonization.
+ How do fungi contribute to the carbon cycle in ecosystems?
+Answer: Fungi decompose organic matter, releasing carbon dioxide during respiration, and recycle carbon through the ecosystem, supporting plant and microbial life.
+ Describe the process of spore germination in fungi.
+
+## Section 13
+
+Answer: Spores germinate when environmental conditions are favorable, producing hyphae that grow into mycelia, initiating new fungal colonies.
+ What are the potential applications of fungi in biotechnology?
+Answer: Fungi produce enzymes, antibiotics, biofuels, and biodegradable materials, and can be used in bioremediation, food production, and pharmaceuticals.
+ How do fungi like Trichoderma enhance soil health?
+Answer: Trichoderma species decompose organic matter, produce antibiotics that suppress soil pathogens, and promote plant growth through mycorrhizal associations.
+ Explain the role of basidia in the life cycle of Basidiomycota fungi.
+Answer: Basidia are club-shaped structures where karyogamy and meiosis occur, producing basidiospores for sexual reproduction and dispersal.
+ What are the ecological benefits of fungal decomposition of organic matter?
+Answer: Fungal decomposition recycles nutrients, enriches soil, supports plant growth, and maintains ecosystem balance by breaking down dead organic material.
+ How do fungi differ from other organisms in structure, reproduction, and nutrition?
+Answer: Fungi have a unique structure consisting of hyphae and mycelium, reproduce through both sexual and asexual spores, and obtain nutrients by absorbing organic material after external digestion.
+ What type of organisms are fungi classified as?
+Answer: Fungi are classified as eukaryotic organisms.
+ Give examples of environments where microscopic fungi such as molds and yeasts can grow.
+Answer: Microscopic fungi can grow in soil, decaying organic matter, food, and moist environments.
+ What do yeast colonies resemble?
+Answer: Yeast colonies resemble bacterial colonies and are usually smooth, creamy, and moist.
+ What are the filaments of fungi called?
+Answer: The filaments of fungi are called hyphae.
+ What substance do the cell walls of hyphae contain that is not found in bacteria, protists, and other microbes?
+Answer: The cell walls of hyphae contain chitin.
+ What is the difference between the cell walls of fungi and plants?
+Answer: Fungal cell walls are made of chitin, while plant cell walls are made of cellulose.
+ Describe the size range of fungi, from microscopic yeast to the largest organism in the world.
+Answer: Fungi range from microscopic yeasts, which are single cells, to the largest organism, a honey fungus (Armillaria ostoyae), which covers over 2,385 acres.
+ How do fungi obtain nutrients differently from other organisms?
+Answer: Fungi secrete digestive enzymes into their environment and absorb the digested nutrients.
+ In what form do fungi store energy, similar to other animals?
+Answer: Fungi store energy in the form of glycogen.
+ What is the ecological role of most fungi as saprophytes?
+Answer: Most fungi act as saprophytes by decomposing dead organic matter and recycling nutrients in ecosystems.
+ What is mycelium?
+Answer: Mycelium is a network of hyphae that forms the vegetative part of a fungus.
+
+## Section 14
+
+ Differentiate between septate and coenocytic hyphae.
+Answer: Septate hyphae have cross-walls (septa) that divide them into individual cells, while coenocytic hyphae lack septa and are multinucleate.
+ How do some fungi exhibit dimorphism, and what is an example?
+Answer: Some fungi exhibit dimorphism by switching between yeast and hyphal forms depending on environmental conditions. An example is Candida albicans.
+ Explain asexual reproduction in fungi involving spores.
+Answer: Asexual reproduction in fungi involves the production of spores (e.g., conidia, sporangiospores) that disperse and germinate into new fungal individuals.
+ What is a sporangium and what does it contain?
+Answer: A sporangium is a structure that contains sporangiospores, which are asexual spores.
+ Describe conidia and how they differ from sporangiospores.
+Answer: Conidia are asexual spores produced externally on conidiophores, while sporangiospores are produced inside a sporangium.
+ How does fragmentation lead to asexual reproduction in fungi?
+Answer: Fragmentation occurs when a piece of hyphae breaks off and grows into a new organism.
+ Describe the budding process in yeast reproduction.
+Answer: In budding, a new yeast cell forms as a small protrusion (bud) on the parent cell and eventually detaches.
+ Name the three major phyla of fungi and provide an example for each.
+Answer:
+Zygomycota (e.g., Rhizopus)
+Ascomycota (e.g., Saccharomyces)
+Basidiomycota (e.g., Agaricus)
+ What is the difference between asexual and sexual reproduction in fungi?
+Answer: Asexual reproduction involves mitotic production of spores, while sexual reproduction involves the fusion of haploid nuclei, meiosis, and the formation of sexual spores.
+ Describe the conditions that favor asexual versus sexual reproduction in fungi.
+Answer: Asexual reproduction is favored in stable, favorable conditions for rapid colonization, while sexual reproduction is favored in changing or stressful conditions to increase genetic diversity.
+ Explain the role of rhizoids in Zygomycota fungi.
+Answer: Rhizoids anchor the fungus to the substrate and absorb nutrients.
+ What is the process of conjugation in Zygomycota?
+Answer: Conjugation involves the fusion of two compatible hyphae to form a zygosporangium, where karyogamy and meiosis occur.
+ What structure do Basidiomycota fungi produce during sexual reproduction?
+Answer: Basidiomycota fungi produce basidia during sexual reproduction.
+ Describe the structure and function of a basidiocarp.
+Answer: A basidiocarp is a fruiting body that produces and releases basidiospores.
+ Explain the process of sexual reproduction in Ascomycota fungi.
+Answer: Sexual reproduction in Ascomycota involves the formation of asci, where karyogamy and meiosis occur to produce ascospores.
+ What is the significance of ascospores in the life cycle of Ascomycota fungi?
+Answer: Ascospores are the sexual spores that ensure genetic diversity and dispersal of Ascomycota fungi.
+ What group do fungi that lack a sexual stage belong to?
+
+## Section 15
+
+Answer: Fungi that lack a sexual stage belong to the group Deuteromycota or imperfect fungi.
+ What is mycorrhizae and its significance in plant-fungi symbiosis?
+Answer: Mycorrhizae are symbiotic associations between fungi and plant roots, enhancing nutrient and water uptake for plants.
+ How do lichens represent a symbiotic relationship between fungi and algae?
+Answer: Lichens consist of a fungus and algae (or cyanobacteria) living together; the fungus provides structure and protection, while the algae perform photosynthesis.
+ Describe the role of lichens in soil production.
+Answer: Lichens break down rocks through chemical and physical processes, contributing to soil formation.
+ Differentiate between crustose, fruticose, and foliose lichens.
+Answer:
+Crustose lichens form a crust-like layer tightly attached to the substrate.
+Fruticose lichens are bushy and branched.
+Foliose lichens have leaf-like lobes.
+ List some ways fungi are important to humans.
+Answer: Fungi are important for food production (bread, beer, cheese), pharmaceuticals (antibiotics), and bioremediation.
+ Name some common fungal infections in humans.
+Answer: Common fungal infections include athlete's foot, ringworm, and candidiasis.
+ What is the role of fungi in the food industry?
+Answer: Fungi are used in the production of bread, beer, wine, cheese, and other fermented products.
+ Describe how fungi can be used to produce pharmaceuticals.
+Answer: Fungi produce antibiotics (e.g., penicillin) and other drugs used in medicine.
+ Explain how Saccharomyces cerevisiae is used in genetic engineering.
+Answer: Saccharomyces cerevisiae is used as a model organism and host for producing recombinant proteins.
+ List some examples of fungi used as food sources.
+Answer: Edible mushrooms (e.g., Agaricus), truffles, and yeast.
+ What is the significance of citric and gluconic acids produced by fungi?
+Answer: Citric and gluconic acids are used in food and pharmaceutical industries as acidulants and preservatives.
+ Name a fungus that produces aflatoxin and its impact on human health.
+Answer: Aspergillus flavus produces aflatoxin, which is a potent carcinogen.
+ How can inhalation of fungal spores affect human health?
+Answer: Inhalation of fungal spores can cause respiratory issues, allergies, and infections.
+ Describe the life cycle of Zygomycota fungi, including both asexual and sexual phases.
+Answer: Zygomycota fungi reproduce asexually through sporangiospores and sexually through zygosporangia formed by the fusion of gametangia.
+ What is a zygosporangium?
+Answer: A zygosporangium is a thick-walled structure formed during sexual reproduction in Zygomycota, containing zygospores.
+ Explain the structure and reproduction process of Basidiomycota fungi.
+Answer: Basidiomycota fungi have septate hyphae and reproduce sexually through the formation of basidia on a basidiocarp, where basidiospores are produced.
+ What are asci and their role in Ascomycota fungi?
+Answer: Asci are sac-like structures where sexual spores (ascospores) are formed in Ascomycota fungi.
+
+## Section 16
+
+ What is the function of dikaryotic hyphae in fungi?
+Answer: Dikaryotic hyphae contain two genetically distinct nuclei and are involved in the sexual reproduction process.
+ Describe the process of karyogamy in fungal reproduction.
+Answer: Karyogamy is the fusion of two haploid nuclei to form a diploid zygote nucleus during sexual reproduction.
+ How do fungi contribute to nutrient cycling in ecosystems?
+Answer: Fungi decompose organic matter, releasing nutrients back into the environment.
+ What is the significance of fungal dimorphism in pathogenic fungi?
+Answer: Fungal dimorphism allows pathogenic fungi to adapt to different environments, aiding in infection and survival.
+ Explain the economic importance of fungi in agriculture.
+Answer: Fungi are used in biocontrol, improving soil health, and enhancing crop production through mycorrhizal associations.
+ What is a conidiophore?
+Answer: A conidiophore is a specialized hypha that produces conidia (asexual spores).
+ Describe the impact of fungi on food spoilage.
+Answer: Fungi cause food spoilage by decomposing organic material, leading to loss of food quality and safety.
+ How do fungi form symbiotic relationships with other organisms?
+Answer: Fungi form symbiotic relationships, such as mycorrhizae with plants and lichens with algae, benefiting both partners.
+ Explain how fungi can be used in bioremediation.
+Answer: Fungi can break down pollutants and toxic substances, aiding in the cleanup of contaminated environments.
+ Describe the role of fungi in the production of antibiotics.
+Answer: Fungi produce antibiotics like penicillin, which inhibit the growth of bacteria.
+ What are mycotoxins and their effects on humans?
+Answer: Mycotoxins are toxic compounds produced by certain fungi, causing health issues like poisoning and cancer.
+ How do fungi interact with plants to form mycorrhizae?
+Answer: Fungi form mycorrhizae by associating with plant roots, enhancing nutrient and water uptake for the plant.
+ List some diseases caused by fungi in plants.
+Answer: Plant diseases caused by fungi include powdery mildew, rusts, and blights.
+ What is the significance of chitin in fungal cell walls?
+Answer: Chitin provides structural support and protection to fungal cell walls.
+ How do fungi reproduce sexually?
+Answer: Fungi reproduce sexually through the fusion of compatible mating types, leading to the formation of sexual spores.
+ Describe the process of spore formation in fungi.
+Answer: Spore formation involves the production of spores through mitosis (asexual) or meiosis (sexual) in specialized structures.
+ Explain the role of fungi in the fermentation process.
+Answer: Fungi, like yeast, ferment sugars to produce alcohol and carbon dioxide, used in bread-making and brewing.
+ What are the characteristics of the phylum Ascomycota?
+Answer: Ascomycota fungi have septate hyphae, produce ascospores in asci, and include species like Saccharomyces and Penicillium.
+
+## Section 17
+
+ How do fungi differ from bacteria and plants in terms of cell structure and function?
+Answer: Fungi have eukaryotic cells with chitinous cell walls and obtain nutrients through external digestion, unlike bacteria (prokaryotic) and plants (cellulose cell walls, photosynthesis).
+ What is the complex polysaccharide found in the cell walls of fungi?
+Answer: Chitin.
+ In what form do fungi store energy, which is similar to other animals?
+Answer: Glycogen.
+ Name the largest known organism in the world, which is a fungus.
+Answer: Armillaria ostoyae (honey fungus).
+ Fungi secrete __________ on their nutrients before absorbing them.
+Answer: Enzymes.
+ The symbiotic association between fungus and plant roots is called __________.
+Answer: Mycorrhizae.
+ What type of reproduction involves the formation of genetically identical spores in fungi?
+Answer: Asexual reproduction.
+ In what type of environment does Histoplasma capsulatum grow as mycelium, and how does it change when infecting humans?
+Answer: Grows as mycelium in soil and becomes a yeast form in humans.
+ The filaments of fungi are known as __________.
+Answer: Hyphae.
+ Describe the role of lichens in soil production.
+Answer: Lichens break down rocks and organic material, contributing to soil formation.
+ What is the name of the dikaryotic reproductive structure found in Basidiomycota fungi?
+Answer: Basidium.
+ Fungi that do not have a sexual stage are classified under which group?
+Answer: Deuteromycota.
+ What process do yeast undergo to reproduce asexually?
+Answer: Budding.
+ The substance that fungi and insects share in their cell walls is __________.
+Answer: Chitin.
+ How do fungi contribute to nutrient cycling in ecosystems?
+Answer: Fungi decompose organic matter, releasing nutrients back into the ecosystem.
+ What are the gills under the cap of a mushroom lined with?
+Answer: Basidia.
+ Define the term ‘coenocytic’ as it relates to fungal hyphae.
+Answer: Coenocytic hyphae lack septa and contain multiple nuclei in a continuous cytoplasm.
+ In the phylum Zygomycota, what structure results from the fusion of gametangia?
+Answer: Zygosporangium.
+ Name two examples of fungi that reproduce by producing conidia.
+Answer: Aspergillus and Penicillium.
+ Fungi that form saclike compartments containing spores belong to which phylum?
+Answer: Ascomycota.
+ The above-ground spore-bearing structure in Basidiomycota fungi is called a __________.
+Answer: Basidiocarp.
+ What is the role of rhizoids in fungi?
+Answer: Rhizoids anchor the fungus and absorb nutrients.
+ The phenomenon where fungi change form in response to the environment is known as __________.
+Answer: Dimorphism.
+ Fungi that cause diseases in humans and plants are often referred to as __________.
+Answer: Pathogenic fungi.
+ Describe how mycorrhizae benefit plant roots.
+Answer: Mycorrhizae enhance nutrient and water uptake for plant roots.
+
+## Section 18
+
+ What structure forms when plus and minus mating types of Zygomycota conjugate?
+Answer: Zygosporangium.
+ Fungi primarily obtain their nutrients by absorbing digested material through their __________.
+Answer: Hyphae.
+ How do fungi like Penicillium contribute to the pharmaceutical industry?
+Answer: Penicillium produces the antibiotic penicillin.
+ The saclike structure in Ascomycota where spores are produced is called an __________.
+Answer: Ascus.
+ What is the visible mass of hyphae called that can be seen on bread or garri?
+Answer: Mycelium.
+ In what way do fungi compete with humans for nutrients?
+Answer: Fungi decompose and spoil food, competing with humans for the same resources.
+ The stalk that carries conidia in some fungi is known as a __________.
+Answer: Conidiophore.
+ Explain the significance of chitin in fungal cell walls.
+Answer: Chitin provides structural support and protection.
+ Name a dimorphic fungus that causes a disease resembling tuberculosis in humans.
+Answer: Histoplasma capsulatum.
+ What is the main ecological role of saprophytic fungi?
+Answer: Decomposing dead organic matter.
+ Fungi that live parasitically and produce saclike spores belong to which phylum? - Answer: Ascomycota.
+ Which type of fungal hyphae lack septa? - Answer: Coenocytic hyphae.
+ How do fungi like Saccharomyces cerevisiae benefit the food industry? - Answer: Saccharomyces cerevisiae is used in bread-making and brewing.
+ The process by which yeast cells reproduce by pinching off part of the cell is called __________. - Answer: Budding.
+
+---
+
+<!-- 100-level/2-second-semester/BIO 102 - General Biology II/Past Questions/Q&A Pteridophytes.md -->
+## Which part of Nephrolepis contains the sporangium, and what does it produce?
+
+> Source: `Q&A Pteridophytes.docx` · 7 sections · text 7 · OCR 0
+
+
+## Section 1
+
+Which part of Nephrolepis contains the sporangium, and what does it produce?
+The brown spots (sorus) on the adaxial part of the leaf contain the sporangium, which produces spores.
+What kind of cells are archisporal cells, and what do they give rise to in Nephrolepis?
+Archisporal cells are primitive cells that give rise to the spore mother cells.
+Describe the structure and function of the prothallus in pteridophytes.
+The prothallus is an independent gametophyte that is photosynthetic and bears both antheridia and archegonia.
+What is the ecological preference of Nephrolepis, and in which types of regions does it thrive?
+Nephrolepis survives in both tropical and temperate regions, thriving more in shaded areas.
+Differentiate between homosporous and heterosporous pteridophytes with an example for each.
+Homosporous pteridophytes, like Nephrolepis, produce one type of spore, whereas heterosporous pteridophytes, like aquatic types, produce two different spores.
+What advancement does the presence of vascular bundles in pteridophytes indicate?
+It indicates an advancement over bryophytes due to the efficient transport of water and nutrients.
+In which period did the Sphenopsida group attain their maximum development?
+The Carboniferous period.
+Describe the reproductive process that occurs in the strobilus of Selaginella.
+The strobilus contains micro and megasporangium; microspores develop into male gametes and megaspores into female gametes, leading to fertilization and sporophyte formation.
+Which genera are included in the class Psilotopsida, and what is their significance?
+Psilotopsida includes Psilotum and Tmesipteris, which show fundamental characteristics similar to Silurian and Devonian members.
+Explain how the prothallus of pteridophytes is different from that of bryophytes.
+The prothallus in pteridophytes is more developed, independent, and capable of photosynthesis.
+What is the role of rhizomes in Nephrolepis?
+Rhizomes are underground stems that help Nephrolepis survive as perennials, forming new leaves every year.
+Identify the class, order, family, genus, and species of Nephrolepis.
+Class: Pteropsida (Filicinae), Order: Filicales, Family: Polypodiaceae, Genus: Nephrolepis, Species: Nephrolepis sp.
+Discuss the structural characteristics of the leaves in Nephrolepis.
+The leaves on the rachis can be opposite or alternate and are sporophyllous, bearing spores and containing stomata.
+What is the significance of stomata in Nephrolepis leaves?
+Stomata facilitate gas exchange necessary for photosynthesis.
+What is the importance of vascular bundles in the sporophyte phase of Nephrolepis?
+Vascular bundles provide structural support and transport water, nutrients, and photosynthates.
+Explain the reproductive process in Nephrolepis from spore formation to prothallus development.
+Spore mother cells undergo meiosis to form spores, which are released and germinate to form the prothallus.
+What are the two types of leaves found in Selaginella, and how are they arranged?
+Large leaves grow from the base in two rows, and small leaves grow on top of the large leaves also in two rows.
+
+## Section 2
+
+Describe the structure and function of the rhizophore in Selaginella.
+The rhizophore grows from the base of dichotomous branching and bears fibrous roots.
+How does the presence of strobilus in Selaginella contribute to its reproductive strategy?
+The strobilus contains spores and is photosynthetic, aiding in reproduction.
+What is the difference between microspores and megaspores in Selaginella?
+Microspores develop into male gametes, while megaspores develop into female gametes.
+Explain the process of spore maturation in the strobilus of Selaginella.
+Cell initials in the strobilus differentiate into micro and megasporangium, which then form spore mother cells that undergo meiosis to produce spores.
+Discuss the ecological significance of Nephrolepis being both terrestrial and aquatic.
+It allows Nephrolepis to thrive in diverse environments, contributing to ecosystem stability and biodiversity.
+What advancement is indicated by the appearance of two types of spores in Selaginella?
+The presence of microspores and megaspores represents an advancement over homosporous pteridophytes like Nephrolepis.
+Describe the structural adaptations of Nephrolepis leaves that aid in photosynthesis.
+Leaves have chloroplasts, stomata, and are sporophyllous, enhancing photosynthetic efficiency.
+What is the function of adventitious roots in Nephrolepis?
+Adventitious roots provide additional support and increase water and nutrient absorption.
+How does the life cycle of Nephrolepis demonstrate the independence of the sporophyte from the gametophyte?
+The sporophyte is photosynthetic and independent, whereas the gametophyte (prothallus) is small and dependent on the environment for nutrients.
+Explain the significance of the sporophyll in the life cycle of pteridophytes.
+The sporophyll is a spore-bearing leaf that plays a crucial role in asexual reproduction.
+What structural feature allows Selaginella to grow in moist areas of the tropics and temperate zones?
+Its dichotomous branching and rhizophore with fibrous roots help it thrive in moist environments.
+Describe the role of chloroplasts in the prothallus of pteridophytes.
+Chloroplasts enable the prothallus to perform photosynthesis, making it autotrophic.
+Discuss the significance of true roots, stems, and leaves in the sporophyte phase of Nephrolepis.
+These structures provide mechanical support, efficient nutrient and water transport, and photosynthetic capability.
+What evolutionary advantage do vascular bundles provide to pteridophytes over bryophytes?
+Vascular bundles enable efficient transport of water, nutrients, and photosynthates, supporting larger and more complex plant structures.
+Explain the process by which the sporophyte phase of Selaginella produces spores.
+Sporangia within the strobilus undergo meiosis to produce microspores and megaspores.
+Describe the structural differences between the sporophyte and gametophyte stages in pteridophytes.
+The sporophyte is larger, has vascular tissues, and is photosynthetic, whereas the gametophyte is smaller, simpler, and often less independent.
+What is the significance of the sporophyte phase bearing true roots, stems, and leaves in pteridophytes?
+It represents an evolutionary advancement, enabling better support and resource acquisition.
+
+## Section 3
+
+How does the presence of chloroplasts in the prothallus of pteridophytes benefit the plant?
+It allows the prothallus to produce its own food through photosynthesis.
+Explain how Selaginella's reproductive strategy differs from that of Nephrolepis.
+Selaginella is heterosporous, producing two types of spores, whereas Nephrolepis is homosporous, producing only one type.
+What is the role of the stomium in the reproduction of Nephrolepis?
+The stomium bursts to release spores, initiating the gametophyte phase.
+Describe the function and significance of rhizomes in pteridophytes like Nephrolepis.
+Rhizomes store nutrients and allow the plant to survive adverse conditions, contributing to perennial growth.
+What characteristics distinguish the class Psilotopsida from other classes of pteridophytes?
+Psilotopsida includes primitive genera like Psilotum and Tmesipteris, resembling ancient plants from the Silurian and Devonian periods.
+Explain the process of spore release and germination in Nephrolepis.
+Spores are released from the sporangium, germinate in a suitable environment, and develop into the prothallus.
+How does the development of antheridia and archegonia on the prothallus of pteridophytes aid in reproduction?
+Antheridia produce sperm cells, and archegonia produce egg cells, facilitating sexual reproduction.
+Discuss the role of sporangia in the life cycle of Selaginella.
+Sporangia produce spores through meiosis, which develop into gametophytes.
+What are the fundamental characteristics shared by members of the class Psilotopsida?
+They have simple, primitive structures similar to ancient Silurian and Devonian plants.
+How do the dichotomous branching and rhizophore in Selaginella contribute to its survival?
+These features allow efficient resource acquisition and structural stability in moist environments.
+Explain the significance of the differentiation into microspores and megaspores in Selaginella.
+It represents an evolutionary advancement, allowing specialized reproductive strategies.
+Describe the structure and function of the strobilus in Selaginella.
+The strobilus is an aggregation of leaf structures at the apex of dichotomous branches, containing spores and aiding in reproduction.
+What ecological roles do terrestrial, aquatic, epiphytic, and xerophytic adaptations play in the life of Nephrolepis?
+These adaptations enable Nephrolepis to colonize diverse habitats, enhancing its ecological versatility.
+Discuss the evolutionary significance of the sporophyte's independence from the gametophyte in pteridophytes.
+It allows the sporophyte to thrive and reproduce without relying on the gametophyte, representing an advancement in plant evolution.
+Explain how the presence of vascular bundles in the sporophyte phase supports the overall growth and development of pteridophytes.
+Vascular bundles facilitate efficient transport of water, nutrients, and photosynthates, supporting larger and more complex plant structures.
+What is the significance of the presence of sporangia in the life cycle of pteridophytes like Nephrolepis and Selaginella?
+Sporangia are crucial for spore production, enabling the transition from the sporophyte to the gametophyte phase.
+What is the primary habitat preference for Selaginella, and how does it adapt to these environments?
+
+## Section 4
+
+Selaginella is found mostly in moist areas of the tropics and temperate zones, adapting through its dichotomous growth and rhizophores.
+Explain the function of the vascular bundles in the stem of Selaginella.
+Vascular bundles in Selaginella's thin, herbaceous stem facilitate the transport of water, nutrients, and photosynthates.
+Describe the structure and reproductive role of the spore mother cells in Nephrolepis.
+Spore mother cells in Nephrolepis undergo meiotic division to form spores, initiating the gametophyte phase.
+What is the significance of the sporophyte stage being the more conspicuous stage in the life cycle of pteridophytes?
+It indicates a higher level of complexity and independence compared to the gametophyte stage, showing evolutionary advancement.
+Differentiate between primary roots and adventitious roots in Nephrolepis.
+Primary roots originate from the radicle, while adventitious roots arise from non-root tissues and are slender and extensive.
+Discuss the role of the rachis in the leaf structure of Nephrolepis.
+The rachis is the central axis of the leaf, supporting leaflets that can be arranged oppositely or alternately.
+Explain the photosynthetic capability of the prothallus in pteridophytes and its importance.
+The prothallus has chloroplasts that enable it to perform photosynthesis, providing energy for growth and reproduction.
+Describe the developmental stages of the male and female gametophytes in Selaginella.
+Microspores develop into male gametophytes (antheridia) producing sperm, while megaspores develop into female gametophytes (archegonia) producing eggs.
+How does the presence of stomata in Nephrolepis leaves enhance its survival?
+Stomata allow for gas exchange, crucial for photosynthesis and respiration, enhancing the plant's survival.
+What is the function of the stomium in the sporangium of pteridophytes like Nephrolepis?
+The stomium facilitates the release of spores by bursting open.
+Describe the significance of rhizomes in Selaginella's reproduction and survival strategy.
+Rhizomes allow vegetative propagation and store nutrients, aiding in the plant's perennial nature.
+Explain the evolutionary advantage of having both terrestrial and epiphytic adaptations in Nephrolepis.
+These adaptations allow Nephrolepis to colonize a wider range of environments, increasing its ecological success.
+Discuss the reproductive significance of the sori found on the leaves of Nephrolepis.
+Sori contain sporangia that produce and release spores, essential for the reproductive cycle.
+What is the role of the strobilus in the reproductive cycle of Selaginella?
+The strobilus contains sporangia that produce spores, aiding in sexual reproduction.
+How does the sporophyte phase of Nephrolepis demonstrate photosynthetic activity?
+The sporophyte has chloroplasts in its leaves, enabling it to perform photosynthesis and produce energy.
+Explain the significance of the biflagellated antherozoids in Selaginella.
+Biflagellated antherozoids enable motility in water, facilitating fertilization of the egg in the archegonium.
+Describe the habitat and growth form of Psilotum, a member of the class Psilotopsida.
+
+## Section 5
+
+Psilotum typically grows in tropical and subtropical regions, often as an epiphyte with simple, leafless stems.
+What structural feature distinguishes Equisetum, the only living genus in the class Sphenopsida?
+Equisetum has jointed stems with whorls of scale-like leaves at each node, and is characterized by silica deposits in its tissues.
+Explain the significance of the Devonian origin of the Sphenopsida group.
+The Devonian origin indicates that Sphenopsida has ancient evolutionary roots, contributing to our understanding of plant evolution.
+How do primary and adventitious roots differ in their origin and function in pteridophytes like Nephrolepis?
+Primary roots originate from the radicle and provide initial anchorage, while adventitious roots arise from stems or leaves and enhance stability and nutrient absorption.
+What is the role of mitotic and meiotic divisions in the formation of spores in Nephrolepis?
+Mitotic division produces spore mother cells, which undergo meiotic division to form haploid spores.
+Describe the lifecycle transition from sporophyte to gametophyte in Selaginella.
+Spores released from the sporangium germinate into male and female gametophytes (prothallus), which produce gametes for fertilization.
+Explain the evolutionary significance of the independence of the sporophyte phase in pteridophytes.
+The independence of the sporophyte phase from the gametophyte represents an evolutionary advancement, allowing greater adaptability and complexity.
+What role does the adaxial surface of Nephrolepis leaves play in its reproductive cycle?
+The adaxial surface bears sori, which contain sporangia for spore production and release.
+How does the structure of the strobilus in Selaginella contribute to its reproductive efficiency?
+The strobilus aggregates reproductive structures (sporangia) in a compact form, enhancing spore production and dispersal.
+Discuss the process of fertilization in Selaginella, starting from spore release.
+Spores germinate into gametophytes; microspores produce sperm, and megaspores produce eggs. Fertilization occurs when sperm swims to the egg in the archegonium.
+Explain the ecological importance of Nephrolepis being found in both tropical and temperate regions.
+Its wide distribution allows Nephrolepis to contribute to diverse ecosystems, stabilizing soil and providing habitat for various organisms.
+What is the role of the strobilus in the gametophyte phase of Selaginella?
+The strobilus produces spores that develop into gametophytes, initiating the sexual reproductive cycle.
+How do vascular bundles in Nephrolepis enhance its physiological functions?
+Vascular bundles transport water, nutrients, and photosynthates, supporting growth, development, and overall plant health.
+Describe the reproductive strategy of Psilotum in the class Psilotopsida.
+Psilotum reproduces through spores produced in synangia, clusters of sporangia, and relies on gametophytes for sexual reproduction.
+What is the significance of having large and small leaves arranged in rows in Selaginella?
+This arrangement maximizes light capture and photosynthetic efficiency while supporting the plant structurally.
+Explain the process of spore differentiation in the strobilus of Selaginella.
+
+## Section 6
+
+Spore initials differentiate into microspores and megaspores within the strobilus, enabling the production of male and female gametophytes.
+Discuss the role of chloroplasts in the gametophyte (prothallus) of pteridophytes.
+Chloroplasts allow the gametophyte to perform photosynthesis, producing energy for growth and reproduction.
+What adaptations enable Nephrolepis to survive in xerophytic environments?
+Adaptations like reduced leaf size, thick cuticles, and deep root systems help Nephrolepis conserve water and survive in dry conditions.
+Describe the structure and function of the sporangium in Nephrolepis.
+The sporangium is a capsule that produces spores through meiosis, playing a key role in the reproductive cycle.
+How does the structure of Equisetum differ from other members of the class Sphenopsida?
+Equisetum has unique jointed stems and silica deposits, distinguishing it from extinct forms like Calamites.
+Explain the role of the prothallus in the lifecycle of Nephrolepis.
+The prothallus is the gametophyte stage, producing gametes for sexual reproduction, leading to the formation of the sporophyte.
+What is the significance of Selaginella's ability to produce both microspores and megaspores?
+It represents an advanced reproductive strategy, allowing for the differentiation of male and female gametophytes.
+Discuss the structural and functional characteristics of the class Lycopsida.
+Lycopsida includes plants like Selaginella with dichotomous branching, vascular bundles, and strobili for spore production.
+How do the large leaves of Selaginella contribute to its overall growth and development?
+Large leaves enhance photosynthesis, providing the plant with energy for growth and reproduction.
+Explain the evolutionary importance of the independence of the sporophyte phase in pteridophytes.
+It allows the sporophyte to grow larger and more complex, enhancing its adaptability and survival.
+What structural adaptations enable Nephrolepis to thrive as an epiphyte?
+Features like aerial roots, reduced leaf size, and the ability to absorb moisture from the air enable it to live on other plants.
+Describe the role of mitotic and meiotic divisions in the formation of gametophytes in Selaginella.
+Mitotic divisions produce initial cells, while meiotic divisions produce haploid spores that develop into gametophytes.
+How do stomata on the leaves of Nephrolepis enhance its photosynthetic efficiency?
+Stomata regulate gas exchange, allowing efficient photosynthesis while minimizing water loss.
+What is the significance of the underground rhizomes in Nephrolepis?
+Rhizomes enable vegetative propagation and nutrient storage, supporting perennial growth.
+Explain the reproductive strategy of Psilotum within the class Psilotopsida.
+Psilotum reproduces via spores produced in synangia, with a simple gametophyte stage that supports sexual reproduction.
+Describe the structure and function of the sporophyll in Selaginella.
+The sporophyll is a spore-bearing leaf that supports the sporangium, aiding in spore production and dispersal.
+How does the prothallus of Nephrolepis contribute to its reproductive cycle?
+The prothallus produces gametes that, upon fertilization, develop into the sporophyte phase.
+
+## Section 7
+
+What evolutionary advantage does the presence of vascular bundles provide to pteridophytes?
+Vascular bundles enhance the transport of water and nutrients, supporting larger and more complex plant structures.
+Discuss the role of the strobilus in the life cycle of Selaginella. - The strobilus produces spores that germinate into gametophytes, initiating the sexual reproductive cycle.
+
+---
+
+<!-- 100-level/2-second-semester/BIO 102 - General Biology II/Past Questions/Q&A Thallophytes.md -->
+## Which type of algae have no specialized conducting tissues except in large forms where membranous nature assists in water conduction?
+
+> Source: `Q&A Thallophytes.docx` · 6 sections · text 6 · OCR 0
+
+
+## Section 1
+
+Which type of algae have no specialized conducting tissues except in large forms where membranous nature assists in water conduction?
+Answer: Non-vascular algae.
+What is the primary function of the anterior pointed end of Chlamydomonas?
+Answer: The anterior pointed end of Chlamydomonas is used for locomotion.
+How are palmellospores related to environmental conditions?
+Answer: Palmellospores are formed under unfavorable environmental conditions as a survival mechanism.
+Name the process in which Chlamydomonas cells lose their flagella and become non-motile under unfavorable conditions.
+Answer: The process is called the formation of aplanospores.
+What differentiates gymnogametes from calyptogametes in Chlamydomonas?
+Answer: Gymnogametes are naked gametes without any covering, whereas calyptogametes are gametes with a covering or a sheath.
+Which class does Chlamydomonas belong to in the plant kingdom?
+Answer: Chlamydomonas belongs to the class Chlorophyceae.
+Describe the structural characteristic of the neuromotor apparatus in Chlamydomonas.
+Answer: The neuromotor apparatus in Chlamydomonas consists of basal bodies(blepharoplast), flagella, and associated structures i.e (rhizoplast that connects the blepharoplast to the nucleus chromosomes) that facilitate movement.
+How do cyanophyceae differ from phaeophyceae based on pigment?
+Answer: Cyanophyceae (blue-green algae) contain phycocyanin and chlorophyll a, whereas phaeophyceae (brown algae) contain fucoxanthin, chlorophyll a, and chlorophyll c.
+Name the type of algae that is spherical to oblong in shape and has a cellulose cell wall.
+Answer: Chlamydomonas.
+What type of reproduction involves the formation of aplanospores?
+Answer: Asexual reproduction involves the formation of aplanospores.
+Describe the formation of zoospores in Chlamydomonas during asexual reproduction.
+Answer: During asexual reproduction, Chlamydomonas cells divide mitotically to form motile zoospores, which are released to grow into new individuals.
+Which division of the plant kingdom includes Chlamydomonas?
+Answer: Chlamydomonas is included in the division Chlorophyta.
+What environmental conditions trigger the formation of hypnospores in green algae?
+Answer: Unfavorable environmental conditions, such as desiccation or nutrient scarcity, trigger the formation of hypnospores.
+How do non-vascular plants differ from vascular plants in terms of specialized conducting tissues?
+Answer: Non-vascular plants lack specialized conducting tissues (xylem and phloem) for water and nutrient transport, while vascular plants possess these tissues.
+What is the role of volutin granules in the cytoplasm of Chlamydomonas?
+Answer: Volutin granules store phosphorus and energy reserves in the form of polyphosphate.
+How does the structure of a zygospore help it survive unfavorable conditions?
+Answer: The thick wall of a zygospore provides protection and helps it survive during unfavorable conditions until it can germinate in more favorable conditions.
+Describe the filamentous body form of algae.
+Answer: Filamentous algae have a body structure composed of long chains of cells joined end-to-end, forming thread-like filaments.
+Which algae thrive in high salt concentrations and are called halophiles?
+
+## Section 2
+
+Answer: Dunaliella is an example of algae that thrive in high salt concentrations and are called halophiles.
+What pigment is responsible for the red color of zygospores in Chlamydomonas?
+Answer: Hematochrome is the pigment responsible for the red color of zygospores in Chlamydomonas.
+How does isogamy differ from anisogamy in Chlamydomonas?
+Answer: Isogamy involves gametes that are morphologically similar, while anisogamy involves gametes that are morphologically different, with one being larger than the other.
+In which type of environment would you typically find thermoacidophiles?
+Answer: Thermoacidophiles are typically found in hot, acidic environments such as hot springs and acidic geothermal areas.
+Name the phase in Chlamydomonas life cycle that resembles the alga Palmella.
+Answer: The palmella stage in the Chlamydomonas life cycle resembles the alga Palmella.
+How do colonial algae differ from unicellular algae?
+Answer: Colonial algae consist of groups of cells that live together in a colony and function as a unit, whereas unicellular algae are single-celled organisms.
+What is the significance of the contractile vacuoles in Chlamydomonas?
+Answer: Contractile vacuoles help in osmoregulation by expelling excess water from the cell.
+Describe the habitat of most algae.
+Answer: Most algae inhabit aquatic environments, both freshwater and marine, but they can also be found in moist terrestrial habitats.
+What is the function of the chloroplast in Chlamydomonas?
+Answer: The chloroplast is responsible for photosynthesis, converting light energy into chemical energy stored in glucose.
+What differentiates the palmella stage from other stages in Chlamydomonas?
+Answer: The palmella stage is a non-motile, aggregate form that Chlamydomonas assumes under unfavorable conditions, as opposed to the motile vegetative stage.
+How does oogamous reproduction occur in Chlamydomonas?
+Answer: In oogamous reproduction, a large, non-motile egg cell is fertilized by a small, motile sperm cell.
+Describe the protective structures found in gymnosperms.
+Answer: Gymnosperms have seeds that are not enclosed in an ovary but are protected by cones or other structures.
+What is the significance of the apical papilla in Chlamydomonas?
+Answer: The apical papilla is involved in attachment and penetration during reproduction.
+How are algae classified based on color?
+Answer: Algae are classified based on their pigment composition into groups such as green algae (Chlorophyceae), brown algae (Phaeophyceae), and red algae (Rhodophyceae).
+What is the function of pyrenoids in Chlamydomonas?
+Answer: Pyrenoids are involved in the synthesis and storage of starch within the chloroplast.
+How do the gametes in isogamy differ from those in anisogamy?
+Answer: In isogamy, the gametes are morphologically similar, while in anisogamy, the gametes differ in size and form, with one being larger than the other.
+Name the class of algae known for their blue-green pigments.
+Answer: Cyanophyceae, also known as blue-green algae or cyanobacteria.
+
+## Section 3
+
+Describe the process of forming aplanospores under unfavorable conditions.
+Answer: Under unfavorable conditions, Chlamydomonas cells lose their flagella, round up, and secrete a thick wall to form non-motile aplanospores, which can withstand harsh conditions.
+What are the main characteristics of thallophytes?
+Answer: Thallophytes are simple plants without true roots, stems, or leaves, and they include algae.
+How do vascular plants transport water and nutrients?
+Answer: Vascular plants use specialized tissues, xylem for water and phloem for nutrients, to transport water and nutrients throughout the plant.
+What are the key features of Chlamydomonas's anterior end?
+Answer: The anterior end of Chlamydomonas features two flagella and an eyespot used for movement and detecting light.
+How does the division Chlorophyta fit into the taxonomy of Chlamydomonas?
+Answer: Chlamydomonas is classified under the division Chlorophyta, which includes green algae that share similar photosynthetic pigments and other characteristics.
+Name the group of plants that includes mosses, liverworts, and hornworts.
+Answer: Bryophytes.
+What role does the cellulose cell wall play in Chlamydomonas?
+Answer: The cellulose cell wall provides structural support and protection to the Chlamydomonas cell.
+Describe the reproductive process that leads to the formation of zygospores.
+Answer: During sexual reproduction, gametes fuse to form a diploid zygote, which develops a thick wall and becomes a zygospore, capable of surviving unfavorable conditions.
+What type of algae are known for their branching membranous structures?
+Answer: Phaeophyceae (brown algae) are known for their branching membranous structures.
+How does the environment affect the reproduction of Chlamydomonas?
+Answer: Environmental conditions such as light, temperature, and nutrient availability can influence whether Chlamydomonas undergoes asexual or sexual reproduction.
+What are the main characteristics of non-seed plants?
+Answer: Non-seed plants, such as ferns and bryophytes, reproduce via spores rather than seeds and typically lack flowers and fruits.
+How do rhodophyceae algae differ from chlorophyceae algae?
+Answer: Rhodophyceae (red algae) contain phycobiliproteins and chlorophyll a, giving them a red color, while Chlorophyceae (green algae) contain chlorophylls a and b.
+What is the function of the basal granules in Chlamydomonas?
+Answer: Basal granules anchor the flagella to the cell body and play a role in the coordination of flagellar movement.
+Describe the structure and function of the flagella in Chlamydomonas.
+Answer: Chlamydomonas has two whip-like flagella that extend from the anterior end of the cell and are used for locomotion.
+How does sexual reproduction differ from asexual reproduction in Chlamydomonas?
+Answer: Sexual reproduction involves the fusion of gametes to form a zygote, while asexual reproduction involves mitotic division to produce genetically identical offspring.
+What are the main differences between gymnosperms and angiosperms?
+Answer: Gymnosperms produce seeds that are not enclosed in an ovary, while angiosperms produce seeds within a fruit or ovary.
+
+## Section 4
+
+How do large algae assist in conducting water?
+Answer: Large algae have membranous structures that facilitate the passive movement of water through their tissues.
+Describe the significance of the palmella stage in the life cycle of Chlamydomonas.
+Answer: The palmella stage allows Chlamydomonas to survive unfavorable conditions by becoming non-motile and forming a mucilaginous matrix around cells.
+What environmental conditions favor the formation of zoospores?
+Answer: Favorable conditions such as adequate light, temperature, and nutrient availability promote the formation of zoospores.
+Name the type of algae that form linear clusters.
+Answer: Filamentous algae.
+How do algae contribute to the ecosystem?
+Answer: Algae contribute to the ecosystem by producing oxygen through photosynthesis, serving as a food source for aquatic organisms, and forming the base of aquatic food webs.
+Describe the process of plasmogamy in Chlamydomonas.
+Answer: Plasmogamy is the fusion of the cytoplasm of two gametes during sexual reproduction, preceding karyogamy.
+What differentiates flagellated algae from non-flagellated algae?
+Answer: Flagellated algae possess one or more flagella for movement, while non-flagellated algae lack flagella and are usually non-motile.
+How does the structure of the thallus aid in the survival of Chlamydomonas?
+Answer: The simple thallus structure allows for efficient absorption of nutrients and light, and the presence of flagella aids in movement towards favorable conditions.
+What are the benefits of a thick wall in zygospores?
+Answer: A thick wall in zygospores provides protection against desiccation and other harsh environmental conditions, allowing the zygospore to remain dormant until conditions improve.
+Describe the habitat and reproduction of ferns.
+Answer: Ferns typically inhabit moist, shady environments and reproduce via spores that are produced in sporangia on the undersides of their fronds.
+How do chlorophyceae algae contribute to the aquatic environment?
+Answer: Chlorophyceae algae contribute to the aquatic environment by producing oxygen, providing food for aquatic organisms, and forming symbiotic relationships with other organisms.
+What is the function of the contractile vacuoles during the excretory process in Chlamydomonas?
+Answer: Contractile vacuoles expel excess water and waste from the cell, maintaining osmotic balance.
+Name the type of algae that exist in colonial forms.
+Answer: Volvox is an example of algae that exist in colonial forms.
+How do environmental changes influence the formation of aplanospores and hypnospores?
+Answer: Environmental stress such as desiccation, nutrient scarcity, and temperature changes trigger the formation of aplanospores and hypnospores as survival mechanisms.
+Describe the significance of meiosis in the life cycle of Chlamydomonas.
+Answer: Meiosis reduces the chromosome number by half, producing haploid cells that contribute to genetic diversity during sexual reproduction.
+How does anisogamous reproduction ensure genetic diversity in Chlamydomonas?
+Answer: Anisogamous reproduction involves the fusion of morphologically different gametes, promoting genetic recombination and diversity.
+
+## Section 5
+
+What are the characteristics of membranous algae?
+Answer: Membranous algae have thin, sheet-like structures that can efficiently absorb light and nutrients.
+Describe the process of karyogamy in Chlamydomonas.
+Answer: Karyogamy is the fusion of the nuclei of two gametes during sexual reproduction, resulting in the formation of a diploid zygote.
+How do non-motile spores differ from motile spores in green algae?
+Answer: Non-motile spores, such as aplanospores, lack flagella and cannot move, while motile spores, such as zoospores, have flagella and can swim.
+What is the significance of the eyespot in Chlamydomonas?
+Answer: The eyespot detects light intensity and direction, allowing Chlamydomonas to move towards light for photosynthesis.
+How does the structure of colonial algae differ from filamentous algae?
+Answer: Colonial algae consist of groups of cells that form a single colony, whereas filamentous algae have cells arranged in long chains or filaments.
+Describe the process of germination in zygospores.
+Answer: Germination in zygospores involves the breakdown of the thick wall and the resumption of metabolic activity, leading to the formation of new vegetative cells.
+What environmental conditions promote the palmella stage in Chlamydomonas?
+Answer: Unfavorable conditions such as nutrient depletion, desiccation, or changes in temperature promote the palmella stage.
+How do Chlamydomonas cells adapt to unfavorable conditions?
+Answer: Chlamydomonas cells can form aplanospores or enter the palmella stage to survive unfavorable conditions.
+What are the distinguishing features of algae in the division Chlorophyta?
+Answer: Algae in the division Chlorophyta have chlorophylls a and b, store starch in their chloroplasts, and have cellulose cell walls.
+What role does the mucilaginous sheath play in the palmella stage of Chlamydomonas?
+Answer: The mucilaginous sheath protects the cells from desiccation and harsh environmental conditions.
+How does Chlamydomonas respond to light stimuli?
+Answer: Chlamydomonas uses its eyespot to detect light and moves towards it through a process called phototaxis.
+What are the main types of pigments found in Phaeophyceae?
+Answer: Phaeophyceae contain fucoxanthin, chlorophyll a, and chlorophyll c.
+Describe the process of syngamy in Chlamydomonas.
+Answer: Syngamy is the fusion of two gametes to form a diploid zygote.
+How does Chlamydomonas maintain osmotic balance in freshwater environments?
+Answer: Chlamydomonas maintains osmotic balance using contractile vacuoles to expel excess water.
+What is the ecological importance of cyanobacteria?
+Answer: Cyanobacteria contribute to oxygen production, nitrogen fixation, and form the base of many aquatic food webs.
+How do palmellospores contribute to the survival of Chlamydomonas?
+Answer: Palmellospores allow Chlamydomonas to survive harsh conditions by forming a resistant, non-motile stage.
+What type of gametes are involved in oogamous reproduction?
+Answer: Oogamous reproduction involves a large, non-motile egg and a small, motile sperm.
+How does the eyespot assist in the survival of Chlamydomonas?
+
+## Section 6
+
+Answer: The eyespot helps Chlamydomonas orient itself towards light sources, optimizing photosynthesis.
+Describe the role of flagella in the locomotion of Chlamydomonas.
+Answer: Flagella enable Chlamydomonas to swim through water by whipping back and forth.
+What environmental factors can trigger the formation of zygospores?
+Answer: Environmental stress such as nutrient depletion or unfavorable temperature can trigger zygospore formation.
+How does Chlamydomonas reproduce during favorable conditions?
+Answer: During favorable conditions, Chlamydomonas reproduces asexually through mitotic division, forming zoospores.
+What is the significance of the pyrenoid in the chloroplast of Chlamydomonas?
+Answer: The pyrenoid is involved in starch synthesis and storage within the chloroplast.
+How do cyanobacteria differ from other algae in terms of cellular structure?
+Answer: Cyanobacteria lack membrane-bound organelles, such as chloroplasts, and have a prokaryotic cellular structure.
+What is the function of mucilage in filamentous algae?
+Answer: Mucilage protects filamentous algae from desiccation and provides a surface for attachment.
+Describe the process by which Chlamydomonas cells form aplanospores.
+Answer: Chlamydomonas cells lose their flagella, round up, and secrete a thin wall to form non-motile aplanospores.
+What type of environmental conditions favor the growth of Dunaliella?
+Answer: Dunaliella thrives in high salt concentrations, such as saltwater ponds and saline lakes.
+How does the morphology of filamentous algae assist in nutrient absorption?
+Answer: The long, thread-like structure of filamentous algae increases the surface area for nutrient absorption.
+What reproductive strategy allows Chlamydomonas to survive periods of drought?
+Answer: Formation of aplanospores or entering the palmella stage allows Chlamydomonas to survive drought conditions.
+How do brown algae contribute to marine ecosystems?
+Answer: Brown algae provide habitat and food for marine organisms and contribute to the structural complexity of marine ecosystems.
+What role do volutin granules play in cyanobacteria?
+Answer: Volutin granules store phosphorus and energy reserves in the form of polyphosphate in cyanobacteria.
+Describe the habitat preferences of Chlamydomonas.
+Answer: Chlamydomonas prefers freshwater environments, but can also be found in damp soil and marine environments.
+What are the main distinguishing features of Rhodophyceae?
+Answer: Rhodophyceae,
+
+---
+
+<!-- 100-level/2-second-semester/BIO 102 - General Biology II/Past Questions/Q&A Virus.md -->
+## What type of nucleic acid can a virus contain? Answer: DNA or RNA
+
+> Source: `Q&A Virus.docx` · 2 sections · text 2 · OCR 0
+
+
+## Section 1
+
+What type of nucleic acid can a virus contain? Answer: DNA or RNA
+Which scientist crystallized the tobacco mosaic virus in 1935? Answer: Wendell Stanley
+Viruses are considered non-living because they cannot _____ on their own. Answer: reproduce
+What is the protein coat surrounding the nucleic acid of a virus called? Answer: Capsid
+How do viruses reproduce? Answer: By infecting a host cell and using the host's machinery to replicate.
+_____ is the process in which a virus integrates into the host genome without killing the host. Answer: Lysogeny
+Name a human disease caused by a retrovirus. Answer: AIDS (caused by HIV)
+Which virus causes chickenpox? Answer: Varicella-zoster virus
+What type of virus is Rabies classified as based on its nucleic acid? Answer: RNA virus
+How are viroids different from viruses? Answer: Viroids are smaller, do not have a protein coat, and only infect plants.
+What are prions composed of? Answer: Proteins
+What is the shape of the Ebola virus? Answer: Filamentous
+How do DNA viruses use the host cell machinery to produce new viruses? Answer: They use the host cell's DNA polymerase to replicate their DNA and the host's ribosomes to produce viral proteins.
+Name a virus that causes respiratory infections. Answer: Influenza virus
+Which viruses have an icosahedral, non-enveloped structure and cause warts? Answer: Human papillomavirus (HPV)
+What type of cancer is associated with the Human T lymphotropic virus? Answer: Adult T-cell leukemia/lymphoma
+How are viruses useful in research? Answer: They are used as vectors for gene therapy, in molecular biology studies, and in vaccine development.
+What is the host range of a virus? Answer: The spectrum of host species that a virus can infect.
+_____ are known to cause a fatal brain disease in cattle called Bovine spongiform encephalopathy (BSE). Answer: Prions
+What type of viral replication cycle results in the death of the host cell? Answer: Lytic cycle
+How do RNA viruses differ from DNA viruses in their replication process? Answer: RNA viruses often use RNA-dependent RNA polymerase to replicate, while DNA viruses use DNA-dependent DNA polymerase.
+Name a virus that can cause liver cancer. Answer: Hepatitis B virus
+What is the smallest known particle that can replicate and cause disease in plants? Answer: Viroid
+Which virus causes poliomyelitis? Answer: Poliovirus
+How does a viroid disrupt plant cell metabolism? Answer: By interfering with the host's RNA functions.
+What is the typical size range of viruses? Answer: 20-300 nanometers
+Name the virus that causes yellow fever. Answer: Yellow fever virus
+How do bacteriophages affect their bacterial hosts? Answer: By infecting and often lysing the bacteria.
+What is the term for viruses that depend on the host cell for replication? Answer: Obligate intracellular parasites
+
+## Section 2
+
+What kind of nucleic acid does a retrovirus contain? Answer: RNA
+Name a virus that has a helical shape. Answer: Tobacco mosaic virus (TMV)
+Which virus causes rabies? Answer: Rabies virus
+What is the mode of transmission for the Epstein-Barr virus? Answer: Saliva
+Which virus causes smallpox? Answer: Variola virus
+How do prions cause cell death? Answer: By inducing abnormal folding of normal cellular proteins, leading to brain damage.
+What type of virus is HIV classified as? Answer: Retrovirus
+Which virus is associated with Burkitt’s lymphoma? Answer: Epstein-Barr virus
+Name a disease caused by myxoviruses. Answer: Influenza
+What kind of nucleic acid do adenoviruses have? Answer: DNA
+How do retroviruses like HIV use the host cell machinery? Answer: They reverse transcribe their RNA into DNA, which integrates into the host genome.
+What shape is the tobacco mosaic virus (TMV)? Answer: Helical
+Which viral group includes the hepatitis viruses? Answer: Hepadnaviridae
+What type of nucleic acid do picornaviruses contain? Answer: RNA
+Name a virus that can cause cervical cancer. Answer: Human papillomavirus (HPV)
+Which scientist’s work led to the understanding that viruses are chemical in nature, not cellular? Answer: Wendell Stanley
+4o
+
+---
+
+<!-- 100-level/2-second-semester/BIO 102 - General Biology II/Past Questions/Questions On Ciliphora.md -->
+## Describe the unique feature of ciliates and its arrangement.
+
+> Source: `Questions On Ciliphora.docx` · 2 sections · text 2 · OCR 0
+
+
+## Section 1
+
+Describe the unique feature of ciliates and its arrangement.
+What are the two types of nuclei found in ciliates?
+___________ have numerous cilia and vary in size.
+What is the function of cilia in ciliates?
+How do ciliates regulate water balance?
+Describe the process of feeding in ciliates.
+___________ is an exocytotic vesicle that appears periodically for waste removal in ciliates.
+How do ciliates reproduce asexually?
+What is the role of conjugation in the reproduction of ciliates?
+During conjugation in Paramecium, ___________ produce many haploid nuclei that are exchanged via a cytoplasmic bridge.
+After conjugation in Paramecium, what happens to the macronucleus?
+___________ are non-motile spore-forming parasites of animals.
+Name the four species of human Plasmodium.
+Describe the life cycle of Plasmodium involving both sexual and asexual reproduction.
+How are sporozoites transmitted to humans by Anopheles mosquitoes?
+What happens to Plasmodium sporozoites after they enter the human bloodstream?
+___________ in the blood stream are attacked by merozoites of Plasmodium.
+What causes the cycle of fever and chills in malaria?
+___________ only produce gametes in mosquitoes outside their human hosts.
+Name one control measure for malaria that targets the vector.
+Describe the role of choanocytes in sponges.
+___________ is the gelatinous protein-rich layer found in sponges.
+What is the function of spicules or spongin in sponges?
+How do sponges feed?
+___________ is a type of endoskeleton in sponges.
+Describe the process of water flow through a sponge.
+How do sponges reproduce asexually?
+What is the role of flagella in the feeding process of sponges?
+___________ is the opening through which water leaves the sponge.
+Name one method of sexual reproduction in sponges.
+How do larval sponges transition into adult life?
+What are amoeboid cells, and where are they found in sponges?
+Describe the structure and function of the pellicle in ciliates.
+How do Plasmodium oocysts produce sporozoites?
+___________ reproduce by transverse fission of the parent cell to give two identical cells.
+4o
+please add more questions and cover the entire text
+ChatGPT
+Sure, here are additional questions to cover the entire text:
+What type of outer covering do ciliates have, and what is its function?
+How do cilia assist in the feeding process of ciliates?
+What happens during transverse fission in ciliates?
+In Paramecium, how long can cells divide asexually before dying without sexual reproduction?
+What occurs to the macronucleus after conjugation in Paramecium?
+How do merozoites of Plasmodium affect red blood cells?
+What are the symptoms of malaria caused by Plasmodium?
+Describe one control measure for malaria that targets the Plasmodium parasite.
+What role do environmental concerns play in the control of malaria?
+What are the three different antigens produced by Plasmodium, and why are they significant?
+
+## Section 2
+
+How does genetic recombination occur in the micronuclei of ciliates?
+___________ is a coordinated beating of cilia used for movement and feeding in ciliates.
+Describe the role of the mesohyl in sponges.
+What is the role of Plasmodium gametocytes in the mosquito gut?
+How do sponges achieve rigidity in their structure?
+Describe the process of sexual reproduction in sponges.
+What is the function of the osculum in sponges?
+___________ is the process where Plasmodium enters sexual reproduction when merozoites form gametocytes.
+Describe how choanocytes function in the feeding process of sponges.
+How do spicules and spongin contribute to the sponge's body structure?
+Describe how sponges filter plankton and small organisms from water.
+What happens to the food vacuole in ciliates after digestion?
+How do ciliates achieve coordinated motion?
+What are the health effects of malaria on humans?
+How do sporozoites of Plasmodium reach the liver after being injected into the bloodstream?
+Describe the environmental impact of using DDT to control malaria.
+What is the role of the micronucleus and macronucleus in the routine cell functions of ciliates?
+How do Plasmodium oocysts migrate to the mosquito's salivary glands?
+Describe the feeding mechanism of Giardia lamblia.
+How do sponges reproduce by fragmentation?
+What unique feature allows Plasmodium to evade the human immune system?
+How do ciliates regulate their water balance using vacuoles?
+___________ form spicules in sponges.
+Describe the process of meiosis in the micronuclei of Paramecium during conjugation.
+How does Giardia lamblia spread from one host to another?
+What are the primary infection sites for Entamoeba histolytica in the human body?
+Describe the structure and function of cytoproct in ciliates.
+How does Trypanosoma evade the host's immune system?
+What are the control measures to limit the spread of Giardia lamblia?
+Describe the role of polar rings and conoid in the apical complex of Apicomplexa.
+How do choanocytes resemble protists?
+What is the function of hydrochloric acid in the food vacuoles of ciliates?
+How do sponges remove waste products from their bodies?
+Describe the role of sporozoites in the malaria infection cycle.
+How do environmental concerns affect the use of insecticides in controlling malaria?
+These questions should provide comprehensive coverage of the entire text.
+4o
+Top of Form
+Bottom of Form
+
+---
+
+<!-- 100-level/2-second-semester/BIO 102 - General Biology II/Past Questions/Questions On Protists.md -->
+## Certainly! Here are 35 technical subjective and fill-in-the-blank questions that require short answers:
+
+> Source: `Questions On Protists.docx` · 2 sections · text 2 · OCR 0
+
+
+## Section 1
+
+Certainly! Here are 35 technical subjective and fill-in-the-blank questions that require short answers:
+1. Describe the diversity and distribution of protists.
+2. What types of cell surfaces are found in protists?
+3. List the locomotor organelles used by protists for movement.
+4. What is the function of cysts in protists?
+5. Name three methods of asexual reproduction in protists.
+6. What is the role of gametes in the sexual reproduction of protists?
+7. How do phototrophic protists obtain energy?
+8. How do phagotrophic protists ingest food?
+9. ___________ protists ingest food in soluble form.
+10. Give an example of a protist with pseudopodia.
+11. How do amoebas move?
+12. What role do actin and myosin play in amoeba movement?
+13. What disease is caused by Entamoeba histolytica?
+14. __________ are parasitic protists that cause diseases like sleeping sickness.
+15. How do radiolarians maintain their shape?
+16. What materials make up the shells of foraminifera?
+17. Why are foraminifera shells significant in geological studies?
+18. How does Giardia lamblia survive outside its host?
+19. ___________ is a form of reproduction where the cell splits nearly into equal halves.
+20. Define schizogony.
+21. What is the main difference between flagellates and ciliates?
+22. What is the function of the apical complex in Apicomplexa?
+23. How do trypanosomes evade the host's immune system?
+24. ___________ involves fusion of two gametes to form the zygote.
+25. What is the ecological role of protists in aquatic environments?
+26. How can good sanitation control the spread of Giardia lamblia?
+27. Name one method used to control the spread of trypanosome vectors.
+28. Describe a symptom of amoebic dysentery.
+29. ___________ are heterotrophic protists with glassy skeletons and needle-like pseudopodia.
+30. What is the role of microtubules in radiolarians?
+31. How are foraminifera used in oil exploration?
+32. How are trypanosomes transmitted by tsetse flies?
+33. Name one measure to prevent the spread of leishmaniasis.
+34. ___________ are used by phagotrophic protists to ingest food particles.
+35. How do cysts help protists survive harsh environmental conditions?
+Sure, here are more fill-in-the-blank questions based on the text to cover all details:
+36. __________ is the dormant form of a protist cell with a resistant outer covering.
+37. ___________ feeders ingest visible particles of food.
+38. ___________ feeders ingest food in soluble form.
+39. __________ are heterotrophic protists that move by pseudopodia.
+40. __________ have a glassy skeleton and needle-like pseudopodia.
+41. __________ are heterotrophic marine protists with pore-studded shells.
+42. The test of foraminifera may be made of __________ and __________.
+43. __________ is a disease caused by Giardia lamblia.
+44. The disease caused by Entamoeba histolytica primarily infects the __________ but can spread to the __________.
+
+## Section 2
+
+45. The vector for trypanosomiasis is __________.
+46. __________ is a method of asexual reproduction involving the splitting of the cell into nearly equal halves.
+47. In the process of budding, the progeny is __________ than the parent cell.
+48. Trypanosomes belong to the order __________.
+49. __________ is the vector for leishmaniasis.
+50. The cysts of Giardia lamblia can survive in cool waters like mountain streams for up to __________.
+51. The resistant cyst of Entamoeba histolytica can survive digestion in the __________ of the host.
+52. The apical complex in Apicomplexa includes secretory organelles known as __________ and __________.
+53. The class of protists that are unicellular, heterotrophic, and have fixed shapes with many cilia is __________.
+54. Foraminifera use __________ for swimming and feeding.
+55. The primary infection site of Entamoeba histolytica is the __________.
+56. Trypanosomes multiply and develop in the __________ and __________ of tsetse flies.
+57. The disease chagas is caused by __________.
+58. The effects of leishmaniasis include __________ and __________.
+59. Good sanitation and hygiene can limit the spread of __________.
+60. The apical end of Apicomplexa spores contains a complex mass of __________.
+61. A __________ is a dormant form of the cell with a resistant outer covering in protists.
+62. The movement in Amoeba is facilitated by __________.
+63. Radiolarians are supported by __________ in their cytoplasmic projections.
+64. __________ is a parasitic protist that causes East Coast fever in cattle.
+65. Trypanosoma cruzi causes __________ disease.
+66. Giardia lamblia is classified under the order __________.
+67. The complex organelles at the apical end of Apicomplexa are __________ and __________.
+68. The resistant cyst of Entamoeba histolytica releases cells after __________ inside the host.
+69. Foraminifera tests can be single or __________.
+70. ___________ reproduce asexually through methods such as binary fission, budding, and schizogony.
+
+---
+
 <!-- 100-level/2-second-semester/CHM 102 - General Chemistry II/Handouts/CHM Answers.md -->
 ## PAMO University of Medical Sciences CHM 102 & CHM 211 — Complete Exam Answers CHM 102 — TEST 1 (2020/2021 Session)
 
@@ -28295,6 +37587,52 @@ Created by: Samuell Sunny
 
 ---
 
+<!-- 100-level/2-second-semester/CHM 102 - General Chemistry II/Lecture Slides/25 26 CHEM 102 COURSE OUTLINE.md -->
+## 25 26 CHEM 102 COURSE OUTLINE
+
+> Source: `25 26 CHEM 102 COURSE OUTLINE.jpeg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+CHM 102: General Chemistry I (2 Credits) !
+
+Lcnrning Outcomes
+
+At the end of this course, the students should be able to:
+
+1. State the importance and development of organic chemistry;
+
+2. Define fullerenes and its applications:
+
+3. Discuss electronic theory;
+
+4. Determine the qualitative and quantitative of structures in organic chemistry;
+
+S. Describe rules guiding nomenclature and functional group classes of organic chemistry:
+
+6. Determine rate of reaction to predict mechanisms of reactions;
+
+7. Identify classes of organic functional group with brief description of their chemistry; |
+8. Discuss comparative chemistry of group 1a, iia and iva elements; and
+
+9. Describe basic properties of transition metals. g
+
+—‘arse contents e
+Historical survey of the development and importance of Organic Chemistry. Fullerenes as
+fourth allotrope of carbon, uses as nanotubules, nanostructures, nanochemistry. Eletj.tmt'nc
+theory in orga.nic chemistry. Isolation and purification of organic compounds. Dt?-\efnunat\qf\
+of structures of organic compounds including qualitative and quantitative analysis in organic
+chemistry. Nomenclature and functional group classes of organic compounds. 1““":1‘;:““:’
+reaction mechanism and kinetics. Stereochemistry. The chemistry of alkax::s; . ::?d’s
+alkynes, alcohols, ethers, amines, alkyl halides, nitriles, aldehydes, ketones, &‘:ar OXY. : .
+. : (als and non-metals. Comparative chemistry o
+and derivatives. The Chemistry of selected me ‘ g
+group 1A, ITA and IVA elements. Introduction to transition metal chem 6
+14
+
+---
+
 <!-- 100-level/2-second-semester/CHM 102 - General Chemistry II/Lecture Slides/CHEM 102 MADE EASY.md -->
 ## GENEfd CHEMSTRY 2 [ /Om1 103 R Funetion Al Rm(ﬁc&g Rencent Protucr [F gy \ ite XAMPLE
 
@@ -28868,6 +38206,208 @@ C=C or CC) the lower number.
 ## Page 35
 
 THANK YOU
+
+---
+
+<!-- 100-level/2-second-semester/CHM 102 - General Chemistry II/Past Questions/IMG 20201122 WA0004.md -->
+## IMG 20201122 WA0004
+
+> Source: `IMG 20201122 WA0004.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+xplain ifis possible o a primary alky! balide to undergo suchreaction.
+- (). Name the compound formed in the above teaction.
+(i) 1£ 2-t0d0-2-mettiylpropane is used instead of 2-bromo-2-methylprapane,explain the  nature of
+the reaction.
+i (b). Write the mechanism for the reaction between 2-bromo-2-methylpropane and cyanide ions,
+i 3. 2-bromobutane reacts with sodium hydroxide solution under suitable conditions to give a mixture of
+‘but-l-ene and but-2-cne. I'
+(a). Write the mechanism for the formation of but-1-ene.
+(b). Write the mechanism for the formation of but-2-ene.
+- e (©). If it is possible for the reaction to produce but-2-ene gives a mixture of two. mﬂm?&nl:a;a.
+Bxplain with the help of 2 diagrem, how it is possible to have two different but-2-cnes Yoot
+4. (a). Wite the reaction mechanism for halogenation of alkanes in three (3) stages:
+(@), Tnitiation (if). Propagation (iil). Termination
+(b). Gycohexane can form two conformational isomers, state which is the most stable and why? | ‘;
+5. (a). Draw a wedge projection for each of the following:
+(@): (R)-3-methyl-1-pentenc (5f). (S)-2-iodopentane (iif). (S)-l-hmmmmmjzjmm
+(@) R)4-bromo-2-pentyne (v). (5)-3-chloro-1-butene
+(6 Dra  fne-bond sucture o each of the dichloropropanes Indicate which e il
+
+---
+
+<!-- 100-level/2-second-semester/CHM 102 - General Chemistry II/Past Questions/IMG 20201122 WA0005.md -->
+## IMG 20201122 WA0005
+
+> Source: `IMG 20201122 WA0005.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+|CHM 211 - ORGANIC CHEMISTRY Gy
+o E
+.
+Instruction: Attempt Any Four Questions. Timeslonei:2 ko O
+A1, (@), There are five structural isomess for hexane, C,H,, Draw the five structures using simplified
+& (b). raw two functional group isomers and two positional isomers that have the condensed fonmiula =
+G;HeO.
+(6)-In each of the following compounds, decide whether the structure is an E or Z isomer and give.
+your reasons.
+> B p
+B0 L =
+L 1 )
+P T ‘
+[ m
+£ a ey \
+L W C = ot
+o SR
+" 3. (a). Compare and contrast the reactions of Sy2 and Syl mechanistos, & thosiils
+3
+CHs CHs L
+[ slow. 16 u f
+CH:—]D—[-\E/r — cHa—(‘) + 3B 'C {H’
+CHs ) CH: - ‘
+' y SNL 2 ¥ =3
+] W
+gHs pra 0
+oHi~g* ﬂaH L S k-¢7
+|
+by by
+! S
+o, =
+
+---
+
+<!-- 100-level/2-second-semester/CHM 102 - General Chemistry II/Past Questions/IMG 20230716 WA0037.md -->
+## IMG 20230716 WA0037
+
+> Source: `IMG 20230716 WA0037.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+Kl
+¢ o oum * auaxayopAd
+L ¢ MO+ CHOSHDHIHD )
+¢ ¢ UM+ THDSHDHD @
+¢ e mouug + H=HD P
+&€ INTH + THDHD'HD
+& € VPRE + HOTHO'HD'HD 9
+& € DEHOY +  DPDIHIHIHD e
+suomes) Fumolio) aup aaido) 'S
+9UBKIY-E 0 SIS 3402W038 om) a1 o) sainpns eI b
+HOJo 'SI3U05) OM) JO saInNIS JPM E
+S ) SR (B P $13U32U3q 4o sejnuwio) sepnaajow ayl 7
+L 10 UonezpLgAY sey saualy T
+e RO g R
+S W [Spew sT] ZaSaL " Ay
+'NOISS3S JI3AYDY 1202/0202 SIWIHD TvaND 20T WD
+(SWnd) 3NIDS WoIGIN s
+40 uiSuan ot SIS ONOD3S
+
+---
+
+<!-- 100-level/2-second-semester/CHM 102 - General Chemistry II/Past Questions/IMG 20240125 WA0004.md -->
+## IMG 20240125 WA0004
+
+> Source: `IMG 20240125 WA0004.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+ONOZL A woiy
+“WSeTEaIN puy WS[8109HN Inoge uopsanb v ¥
+“ISVHJOYUd sem ¥ pue sem ) abejs
+YoIym Auapl O] PaySE puE LOISIAIP (23 JO sabels
+341 J0 310 40 WeIBEIp © UING UM M /N
+“uaIsInIp |22 o aBe3s aip Aynuapl ¥
+‘uoponpadas enxase
+130 oRoNpoIdas [enXes J0 aBEIBAPY ¥
+uinjoawresed ayy
+40321In6 315 Uj Ur301d 40 UoROUNY LA 51 TETR ¥
+paunio} 153 st Aum ¥
+zexa|duioaidy jo aimea) a3 atp 5| Jeum ¥
+£100u00 2pend
+wnipowse|d pue sisejwosourdkn op TOH ¥
+‘adioush
+pue adiouayd usamaq aienueiayid ¥
+2219y 9puds € 03 YoRyE asawoNUSD
+44 J0 59pis oMy 3up UayM suaddey ey ¥
+&ajakg jjag auyag ¥
+“Anaunuks
+|eipes pue [esaleqq usamIaq alenuaIRHI K
+“saplosjonN suyeq ¥
+isisoRi
+u) | aseydaid Jo abeis 151 Up STTEUM ¥
+“uogeBaibag jo me| 151y sEpUSK el ¥
+;a0ey sjewnue
+[emsane) abuajjeyo Aoy auo ay) STTEGM ¥
+SNOILS3ND
+1S31 1S1 20L A90710I8
+
+---
+
+<!-- 100-level/2-second-semester/CHM 102 - General Chemistry II/Past Questions/IMG 20240125 WA0005.md -->
+## IMG 20240125 WA0005
+
+> Source: `IMG 20240125 WA0005.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+BIO 108 1ST TEST
+QUESTIONS
++* What stain was used during observation of cell
+division?
+* What type of cell was the cheek cell?
+% Label 5 parts of paramecium
+N/B: It was not named, we were just given a
+diagram to label 5 parts and identify the name or
+species of the diagram, which the name of the
+diagram was PARAMECIUM SP .
+* Why was the sample covered with slip, tapped
+slightly and blotted during the cell division
+experiment.
+% Identify the stage of cell division
+N/B: We were given a diagram of one of the
+stages of cell division to identify which one it was
+and it was INTERPHASE .
+
+From my TECNO
+
+---
+
+<!-- 100-level/2-second-semester/CHM 102 - General Chemistry II/Past Questions/WhatsApp Image 2023 06 29 At 18.04.24.md -->
+## WhatsApp Image 2023 06 29 At 18.04.24
+
+> Source: `WhatsApp Image 2023 06 29 At 18.04.24.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+PAMO UNIVERSITY OF MEDICAL SCIENCE (PUMS)
+SECOND SEMESTEF 2020/2021 ACADEMIC SESSION
+CHM 102- GENERAL CHEMISTRY It TEST1 [12 marks] Time: 25 min
+Name Matric No Department:
+2. How many o and TT bonds exist in the following molecules
+Molecule o m
+Butane
+butene | | |
+| Cyclobutene | |
+3. Draw structural formular for the following
+3-methylpentane ’ 2,3-dimethylbut-2-ene [ Trans-3-hexene
+f Pea 2 1
+| |
+|
+‘ | |
+L e i It bR IR s T
+4. Write a balanced equation for the following
+2. Combustion of butane in oxygen
+b. Chlorination of methane to yield a mono-substituded alkylhalide
+c. Homolytic cleavage of chlorine molecule in the presence of UV radiation
+5. Draw structural formulae for all isomers of pentane and name them
 
 ---
 
@@ -32236,6 +41776,890 @@ PERIOD OF TRANS-ATLANTIC SLAVE TRADE : This period is dated 1444 to 1810. 1444 i
 
 ---
 
+<!-- 100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0096.md -->
+## IMG 20200601 WA0096
+
+> Source: `IMG 20200601 WA0096.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+& docs.google.com
+O 14th Century
+@ 15th century
+O 16th century
+(O 17th century
+The critical economic advantage 1 point
+of pre-colonial “Nigerian”
+societies was that :
+O There was food and shelter for
+everyone
+O there were no bank charges for
+banking one’s money.
+@ There were roads linking trade centers
+O There was employment for everyone
+willing to work
+---------was the general pretext 1 point
+ﬂ under which European
+
+---
+
+<!-- 100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0097.md -->
+## IMG 20200601 WA0097
+
+> Source: `IMG 20200601 WA0097.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+& docs.google.com
+
+Year ..
+
+O 1901
+
+O 1902
+
+@® 1903
+
+O 1904
+
+The Portuguese first came to 1 point
+
+Nigeria through Bini Kingdom in
+
+() The 14th Century
+
+(O The first half of the 15th century
+
+@ The second half of the 15th century
+
+O The 16th century
+
+The turning point of British 1 point
+n contact with territory that
+
+PR - S~
+
+---
+
+<!-- 100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0098.md -->
+## IMG 20200601 WA0098
+
+> Source: `IMG 20200601 WA0098.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+& docs.google.com
+U Nana
+O Jaja
+(® Kosoko
+O Ovonramwen
+O Option 6
+O Option 2
+The Oba of Benin was forcibly 1 point
+dethroned by the British in the
+year ...
+@ 1897
+QO 1898
+O 1899
+O 189%
+ﬂ The procurement of spicesand 1 point
+
+---
+
+<!-- 100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0109.md -->
+## IMG 20200601 WA0109
+
+> Source: `IMG 20200601 WA0109.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+) @ docs.google.com )
+i pEToo:
+O colonial
+(® Pre-colonial X
+O Slave-|Trade
+O Pre-Industrial
+Correct answer
+(® Pre-Industrial
++/ Kano had been established as a1/1
+reputable trans-Sahara trade
+city by the .
+O 14th Century
+(® 15th century o
+O 16th century
+n O 17th Century
+
+---
+
+<!-- 100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0110.md -->
+## IMG 20200601 WA0110
+
+> Source: `IMG 20200601 WA0110.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+@ docs.google.com
+
+v/ The Lagos King dethroned by  1/1
+the British in 1851 was called
+
+(O Nana
+
+O Jaja
+
+@ Kosoko o
+
+O Ovonramwen
+
+(O option 6
+
+O Option 2
+
+v/ The Oba of Benin was forcibly 1/1
+dethroned by the British in the
+year .
+
+@ 1897 v
+
+O 1898
+
+B O 189
+
+---
+
+<!-- 100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0111.md -->
+## IMG 20200601 WA0111
+
+> Source: `IMG 20200601 WA0111.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+Done @ docs.google.com  sA G,
+VIS WY PO UT DS Al
+contact with territory that
+became Nigeria was
+O The Trans-Atlantic Slave Trade
+O The Opium War
+(® The Gun-Boat-Diplomacy oo
+O The Gold and Spices trades
+v/ King Jaja was tricked and 1”7
+kidnapped to Accra and exiled
+to the West Indies for
+maintaining his rights against
+the British invaders over
+O Plantain Trade
+() _Cocoa Trade
+< ] ®
+
+---
+
+<!-- 100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0112.md -->
+## IMG 20200601 WA0112
+
+> Source: `IMG 20200601 WA0112.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+@ docs.google.com
+
+empire of Othman dan Fodio
+was terminated with the
+overthrow of Sultan Attahiru
+Ahmadu in the year ...........
+
+O 1901
+
+O 1902
+
+@® 1903 7
+
+O 1904
+
++/ The Portuguese first came to  1/1
+Nigeria through Bini Kingdom
+
+O The 14th Century
+
+O The first half of the 15th century
+
+@ The second half of the 15th e
+century
+
+ﬂ O The 16th century
+
+---
+
+<!-- 100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0113.md -->
+## IMG 20200601 WA0113
+
+> Source: `IMG 20200601 WA0113.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+@ docs.google.com
+
+v/ Which period of European 11
+presence in Africa contributed
+hugely to financing European
+scientific and technological
+advance?
+
+O Gold and spice trade
+
+O Slave trade
+
+(® legitimate commerce v
+
+(O Gun boat diplomacy
+
++/ The period of the transatlantic 1/1
+slave trade could be dated as -
+
+@ 14441810 Vi
+
+O 14151800
+
+o O 18041950
+
+---
+
+<!-- 100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0114.md -->
+## IMG 20200601 WA0114
+
+> Source: `IMG 20200601 WA0114.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+Done @ docs.google.com  sA G,
+rule and exploit other peoples
+is technically called:
+O Colonialism
+O Slave Trade
+(® Legitimate commerce X
+O Expansionism
+Correct answer
+@ Expansionism
+&/ Thes——=—=—=sPad afine
+species of native democracy
+constituted of largely
+incorruptible leaders
+n O Yoruba
+< 0 ®
+
+---
+
+<!-- 100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0115.md -->
+## IMG 20200601 WA0115
+
+> Source: `IMG 20200601 WA0115.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+@ docs.google.com
+
++/ Kano had been established as a1/1
+reputable trans-Sahara trade
+city by the .............
+
+O 14th Century
+
+(® 15th century o
+
+O 16th century
+
+O 17th Century
+
+v/ The critical economic 11
+advantage of pre-colonial
+“Nigerian” societies was that :
+
+O There was food and shelter for
+everyone
+
+O there were no bank charges for
+banking one's money.
+
+O There were roads linking trade
+
+n centers
+
+---
+
+<!-- 100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0116.md -->
+## IMG 20200601 WA0116
+
+> Source: `IMG 20200601 WA0116.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+i @ docs.google.com i
+X ---------was the general 0/1
+pretext under which European
+colonization of Africa and other
+parts of the world operated
+O Evangelism
+O Civilization
+(® Education X
+O Trade
+Correct answer |
+@ Trade
+v/ The ---------- were especially 1/1
+known for a high degree of
+political organization and
+] strong military in the pre-
+oy S g —
+
+---
+
+<!-- 100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0015.md -->
+## IMG 20210913 WA0015
+
+> Source: `IMG 20210913 WA0015.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+Done @ docs.google.com 1Y ¢
+rule and exploit other peoples
+is technically called:
+(O colonialism
+O Slave Trade
+@ Legitimate commerce 2%
+(O Expansionism
+Correct answer
+@ Expansionism
+v/ The --------------had a fine
+species of native democracy
+constituted of largely
+incorruptible leaders
+n O Yoruba
+< t ®
+
+---
+
+<!-- 100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0019.md -->
+## IMG 20210913 WA0019
+
+> Source: `IMG 20210913 WA0019.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+@& docs.google.com
+U Nana
+O Jaja
+@ Kosoko
+o Ovonramwen
+O Option 6
+O Option 2
+The Oba of Benin was forcibly 1 point
+dethroned by the British in the
+year ...
+@ 1897
+O 189
+O 1899
+QO 189%
+ﬂ The procurement of spicesand 1 point
+
+---
+
+<!-- 100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0020.md -->
+## IMG 20210913 WA0020
+
+> Source: `IMG 20210913 WA0020.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+g @ docs.google.com :
++/ Kano had been established as a1/1
+reputable trans-Sahara trade
+city by the .............
+O 14th Century
+@ 15th century v
+O 16th century
+(O 17th Century
++/ The critical economic 11
+advantage of pre-colonial
+“Nigerian” societies was that :
+O There was food and shelter for
+everyone
+O there were no bank charges for
+banking one’s money.
+O There were roads linking trade
+] centers
+
+---
+
+<!-- 100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0021.md -->
+## IMG 20210913 WA0021
+
+> Source: `IMG 20210913 WA0021.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+& docs.google.com
+
+v/ Which period of European m”n
+presence in Africa contributed
+hugely to financing European
+scientific and technological
+advance?
+
+() Gold and spice trade
+
+O Slave trade
+
+@ legitimate commerce v
+
+(O Gun boat diplomacy
+
+/ The period of the transatlantic 1/1
+slave trade could be dated as -
+
+@ 14441810 e
+
+O 14151800
+
+= O 18041950
+
+---
+
+<!-- 100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0022.md -->
+## IMG 20210913 WA0022
+
+> Source: `IMG 20210913 WA0022.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+& docs.google.com
+s eRespeTion
+O Colonial
+(® Pre-colonial X
+(O slave-Trade
+(O Pre-Industrial
+Correct answer
+(® Pre-Industrial
+v/ Kano had been established as a1/1
+reputable trans-Sahara trade
+city by the .............
+(O 14th Century
+@ 15th century v
+(O 16th century
+n O 17th Century
+
+---
+
+<!-- 100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0023.md -->
+## IMG 20210913 WA0023
+
+> Source: `IMG 20210913 WA0023.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+@& docs.google.com
+O 14th Century
+@ 15th century
+O 16th century
+O 17th Century
+The critical economic advantage 1 point
+of pre-colonial “Nigerian”
+societies was that :
+O There was food and shelter for
+everyone
+O there were no bank charges for
+banking one’s money.
+@ There were roads linking trade centers
+O There was employment for everyone
+willing to work
+---------was the general pretext 1 point
+ﬂ under which European
+
+---
+
+<!-- 100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0024.md -->
+## IMG 20210913 WA0024
+
+> Source: `IMG 20210913 WA0024.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+Done & docs.google.com oA &
+VTS WY PO UT DETUSTT e
+contact with territory that
+became Nigeria was
+() The Trans-Atlantic Slave Trade
+O The Opium War
+@ The Gun-Boat-Diplomacy 7
+O The Gold and Spices trades
+v/ King Jaja was tricked and ”n
+kidnapped to Accra and exiled
+to the West Indies for
+maintaining his rights against
+the British invaders over
+O Plantain Trade
+(M) Cocoa Trade
+< M ®
+
+---
+
+<!-- 100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0025.md -->
+## IMG 20210913 WA0025
+
+> Source: `IMG 20210913 WA0025.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+= @ docs.google.com 3
+X ---------was the general 0/1
+pretext under which European
+colonization of Africa and other
+parts of the world operated
+O Evangelism
+(O civilization
+(® Education X
+QO Trade
+Correct answer |
+@ Trade
+v/ The ---------- were especially 1/1
+known for a high degree of
+political organization and
+| : ] strong military in the pre-
+msenlanmial o
+
+---
+
+<!-- 100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0026.md -->
+## IMG 20210913 WA0026
+
+> Source: `IMG 20210913 WA0026.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+& docs.google.com
+
+empire of Othman dan Fodio
+was terminated with the
+overthrow of Sultan Attahiru
+Ahmadu in the year ...........
+
+O 1901
+
+O 1902
+
+@® 1903 o
+
+O 1904
+
+v/ The Portuguese first came to  1/1
+Nigeria through Bini Kingdom
+
+O The 14th Century
+
+(O Thefirst half of the 15th century
+
+@ The second half of the 15th v
+century
+
+n O The 16th century
+
+---
+
+<!-- 100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0028.md -->
+## IMG 20210913 WA0028
+
+> Source: `IMG 20210913 WA0028.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+@ docs.google.com
+
++/ The Lagos King dethroned by  1/1
+the British in 1851 was called
+
+O Nana
+
+QO Jaja
+
+@ Kosoko 2
+
+(O ovonramwen
+
+O optioné
+
+O Option 2
+
++/ The Oba of Benin was forcibly 1/1
+dethroned by the British in the
+year ...
+
+@ 1897 o
+
+O 1898
+
+B O 189
+
+---
+
+<!-- 100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 2405.md -->
+## IMG 2405
+
+> Source: `IMG 2405.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+---
+
+<!-- 100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 2410.md -->
+## IMG 2410
+
+> Source: `IMG 2410.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+sapoag] 1IN 24 ' Grewogdiq yeoq un®) ") N P
+U JO SLIGOp B PUTRq 19 Inq ‘vLeRiN Ul s)satal [eit
+9061 0 SO6T D POGT ' 061 'Y 1IASE
+- , (_}YIA
+ITRA 1\‘,”;“11'«11!'|n” Iatfea SEM AUO{0D \nﬁ.li"l A ‘H(,[ jo O RUEn E
+Juansaauy 1SIN'S
+iy, ) JUAHGEIAUL JITIN (SHLIE UL, Sueduwiony 8N (eioy oYL Ve
+| smpioaaiold pue SHLO[OD OJUL Pax LR 2I9M \]\unmlnlgp jeoq und atp) Jo SUHE
+POGT (L €061 D TO6I "d 106!
+Ry UByng jo AMOILLIDAO BL[} YIM pajeuiiLIa) SeA O1po.f uep uewipO Jo a.lgdma A€
+Py (1O 2PN ([ 9pud] [t e ') apeay, vodo) g aped ], uepavf g V19
+(@1 Sy SurnENIE 10§ SAPUL ISIAN ALY O} PA[IXa Pus pioay 01 paddeupny pue payoLA S
+(y) el () wuuN (V)" PIIIRO SBA (SHLE O &q £68 [ W PIUOCIHIP NGt
+oyosoy y) vlugp (g1) vuuy (V) PogEo Sem [ SR Ut ysnrig ay \l“\ﬁ*xo.{ S
+i ipidy prosy pur saouds ag () Guwopdiarvog-uny) (D) 18A\ winidO ay) “(g) opey 2aels dpuBpy-
+et g o, y) [F00osy) sum BLIaBIN atEda( Jet]) AIOJLLIDY (A [SULIE A JO 108IU0 IS UL "#S
+Kamuan 91 o) () Lamyuaa Sy ) Jo Juy puoaas a ( )) AInad ST ) JO Juy ISty
+gy () Aampua)y  ptagy, () Ul wopdutyy tuig] ydnoday) |\!H‘;(\ 0 ST 154Y SeanEnLIo JOUL €S
+aqanay wnug) () Laupoyp 1jr Ay *(2) nZPAUIE) *(q) [BIqE)) LEIIEY
+(¢ y) papa ) {a Y([1 & % B \ : e ¥
+{#) J) Pappaid i ST HO A N||\X[| IA[OM AL L JSara)Lt _\ll‘ [STURRELET JRL) SABAM Ul Jou pue “(Uilll&\\ SQLL}\‘{
+fO) [Epatns 51 4, GUiLLLE i ISHETUHO OO O WRLGOIC 59 ; : L :
+J {1 TS HE O[O0 JO WELGO1 | oy \\ a4l 01 UOISSHuuqus lu‘.‘x}l}]\ \]u .lnx“E n\“ \,{() ':(
+
+---
+
+<!-- 100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/Npc 1.md -->
+## Npc 1
+
+> Source: `Npc 1.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+, Qv
+pAMO UNIVERSITY OF MEDI >
+CAL sCl
+GST 123 TEST, SECON Erers PR .
+Ao D SEMESTER 2020/2021
+ER ALL QUESTIONS;
+1 1 3 ; TIME ALLOWED: 15 M
+: n the Sultanate of Sokoto the i ' e
+% < ) the empire of Otl
+oVerthrow of S hma :
+i Abmadu i 1 n dan Fodio was terminated witl
+EFo0L " (B).1902  (C g 54
+2. The Portuguese first Can;e l TEJ ). 1903 (D). 1904
+3 o Nigeria thr S
+3 hrougl :
+(A) The 14 " Century  (B). tl ; gh Bini Kingdom in
+(©). th _the first half of the 15"
+). the second half of cth he 157 century
+3. T alf of the 15 century J
+he first contact of the British wi o s 16" century
+(A) The Trans-Atlanti h with territory that became Nioer
+antic Slave Trad Nigeria was through
+(D). the Spi e (B). the Opi d g
+pices and Gol pium War (C
+4 In 1885 King Jaj B ). Gun-Boat-Diplomacy
+; aja was tricked :
+maintaining his ri and kidnapped to A .
+o his rights against the British i ccra and exiled to the i
+5 (A) Plantain Trade (JS) CSl the British invaders over g R
+5 The La ¢ . Cocoa Trade :
+gos King dethr (C). Palm Oil T
+oned by e il Trade _Crude Oi
+(A) Nana ®). Jaja y the British in 1851 was called (D). Crude Oil Trade
+6. The Oba of Beni - (C.) Kosoko D). 0
+nin forcibly dethroned i L
+; (A) Nana E)daia R in 1897 by the British was called
+- The procurement of spices and ac' 'Os‘(t)'ko D). Ovili
+; § uis :
+interest abroad during the quisition of precious stones characterized Buropean
+. (A) Colonial  (B). Pre-colonial (C). Pre—lnduI I'lOd‘
+¢ Kano was established as a reputable t stiol, (D) S s
+(A) 14® Century (B). e e rcanS;Sihara trade city by the .............
+O The critical economic advantage c?/f b 16 oot g it
+re-colonial ioerian’’ it
+(A) There was food and shelter for :veryonomaIlB B socicis o 0
+e
+(C) There were roads linking villages B employerie ok
+i (D) there were no bank charges for banking one’s money
+S the general i L
+Ay D genera pretext under which European colonization of Affica and other parts of
+(A) Colonialism (B)Civilizatio i
+C)E
+il 0o were especially knowrrll Jf‘or)a }):falff;:;g)) de‘e" izati
+e pre—colonial ik, g e of polmcal organization and strong military in
+(A) The Ibos (b) The H o
+12. »The slave who has becoz:::asa‘grgeTZiTq?sruleig?)ihe IJ::; : <l ik »
+statement b atﬂ'ibuted A y has ceased to be a slave”. The above
+(A) Edward Taylor (B) Batista mondin (C) Fredrick Capleston (d) v.i Lenin
+13. The period of the transatlantic slave trade could be dated as et
+(A) 1444—1810 (B) 141 5-1800 ©) 1804-1950 (D) 1810- 1960
+14. The endless campaign to explore assault, 10st, 0CCUpYs rule and exploit ofher peoples s called:
+(A) Colonialism (B) Slave Trade (C) Expansion D) ] egitimate commerce
+5 15. A permanent feature of European history since the 155 century has een «.veeee
+‘ A. Colonialism B- glave Trade C- Trade in Gold and Spices D- imperialis™
+£
+S R R W&*M%‘Z&Z T e
+W e U e eyl
+
+---
+
+<!-- 100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/Npc 2.md -->
+## Npc 2
+
+> Source: `Npc 2.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+S e :
+g o
+PAMOQ UNIVERSUY OF MEDICAL SCIENCFS
+SECOND SLMESTER 20202021
+- i MAT. NO:
+AN TIME ALLOWED 15 MINUTES
+. The coup that g0t Ironsi killed and replaced by GO\"";” took placein___ (a) January
+L oge (b) Janvary 1967 (c) July 1966 (d)July 19°
+e PR : ar
+2 The London constitutional conference held ahead of Nigeria’s independence took place in the Y&
+% .. (2)1952(b) 1953 (c) 1954 (d) 1955
+3. The Lagos con<titutional conference was held in the year ........ (a) 1952 (b) 1953 (c) 1954 (d) 195°
+a Which of the following premier political parties was Yoruba in leadership and followership? (2) NPC
+(b) AG (c) NCNC (d) ANPP
+5. Which of she foliowing was not a premier political party in Nigeria? (a) NPC (b) AG (c) NCNE (d) ANPP
+0. In Ethnic Politics in Nigerid, ..............traced the politicisation of ethnicity to “petty
+bourgeois premier leaders who deployed ethnic sentiments in their crave for political
+portfolios”. (a) Walter Miller (b) Ken Saro-Wiwa (c) Alexander Madiebo (d) Okwudiba
+Nnoli
+£/ The Willink Commission of Inquiry was concerned with ..........(a) Corruption (b) Minority
+Agitations (c) Resource control (d) Regional domiration
+8. Which of the following is not an earlier incarnation of the NDDC? (2) OMPADEC (b)
+NDDB (c) NDBDA (d) NDBDC
+9. Which of the following was not one of the first 12 States of Nigeria? (a) Kwara (b) Niger (¢)
+Kano (d) Rivers v
+10. How many States had the Igbo nation following the 1976 State creation exercise? (a) 1 (b) 2
+(©)3 (d)4
+il How many States belong to the old Eastern Region by the present structure of 36 States in
+Nigeria? (a) 7 (b) 8 (c) 9 (d) 10
+112, The term “‘state capture” describes a situation whereby: (a) a state is politically overrun by
+p Y I ), Dy
+another (b) the people of a state control the government (c) the resources of a strite are
+controlled by another (d) a state is controlled by the vested interest of a few puJple in power
+pLIj I
+113, Which of the following was not one of the unresolved issues at Nigeria’s
+independence? (a) Corruption (b) Minority Agitations (c) Resource contibl (d) Regional
+domination
+14. ............A..e{l\.;"»hasized the use of cultural oppression in colonial domination: (a) Amilcar '
+Cabral (b) Julius Nyerere (c) Leopold Senghor (d) Desmond Tutu
+15 ACCOTAINGILO - 2b ... nglional dg‘velopmenl continues to elude Nigeria because the
+intellectual giants produ‘fzéd in the sciences are but moral dwarfs (a) S. I. Udoidenr (b) J.
+Omoregbe (c) A. N. Azikiwe (d) O. Awolowo
+
+---
+
+<!-- 100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/Npc Past Question.md -->
+## Npc Past Question
+
+> Source: `Npc Past Question.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+—
+
+---
+
+<!-- 100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/Sir F.md -->
+## Sir F
+
+> Source: `Sir F.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+.
+’ PAMO UNIVERSITY OF MEDICAL SCIENCES PORT HARCOURT
+1. In the Sultanate of Sokoto the empire of Othman dan Fodio was lerminated with the ey
+overthrow of Sultan Attahiru Ahmadu in the year
+(A) 1901 (B).1902  (C). 1903 (D). 1904
+2: The Portuguese first came to Nigeria through Bini Kingdom in
+(A) The 14" Century  (B). the first half of the 15" century
+(C). the second half of the 15" century (D). the 16” century
+3¢ The first contact of the British with territory that became Nigeria was through
+(A) The Trans-Atlantic Slave Trade (B). the Opium War (C). Gun-Boat-Diplomacy
+aw
+(D). the Spices and Gold trades
+4. In 1885 King Jaja was tricked and kidnapped to Accra and exiled to the West Indies for
+maintaining his rights against the British invaders over
+(A) Plantain Trade  (B). Cocoa Trade (C). Palm Oil Trade (D). Crude Ol Trade
+S: The Lagos King dethroned by the British in 1851 was called
+(A) Nana (B). Jaja (C.) Kosoko (D). Ovonramwen
+6 The Oba of Benin forcibly dethroned in 1897 by the British was called
+(A) N=zra (B). Jaja (C). Kosoko (D). Ovonramwen
+7 The procurement of spices and acquisition of precious stones characterized European
+interest abroad during the ................ -...period
+(A) Colonial (B). Precolonial (C). Pre-Industrial (D). Slave Trade
+8 Kano was established as a reputable trans-Sahara trade city by the ......... ..
+(A) 14® Century (Z). 15% century (C). 16” century (D). 17 Century
+9 The critical economic advantage of pre-colonial “Nigerian™ societies was that
+A) There was food and shelter for everyone (B) There was employment for everyone
+(C) There were roads linking viliages
+1 h eral pretex er which European colonization of Affica and othes pans of
+the world operated? 2 .
+(A) Colonialism (B)Civilization (C) Expansion ™) Trade e . :
+11. The —————— were especially known for 2 high degree of polit cal organization znd strong mlEary @
+the pre—colonizl era : :
+(A) The Ibos (b) The Hausas (C) The Yorubes (D)The Tjaws . Lo
+£ hi 2verv has half ceased t e cla ”
+12. “The slave who has become aware of his slavery has half ceased 1o be 2 slave”. ihe
+statement is atributed to i_-—d- - e
+: nsatlantic e rade could be dated as ——
+13. The period of the transalianfic SIAVE BasE = z i
+\ 1444 1810 (B) 1415-1800{C) R04-1950 (D) 1818 1560 sl
+A N T e A ol and explost oflex peopitht R
+(A) Colonizlism (B) Slave lrace (L) = 1 el R e
+- hictary since the 15° cenmry has been .. oo
+A Colonialism B. Siave 1rade C. Trade m Go e
+
+---
+
 <!-- 100-level/2-second-semester/MED 112 - Medical Sociology/Handouts/MED112 Medical Sociology CA With Answers.md -->
 ## MED 112 - Medical Sociology 1st Continuous Assessment - Past Questions with Answers & Explanations Compiled and Answered
 
@@ -34405,6 +44829,423 @@ Historical Background · Social Sciences · Social Medicine
 Health Sociology · Medical Sociology · Sociology IN/OF Medicine
 Culture & Health · Theories of Disease (Culture Bound Theory)
 Samuell Software | Study Smart 🦉
+
+---
+
+<!-- 100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/2nd Test-IMG 20211009 121211 5 (1).md -->
+## 2nd Test-IMG 20211009 121211 5 (1)
+
+> Source: `2nd Test-IMG 20211009 121211 5 (1).jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+—«d '
+’ 14, In the study of relevance of sociology to public health medicine, patient phase of management
+emphasizes all except
+a. Behaviours and attitudes of the health personnel
+b. [Factors constraining treatment processes
+« ¢. Attitude of significant others
+d. A and B only
+e. None of the above
+15. The following is/are true regarding post-hospital phase of patient life cycle except
+a. Treatment compliance is vital for good patient’s outcome
+b. Significant others affect post-hospitalization recovery
+c. Directly observed treatment short course is emphasized
+d. Treatment supporters are advocated
+«e. Socio-demographic factors are emphasized
+grag F
+16. Which of the following cultural components attracts similar response to civic policies and laws of
+the land or country
+a. Folkways
+vb. Mores
+c. Ideals
+d. Myths
+e. Material culture
+17. The following statements is/are true regarding culture and health except
+a. Concept of health and disease are cultura”)_’ SP.CCIHC
+b. Physical manifestations of mental or psychiatric illnesses have cultural undertones
+c. Signs and symptoms of psychiatric or mental illnesses are culturally misinterpreted in some
+African cultures as a call to ancestral Wors"h_lp i
+d. The practice of ‘rites of passage initiatio” is beneficial to health
+i e s . me African countries
+e. Obesity is a cherished culture in so : ;i :
+: 2 harmfully associated with vaginal and rectal fistulas except
+18. The following cultural practice are na
+a. ‘Pudah’ practice
+b. Female genital cutting
+c. Early marriages -
+1 Ve
+d. Prove of womanhood dusine(dE R . < innate primitive .
+. None of the above gical theory of disease emphasizes ‘unconscious innate P
+.o of the following non-mecres o
+19. Which o - _nal developmen
+ST nan evolution
+drive’ in hun
+o Freudian theory, o
+i athological the
+B heory
+c Ps)’cholog1Cal t; o
+: e
+4. Culture bound i
+: C are 0! j
+B .
+J
+page30of5
+
+---
+
+<!-- 100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/2nd Test-IMG 20211009 121223 8 (1).md -->
+## 2nd Test-IMG 20211009 121223 8 (1)
+
+> Source: `2nd Test-IMG 20211009 121223 8 (1).jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+20. Conspiracy theory of mental illness is associated with
+a. Treudian theory
+b. Laing theory
+¢. Cooper theory
+d. Oedipus complex theory
+e. B & C are correct
+21 The concept of Labeling process in mental illness social aetiology is advanced by
+a. Freud
+b. Laing
+c. Cooper
+d. Anderson
+e. Mechanics
+29 The concept of ‘prisoners or captives’ of the significant others in the social aetiology of mental
+illness is advanced by
+a. Emily
+b. Freud
+c. Cooper
+d. Mechanic
+e. Anderson
+23. The following is/are correct regarding culture-bound theory of disease
+a. Tllnesses are explained with the cultural background of magic, religion and superstition
+b. Preternatural forces are believed to harm their victims through indirect means or a medium
+c. Supematural forces operate through direct means and include witches and wizards
+d. Burial rites and traditional ancestral worships are domineering practices among believers in
+supernatural forces
+e. Only A and D are correct
+24. Family as an epidemiological units emphasizes all except
+a. Shares disease linkages
+b. Point source epidemics
+c. Propagated source epidemics
+d. Cohort source epidemics
+e. None of the above
+25. Family health functions include all except
+a. Social placement of her members
+b. Socio-cultural unit
+c. Biochemical unit
+d. Primary health care unit
+e. None of the above
+page 4 of 5
+A o .
+
+---
+
+<!-- 100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/2nd Test-IMG 20211009 121232 3 (1).md -->
+## 2nd Test-IMG 20211009 121232 3 (1)
+
+> Source: `2nd Test-IMG 20211009 121232 3 (1).jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+26. Social criteria for social stratification include all except
+a. Socio-demographic characteristics
+b.  Occupational placement
+¢. Socio-economic placement
+d. Political placement and power
+e. All of the above
+27. The following is/are true about social class
+a. It creates social inequalities and inequities
+b. It is aspecial type of social differentiation in a hierarchical social ladder
+¢. Practiced in the traditional society with number of farm lands, goats and wives
+d. All of the above
+e. Only A and C are correct
+28. The following is/are true regarding social class and health except
+a. Social class is the fundamental determinant of health
+b. Social class is dynamic
+¢. Socioeconomic position emphasizes place of residence and availability of social amenities
+d. Occupant of a particular social class can be differentiated through disease inheritance
+e. Health seeking behaviour is social class specific
+29. Variables emphasized in the definition of Medical Zociology include all except
+a. Social epidemiology
+b. Cultural factors
+c. Social relations and principles
+d. All of the above
+e. None of the above
+30. Which of the following disciple (s) is/are indirectly reflected in the concept of Medical Sociology
+a. Sociology
+b. Psychology
+c. Anthropology .
+d. OnlyA &C
+e. Allofthe above
+]
+B
+1 Page 5 of 5 .
+
+---
+
+<!-- 100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/2nd Test-IMG 20211109 WA0070 (1).md -->
+## 2nd Test-IMG 20211109 WA0070 (1)
+
+> Source: `2nd Test-IMG 20211109 WA0070 (1).jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+14. Match th, i i { W-ﬂ
+OStecnat;'-Ogo‘b’:‘ar:ir:ed::a‘- ré,acnhf:s o DraGEt (A Homeopathy; . Acupuntuse; ¢
+V; D. Naturapathy; E. Chiropracti W'fh."""ﬂfﬁlapmmﬁau diiotion betow
+2 Psudoscientific with musculoskd Aigh, J 5
+B Spetial necdle manipulations to reduce pain, J—"W‘v“
+€. Non-invasiva stimulation of the body for Heclipg: > = =
+d. Manipulation ang muscu!oskeleta;nassége . " s
+e e g L
+r & Miniature substances that stimulate body for self-health, |
+* Match the@lluwing medications in the brackets {A. Taichi; B. GNLD; C.Aloe Veera; D. Anion
+Health care; E. EdMark; F. Massage ) with the closest appropriate description below = ./ ,
+£ » b 2 % .
+2. _Reduction.of obesity and associated diseases e
+. o - p———
+. Eliminate harriful partices m,ﬁ'lEm?'eﬁvimnéent >
+& Shrub plam‘w active constituents, /i =
+; d. Rubbing an ea g body. ) - "7;%-4 -:}:\,3\&
+i3 M W hipna S = SR .
+f.  Mind-body-spirit practice. - I —
+" 16, Match the following basic principles of ecoheath approzich in the bracket (A. System thinking;
+8. Participation; C. Sustainability; D Transdisciplinarity; . Gender and social equity) with the
+closest appropriate descriptions below
+sy Inter-relatedness and functionalism .
+b. Endogenousknowiedgesharing
+¢ Generational thinking.
+P ' Discrimination and Social origin :
+v e. Citizentmobilzation and equalaccess__ ©
+17. Which of the following is/are the main objective of ecohealth approach to human health
+a. To design and proffer evidence based solutions to health problems
+b. To provide alternative and innovative approach to health problems -
+c. Tostrengthen the conventional and classical health care approach /
+d. Aand B are correct
+e. Aand Care correct
+4
+-
+
+---
+
+<!-- 100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/2nd Test-IMG 20211109 WA0071 (1).md -->
+## 2nd Test-IMG 20211109 WA0071 (1)
+
+> Source: `2nd Test-IMG 20211109 WA0071 (1).jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+gt SN
+/ / "../
+5. Whichofthe following factors aré kiown prédicors offtise of health services inar
+community A 4
+- g
+a. Belief system o /
+b. ?{‘ingof!hehearthfatility i ‘i ) 4
+N
+\ €. Acute nature of the iliness > A\ FS
+A by .- -
+d. Al of the above S
+e A&Conly . -
+N AR =
+. The following is/are correct regarding social orynuatMsystems
+G P N
+h a. The concept s patterned to functionalism theory N
+. N
+> 4 b. The concept s patterned to feminist theory -
+~ &, The conceptis pattered to Manist theory > >
+d. A&Barecorrect & » k 7
+- > ‘e p " )"?;;
+E - 7. Traditional and Modern society differ in the followir .
+o S 3 % —
+2k T \]
+b. Scale of industrial operations = 3
+<. Leadership & Governance system »
+d. Human system
+., & N\ -
+€/ None of o\
+S theabove
+8. The following is correct regarding modern health system
+¥ a. Secondary level is the entry point to national health system
+gbs Primary level takes referral from the secondary level -
+\\ - -Wﬂwsand health posts
+.7 Federal government s in-charge of all the tiers of health care -
+e Nonedt%
+-\
+S 2
+
+---
+
+<!-- 100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/2nd Test-IMG 20211109 WA0072 (1).md -->
+## 2nd Test-IMG 20211109 WA0072 (1)
+
+> Source: `2nd Test-IMG 20211109 WA0072 (1).jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+Pt 9T BN\
+
+g A\ Y j B s BN N
+
+et / L,
+
+| Eééé ::n: * '- ,': .g -
+
+\gé M o BB AN 8
+E‘."' .;”,r»‘uau.:‘ !\‘,h\; gﬁﬁ . " |
+
+S0 B L8
+
+---
+
+<!-- 100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/2nd Test-IMG 20211109 WA0073 (1).md -->
+## 2nd Test-IMG 20211109 WA0073 (1)
+
+> Source: `2nd Test-IMG 20211109 WA0073 (1).jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+€ LA
+< ’)V & o
+= 7. - : Yok ypsiesreus 3
+et \ 132 B} 2 P 2 pos hieowalduD “EE :
+o A p & B R i
+Rt g N £ WHWW“H’? 9‘ b
+4. e fesprpu £ d aupipaw [euoIpeR 40 SPO »J‘L'“ ,w
+‘ - é T emanoaen
+ol o y ; \ Sispeojnodizy P
+P s 4 HepUSTIe U1lq etonipen pauiesL G
+= = - Cwawsquay e
+« -
+& . ammfgam:fmw?a T
+i, j A 1 5
+W owi [ ) £~
+N - J// A wsilenidseonoeig g
+& ” suonq@ﬁb@eoquoun puexppavuyosau!qwna e i
+k\ e iauxa auuﬂaﬁ‘iﬂolu?:aym ::Im:?@m 212/s) 8uMoljo} ay . ‘#
+_ 'S / jsiBunxa. dayr 2
+/) A | ST
+. 1 e ;:g,aAJeUOFS!)‘deluologsampgsdd U “ .
+o ¥/ A:uapmaiuessauamﬁ 5 £
+£ 5 - 7 v S .
+P . P QO%uuédxaamwamuosau 2 A
+<4+ WosAS YIEaY 12UOnIPey, i3, ’
+» - day Foals a‘!’“”.‘;’“l"“’ll‘ual{#mmm %
+. AR
+E = A “Ben o PS. &
+
+---
+
+<!-- 100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/2nd Test-IMG 20211109 WA0083.md -->
+## 2nd Test-IMG 20211109 WA0083
+
+> Source: `2nd Test-IMG 20211109 WA0083.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+LT N ,1)', Y A
+> £ N: 4% 9. {
+v%ééé "_.: > ,.: ‘g {/ )
+=58 4% g s R ¥
+
+Rl T [
+.g ii 3, ig :;é § ‘5423.& H K
+g a"—x‘eu:‘ E»\,\*vﬂ gviﬁ »);mo‘ g
+SR CANY
+
+---
+
+<!-- 100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/2nd Test-IMG 20211109 WA0084.md -->
+## 2nd Test-IMG 20211109 WA0084
+
+> Source: `2nd Test-IMG 20211109 WA0084.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+~ YK/’/'; o oo p
+4 \ . » a .ao‘wswmm P,
+\ﬁ: J‘ Jeuopieusal ‘:'v‘”‘ 103N UPIOD '
+. ot SO0} 341 2PNUI U ypows Areiuowaidused €1
+- A ujosunos i Auisueap femids %
+A = mawnpu‘ opa g:o p \,« T jfdP
+~ 7 SRS N ez ot o Slon
+Lol S HePUSHEUilq |etonipes paviel °q
+i s ’ wewsqiay e
+N « apny T TP e—
+- : i FTASTE
+‘ % Sy
+¢ \J// A wsienyiids anoei g
+Lo \ ff suouaﬁﬁ?xgggoqununpuexgpnﬁyosaugqumg =1
+‘ 34833 2URIpaU [UORIPE jo 5931281 U 1cas i
+N ]
+- 7" g/ ysinBunxa wssoidayy 5
+o ot A:uapu;aiue ssaueo\uf b
+- = e St
+4 M‘,“ |!u;, qo;xﬁgmmuxnmmapsuosa; e B
+p D/ wa1sAs WIERY 2UONIPEy) Bujp 3
+el b,"‘li” Mf'_”w%’“'f‘“’""iaqﬁw:!u/m 6
+a4 X y
+| y j A"&PA 7
+- - y & - Pl ¢
+
+---
+
+<!-- 100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/2nd Test-IMG 20211109 WA0085.md -->
+## 2nd Test-IMG 20211109 WA0085
+
+> Source: `2nd Test-IMG 20211109 WA0085.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+F .
+2
+pauodBIL ) PUBY D
+Pauodasegpuey P
+A \i2eo.dde s1e3 yyyeay [E2IsseP pue [BuoRuaAUOD ayy uayIBUBAIS OL D
+- swa|qosd ijeay o yeoldde annenouy; pue SAnewsayje apinoid 0L G
+Stigoud yjeay o3 sUONIOS paseq aouapina 1340id pue usisap 0] ‘e
+RIey uewny 03 yaeaudde yieayoss jo SARIBMG0 uiews 5Y3 3Je/51 BUIMOJI0 343 §o UDIYM LT
+*} ~ ssaoe [enba pue uoneziqow sz, 3 g
+T uBuojenos pue uoneujwsig et ;
+T Supjuiyijeuopessudn 3
+—Bupeys 33pajmouy snoussopu3 °q
+= T wsljeuopouny pue sssupsejai-iaiu) e
+' Moj2q suondiasap ajeudosdde 15350
+243 M (Axnba [eos pue Japuag ;3 ‘Rueundisipsuray q Aijigeuresns - ‘uogedinied g
+BUBfui waishs ) 12319 243 Ul yaeosdde yiieayoda jo sajdipurid diseq SuMOjio) Uy YAEIN ST
+R o ———————0 L 3T E T T
+- N ) N e i3|ddns jeuonany ? el
+A7 7 P s)uan;gsut:o‘fn!ﬁe Mﬁuem aniys R
+£ VA ol S
+g o wa%mmqyw 41 Lo} sappied |nyuiey jeuiu3
+¥ T $958SIp Pajeusse pue mgsaqqmnu:qu' e
+- pos v i
+[ pliRas uoaduﬁ‘efp 2ieudodde1sasop Bl yum (Besse 4 oriewpa 3 818> yijesH y
+uoluy °q 12 801y "D ‘QTND ‘8 ‘IYdteL v S1aypeiq By u) SUoREIIP3W BuImoyjo ay yaren #
+F L “"ﬂ“’\q ?l"mys 18U) S32UBYSGNS BIMEIUI D J
+| — - Hr .
+< ‘ S3essel jeajaysojnasnu pue. uonediven p
+—___*_‘_‘Ait“” 404 Apog a1y g uonejnups CASeAUI-UON D
+§ \'-\ f'!f_\:‘eﬁnpiu O3 suone|nditiel 2195au epads q
+) { &\,W!éﬁﬂs"u]nasnm YEMIUNUADsOp e o
+Moj AL ool
+aq:::wz .u,.s:p ?’fi:ﬂ""d””gm“w: S Boesdouyd 3 thyedeimen 0 Auredoassy
+¥ 1 V8 “Auzedoawoyy 'V))ﬁe;q r’m Sa010e1 189IPaLI BUMOIIOL U1 el -y
+Ry p - b N
 
 ---
 
@@ -37861,6 +48702,1424 @@ stages of the management process.
 
 ---
 
+<!-- 100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/IMG 20200602 WA0354.md -->
+## IMG 20200602 WA0354
+
+> Source: `IMG 20200602 WA0354.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+d. Social Medicine is the fore runnerof Medical and Health Sociclogy
+e. Aand D are correct
+7. Medical Sociology differs from Social Medicine inthe followingapproaches
+a. Medical Sociology main interestis on medical and health institutions
+h. Medical sociology is devoted to social &pidemiology
+¢. Medical Sociologyis devoted to social principlesin medical organization and treatment
+d. Medical Sociology hassocial factors as its common denominator
+e. A,B and C are correct
+8. The followingstatementis correct regarding Sociology of Medicine a
+a. Sociplogyof Medicine is a branch of Medical Sociology
+b. Sociology of Medicine uses medical institution as a unit of study and generalizes findings
+tothe large population
+c. Sociology of Medicine is more interested in diseases processesand prefeming solutions
+d. A,Band C are correct
+e. OnlyAand B are correct
+9. The following statementis correct regarding Sociology in Medicine
+a. Professionalsinvolvedin the practice of Sociology in Medicine have bias in medical
+Profession
+h. Involve the application of the knowledge of social factors in pre-patient, patientand post
+patient phases of diseases management
+c. Usesthe principles of Social Epidemiology
+d. All of the above are correct
+e. OnlyAand B are correct
+10. Relevance of the knowledge Sociology can be appliedin
+a. Publichealthmedicine
+
+---
+
+<!-- 100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/IMG 20200602 WA0355.md -->
+## IMG 20200602 WA0355
+
+> Source: `IMG 20200602 WA0355.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+COMMUNITY MEDICINE DEPARTMENT PAMO UNIVERSITY, PORTHARCOURT RIVERS
+STATE
+MEDICAL SOCIOLOGY SECOND SEMESTER JUNE 2, 2020 E-LEARNING FIRST CA
+LECTURER DR. OSAELOKA C. EKWUEME
+Instruction: Answer all questions. Choose the most correct answer. Time 20 mins
+1. Which of the following statement is true regarding the concept of Medicine as a
+Social Science
+a. Emphasizes the importance of social factors in disease aetiology.
+b. Emphasize the strong relationship between medicine and social sciences
+c. Rediscovers man as both_biological and social being in his total
+environment
+d. A, B, & C are correct
+e, Only A & B are correct
+2. The following statement is true about the concept of social factors except
+a. Social factors can be tangible or intangible
+b. Social factors are mostly found within the physical envirenment
+c. Social factors have direct or indirect bearing on health and illnesses
+d. Diseases have social causes, social consequences and social therapy
+e  Sunported a shift from specific cause to multi-factorial causes of disease
+
+---
+
+<!-- 100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/IMG 20200602 WA0356.md -->
+## IMG 20200602 WA0356
+
+> Source: `IMG 20200602 WA0356.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+3. Thefollowing statement is correct about Social Medicine except
+a. Studiesmanas a social beingin histotal environment
+b. Dealswith the effects of social interactions on human health and vice versa
+c. Usesdescriptive and normative sciences approach
+d. None ofthe shove
+e. Allofthe above
+4. Health Sociology discipline studies
+a. Organizational factors and value systems
+b. Socio-cultural and emotional elements in health and illnesses
+c. Encompasses the three dimensions of health, physical, social and emotional
+d. Allofthe above are correct
+e. OnlyAand B are correct
+5. Sociology of Healthis a field of Sociology that
+a. Conceptualizesthe dimensions and patterns of healthand illness
+b. Studies health measurementand social distribution
+. Obtains official statistics and carries out sentinel and community survey
+d. A,Band Care correct
+e. OnlyAand B are correct
+6. Byspatial relationships
+a. Social medicine sub-discipline was fully established before medical and Health Sociology
+b. Medical Sociology sub-discipline was fully established before Social Medicine and Health
+Sociology
+c. HealthSociology sub-discipline was fully established before Social and Medical Sociology
+
+---
+
+<!-- 100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/IMG 20211009 121147 5 (1).md -->
+## IMG 20211009 121147 5 (1)
+
+> Source: `IMG 20211009 121147 5 (1).jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+PAMO UNIVERSITY OF MEDICAL, ¢ o
+FACULTY OF CLINICA, SCIENCES, PORT HARCOURT
+A ’\ DEPARTMENT OF (‘OMMf»l‘rsw(l’llr:er(\)‘F's
+FIRST SEMESTER CA 1: 2 N EDICINE
+| N 12012021 SESSI0 e
+BN COURSE TITLE: MEDI '
+BN  COURSE TITLE: MEDICAL SOCIOL
+I DATY: 1500001 Trves: qq,“-ﬁfy COURSE copg: MED 112
+m (45 MING
+INSTRUCTIONS: I. ANSWER ALL QUESTIONS. 2.
+b S. = CIRCLE 1 =
+(172 Mark Each Correct Answer) ETHE MOST CORRECT ANSWER
+1. The broad goals of Medical Sociology do not include
+a. ,ﬁlf) understand man as g physical being in his physica] S honmen
+b ]‘0 unders(a.nd man as a biological being in his tota] eNvironment
+o 1\0 apply skill and know]edge ofmedlcal.so‘”OlOgy to medical practice
+d. To understand man as a socja] being in his tota] environment
+e. A andB only
+2. The followir'lg is/ar_e true regarding the concept of medicine as a social science
+a. Emphasize social pathology of diseases
+b. Emphasize social factors as byproducts of man-to-man interaction
+¢.  Emphasize strong relationship between medicine and behavioural sciences
+d. All of the above are true
+e. Only B and C are true
+3. Social factors do not include
+a. Natural disasters
+b. Social stratification
+¢.  Weather variations
+d. All of the above
++ e AandConly
+4. Which of the following is not correct regarding multi-factorial disease causation concept
+a. Itis a paradigm shift in disease management
+b. It supersedes Germ Theory of Disease
+¢. It suggests Holistic approach to disease management
+d. Itis a consequence of development in social sciences
+e. It incorporates Germ Theory of Disease
+5. Social therapy include all except
+a. Psycho-social rehabilitation
+b. Medical rehabilitation
+c. Educational rehabilitation
+. d. Social policy
+e. Counseling ; )
+6. Which of the following statements is/are not correct regarding social factors
+a. Social factors have indirect bearing on the diseases’ incidence, course and outcome
+b. Social factors have indirect bearing on the prevalence of diseases
+c. COVID-19 disease have social aetiology, social consequences and social intervention
+d. Social factors have tangible and intangible components
+e. None of the above
+Page 1 of 5
+:
+i
+#
+L R 4
+% &%
+
+---
+
+<!-- 100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/IMG 20211009 121201 1 (1).md -->
+## IMG 20211009 121201 1 (1)
+
+> Source: `IMG 20211009 121201 1 (1).jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+7. The following statement(s) is/are correct reading Social Medicine except
+a. Study man’s interactions as a social being in his total environment
+b, Study medlico-social conditions through descriptive and normative science approaches
+¢. Study medical institutions as sample units
+.« d. Allofthe above
+e. None of the above
+8. The following statement(s) is/are correct regarding Medical Sociology except
+< a. Bestdefined as the study of social factors in health and illnesses
+b. Study social epidemiology, social factors and relations
+¢. Study social principles in medical organizations and treatments
+d. Components include Sociology of Medicine and Sociology in Medicine
++ e. None of the above
+9. The following is/are true regarding the relations of Social Medicine and Health Sociology
+a. Health Sociology overlaps the field of Social Medicine
+b. Both sub-disciplines emphasize role of social factors in diseases’ causation & management
+c. Social Medicine is practiced by professional sociologists in universities
+d. Health Sociology is practiced by Public Health Physicians with bias in sociology
+e. Only A and B are true
+10. Arguable difference (s) between Health Sociology and Social Medicine is/are on
+a. The basis of disciplinary context in research
+b. The academic background & expertise of research workers
+c. Theoretical perspectives of research work
+d. All of the above
+e. None of the above
+11. Sociology of Medicine emphasizes all except
+a. Social relations, statuses and interactions in medical settings
+b. Diseases processes rather than the society
+c. Health professionals and patients interactions
+d. Psychology and sickness and health
+e. BandD only
+12. Sociology in Medicine emphasizes all except
+a. Application of social knowledge to medicine
+b. Social epidemiology of diseases
+c. Improvement in diagnosis and treatment
+d. Relevancy of sociology to basic health sciences
+« e. None of the above
+13. In the study of relevance of sociology to public health medicine, pre-patients phase emphasizes
+a. Socio-demographic factors
+b. Religio-cultural factors
+c. Environmenta] factors
+d. All of the abovye
+. e. None of the aboye
+Page 2 of 5
+R
+A A Q%
+
+---
+
+<!-- 100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/IMG 20211109 WA0082.md -->
+## IMG 20211109 WA0082
+
+> Source: `IMG 20211109 WA0082.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+- »
+/ A / -l
+5. Whichofthe following factors are kiown p. '.c(n;soﬂy;etheawxhsemusi“"
+community. rd
+~ P
+a. Belief system w ,
+b. gg:ing of the health facility S8 s LY v
+N
+\ < Acute nature of the iliness e A\ gt
+A R, Y —
+d. All of the above -
+e. A&Conly " -
+‘ . The following s/are correct regarding social omanuamsysxems 2
+2 P X
+h a. The concept s patterned to functionalism theory e
+o N
+< ‘f b. The concept is patterned to feminist theory !
+B i}
+6. The concepts pattered to Manist theory ~ -
+d. ARBarecorect k s
+% 7. Traditional and iodern society differ in the foll6Winy < D
+A . Culturalyalues B > o 3
+b.Scale of industrial operations - = N
+b c. Leadership & Governance system e
+d. Human system
+V2l R e
+sy T #@Nene of thoabove
+; 8. The following is correct regarding modern health system
+- 3. Secondary level is the entry point to national health system
+N Primary level takes referral from the secondary level -
+\\ o T incliide Ginics and hezlth posts
+4 2 ik ‘emment s in-charge of all the tiers of healthcare.
+N e Noneofw
+s , 2
+
+---
+
+<!-- 100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/IMG 4467.md -->
+## IMG 4467
+
+> Source: `IMG 4467.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+4. Allof the sbove ae comect
+= OnyAand 8 e comect
+5. Sociology of Helth s  fed ofSciogy hat
+5 Concepuses the Gmensions and ptters of heskhsnd s
+. Stues hesith messurement andsocalditrbution
+< Obiains chficl statisics 3 s out seinelsnd community survey
+@ ABandCarecorea
+= Oy A and 8 e corect
+& Byspat rlaionsips
+2" Socal medicine s iscipline was uly estabished efore medicland Heath Sociology.
+. Medica Sodelogy sub-diciline was fully establshed before Socl Medicine3nd Hesh
+socilosy
+. Health Socilogysub-isciline was fly stabished before Socl and Medical Soclogy
+. Socisl Mediine 1 th fore rumer of Medica 3nd Heskth Sociology
+< AsmdDwecormea
+7. Medica Socelogy difers rom Socl Medline i te oowirg approsches
+5 Mecica Socelogy main terest s on medicl and heakh stiutons
+b Medicl Sadelogy s deveed tos0cal epidemiclony
+. Medicl Sadelogy s deveed o s0ca prindies i mediclorganization snd eatment
+& et Sodelogy has social factors 25 1 cmmon denominstor
+. ABandCorecorrea
+5. The olwingstatement s correct regarding Soclogyof Medicnea
+2. Sociclopy ofMedicine s 3 branchof edicl Soclogy
+b, Socology of Medicine uses mediclnstituion 352 unt of stdy and generalzesfndings
+tothelarge populaton
+€. Sociolopy of edicine i more nterested i dsensesprocesses and pefering ohtons
+4 ABandCarecarec
+= OnyAand 8 e cormct
+5 The follwingtatement  corect regarding Socilogy in Mecdione
+3 Profesionss involved n the practiceofSoclogy in Medidne havebias inmedica
+Profcson
+5. vclv the applationof te kncwledge of sodal factors n pre patins, paient and post
+patent phases o diseases management
+. Uses theprinciples of Social Epdemiiogy
+4 Aot the sbowe arecomect
+o OnyAand Bare ormet
+10, Relevanc of the knowledge Socilogy an be appled in
+5 publchesthmedicine
+b, Cinial Medicne
+< Community dsgnoss
+@ Allofthe sove
+= Oy A snd Carecomect
+
+---
+
+<!-- 100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/IMG 4468.md -->
+## IMG 4468
+
+> Source: `IMG 4468.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+wi! Safety For All 4:41 PM @ 9 55% ([ )
+X  PAMOO h 2 &
+MEDICA S000L0GY SECOND SCMESTER ANEZ, 020 AEARNING FRST G
+LECTURER DR OSAFLOKAC. EXWUEME
+Insrucion: A s questons. Chaes he ot corect amswer. i 3 i
+1 Which of the flwingststment i e regardin the concept of Medine 3. 5ocl Sence
+" Cmphasses o impatance of sodl s dsesacEY
+5. mphaas thestrog el onshipbetwaen s snd i ienes
+< Reducovers man a2 ot Silopca nd st bang s ol emronmert
+G A5 B Carmcomect
+© oniyA RS we ot
+2 The otowin omant 1 bout h conceo ol Fcos exept.
+2" Soclfactors can b tangle a mtangile
+& St fcor s oty oundwiti the hyical enooment
+. Soclactor v dec o e bearin o sk and e
+G, Dhentes hve sl o, s comeguences s s harapy
+= Supportad st from speic o o s foctoi cases of e
+3. Thefolowing atemen  comec st S Medicne e
+2" Shukes a4 ol bin n it et
+5. e with he et of i meracions onnanhekth 30 v vrs
+< s desciptve and rormat siences spmosch
+4 Now ofthesbore
+& Miorme son
+4 HeskhScilopydndlinesucies
+5 Orgmistionst fctors s v syt
+. Sotocaurs 108 smotons dlrents i et o s
+C Encompaties et dendons o bk, ol soc sod emoons
+G Aot sovesrcomect
+< Oniy A e commer
+. Socioogy o et i of Scioogy tat
+= Concptustaesthe dmensonsandpatierns of et snd s
+5 Shuaes ek mesrement s sl dtrition
+. bins st s s ot sl ad ommanky rvey
+oAb Cecarea
+= Ony A snd e comect.
+6 yspatairistonsios
+=7 o mediine s discipins s flly xtablsbed seore medicl nd ki Soclosy
+©. MadealSocelogy b dciphng s by stablabed beors Socal Mg snd Heakn
+Socolosy
+. ReakSacilogy sub-dcpine v ol stablhd befor Sl snd Ml Soclgy
+. Soctecicns s the e rumer f 30 Heskt ocloy
+© AmaDaeamma
+7. Ml Soctosy er ko Socsl Medicn i th folowing spprosches
+3" WdicaSoclopy i ret s on e ndhe sk hutons
+. Medal Soclory  evetd 9o apderscioy
+& MediSoclopy s devted s picles e aranztion s resment
+4. Madiat Scelogyhas socit fctors s 5 comemondenamitor
+o A BadCoecareat
+& The otowng ot ement 5 comect rgarding Sy of Mediine s
+3 Socloyofvdine 3 eanc o Mect 000108y
+. SockoryofMedicine ses madiains i 3.t f sty 3 geraesfdings
+othe are popiation
+. Socloyofdine s moe st i s rces s ad peeerrio solvtions
+o A badCorcarea
+€ ARt ama——
+
+---
+
+<!-- 100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/IMG 4469.md -->
+## IMG 4469
+
+> Source: `IMG 4469.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+3. Thefollowing statement is correct about Social Medicine except
+a. Studiesmanas a social beingin histotal environment
+b. Dealswith the effects of social interactions on human health and vice versa
+c. Usesdescriptive and normative sciences approach
+d. None of the shove
+e. Allofthe above
+4. Health Sociology discipline studies
+a. Organizational factors and value systems
+b. Socio-cultural and emotional elements in health and illnesses
+¢. Encompasses the three dimensions of health, physical, social and emotional
+d. Allofthe above are correct
+e. OnlyAand B are correct
+5. Sociology of Healthis a field of Sociology that
+a. Conceptualizesthe dimensions and patterns of healthand illness
+b. Studies health measurementand social distribution
+. Obtains official statistics and carries out sentinel and community survey
+d. A,Band Care correct
+e. OnlyAand B are correct
+6. Byspatial relationships
+a. Social medicine sub-discipline was fully established before medical and Health Sociology
+b. Medical Sociclogy sub-discipline was fully established before Social Medicine and Health
+Sociology
+c. Health Sociology sub-discipline was fully established before Social and Medical Sociology
+
+---
+
+<!-- 100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/IMG 4470.md -->
+## IMG 4470
+
+> Source: `IMG 4470.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+d. Social Medicine is the fore runnerof Medical and Health Sociclogy
+e. Aand D are correct
+7. Medical Sociology differs from Social Medicine inthe followingapproaches
+a. Medical Sociology main interestis on medical and health institutions
+h. Medical sociology is devoted to social epidemiology
+¢. Medical Sociologyis devoted to social principlesin medical organization and treatment
+d. Medical Sociology hassocial factors as its common denominator
+e. A,B and C are correct
+8. The followingstatementis correct regarding Sociology of Medicine a
+a. Sociologyof Medicine is a branch of Medical Sociology
+b. Sociology of Medicine uses medical institution as a unit of study and generalizes findings
+tothe large population
+c. Sociology of Medicine is more interested in diseases processesand prefermring solutions
+d. A,Band C are correct
+e. OnlyAand B are correct
+9. The following statement s correct regarding Sociology in Medicine
+a. Professionalsinvolvedinthe practice of Sociology in Medicine have bias in medical
+Profession
+h. Involve the application of the knowledge of social factors in pre-patient, patientand post
+patient phases of diseases management
+c. Usesthe principles of Social Epidemiology
+d. Ali of the above are correct
+e. OnlyAand B are correct
+10. Relevance of the knowledge Sociology can be appliedin
+a. Publichealthmedicine
+
+---
+
+<!-- 100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/IMG 4471.md -->
+## IMG 4471
+
+> Source: `IMG 4471.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+COMMUNITY MEDICINE DEPARTMENT PAMO UNIVERSITY, PORTHARCOURT RIVERS
+STATE
+MEDICAL SOCIOLOGY SECOND SEMESTER JUNE 2, 2020 E-LEARNING FIRST CA
+LECTURER DR. OSAELOKA C. EKWUEME
+Instruction: Answer all questions. Choose the most correct answer. Time 20 mins
+1.  Which of the following statement is true regarding the concept of Medicine as a
+Social Science
+a. Emphasizes the importance of social factors in disease aetiology.
+b. Emphasize the strong relationship between medicine and social sciences
+c. Rediscovers man as both_biological and social being in his total
+environment
+d. A, B, & C are correct
+e, Only A & B are correct
+2. The following statement is true about the concept of social factors except
+a. Social factors can be tangible or intangible
+b. Social factors are mostly found within the physical envirenment
+c. Social factors have direct or indirect bearing on health and illnesses
+d. Diseases have social causes, social consequences and social therapy
+e  Sunported a shift from specific cause to multi-factorial causes of disease
+
+---
+
+<!-- 100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/Med Question 1.md -->
+## Med Question 1
+
+> Source: `Med Question 1.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+4. Allof the sbove ae comect
+= OnlyAand 8ve comect
+5. Sociology of Helth s  fed ofSciogy that
+5 Conceputies the Gmensions and ptters of heskhsnd s
+. Studes hesith messurement andsocal ditrbuton
+< Obiains cficil statisics 3 s out seinelsnd community survey
+4 ABandCarecorea
+< OnyAmdBuecomea
+& Byspato rlaionsips
+2" Socal medicine s iscipline was uly estabished efore medicland Heath Sociology.
+. Medica Sodelogy sub-dicioline was fully establshed befoe Socl Medicine3nd Hesth
+socilosy
+. HealthSocilogysub-disciline was fly stabished before Socl and Medical Soclogy
+. Socal Mediine 1 th fore rumer of Medics 3nd Hekh Sociology
+< AsmdDwecormea
+7. Medica Socelogy difers rom Socl Medline i the olowirg approsches
+5 Mecica Socelogy main terestis on medicl and heakh stiutons
+b Medica Sacology s deveted o socal epidemiciory
+. Medicl Sadelogy s deveed o 50c3 princies i medicsorganieation snd estment
+& et Sodelogy has socil factors 5 1 cmmon denominstor
+& ABamdCaecares
+5. The owingstatement s corrct regrding Soclogyof Medicnea
+2. Sociclopy ofMedicine s 3 branchof edicl Socilogy
+b, Socology ofMedicine uses mediclnstituion 352 unt of stdy and generalzesfndings
+tothe arge popuation
+€. Sociolopy of edicine i more nterested i dsesesprocesss and pefering ohtons
+4 ABandCarecarea
+o OnyAsnd e cormet
+5 The fllwing tatement o corect regarding Socilopy in Mecdione
+3 Profesionss involved n the practiceofSoclogy i Medidne havebias inmedica
+Profcson
+b inukvethe spplcation of th knowiedge of s factors i pe-patien,patient nd post
+patent phases o diseases management
+. Usestheprinciples of Social Epdemiiogy
+4 Allofthe sbove arecomect
+o OnyAandBare cormet
+10, Relevanc of the knowledge Socilogy can be appled in
+5 publchesthmedicine
+b, Cinial Medicne
+< Community dsgnoss
+4 Aot thesbove
+= Oy A snd Carecomect
+
+---
+
+<!-- 100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/PAMO ONLINE MEDICAL SOCIOLOGY 1ST CA YEAR 1 2ND SEMESTER.md -->
+## COMMUNITY MEDICINE DEPARTMENT PAMO UNIVERSITY, PORTHARCOURT RIVERS STATE
+
+> Source: `PAMO ONLINE MEDICAL SOCIOLOGY 1ST CA YEAR 1 2ND SEMESTER.docx` · 2 sections · text 2 · OCR 0
+
+
+## Section 1
+
+COMMUNITY MEDICINE DEPARTMENT PAMO UNIVERSITY, PORTHARCOURT RIVERS STATE
+MEDICAL SOCIOLOGY SECOND SEMESTER JUNE 2, 2020 E-LEARNING FIRST CA
+LECTURER DR. OSAELOKA C. EKWUEME
+Instruction: Answer all questions. Choose the most correct answer. Time 30 mins
+Which of the following statement is true regarding the concept of Medicine as a Social Science
+Emphasizes the importance of social factors in disease aetiology
+Emphasize the strong relationship between medicine and social sciences
+Rediscovers man as both biological and social being in his total environment
+A, B, & C are correct
+Only A & B are correct
+The following statement is true about the concept of social factors except
+Social factors can be tangible or intangible
+Social factors are mostly found within the physical environment
+Social factors have direct or indirect bearing on health and illnesses
+Diseases have social causes, social consequences and social therapy
+Supported a shift from specific cause to multi-factorial causes of disease
+The following statement is correct about Social Medicine except
+Studies man as a social being in his total environment
+Deals with the effects of social interactions on human health and vice versa
+Uses descriptive and normative sciences approach
+None of the above
+All of the above
+Health Sociology discipline studies
+Organizational factors and value systems
+Socio-cultural and emotional elements in health and illnesses
+Encompasses the three dimensions of health, physical, social and emotional
+All of the above are correct
+Only A and B are correct
+Sociology of Health is a field of Sociology that
+Conceptualizes the dimensions and patterns of health and illness
+Studies health measurement and social distribution
+Obtains official statistics and carries out sentinel and community survey
+A, B and C are correct
+Only A and B are correct
+By spatial relationships
+Social medicine sub-discipline was fully established before medical and Health Sociology
+Medical Sociology sub-discipline was fully established before Social Medicine and Health Sociology
+Health Sociology sub-discipline was fully established before Social and Medical Sociology
+Social Medicine is the fore runner of Medical and Health Sociology
+A and D are correct
+Medical Sociology differs from Social Medicine in the following approaches
+Medical Sociology main interest is on medical and health institutions
+Medical Sociology is devoted to social epidemiology
+Medical Sociology is devoted to social principles in medical organization and treatment
+Medical Sociology has social factors as its common denominator
+A, B and C are correct
+The following statement is correct regarding Sociology of Medicine a
+Sociology of Medicine is a branch of Medical Sociology
+Sociology of Medicine uses medical institution as a unit of study and generalizes findings to the large population
+Sociology of Medicine is more interested in diseases processes and preferring solutions
+A, B and C are correct
+
+## Section 2
+
+Only A and B are correct
+The following statement is correct regarding Sociology in Medicine
+Professionals involved in the practice of Sociology in Medicine have bias in medical Profession
+Involve the application of the knowledge of social factors in pre-patient, patient and post patient phases of diseases management
+Uses the principles of Social Epidemiology
+All of the above are correct
+Only A and B are correct
+Relevance of the knowledge Sociology can be applied in
+Public health medicine
+Clinical Medicine
+Community diagnosis
+All of the above
+Only A and C are correct
+
+---
+
+<!-- 100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/Q&A Med.md -->
+## Which social science examines human behavior, social life, and interactions within a group setting?
+
+> Source: `Q&A Med.docx` · 12 sections · text 12 · OCR 0
+
+
+## Section 1
+
+Which social science examines human behavior, social life, and interactions within a group setting?
+A) Anthropology
+B) Psychology
+C) Sociology
+D) Social Medicine
+The study of social factors in illness falls under which field?
+A) Medical sociology
+B) Public health
+C) Clinical medicine
+D) Epidemiology
+What term describes the systematic ranking of people into hierarchies based on socioeconomic criteria?
+A) Social stratification
+B) Social mobility
+C) Social integration
+D) Social cohesion
+Which of the following is NOT considered a harmful traditional practice affecting health?
+A) Female circumcision
+B) Early marriage
+C) Modern medical surgery
+D) Wife sharing
+What role does 'social capital' play in the field of social medicine?
+A) It refers to the financial resources for healthcare
+B) It enhances community health through social networks and support
+C) It is irrelevant to health outcomes
+D) It focuses on individual health behaviors
+In the context of social medicine, what is meant by 'social pathology'?
+A) Study of diseases
+B) Study of social factors contributing to disease
+C) Study of biological pathogens
+D) Study of psychological disorders
+The re-discovery of man as a social being in his total environment highlights the importance of which factors in health?
+A) Only biological factors
+B) Social, physical, and biological factors
+C) Only environmental factors
+D) Only psychological factors
+Which concept in social medicine refers to the examination of relationships between patients and healthcare providers?
+A) Social stratification
+B) Social epidemiology
+C) Medical sociology
+D) Patient-provider interaction
+The 'dyad society' concept in social medicine refers to which type of social unit?
+A) Community
+B) Family
+C) A pair of individuals, such as husband and wife
+D) A large social group
+In social medicine, the 'pre-patient phase' involves which socio-demographic factors?
+A) Hospitalization and recovery
+B) Age, sex, early marriage, and religious practices
+C) Interaction with healthcare providers
+D) Compliance with treatment plans
+Which approach in health behavior models considers socio-demographic attributes like age and gender as predisposing factors?
+A) Biological model
+B) Decision theoretic model
+C) Holistic model
+D) Pathophysiological model
+What is the term for the scientific study of cultural factors and social relationships in connection with illness?
+A) Cultural anthropology
+B) Social psychology
+C) Social epidemiology
+D) Medical sociology
+Which method is NOT typically used in the measurement of health and illness patterns?
+A) Official statistics
+B) Community surveys
+C) Randomized controlled trials
+D) Clinical records
+The WHO defines health as a state of complete physical, mental, and social well-being. This concept is most aligned with which field?
+A) Clinical medicine
+B) Social medicine
+C) Pathology
+D) Pharmacology
+What are 'mores' in the context of cultural norms?
+A) Socially acceptable behaviors with no consequences
+
+## Section 2
+
+B) Standards or rules that attract severe punishment if violated
+C) Material aspects of culture
+D) Ideals valued by society
+Which social factor is particularly important in explaining health behaviors and outcomes?
+A) Biological predispositions
+B) Socioeconomic status
+C) Genetic markers
+D) Technological advancements
+What does the term 'health behavior' refer to?
+A) Activities to cure diseases
+B) Activities by healthy persons to maintain health or discover illness
+C) Activities of healthcare providers
+D) Health policies and regulations
+Social medicine emphasizes the study of which aspects in human illness and health?
+A) Genetic factors
+B) Social, emotional, and cultural elements
+C) Technological innovations
+D) Pharmacological treatments
+What is 'social epidemiology'?
+A) Study of biological pathogens
+B) Study of social factors affecting the distribution of diseases
+C) Study of healthcare systems
+D) Study of medical technology
+Which of the following is considered a harmful traditional practice with significant health risks?
+A) Regular exercise
+B) Wife sharing
+C) Balanced diet
+D) Modern vaccination
+Which social science focuses on individual behaviors, both inner reactions and outward signs?
+A) Sociology
+B) Anthropology
+C) Psychology
+D) Social medicine
+How do social determinants of health contribute to health disparities?
+A) They have no significant impact
+B) They create differences in health outcomes based on socio-economic and cultural factors
+C) They are solely responsible for infectious diseases
+D) They only affect mental health conditions
+Which phase involves behaviors of health personnel and patients that facilitate or constrain the treatment process?
+A) Pre-patient phase
+B) Patient/treatment phase
+C) Post-treatment phase
+D) Diagnostic phase
+What does 'normative science' in social medicine focus on?
+A) Investigating disease mechanisms
+B) Setting standards for various social groups
+C) Analyzing clinical trials
+D) Developing new medications
+In the context of social medicine, which factor is NOT typically considered a component of material culture?
+A) Clothing
+B) Tools
+C) Religious beliefs
+D) Buildings
+The study of social interactions and their effects on health is primarily associated with which field?
+A) Clinical medicine
+B) Social medicine
+C) Pathology
+D) Pharmacology
+Which term refers to old stories passed down by oral tradition, often with religious or mystical ideas?
+A) Norms
+B) Myths
+C) Ideals
+D) Mores
+What is the primary interest of sociology of medicine?
+A) Developing new treatments
+B) Studying health behaviors and medical institutions
+C) Analyzing genetic disorders
+D) Conducting clinical trials
+Which harmful traditional practice involves the use of cow dung to clean the umbilical cord?
+A) Female circumcision
+B) Scarification marks
+C) Early marriage
+D) Cow dung application
+What is the 'dependent-patient role' in the context of illness behavior?
+A) Patient's initial experience of symptoms
+B) Patient seeking medical care to legitimize their illness
+
+## Section 3
+
+C) Physician confirming the patient's illness and legitimizing the experience
+D) Patient's post-treatment recovery
+Which area of social medicine involves rapid assessment in times of epidemics?
+A) Clinical records analysis
+B) Sentinel surveys
+C) Community surveys
+D) Randomized controlled trials
+Which traditional practice can lead to circulatory shock due to suppression of labor pain?
+A) Eating raw meat
+B) Right of passage initiation
+C) Cow dung application
+D) Ritual washing
+How does social stratification affect health outcomes?
+A) It creates a systematic hierarchy affecting access to resources and health
+B) It has no impact on health
+C) It only influences mental health
+D) It solely affects infectious diseases
+What does 'illness behavior' refer to?
+A) Activities undertaken by healthcare providers
+B) The way symptoms are perceived, evaluated, and acted upon by those experiencing pain
+C) Healthy behaviors to maintain wellness
+D) Health policies and regulations
+Which concept emphasizes that diseases have social causes, social consequences, and social therapy?
+A) Biological determinism
+B) Pathophysiology
+C) Social medicine
+D) Pharmacology
+What is the focus of the 'post-treatment phase' in social medicine?
+A) Diagnosis of the illness
+B) Patient's behavior and interactions post-hospitalization
+C) Initial symptom experience
+D) Compliance with treatment
+Which sociological perspective is most likely to study the physician's role and interactions within the hospital setting?
+A) Functionalism
+B) Conflict theory
+C) Interactionist perspective
+D) Feminist perspective
+Which field of social science would most likely study the cultural meaning of illness?
+A) Clinical psychology
+B) Cultural anthropology
+C) Social medicine
+D) Medical sociology
+Which traditional practice is associated with the cultural belief in spirits and ancestors?
+A) Modern medical surgery
+B) Female circumcision
+C) Early marriage
+D) Eating raw meat
+What role does 'social epidemiology' play in understanding health and disease?
+A) It focuses on the biological mechanisms of disease
+B) It examines the social determinants and distribution of health and illness
+C) It is unrelated to public health
+D) It focuses solely on genetic factors
+What is the significance of 'sociocultural norms' in the context of health behaviors?
+A) They are irrelevant to health outcomes
+B) They shape behaviors and practices that impact health
+C) They only affect mental health
+D) They are determined by genetic factors
+Which of the following practices is considered a rite of passage in many cultures?
+A) Scarification marks
+B) Regular medical check-ups
+C) Balanced diet
+D) Vaccination
+What is the role of 'normative science' in the context of social medicine?
+A) Analyzing clinical data
+B) Establishing standards for social groups
+C) Developing medical technologies
+D) Conducting randomized trials
+Which phase in the illness experience involves the patient seeking medical care to legitimize their illness?
+A) Pre-patient phase
+B) Patient/treatment phase
+C) Post-treatment phase
+
+## Section 4
+
+D) Diagnostic phase
+How do social factors contribute to the onset of illness?
+A) They are insignificant
+B) They can directly or indirectly influence health through behaviors and exposures
+C) They only affect mental health
+D) They solely impact infectious diseases
+In social medicine, 'mores' are best defined as:
+A) Cultural ideals valued by society
+B) Material aspects of culture
+C) Social norms with significant consequences if violated
+D) Standards for social behavior
+Which of the following is an example of a harmful traditional practice?
+A) Regular exercise
+B) Balanced diet
+C) Scarification marks
+D) Modern medical treatment
+What is the 'patient/treatment phase' in the context of illness behavior?
+A) Patient's initial symptom experience
+B) Seeking medical care to legitimize the illness
+C) Behavior and interactions during treatment
+D) Post-treatment recovery
+The application of cow dung to a newborn's umbilical cord is an example of:
+A) A beneficial traditional practice
+B) A harmful traditional practice
+C) A modern medical procedure
+D) A preventative health measure
+How does social medicine view the relationship between health and social environment?
+A) Health is solely determined by genetic factors
+B) Health is influenced by a combination of social, environmental, and biological factors
+C) Social environment has no impact on health
+D) Health is only affected by medical interventions
+Which of the following practices involves the suppression of labor pain, often leading to circulatory shock?
+A) Eating raw meat
+B) Female circumcision
+C) Early marriage
+D) Ritual washing
+Which social science would most likely analyze the impact of social policies on public health?
+A) Economics
+B) Political science
+C) Sociology
+D) Anthropology
+In the context of social medicine, what is 'cultural competency'?
+A) Medical knowledge and skills
+B) Understanding and respecting cultural differences in healthcare
+C) Technological proficiency
+D) Clinical research expertise
+What is the primary focus of 'social epidemiology'?
+A) Study of biological pathogens
+B) Analysis of social factors influencing the distribution of health and illness
+C) Development of new medications
+D) Genetic research
+What role do 'cultural beliefs' play in health behaviors and practices?
+A) They have no impact
+B) They shape health behaviors and practices, influencing health outcomes
+C) They only affect mental health
+D) They are irrelevant in modern societies
+Which traditional practice is harmful and involves creating marks on the skin for cultural reasons?
+A) Regular medical check-ups
+B) Scarification marks
+C) Vaccination
+D) Balanced diet
+Which sociological perspective would focus on the power dynamics within healthcare systems?
+A) Functionalism
+B) Conflict theory
+C) Interactionism
+D) Feminism
+Which phase involves patient behaviors and interactions after hospitalization?
+A) Pre-patient phase
+B) Patient/treatment phase
+C) Post-treatment phase
+D) Diagnostic phase
+Which of the following describes the 'dependent-patient role'?
+
+## Section 5
+
+A) Patient's initial symptom experience
+B) Seeking medical care to legitimize the illness
+C) Physician confirming the patient's illness
+D) Patient's post-treatment recovery
+Which harmful practice involves early marriage with health risks?
+A) Female circumcision
+B) Early marriage
+C) Modern vaccination
+D) Scarification marks
+4o
+Which field of study looks into the relationship between health behaviors and the social environments in which they occur?
+A) Clinical psychology
+B) Public health
+C) Medical sociology
+D) Genetic epidemiology
+The term 'health behavior' encompasses activities aimed at which of the following?
+A) Diagnosing diseases
+B) Treating chronic conditions
+C) Maintaining health and preventing disease
+D) Performing surgical procedures
+In social medicine, what does the 'health care system' refer to?
+A) Genetic networks influencing health
+B) Environmental factors affecting well-being
+C) Organizational structures for delivering health care
+D) Biological processes of disease
+Which sociological concept describes the set of social behaviors expected of a person who is recognized as being ill?
+A) Health behavior
+B) Illness behavior
+C) Sick role
+D) Social norm
+What kind of social science would examine the influence of early marriage on community health outcomes?
+A) Anthropology
+B) Sociology
+C) Psychology
+D) Political science
+Which of the following is a central focus of medical sociology?
+A) Biological mechanisms of disease
+B) Social determinants and implications of health and illness
+C) Pharmacological treatments
+D) Clinical trial methodologies
+What role does 'social capital' play in individual and community health?
+A) It provides financial resources for healthcare
+B) It enhances health through social networks and mutual support
+C) It focuses on individual genetic predispositions
+D) It is irrelevant to health outcomes
+What is 'sentinel surveillance' in the context of public health?
+A) Continuous collection of data from a broad population
+B) Targeted monitoring of key health indicators in specific groups
+C) Randomized controlled trials for new treatments
+D) Analysis of clinical trial outcomes
+How do 'cultural norms' influence health behaviors in a community?
+A) They are irrelevant to health outcomes
+B) They shape acceptable health practices and behaviors
+C) They only affect mental health
+D) They are determined by genetic factors
+Which social science is likely to study the impact of socioeconomic status on access to healthcare?
+A) Clinical psychology
+B) Political science
+C) Sociology
+D) Anthropology
+What does the term 'health disparities' refer to in social medicine?
+A) Differences in health outcomes between different groups
+B) Uniform health outcomes across populations
+C) Only mental health differences
+D) Genetic differences in health
+Which sociological theory focuses on the societal structures that create health inequities?
+A) Functionalism
+B) Conflict theory
+C) Symbolic interactionism
+D) Rational choice theory
+What is the importance of 'socioeconomic status' in understanding health outcomes?
+
+## Section 6
+
+A) It has no impact on health
+B) It influences access to resources and overall health
+C) It only affects mental health
+D) It is solely based on genetic predispositions
+How do social medicine practitioners use 'community surveys'?
+A) To collect biological data
+B) To assess health behaviors and outcomes in specific populations
+C) To perform randomized controlled trials
+D) To study genetic markers
+Which harmful practice involves creating permanent marks on the skin as part of cultural tradition?
+A) Modern surgery
+B) Female circumcision
+C) Scarification marks
+D) Early marriage
+In social medicine, what is meant by 'material culture'?
+A) Spiritual beliefs and practices
+B) Physical objects and resources that people use
+C) Genetic inheritance
+D) Psychological behaviors
+Which phase in the patient experience involves the initial recognition of symptoms and deciding to seek medical care?
+A) Pre-patient phase
+B) Patient/treatment phase
+C) Post-treatment phase
+D) Diagnostic phase
+What is the significance of 'cultural beliefs' in shaping health practices?
+A) They are irrelevant to modern health practices
+B) They influence how health and illness are perceived and managed
+C) They only affect physical health
+D) They are solely based on scientific evidence
+How do 'mores' differ from other types of social norms in their impact on health behaviors?
+A) Mores are minor and have no significant impact
+B) Mores are deeply held beliefs with severe consequences if violated
+C) Mores are material objects used in health practices
+D) Mores are only relevant in ancient societies
+Which social science focuses on the cultural aspects of health and illness?
+A) Political science
+B) Cultural anthropology
+C) Clinical psychology
+D) Economics
+ Which social science focuses on understanding human societies and the behavior of individuals within those societies?
+A) Sociology
+B) Anthropology
+C) Psychology
+D) Social medicine
+ What is the primary concern of 'sociology of health and illness'?
+A) Studying biological factors affecting health
+B) Understanding how social structures and interactions influence health and illness
+C) Developing new medical treatments
+D) Analyzing genetic disorders
+ Which concept refers to a structured system of ranking people based on various socioeconomic factors?
+A) Social hierarchy
+B) Social stratification
+C) Social mobility
+D) Social integration
+ Which term is used to describe long-standing customs or traditions that are generally accepted by a society?
+A) Norms
+B) Mores
+C) Values
+D) Ideals
+ Which social factor can directly impact the effectiveness of health interventions and healthcare delivery?
+A) Genetic predisposition
+B) Cultural beliefs
+C) Biological age
+D) Technological advancements
+ Which phase in the illness experience deals with the patient’s actions and behaviors before seeking medical care?
+A) Pre-patient phase
+B) Patient/treatment phase
+C) Post-treatment phase
+D) Diagnostic phase
+
+## Section 7
+
+ Which concept in social medicine examines the distribution and determinants of health and illnesses in populations?
+A) Clinical medicine
+B) Social epidemiology
+C) Genetic epidemiology
+D) Public health
+ In social medicine, which term describes the process of understanding and respecting different cultural practices in healthcare?
+A) Cultural awareness
+B) Cultural competency
+C) Cultural relativism
+D) Cultural integration
+ Which of the following practices can lead to significant health complications due to traditional beliefs?
+A) Regular exercise
+B) Female circumcision
+C) Balanced diet
+D) Modern vaccination
+ What is the focus of 'medical sociology'?
+A) Investigating clinical outcomes
+B) Analyzing social factors influencing health, illness, and healthcare systems
+C) Studying genetic diseases
+D) Conducting laboratory research
+ Which harmful traditional practice is associated with a cultural belief in cleansing and purifying?
+A) Female circumcision
+B) Eating raw meat
+C) Cow dung application
+D) Scarification marks
+ What is the significance of 'social determinants of health'?
+A) They are irrelevant to health outcomes
+B) They influence health through social, economic, and environmental factors
+C) They solely determine genetic disorders
+D) They only impact infectious diseases
+ Which phase involves the patient's behavior and compliance with treatment recommendations?
+A) Pre-patient phase
+B) Patient/treatment phase
+C) Post-treatment phase
+D) Diagnostic phase
+ Which social science studies the cultural and social aspects of human societies, often through fieldwork and participant observation?
+A) Sociology
+B) Anthropology
+C) Psychology
+D) Social medicine
+ How do cultural beliefs influence health behaviors?
+A) They have no impact on health
+B) They shape behaviors and practices that affect health outcomes
+C) They are only relevant in traditional societies
+D) They are solely determined by genetic factors
+ What is the primary focus of 'social medicine'?
+A) Developing new medical technologies
+B) Understanding the social context of health, illness, and healthcare
+C) Analyzing clinical data
+D) Conducting laboratory research
+ Which harmful traditional practice involves early marriage and has significant health risks for young girls?
+A) Female circumcision
+B) Early marriage
+C) Modern vaccination
+D) Balanced diet
+ Which phase in the illness experience involves the patient’s interactions and behaviors post-treatment?
+A) Pre-patient phase
+B) Patient/treatment phase
+C) Post-treatment phase
+D) Diagnostic phase
+ What does 'social capital' refer to in the context of health and illness?
+A) Financial resources for healthcare
+B) Social networks and relationships that enhance community health
+C) Technological advancements in healthcare
+D) Individual health behaviors
+ Which concept examines the role of social factors in the development and spread of diseases?
+A) Clinical medicine
+B) Social epidemiology
+C) Genetic epidemiology
+D) Pharmacology
+ What is the significance of 'mores' in shaping health behaviors?
+A) They are material aspects of culture
+
+## Section 8
+
+B) They are norms with significant consequences if violated
+C) They are irrelevant to health
+D) They are determined by genetic factors
+ Which traditional practice can lead to severe health issues due to the use of unclean materials?
+A) Modern vaccination
+B) Cow dung application
+C) Regular exercise
+D) Balanced diet
+ What does 'social stratification' involve in the context of health outcomes?
+A) Hierarchical ranking that affects access to resources and health
+B) Genetic predisposition to diseases
+C) Technological advancements in healthcare
+D) Individual health behaviors
+ Which harmful traditional practice is associated with creating permanent marks on the skin for cultural reasons?
+A) Regular medical check-ups
+B) Scarification marks
+C) Vaccination
+D) Balanced diet
+ What role do 'cultural norms' play in the field of social medicine?
+A) They are irrelevant to health outcomes
+B) They shape health behaviors and practices
+C) They only affect mental health
+D) They are solely determined by genetic factors
+ Which sociological perspective is likely to study the interactions between patients and healthcare providers?
+A) Functionalism
+B) Conflict theory
+C) Interactionist perspective
+D) Feminist perspective
+ What is the 'dependent-patient role' in the context of illness behavior?
+A) Patient’s initial experience of symptoms
+B) Patient seeking medical care to legitimize their illness
+C) Physician confirming the patient’s illness and legitimizing the experience
+D) Patient’s post-treatment recovery
+ Which field of social science would analyze the impact of cultural practices on health outcomes?
+A) Clinical psychology
+B) Cultural anthropology
+C) Social medicine
+D) Medical sociology
+ Which phase involves behaviors of health personnel and patients during the treatment process?
+A) Pre-patient phase
+B) Patient/treatment phase
+C) Post-treatment phase
+D) Diagnostic phase
+ What does 'health behavior' refer to in the context of social medicine?
+A) Activities to cure diseases
+B) Activities by healthy persons to maintain health or discover illness
+C) Activities of healthcare providers
+D) Health policies and regulations
+ What is the significance of 'social pathology' in understanding health and illness?
+A) Study of diseases
+B) Study of social factors contributing to disease
+C) Study of biological pathogens
+D) Study of psychological disorders
+ Which harmful traditional practice is associated with early marriage and its health risks?
+A) Female circumcision
+B) Early marriage
+C) Modern vaccination
+D) Scarification marks
+ Which concept in social medicine emphasizes the importance of social networks and community support?
+A) Social capital
+B) Social mobility
+C) Social stratification
+D) Social cohesion
+ Which traditional practice involves the use of unclean materials on the umbilical cord of a newborn?
+A) Regular medical check-ups
+B) Cow dung application
+C) Modern vaccination
+D) Balanced diet
+ What is the primary interest of 'social epidemiology'?
+A) Developing new treatments
+
+## Section 9
+
+B) Studying health behaviors and medical institutions
+C) Analyzing social factors affecting the distribution of diseases
+D) Conducting clinical trials
+ Which phase involves the patient’s behavior and interactions after hospitalization?
+A) Pre-patient phase
+B) Patient/treatment phase
+C) Post-treatment phase
+D) Diagnostic phase
+ How do 'social determinants of health' influence health outcomes?
+A) They create differences in health outcomes based on socio-economic and cultural factors
+B) They have no significant impact
+C) They are solely responsible for infectious diseases
+D) They only affect mental health
+ Which harmful traditional practice involves creating permanent marks on the skin for cultural reasons?
+A) Regular medical check-ups
+B) Scarification marks
+C) Vaccination
+D) Balanced diet
+ Which social science would most likely study the cultural meaning of illness and its impact on health behaviors?
+A) Clinical psychology
+B) Cultural anthropology
+C) Social medicine
+D) Medical sociology
+ What is the role of 'normative science' in the context of social medicine? - A) Analyzing clinical data - B) Establishing standards for social groups - C) Developing medical technologies - D) Conducting randomized trials
+Which social science examines human behavior, social life, and interactions within a group setting?
+Answer: C) Sociology
+The study of social factors in illness falls under which field?
+Answer: A) Medical sociology
+What term describes the systematic ranking of people into hierarchies based on socioeconomic criteria?
+Answer: A) Social stratification
+Which of the following is NOT considered a harmful traditional practice affecting health?
+Answer: C) Modern medical surgery
+What role does 'social capital' play in the field of social medicine?
+Answer: B) It enhances community health through social networks and support
+In the context of social medicine, what is meant by 'social pathology'?
+Answer: B) Study of social factors contributing to disease
+The re-discovery of man as a social being in his total environment highlights the importance of which factors in health?
+Answer: B) Social, physical, and biological factors
+Which concept in social medicine refers to the examination of relationships between patients and healthcare providers?
+Answer: D) Patient-provider interaction
+The 'dyad society' concept in social medicine refers to which type of social unit?
+Answer: C) A pair of individuals, such as husband and wife
+In social medicine, the 'pre-patient phase' involves which socio-demographic factors?
+Answer: B) Age, sex, early marriage, and religious practices
+Which approach in health behavior models considers socio-demographic attributes like age and gender as predisposing factors?
+Answer: B) Decision theoretic model
+What is the term for the scientific study of cultural factors and social relationships in connection with illness?
+Answer: D) Medical sociology
+Which method is NOT typically used in the measurement of health and illness patterns?
+Answer: C) Randomized controlled trials
+
+## Section 10
+
+The WHO defines health as a state of complete physical, mental, and social well-being. This concept is most aligned with which field?
+Answer: B) Social medicine
+What are 'mores' in the context of cultural norms?
+Answer: B) Standards or rules that attract severe punishment if violated
+Which social factor is particularly important in explaining health behaviors and outcomes?
+Answer: B) Socioeconomic status
+What does the term 'health behavior' refer to?
+Answer: B) Activities by healthy persons to maintain health or discover illness
+Social medicine emphasizes the study of which aspects in human illness and health?
+Answer: B) Social, emotional, and cultural elements
+What is 'social epidemiology'?
+Answer: B) Study of social factors affecting the distribution of diseases
+Which of the following is considered a harmful traditional practice with significant health risks?
+Answer: B) Wife sharing
+Which social science focuses on individual behaviors, both inner reactions and outward signs?
+Answer: C) Psychology
+How do social determinants of health contribute to health disparities?
+Answer: B) They create differences in health outcomes based on socio-economic and cultural factors
+Which phase involves behaviors of health personnel and patients that facilitate or constrain the treatment process?
+Answer: B) Patient/treatment phase
+What does 'normative science' in social medicine focus on?
+Answer: B) Setting standards for various social groups
+In the context of social medicine, which factor is NOT typically considered a component of material culture?
+Answer: C) Religious beliefs
+The study of social interactions and their effects on health is primarily associated with which field?
+Answer: B) Social medicine
+Which term refers to old stories passed down by oral tradition, often with religious or mystical ideas?
+Answer: B) Myths
+What is the primary interest of sociology of medicine?
+Answer: B) Studying health behaviors and medical institutions
+Which harmful traditional practice involves the use of cow dung to clean the umbilical cord?
+Answer: D) Cow dung application
+What is the 'dependent-patient role' in the context of illness behavior?
+Answer: C) Physician confirming the patient's illness and legitimizing the experience
+Which area of social medicine involves rapid assessment in times of epidemics?
+Answer: B) Sentinel surveys
+Which traditional practice can lead to circulatory shock due to suppression of labor pain?
+Answer: D) Ritual washing
+How does social stratification affect health outcomes?
+Answer: A) It creates a systematic hierarchy affecting access to resources and health
+What does 'illness behavior' refer to?
+Answer: B) The way symptoms are perceived, evaluated, and acted upon by those experiencing pain
+Which concept emphasizes that diseases have social causes, social consequences, and social therapy?
+Answer: C) Social medicine
+What is the focus of the 'post-treatment phase' in social medicine?
+Answer: B) Patient's behavior and interactions post-hospitalization
+
+## Section 11
+
+Which sociological perspective is most likely to study the physician's role and interactions within the hospital setting?
+Answer: C) Interactionist perspective
+Which field of social science would most likely study the cultural meaning of illness?
+Answer: B) Cultural anthropology
+Which traditional practice is associated with the cultural belief in spirits and ancestors?
+Answer: D) Eating raw meat
+What role does 'social epidemiology' play in understanding health and disease?
+Answer: B) It examines the social determinants and distribution of health and illness
+What is the significance of 'sociocultural norms' in the context of health behaviors?
+Answer: B) They shape behaviors and practices that impact health
+Which of the following practices is considered a rite of passage in many cultures?
+Answer: A) Scarification marks
+What is the role of 'normative science' in the context of social medicine?
+Answer: B) Establishing standards for social groups
+Which phase in the illness experience involves the patient seeking medical care to legitimize their illness?
+Answer: B) Patient/treatment phase
+How do social factors contribute to the onset of illness?
+Answer: B) They can directly or indirectly influence health through behaviors and exposures
+In social medicine, 'mores' are best defined as:
+Answer: C) Social norms with significant consequences if violated
+Which of the following is an example of a harmful traditional practice?
+Answer: C) Scarification marks
+What is the 'patient/treatment phase' in the context of illness behavior?
+Answer: C) Behavior and interactions during treatment
+The application of cow dung to a newborn's umbilical cord is an example of:
+Answer: B) A harmful traditional practice
+How does social medicine view the relationship between health and social environment?
+Answer: B) Health is influenced by a combination of social, environmental, and biological factors
+Which of the following practices involves the suppression of labor pain, often leading to circulatory shock?
+Answer: B) Female circumcision
+Which social science would most likely analyze the impact of social policies on public health?
+Answer: B) Political science
+In the context of social medicine, what is 'cultural competency'?
+Answer: B) Understanding and respecting cultural differences in healthcare
+What is the primary focus of 'social epidemiology'?
+Answer: B) Analysis of social factors influencing the distribution of health and illness
+What role do 'cultural beliefs' play in health behaviors and practices?
+Answer: B) They shape health behaviors and practices, influencing health outcomes
+Which traditional practice is harmful and involves creating marks on the skin for cultural reasons?
+Answer: B) Scarification marks
+Which sociological perspective would focus on the power dynamics within healthcare systems?
+Answer: B) Conflict theory
+Which phase involves patient behaviors and interactions after hospitalization?
+Answer: C) Post-treatment phase
+Which of the following describes the 'dependent-patient role'?
+Answer: C) Physician confirming the patient's illness
+
+## Section 12
+
+Which harmful practice involves early marriage with health risks?
+Answer: B) Early marriage
+Which field of study looks into the relationship between health behaviors and the social environments in which they occur?
+Answer: C) Medical sociology
+The term 'health behavior' encompasses activities aimed at which of the following?
+Answer: C) Maintaining health and preventing disease
+In social medicine, what does the term 'material culture' refer to?
+Answer: B) Physical objects and resources that people use
+Which concept in sociology relates to the legitimization of an illness by a healthcare professional?
+Answer: C) Sick role
+Which social science examines human behavior, social life, and interactions?
+Answer: B) Sociology
+The study of the social determinants and implications of health and illness is the focus of which field?
+Answer: B) Medical sociology
+How does 'social capital' influence community health?
+Answer: B) It enhances health through social networks and mutual support
+What is the purpose of 'sentinel surveys' in social medicine?
+Answer: B) Targeted monitoring of key health indicators in specific groups
+What impact do sociocultural norms have on health?
+Answer: B) They shape acceptable health practices and behaviors
+Which social science studies the structure and dynamics of societies?
+Answer: C) Sociology
+What does 'health disparities' refer to?
+Answer: A) Differences in health outcomes between different groups
+Which sociological perspective might focus on the inequalities in health and healthcare?
+Answer: B) Conflict theory
+How does social stratification influence health?
+Answer: B) It influences access to resources and overall health
+What is the role of 'health surveys' in social medicine?
+Answer: B) To assess health behaviors and outcomes in specific populations
+Which harmful traditional practice involves the creation of marks on the skin?
+Answer: C) Scarification marks
+Material culture in the context of social medicine refers to:
+Answer: B) Physical objects and resources that people use
+The 'pre-patient phase' includes which activities?
+Answer: A) Pre-patient phase
+How do sociocultural norms influence health behavior?
+Answer: B) They influence how health and illness are perceived and managed
+Which of the following best describes 'mores' in cultural norms?
+Answer: B) Mores are deeply held beliefs with severe consequences if violated
+The scientific study of human society and social relationships is the primary focus of:
+Answer: B) Sociology
+4o
+
+---
+
 <!-- 100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/Chisegum Owhoeli MTH 102 Slides.md -->
 ## PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT Course Code: MTH 102 Course Title: Elementary Mathematics ll
 
@@ -38394,6 +50653,47 @@ You've got this!
 Remember the 3 exam moves:
 1. Check x-values for functions 2. Never stop at 0/0 for limits 3. Test all 3 conditions for continuity
 Samuell Software × PAMO UniMed • Credits: Samuell Sunny
+
+---
+
+<!-- 100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/Mathssss.md -->
+## Mathssss
+
+> Source: `Mathssss.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+BASIC SCIENCES Uni
+PAMO University of Medial Siences, Pors Hareonurt
+NTH 102: Elementary Matheasaris
+Decond Semestee C. A, TEST 1H: 20082019 Academic Sevson
+fesirseion, Cirte tho coreetaptum s heh afto e A Al cd; 45 Mins
+(ehtaptin=1 marks while wrang spilcasun sheamnd aor s marke)
+Name Mato Dept
+1 Theare under cur beweet h s ==, < a0t s s o
+e ahove, (e oprians (o aid ()
+2. Find the anti-detivative of conh 9 ) Feonb 9 gy HHIE 2
+T L SR t) in2
+. Bualie [etds @ etue )i _\
+!
+i ORE+e
+1 (€] Nane of ihe ahove
+@ it o i
+b, What i the vilue of thenegna [0 e 3y 12 s
+e [ecrunad WooersC ) el semer (g 2
+L @sinxre -
+i O
+B e i (8)30 s it ()15 sqvarc i 1) 15 o
+BB o the ol of e sl of revolusion e o, 1. carve 1 =67 1) sd
+0883 = 0 g0 x = 12 rotated ot 2+ ragdians
+B O m’ () Zamunle (d) 64 muns (€36 zunin®
+B e velocity of o partictc s v~/ - Whatis the displacement of the particle
+B2 D Qs G0 -smis e 4 e
+8 Blete i givemax 0 = 3 4. %, ccermine s vocis 1 7 -1,
+Won. ()2 (b) 2mc (c) 2() 4 (e) 2ms.
+B B 02 w@s
+Ba® 15 15 @10 5 I
 
 ---
 
@@ -47198,6 +59498,515 @@ I Love U All
 
 ---
 
+<!-- 100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Past Questions/IMG 20200601 WA0024.md -->
+## IMG 20200601 WA0024
+
+> Source: `IMG 20200601 WA0024.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+Felicitas @ Black bra
+What they are writing here is blank quiz
+. .
+& . Paul Rowland ... o quizl.docx E H
+PAMO UNIVERSITY OF MEDICAL SCIENCES
+BASIC SCIENCES UNIT
+Sccond Semester Quiz 1: 201972020 Acadermic Session
+MITH 102: Elementary Mathematis
+Instrucion: Choose the correctoptio in cach of the questons.  Time Allowed: 30 mins
+1. A functon s defne s (3 st ofordered pirs (b)a mathematicalsatment of imits
+ileentpuirs have the same it enty
+2. Which o the following set of ordered pais i s functon
+@ 10D.0.C2D1 () DI (o) 10.2.0.9.0D
+(@ (C22,@D.C27) (e)nonc of theabove
+3. Whatis the range ofthe function (. 2109027 (@) (13,2} (237} @ (27}
+(@ 112} (@) none of the ahove
+4. Given that /(1) =3x <1, x€[0.3) and x €7 ; determine P/ (%) (a) 10,1,2,3)
+1123 © 10120 @ & ©
+5. Determine Rangef () n quesion 4. (1) (41211} (8 (21126) (© (-1211.26}
+@ 111261 (© 1.2}
+6. Giventhat  f(x)=2x=11 g(x)=4x+6 then (/=gND=? (a) -19 (b) -15 (c) 15
+@13 (0 13
+7. Determine the expression for 2/ ()=38(%) given that /() =3 +1 and #(x) = ' -3
+@ BC-12 ) 3 -7 (@) 96411 (@) 9611 (©) -6x° +11
+8. Determine the expression for / 8 given that /(0 =3¥41 gog g(x)=x' +1
+(@ 643 (1) 3¢ 4 (¢) Grel) +1 (@) Herl)' +1 () 3¢ +4
+oy L) gy B S5 () U S0 gy BT ) none of the above
+10, What s the domain of the funcion /(1) =i—¥
+@-2<rs2 () -15¥51 (9 -1<xs] (@) 25v52 (@ 25x51
+i &)
+ftretess
+1. Giventhat 777 find
+e T I
+@ © @2 e'
+12. Determine /'(3); given that /(0 =35=15 )6 (b) 14 (c) 4 (@) 10 (&) §
+13, What is the expression for 3/'(¥) in question 12 (a) 945 (b) **+15 () ¥=5 (@) 9%
+©105-6
+@RV R N @) VR,
+W)= 4x 411 el
+15,0 determine (1°47')
+(@) (b) © @ 27 77 (e)none of the above
+Page 1 / 1 Q +
+
+---
+
+<!-- 100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Past Questions/IMG 20211109 WA0104.md -->
+## IMG 20211109 WA0104
+
+> Source: `IMG 20211109 WA0104.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+PAMO UNIVERSITY OF MEDICAL SCIENCES
+'BASIC SCIENCES UNIT
+MTH 102: Elementary Mathematics I!
+Second Semester C.A TEST 2: 2020/2021 Academic Session
+Tnstruction: Circle the correct option in each of the. questions. Time Allowed:45 mins
+O ¢ 11 e
+P —————————————
+1. Giventhat /(x)=5x~12, g(x)=+" and /(x)=sinx ; what i the expression for /1= gh
+(8) (Ssinx—12)* (b) sin(x'sinx) () sin(sin’x) (d) (5x-12)*sin’ x (e) undefined
+2. Determine the inverse function of the function f(x) =3x+20
+(@) x/3+20/3 (b) y/3+20/3 (9) x/3-20/3 (d) x/3+12/3 (c) undefined
+2057 +5
+3. Bvaluate lim e @4 ()0 (@5 (@) @ @3 @4
+e dxt —Tx 43
+4. Given that the displacement of a particle thrown vertically upwards is =
+S(6) = 12 4+ 5t + €%, What i the aceeleration of the particle at ¢ = 35 (@)9m /5% (8) 27m /% [8mg J
+(€) 49m/5* (d) 6m /s’ (¢) 6mis
+5. Solve n...ﬂ% @73 37 @3 (@ /7 (&) undefined
+o sinTx
+6. Bvaluate [ 2 dx (@) 3InG? +2)+C () I +2)+C (©3In(x? - 2)+C
+@ 3InGE +2)+C () undefined
+7 Dm:rmln:% ax=ly=1ifn'+3=10 @T2 )72 @7 @-27©43
+8. Evaluate [(x* — 2x + 8)dx (a) %»x* -8x+C  (b) "?ﬂus“c
+() ¥-x +8x+C  (d) 4x’-2 () undefined
+9. Given that x=sin5¢ and y =-cos56, what s the expression for %v
+(a)tan56 (b)cots8 (c) —cot56 (d) sin58+cos5E (¢) —tan 56
+10. Determine the value of x at which the minimum point of the function y =" +2x* -3
+occurs. (a) 4/3 (b) 0 (c) —4/3 (d) -3/4 (¢) 23
+11. Locate the point of inflexion of the function g(x)=x"+5¢" 10
+(a) x=-3/10 (b) x=-2/3 () x=-5/3 (d) point of inflexion does not exist. (¢) 3/4
+12. Find the stationary points of the function =§“ X
+@02 ®L2 ©-1.2 @02 @1
+13. A necessary and sufficient conditions for a maximum point at x = a on a curve y = f(x)
+are  (a) fYa@)=0 (b) fY@)=0; f"(a)>0 (©) fa)=0; fYa)=0
+(@ f1(@)=0: /%) <0 (€) ['a)#0; /") >0
+14. Find the equation of the normal to the curve x?y + y? + x + y = 0 at point (1,1)
+(@) 4y-3x—1=0(b) y=2x+4 () 3y —dxw =0 (@) y=2x—1(e)y=2x
+15. Given that the velocity of a particle is v= (¢ ~S)m/s. What is the acceleration of the
+particle?
+@ Arms® (k) Al mis ©) 015 (@) OIS=S0 (@) 40 msT
+
+---
+
+<!-- 100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Past Questions/IMG 20211129 WA0020.md -->
+## IMG 20211129 WA0020
+
+> Source: `IMG 20211129 WA0020.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+Second Semester C. A LR A A e ATl swads 4% NS
+{nstruction: Circle the correct option in cach of the questions. Time Allowed: 45 Mins
+| (Right option=1 marks while wrong option/un-attempted question=0 marks)
+. Evaluate [e"de (@ e"+C ()¢ LC @ LT +C @ = @ =5 +
+10% S ighax 1085 ¢
+3¢ Byaluste [ 1053%dx (8) s+ C () ozt € © g+ € @ e
+1013%
+Oy ;
+c0S3X | sin3x sin3X o
+3. Find the anti-derivative of -cos3x (¢) 3sin3x ua)%*- +C = @ ¢
+(e) none of the above "
+i o5 o sin” X
+4. Bvaluate [sin’xcosxdy () ﬂ‘r‘w (b) i‘”‘iw (@) six+C @ ——5 €
+(¢) none of the above ;
+= 2
+5. Determine the jmdx @ mZ=2+0 (b) 2wE4C © 2=+ C
+1 x=2 x-2
+(d) Eln;:f (e) Zlnm
+6. What is the value of the integral _'[(3.#41)‘1!1 @0 ®7 ©8 @5©@ 112
+4 .
+2x 2 15 25 25
+7. Evaluate J‘mdk ORI ln§ © s @ 2% (@ 2ing;
+8. Evaluate ISCC.K[JIIA’{b( (@) seex+C  (b) cotx+C (c) coseex+C  (d) tanx+C
+() sinx+C
+9. Determine the area enclosed by the curve 4x* 3" +1, the ordinates x=1, x=2 and the
+x— axis. (a)30 square units (b) 9 square units (c) —15 square units (d) 15 m (e) —9m
+10. Determine the volume of the solid of revolution generated by the curve x=6(y* ~1) and
+the lines x = 0 and x = 12 rotated about 27 radians
+(a) 128muni®  (b) 24 munit®  (¢) 32munit®  (d) 64 munit® (e) 44 munit®
+11. Given that the velocity of a particle is v =¢*—5. What is the displacement of the parlicle?
+@ @I5-5m/s () 4 () £/5 (@ @E/5-5+Cm (&) 4 ms™
+12.1f thelac?e!c_ration ‘o-fa particle is given as a=31" —4¢+3: determine its velocity at £ =15
+from its lI:lI';la] position.  (a)2m  (b) 2m+C (c) 2 (d) 4 (&) 2m/s
+13. Evaluate “[ cosxdx  (a) 0 (b)) (o) -2 @1 (o) 3
+14, Tntegrate [xe™dc  (a) =119 @) =13 (©) 1/3 @119 (&) 3
+o
+15. T)ie area under a curve between the points x=a, x=b and the x —qyis defined by
+e —lf—(x)tbc implies (a) The required area is above the x - axis (b) The requifkd%‘}s
+- %ﬁﬁ’rm () The required area is outside the points x - _p @noneof
+, Shove. (9 opsions @) and (5 only e Mﬁ?‘%
+
+---
+
+<!-- 100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Past Questions/IMG 20220719 WA0022.md -->
+## IMG 20220719 WA0022
+
+> Source: `IMG 20220719 WA0022.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+PAMO UNIVERSITY OF MEDICAL SCIENCES,
+BASIC SCIENCES UNIT
+MTH 102: Elementary Mathematics
+Sccond Semester C. A, TEST 1: 20202021 Academic Session
+ustruction: Circle the correet option in exch ofthe questions. Time Allowed 45 mins
+Name Mat.No: Dept.
+Which of the following set of rdered pairs is o function
+) 03,27 () {1 270 () (0,20,0,31(0,7)
+2. Given that 7 9, what s the value of = /() at x=—]
+determine the expression for f+.¢ given that £(x)=3x+ 1 und g(x)=* 41
+@l b) 36 -4 (€) (Bx+ 1) 1 (d) 3¢ 42 ()3 44
+b 1 I 2 !
+If y=sin"lx, then ) (b) ——— () ~—— () =2 (&)l
+s Vi-x Vied il IS TS
+5. Which of the following is o rue for  untion f (x) 1o be continuous st a poin
+o) limy.o £x) exists (b) £(c) is defined (c) s graph must be unbroken ot ¢
+(@ limecf() = f(c) (c) none of the abave
+Given that = tan ¥, determine  (a) sec*x(b) Itanx (c) 15566 x (d) 155¢c* 15
+7. Determine the inverse of the function /(x) = $x~12
+) $/5-12/5 (6) ¥/5-12/5 () x/12412/5 (d) %/S+12/5 () none
+8. The function /1(x) define by H(x) <Y s known s
+1 x>0
+(2) Modulus function (b) signum function (c) Linear function (d) Heaviside function
+i he above
+9. What i the domain of the function /(x) =4z
+() -2<v<2 (b) 2<¥<2 () 2<5<2 (d) 25¥<2 (o) <<
+What s the range of the function f(x)= ' +5x+6
+[0} 0 () © N @ {0}UR, ()
+11, Determine lim-— @4 B0 ©5 -8
+12. Determine the differential coefficient of the function y = x* fn x*
+L (b) 261 +4x (6) 2Ins® gy 6lnx (e Ins®
+() % (b) 251 o) 2vinx’ (g) ©
+3. Determine the derivative of the function y = ¢
+) - (b) ©-1 (@ e (&) 4
+,A
+I y=cotx, determine == (a) —cosec’x (b) —sec’x (SJeatx (d) tanix () ~cotx
+&
+15. Differentiate = cos(ax+ ) (o) sin(ax+4)  (b) acos(ar+8) (o) —asinfar+8)
+Wishing you the very best!
+
+---
+
+<!-- 100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Past Questions/IMG 20220801 WA0001.md -->
+## IMG 20220801 WA0001
+
+> Source: `IMG 20220801 WA0001.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+W0 cwms—< i <5 & @ H
+BN 30 Jeswaoedsip omt 5y, < 7= 4 S 9P €0 G0 S
+RMEnE 6F (9) iunz 39 (0} HEnEEz amnz ¢ (q) juns
+I‘ i 57 WOQE PAINIOS 71 = X put () = X 0N
+- = ¢ 2 PAIOS 341 0 njos ) SN
+o) = gy (p ] wrnbs 6 (1) SINE =
+g x| " [RFUENTEITT TR
+)+ x s (3)
+e rum (p 1vass [ aunpeagt 5
+o $ SURTR LU W |
+}
+( w = (p)
+. B L
+: 4 *
+H‘J»—. =~ v o[ awnjesy g
+‘ )+ L2 (@)
+Be=—s ) o+ + V I+ (0 2p,, L1 [ snpag 8
+i e
+" o ] B 9+, %9 )42 (w) -p,.a! awnpEay p
+" . = E
+M@ Eaw v'—édj .
+
+---
+
+<!-- 100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Past Questions/IMG 20220924 WA0003.md -->
+## IMG 20220924 WA0003
+
+> Source: `IMG 20220924 WA0003.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+|
+PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT
+BASIC SCIENCES UNIT
+MTH 102: Elementary Mathematics 1|
+Second Semester C. A, TEST 1: 2021/2022 Academic Session
+Instraction Cirele the correet option in each of the questions, ~ Time Allowed:45 mins
+1. Which of the following set of ordered pairs is  function
+@ 02,027 © ((LDA3E2D) € (02090N
+(@) {(-2.2),0.9.-2.7) () (2.2, 29,271
+2. Determine the fnverse function of /(x) =3x+20
+(@) x/3420/3 (b) y/3-20/3 (0) ¥/3-20/3 (d) x/3412/3 (€3
+3, Determine the expression for /s given ot f(x)=3x+1 and gx=x'+1
+(@ 6543 () 3¢-4 © Qe+l @ 3 42 () 3 #4
+dy 41 -1 | 2 !
+4. 1f y=cosiy, then S =2 b) e (€)== @ —= &) ==
+o 1 y=cos, hen 2 =2 @) = O = @ e O E B
+5. What is the domain of the function f(x) =4~ ¥
+) caexs2 () 2sa<i (@ 2<y<2 (@ 252526 25551
+6. What is the range of the function f(x)= X 45346
+@WRUG ()R ©N @ OUR @R
+7. Determine ﬂm# @4 MO @5 @-8@s
+e
+] O e 25 e (B0 (@3 @) = @B @R
+i ey Ty P
+o, Which of the following is not  rule for differentiation _(a) Quotient rule
+by L Hopital'sule  (¢) Chainrule  (d) Product rule (¢) None of the above
+10, Determine the derivative of the function y =" In o
+WL p)2ehstra @2y @ 6lnx (e ¥
+x
+f 11. Given that x=sin 50 and y =cos56, what is the expression for %7
+d
+(@)uns0 (b)oot58 (c) —cot56 (d) sinS6+cos5H  (¢) ~tan 30
+12.1f y = cot x, determine % (8) —cosec’s (B) —see’x ()ootx (&) tn®x (¢) —ootx
+| 13. Identify the right hand limit of the function f(x) as x approaches a
+(a) ;’!T J(x) (b) .ILT J(x) (e) I‘Ip;\ f(x) (d) l'im f(x)  (e) none of the above
+14. DiITcmnfinle y=cos(ax+b) (a) sin(ax+b)  (b) acos(ax+b) (¢ —asin(ax +b)
+(d) -asin(ax) (e) asin(ax)
+i ey =2 ex e Goss,
+15, Dnn‘:renna‘tz y=2x" (a) ¥ (;+ eflnx)  (b) yEosX(sinxing) (© (lnx+1)
+o) xnnx(-,i‘mxmz) @
+Wishing you the very best!
+
+---
+
+<!-- 100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Past Questions/IMG 20220926 WA0016.md -->
+## IMG 20220926 WA0016
+
+> Source: `IMG 20220926 WA0016.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+.| Goex ‘
+| VU sg oy
+‘ e Ly
+) Ty % b g
+‘H‘mm.[w‘7‘(@":“1‘_‘ EINE
+0= L e b (O) yoh a7 =K (q) oy
+T oy D 3 0 s 1 o g 8 81
+= w0y oy € VB ES ) pae 0) 0 ) gy
+1930149 (o) 41030100 W €7 (1) iag
+YOO () sy e PN 10300 o g
+ey i Ui (q)  uim Diag
+i = PRI S w o oo o o g - 1
+T4 5Tl 0 34150 0 U gy
+¥ ¢ P H I
+Y T O D O g "
+il 8/ 0 pases
+,s“""@_ PO 1O o) ug (LR g—
+IO S2019A (URIUL U0 i 16+ 1~ g~ p gy L 1= 110 £i00128 s -
+i O T o I e e R -
+Bfotsud i o oo ds(p AU st vy m“"’ W@ suGs—gs 0 ()
+B SR G RS () g (g 000 3y e
+Bt SUOIDRL 47 noge g ' @  ownagzy ()
+= 39 = 3112 341 A4 PAIISE oyt 1o e - PO = X9
+)t G (p) SHUR BIADS €1~ () sy wmf PUOS 34 10 Sumjo sy suiusmg 6
+=% [=X SWUPIOA |4 g yy 5 6(6) sium amnbs o (1) -svo — v
+b 3034 pasolaus vaim s s g
+i 0,z e o
+Lz @) mus @) Lyl E o (P
+SO ZUE O Lt o e LuE et o
+4 @ S0 80 L@ 0O - xe) [ ressiua o onims st 9
+Sz 0) =t ) "
+D (B 04 g () g 59 2 \
+2+ 22wz @ o+ EEuz @ 9+ 2w 0 xp 00 | o cuuumg
+aN0q 410 3090 (3)
+k[ L L) s[ awnpeag oy
+Dt Do) st Wt 50 prsoo | awniexg
+A0 24110 2000 3)
+A g £ % vy
+v £ € on E ) vpuse o) wgsoa-JonmAmpman puld '€
+S O R -
+.7+——‘—:,”—l‘@»7+”7y“”‘ @ 0+ 10
+3 2 (¥) .o | swnesy 1
+s s S @ e ) Drer® Bl
+G Apt—- Q)
+g ) ? t Sk ey
+110 1920103 1) ALY AONIRISUT
+gy suopsanh a0 1% 11 1O ::“n‘:“-"w e
+ST 1 SPMOIY S vz 1S Y
+wojssas AP oty AU 0L HIW
+RN - SVl
+LN STONTIIS IEC, L owva
+saouapas WD !
+Janoaavg] MOd
+
+---
+
+<!-- 100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Past Questions/InkedIMG 20211026 WA0043 LI.md -->
+## InkedIMG 20211026 WA0043 LI
+
+> Source: `InkedIMG 20211026 WA0043 LI.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+BASIC SCUENCES Uy
+PAMO Usiveriy of e Scleees Pt st
+MTH 102, Elementary Miberees
+Second Scmster C: A TENT 11 0182015 vt S
+e, Ccle e comvectoptio s ofthe e mscemicFomon
+(URhE option=1 marks while wrang optionsu-sicamed oo mark)
+Name Mato Dap
+1 T s undr e e e s 0, 75 s 5
+th sove () opons oy oy
+2. Find the anti-derivative of cosh9x (a) 9ec hox ()00 o -
+[Ft @n% o @.
+or - ’
+5. Bl 170505 (0 B gy a0 e :
+O
+6 Bl feo vt (505 ) _cof,
+(€ Noneof e sbove
+@ fni o s
+8. Whotisthe vl of theimeent [0 e (12 )7 5 1o
+B [scrans (eomonsC ) corseC iseenec (g ul :
+L ©sinsic F
+B e e et e
+B s i (6)30 uare wie (015 square s, 8y 15 o
+e ol of e sl of evluion st vy e e - 5
+32200 = 12 ot s 2+ i
+) M’ (c) 2amunic®  (3) 64 munie? (e) 36 s
+B ol epticicis v=1'—5. Wi the dispacement o e pricle
+B0« 0 s
+e given 2 0= 341+, i oty 110
+20 () 2m+C (0 2 (0 4 (0 2
+B! ©2 Wi
+.0 13 @-19 (o3 I
+
+---
+
+<!-- 100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Past Questions/InkedInkedIMG 20211026 WA0043 LI.md -->
+## InkedInkedIMG 20211026 WA0043 LI
+
+> Source: `InkedInkedIMG 20211026 WA0043 LI.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+BASIC SCUENCES Uy
+PAMO Usiveriy of e Sclees. Pt st
+MTH 102, Elementary Miberoes
+Second Scmster C. A TEST 11 0182015 i S
+B, Ccle e comvectoptio s oftheshesrs s Somon
+(UShE option=1 marks while wrang optionsu-sicamped 1o mark)
+Name Mato Dep
+1 T aresundr e e e s 0, 75 s 5
+100 i 0 The e s sbove e - he vt e
+th hove (o) opons sy oy
+2. Find the anti-derivative of cosh9x (a) 9ec hox by 000 o -
+b Bvie [Z e @) 2 0y inE o g In2. (e} Inz
+[Ft @n% o (-
+5. Bl 170505 (0 7%y gy a0 e :
+aFse
+6 Bl feo vt (505 ) ot
+(©Noneof e sbove
+@ =2 @ s
+8 Whntis e v ofthe ineent [0 e 012 07 (05 g0
+B [scrans (weowonsC ) coseC seenec (g un :
+L ©sinsic F
+e e R N
+B ©9muc i )30 squre wnis (6 15 i 1 15 L
+e volime of e sl of evluionsenried vy e e s
+2= 00 = 12 ot abo 2+ et
+) Mo’ (c) 24munic®  (6) 64 wunie? (e) 36 s
+B ol eparicicis v=1'—5. Wi the dispacement o e pricie
+B0« 0 s
+e given 3 0= 341+, i oty 115
+20 () 2m+C (0 2 (0 1 g 2
+B 02 wies
+.0 13 @19 (93 I
+
+---
+
+<!-- 100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Past Questions/Snapchat 1328630741.md -->
+## Snapchat 1328630741
+
+> Source: `Snapchat 1328630741.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+. = 3 . - -
+Sy (N NS
+
+Vi
+A }\ e o il
+
+\ LNl . ! \I ) \1‘],3
+
+» B Rl el ol
+
+|
+
+[\
+
+---
+
+<!-- 100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Past Questions/Snapchat 396835842.md -->
+## Snapchat 396835842
+
+> Source: `Snapchat 396835842.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+| Ao Fs
+
+---
+
+<!-- 100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Past Questions/Snapchat 475330777.md -->
+## Snapchat 475330777
+
+> Source: `Snapchat 475330777.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+“
+T Hedeg]  pe;
+!\ Eviagy :
+.[' . e o b) & ’ »
+%l A""F-:'[f‘r g s
+1, I!\ L 7 \ ’ »
+! Irs ) (c) § -
+i e )
+. ir : - e | !
+< {
+288 F IS ol
+0 &rmnes ~njug
+o o ~ :
+iz"“ el oo bl 1BE
+N | Pal Sy B
+" . :
+”-. ':'f é'i' leds ool
+N i B3N A T
+A | AT
+el a Y | o ! “r
+i)
+|
+'\!
+“
+
+---
+
 <!-- 100-level/2-second-semester/PHY 102 - General Physics II/Lecture Slides/Phy102.md -->
 ## GENERAL PHYSICS II COURSE CODE: PHY102 COURSE TITLE: ELECTRICITY AND MAGNETISM
 
@@ -49383,6 +62192,1013 @@ Electromagnetic Waves Cont.
 
 Electromagnetic Waves Cont.
 338
+
+---
+
+<!-- 100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102 CA 1.md -->
+## BASIC SCIENCES UNIT
+
+> Source: `PHY 102 CA 1.docx` · 2 sections · text 2 · OCR 0
+
+
+## Section 1
+
+BASIC SCIENCES UNIT
+PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT
+FIRST CONTINUOUS ASSESSMENT, 2020/2021 ACADEMIC SESSION
+COURSE CODE AND TITLE: PHY102: (General Physics I1): TIME: 30 minutes
+INSTRUCTION: CIRCLE THE CORRECT ANSWERS IN THE BOXES
+DEPARTMENT ----------------------------------- MAT NO:…………………. ……
+1. Two capacitors when connected in series are found to have a capacitance of 1.33μF. The value of one of the capacitors is 4.0μF. What is the capacitance of the other? A. 3.5 μF B. 2 μF C. 4.5 μF D. 6 μF 2. Calculate the resistance of an aluminum cylinder that has a length of 10.0 cm and a cross sectional area of 2.00 x 10-4 m2 (Resistivity of aluminum = 2.82x10-8Ωm). A. 1.41X10-5Ω B. 2.5X105Ω C. 3X10-4Ω D. 4.2X104Ω 3. The lines which provide information about the electric force exerted on charged particles are: a) Magnetic field lines b) Electric field lines c) Tangent lines d) Curved lines 4. The medium used between the plates of capacitor is called a) Polarization b) Dielectric c) Insulators d) Medium 5. The electric field created by positive charge is radially: a) outward b) Zero c) Circular d) inward 6. The least distance of vision for a normal eye is: a) 15 cm b) 25 cm c) 30 cm d) 40 cm 7. A real object placed between the focus and optical center of a convex lens gives: a) Real image but diminished b) Real image but enlarge c) Virtual image but diminished d) Virtual and enlarge image 8. Critical angle of incident in denser media result in which angle of refraction a) 10o b) 45o c) 90o d) 0o 9. The distance between an object and its real image in a convex lens is 40cm. If the magnification of the image is 3, what is the focal length of the lens. A 3.4cm B 15.cm C 6 cm D 7.5 cm 10. An object is placed 30 cm in front of a convex mirror whose radius of curvature is 20cm. What is the position of the image? A. -15 cm B -7.5cm C. 25 cm D 7.50 cm 11. Which of the following is not a characteristics of the image formed by a plane mirror. A. Virtual B. Same distance from mirror as object. C. real D. laterally inverted 12. If the length and diameter of a wire of circular cross section are both doubled, the resistance is A) halved. B) doubled. C) unchanged. D) increased fourfold. 13. Which of statements is true? In the process of electrostatic induction A, a conductor is rubbed with an insulator B a charge is produced by friction C negative and positive charges are separated D a positive charge induces a positive charge 14. Find the equivalent resistance in the circuit shown below A 4.22 Ω B 5 Ω C. 7 Ω D 3.2 Ω
+
+## Section 2
+
+15. Find the net force on a 4.0 μC charge at a corner of a square with 20 cm sides if the two neighboring corners have charges of -3.0 μC and 5.0 μC as shown in the figure below
+
+---
+
+<!-- 100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102 CA 2 2022.md -->
+## BASIC SCIENCES UNIT PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT. SECOND CONTINUOUS ASSESSMENT
+
+> Source: `PHY 102 CA 2 2022.docx` · 1 sections · text 1 · OCR 0
+
+
+## Section 1
+
+BASIC SCIENCES UNIT PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT. SECOND CONTINUOUS ASSESSMENT
+SECOND SEMESTER, 2022/2023 ACADEMIC SESSIONS. COURSE CODE AND COURSE TITLE: PHY102 (GENERAL PHYSICS II) TIME : 30mins
+NAME----------------------------------MAT NO................................................DEPT
+Instruction: circle or shade the correct option
+1. At what frequency would a 1.0µF capacitor has a reactance of 1200Ω. A. 50.6Hz B. 150.6Hz C. 230.6Hz D. 132.65Hz 2. In an LRC circuit, having R = 300Ω, L = 0.9H, C = 2.0µF and ω = 1000 rads-1. What is the total impedance? A . 350Ω B. 500Ω C. 474Ω D 270Ω 3. A power supply voltage has a peak value Vo = 325 V. What is the root mean square voltage Vrms. A. 230 V B. 423V C. 300V D. 400V 4. A resistor of 500Ω and a coil of inductance 2H are in series with a 100 V, 50 Hz a.c supply. Find the current in the coil. A. 200mA B. 125 mA C. 95.4mA D. 163mA 5. At what frequency is the reactance of a capacitor with C = 100 µF equal to reactance of an inductor with L = 10 x10-3 H. A. B. C. D. 6. In a pure inductor a.c circuit which of the following statement is correct. A. The current leads the voltage. B. The voltage leads the current. C. Current and voltage are in phase. D. None. 7. What is the peak value of current whose r.m.s value is 10 A.? A. 7.1 A B. 10.0 A C. 14.1A D. 20.0 A 8. Which of the following is not an eye defect? A Presbyopia B. Hypermetropia C. Glucoma D. Astigmatism 9. The image of an object form on the retina of a human eye is A. Inverted and virtual B. Erect and real C. Inverted and real D. virtual and diminished. 10. A 4µF capacitor is used in a radio circuit through which 5mA of alternating electric current of frequency 60Hz flows. What is the p.d across the capacitor A. 3.3V B. 663V C. 24V D. 7.4V 11. In order to use a convex lens as simple microscope, the object must be place at A. Focal point B. Between F and optical centre C. Between C and F D. Centre of curvature 12. Long sight is corrected by one of the following A. Diverging lens B. Bi-concave lens C. Bi-convex lens D. converging lens 13. The objective lens of a compound microscope forms a -------- image of an object A magnified, inverted and real B diminished, erect and virtual C erect, magnify and virtual D diminish, inverted and real 14. Which of the following is not an optical instrument A. The human eye B. Camera C. Periscope D. pyranometer 15. Which of the following parts of the eye focus light entering the eye onto the retina. A. Ciliary muscle B. iris C. Pupil D. cornea
+
+---
+
+<!-- 100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102 CA 2.md -->
+## BASIC SCIENCES UNIT PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT. SECOND SEMESTER, 2nd CONTINUOUS ASSESSMENT: 2021/2022 ACADEMIC SESSIONS. COURSE CODE AND COURSE TITLE: PHY102 (GENERAL PHYSICS II) TIME: 40 MINUTES NAME---------------------------------------------MAT NO................................................DEPT
+
+> Source: `PHY 102 CA 2.docx` · 2 sections · text 2 · OCR 0
+
+
+## Section 1
+
+BASIC SCIENCES UNIT PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT. SECOND SEMESTER, 2nd CONTINUOUS ASSESSMENT: 2021/2022 ACADEMIC SESSIONS. COURSE CODE AND COURSE TITLE: PHY102 (GENERAL PHYSICS II) TIME: 40 MINUTES NAME---------------------------------------------MAT NO................................................DEPT
+INSTRUCTION: CIRCLE OR SHADE THE CORRECT ANSWER
+1.The RMS value of a sine wave is 100 A. Its peak value is A 70.7 A B. 141.4 A C 150 A D 282.8A
+2. A current is set to be alternating when it changes in A. Magnitude only B. Direction only C. Both magnitude and direction D. None of the above
+3 In an AC circuit with R and L in series A. Voltage across R and L are 180o out of phase B. The voltage across R lags the voltage across L by 90o C. The voltage across R leads the voltage across L by 90o D. Voltage across R and L are in phase
+4 The reactance offered by a capacitor to alternating current of frequency 50 Hz is 10 Ω. If the frequency is increased to 100 Hz, reactance becomes: A 20 Ω B 5 Ω C 2.5 Ω D 40 Ω
+5 In a series R-L circuit voltage drops across R and L are A in phase B voltage drop across L leads the voltage drop across R by 90° C. voltage drop across L lags behind the voltage drop across R by 90° D voltage drops across R and L are in phase opposition
+6. In a series R-L-C circuit, R = 100Ω, XL = 300 Ω and Xc = 200 Ω. The phase angle ϕ of the circuit is: A 0O B 90O C. 45O D -45o
+7 In a series LRC circuit, if R =300Ω, L= 0.9H, C =2µF and w = 1000rad/s. What is the total impedance A 356Ω B. 420Ω C. 560Ω D 500Ω
+8. Find the frequency at which an inductor with inductance of 10.0mH will have a resistance of 800Ω A 4/$\pi$ x104Hz B. $10\pi$Hz C. 40/$\pi$ Hz D $2.6\pi$Hz
+9. Which of the following statement is correct? A. Repulsion is not the only sure test of polarity. B. Likes poles of magnet attract each other. C. Unlike poles of magnets remain at rest D. Unlike poles of magnets attract each other.
+10. Which of the following rules determines the direction of magnetic field due to a current carrying conductor? (A) Faraday’s laws of electromagnetic induction (B) Fleming’s left-hand rule (C) Lenz’s rule (D) Maxwell’s cork screw rule
+11 The force experienced by a current-carrying conductor placed in a magnetic field is the largest when the angle between the conductor and the magnetic field is: A 45o B 60o C 90o D 180o
+
+## Section 2
+
+12. The magnetic force f on a charge q, moving in a magnetic field, B, with a velocity, V, perpendicular to the field is A. F = 0 B. F =qVB C. F = q/BV D. B/qV
+13. An electron travelling at a velocity of 5.0 x 106m/s west enters a region of uniform magnetic field of magnitude 2.0 x 10-3T directed upwards. What is the magnitude of the force that acts on the electron ( e = 1.6 x 10-19C) A. 1.6 x10-15 N . B. 7.3 x10-12N C. 1.3 x10-17N D.24x10-12N
+14. What is the magnetic force on a 240m length of wire stretch between two towers carrying a 150A current? The earth magnetic field of 5 x 10-5T makes an angle of 60o with the wire. A 3.5N B .1.56N C. 2.2N D. 4.0N
+15 A circular coil of radius 20cm having 15wound turns carry a current of 30A. Find the magnetic field at the centre of the coil (µo =4π x10-7Hm-1). A 1.41 x 10-3T B. 2.6 X 10-4T C. 3.5 X 10-3T D. 1.4 X 10-5T
+
+---
+
+<!-- 100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0150.md -->
+## PHY 102-IMG 20200602 WA0150
+
+> Source: `PHY 102-IMG 20200602 WA0150.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+EEE M BT G G o e @ove BT o o .
+€ C o cmmmgmpecm
+
+---
+
+<!-- 100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0154.md -->
+## PHY 102-IMG 20200602 WA0154
+
+> Source: `PHY 102-IMG 20200602 WA0154.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+'GENERAL CLASS . ..‘
+
+y 9. Electric potential is defined as the amount of B © 9
+
+' o - . : |
+e
+
+|
+
+---
+
+<!-- 100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0155.md -->
+## PHY 102-IMG 20200602 WA0155
+
+> Source: `PHY 102-IMG 20200602 WA0155.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+,l_u.'!\i CLASS @
+VWIHWAM 1
+A -23x10"-6C charge exerts a repulsive Lot e Tl
+3 force of magnitude 0.35 N on an unknown © - i
+3 eharge 0.20 m away. What are the magnitude el W ‘[
+3 and polarity of the unknown charge? w |
+;; Ciass comment=
+‘g B
+b 14
+
+---
+
+<!-- 100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0156.md -->
+## PHY 102-IMG 20200602 WA0156
+
+> Source: `PHY 102-IMG 20200602 WA0156.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+9 i Dk @R DR el D AR A s -
+J00LEVEL GENERAL CLASS = @
+13 Electric field originate
+2
+
+---
+
+<!-- 100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0158.md -->
+## PHY 102-IMG 20200602 WA0158
+
+> Source: `PHY 102-IMG 20200602 WA0158.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+® @i @i @est @are B Twr @ pot ohy Tt @ mg 4+ -
+£ 100 LEVEL GENERAL CLASS = @
+i ‘ e 100 A
+1 Electric field terminatesat ke
+. " |
+1 [
+E |
+I |
+g |
+
+---
+
+<!-- 100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0159.md -->
+## PHY 102-IMG 20200602 WA0159
+
+> Source: `PHY 102-IMG 20200602 WA0159.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+o @ue @ @y @im @l @pow EMmy OTek Oma T
+JLEVEL GENERAL CLASS # @
+. Doe V0 AM
+0 TWo charges Q1 and —Q2 are separated by a s iz .
+Histance r. The charges attract each other with a
+force F. What is the new force between the Y
+Sharges if the distance is tripled?
+L @ st d ®
+q Class comments. ‘
+e ©
+-
+i ? o
+
+---
+
+<!-- 100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0162.md -->
+## PHY 102-IMG 20200602 WA0162
+
+> Source: `PHY 102-IMG 20200602 WA0162.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+e @av @pe Qs Oin BT @ WAw Tet @mz  + -
+= 00 LEVEL GENERAL CLASS e
+6.A 6.0x1
+a -3.0x10
+e
+.
+M
+!
+|
+
+---
+
+<!-- 100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0163.md -->
+## PHY 102-IMG 20200602 WA0163
+
+> Source: `PHY 102-IMG 20200602 WA0163.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+LEVEL GENERAL CLASS s @
+28 What happens when one material is rubbed
+against another? i
+[r—— . ; r‘
+L
+
+---
+
+<!-- 100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0164.md -->
+## PHY 102-IMG 20200602 WA0164
+
+> Source: `PHY 102-IMG 20200602 WA0164.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+| = 100 LEVEL GENERAL CLASS # @
+10-"A neutral electroscope is touched with a i
+positively charged rod. After t {isr
+the electroscoy rged |
+of: |
+g |
+-
+
+---
+
+<!-- 100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0165.md -->
+## PHY 102-IMG 20200602 WA0165
+
+> Source: `PHY 102-IMG 20200602 WA0165.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+@ @sv Orwe Qus Oim Bl Qe WP .- @y +
+= 100 LEVEL GENERAL CLA o
+uncharged t
+E
+:
+s
+i
+
+---
+
+<!-- 100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0166.md -->
+## PHY 102-IMG 20200602 WA0166
+
+> Source: `PHY 102-IMG 20200602 WA0166.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+O Bus Ore @i Qo @iy Gpoo WM Ot Omy +
+M 100 LEVEL GENERAL CLAS <
+| : @ '
+&
+=
+
+---
+
+<!-- 100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0167.md -->
+## PHY 102-IMG 20200602 WA0167
+
+> Source: `PHY 102-IMG 20200602 WA0167.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+. - K@l @me @pe @t @ure Miwy @ Mo OTel @me
+= 100 LEVEL GENERAL CLASS i @
+s |
+
+---
+
+<!-- 100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0168.md -->
+## PHY 102-IMG 20200602 WA0168
+
+> Source: `PHY 102-IMG 20200602 WA0168.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+GENERAL CLASS v i
+oeall A
+N o 1100
+25, Anuncharged object has pom | sy Turmed o
+@ Godwinbmiioshpo 1011 4 ot protons ® ‘
+i) oA sconce gl wlwctronn and
+‘ © rotone "
+e
+i,
+b
+: .
+B $
+4
+{
+i 4
+: (i
+
+---
+
+<!-- 100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0169.md -->
+## PHY 102-IMG 20200602 WA0169
+
+> Source: `PHY 102-IMG 20200602 WA0169.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+B @xi @pn @Qus @in BT @ ’ e @ +
+= 100 LEVEL GENERAL CLASS = @
+' g [T
+8 Which among the following statement -
+true with regard to electric fie ‘
+2
+
+---
+
+<!-- 100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20210913 WA0007.md -->
+## PHY 102-IMG 20210913 WA0007
+
+> Source: `PHY 102-IMG 20210913 WA0007.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+57 Rl O
+& pamo phyl02 CA.pdf V2R
+PC—
+iy o PR —
+OIS A S St e 4 i
+B e P g g R e
+T, A Tk Cm A T S PLAARLD:
+1 i e, Sl s s o i
+QUL oM Q20 ad Q= 408C)
+Pt LL-—N -
+@208 BL091N (@ 1N @ 27N
+2 At bt 20V sl 40W b sl ) 200 ) 1100 6050 8
+™
+5 Th il pcain e (V) o bty of el ssce s *¢”
+ST (Ve ) Ve @V eon @, Weor)
+4 Anden volmeee wouhd e e ) e 5 Volae () Ressance 0 N o
+s
+5 KiehhofP' st il i s o comervaion o (8 Eery (5 Vlage ) haged) Mss
+6 i o g 10 il o0 s s st 1 i sty o
+e v b S, el e 4, 5000 (. S0 (253 (4 30000
+3. A s of 15t g of 3.5 10 when s e cloic el Whatis
+e i of i e Bt
+@ LTAIONC (54295 I0C (024 X10NC @152 x 0N
+S
+capacitance of the capacitar? (@27, uF (530 10°F (c) 0304 F (@), 033 uF
+5 ot i i oo 5, W B
+e i o s i of pF? = 8853 105 o)
+@ SIS © 48 @ S0
+0 e e ittt
+@ Pepentinlario (b Tagesin (. Pallio (&) An el 10
+11 Acelof ol 2 at i rsinane 10 2 dlvers oot of 05A o esisncs
+e e (5 050 38 230 (1) 20
+12 An e of s 10 s vk o e thecues dough 10 s
+i it 3 oy o of O3 1 What 0 i
+e et (0 0001 51001 @ 10 (@02
+15 F e el ifeence VAD i et g v e
+T T A *
+
+---
+
+<!-- 100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20210913 WA0008.md -->
+## PHY 102-IMG 20210913 WA0008
+
+> Source: `PHY 102-IMG 20210913 WA0008.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+57 Rl O
+& pamo phyl02 CA.pdf V2R
+O ——
+e e e s 53 1 s et e et
+o et 0 0001 83000 @ 10 0 02
+R —
+
+e > -
+
+=- = 4
+
+& Bgue
+0263V 001317V 0. 607V @50V
+14, Fourchrges . 2.3 nd o magite 205 10°C. 20 10°C. 201 0°C,and
+T e s e ABCD el T s o e e
+e e o B e v e e s
+R BTN (ST (o e
+VA o i s i o s 1 (P
+e e s ey e . B i o o e st
+T mes @ 3k
+16, A by of e 18V comeced s e st o 3,6, and 9 O’ sercs.
+e a2 powes gt e 0 e (36 W 8 A W 072
+17, e the et i s 30 v st chargedo 1 g of
+N e e B e o
+18 Wt v e curent s solag i he 6 s i 3034 and 120 6 34
+Peresatiiroberey
+Fies l'
+15, Wha e the o o e cr of e s st i, he o e s
+-
+WV BV (e FV @) 0V
+
+20 el ptecpacio b latcs wih dimnsions 3 by spared by 2, The
+bl e oo oo e
+T T SO S @S
+Nave:
+MATNO:
+DEPARTMENT,
+
+---
+
+<!-- 100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20230905 WA0047.md -->
+## PHY 102-IMG 20230905 WA0047
+
+> Source: `PHY 102-IMG 20230905 WA0047.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+|
+ey N A BE ) S || umca fame e AQB MR
+TUZWIic We TUU '@ g5 100 WILI d SR CIUUT Uil A. Olds3 | GUUIl S (Iegalive Ui ge Wikie Sin
+
+acquires a positive charge  B. Glass rod acquires positive charge while silk acquires negative
+
+charges  C. Both glass rod and silk acquire a negative charge D. Both glass rod and silk acquire a
+
+positive charge
+
+11. The electric charge of 100y C is 13cm apart from another charge 16.9 i C electric force between
+
+them is A.9x10'N B.900N C.9x10°N D.9x10°N
+
+12. If the distance between the two point charges become half then force between them becomes
+
+A. Double B.Half C Four times D. Remains same
+
+13, Ammeter should always have a  A. high resistance B. low resistance C low voltage D. high
+
+voltage
+
+14, Mirage is a phenomenon that occursasaresultof ~ A. Reflection  B. Polarization C. Total
+Internal reflection . refraction
+15. In the metre bridge calculate the resistance R
+
+N 23 .
+0 Bﬂﬂv a0 ~.-;u.",“'
+| 7
+|
+| =
+| |
+| Y
+
+---
+
+<!-- 100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20230905 WA0048.md -->
+## PHY 102-IMG 20230905 WA0048
+
+> Source: `PHY 102-IMG 20230905 WA0048.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+w:) .
+e ek v 8 = R €] ko] mos MRS uce AQD & MY
+ifor n a direction normal to the mirrorat3 Veloaity of U m/s. What Is the distance DECwen tne
+man and his imageafter 10s? A fim B 17m C 26m Dism
+5. Arayof light in air incident at an angle of 42° 0n the boundary with water. Calculate the angle of
+relvamonlflhereia(lverelracuvemdzxolalrlnwaltl 5055, A 2068323 C 267° D 50°
+6.find the equivalent capacitance of the circuit shown below
+e
+‘
+n |_—| Az7yr B apF COur D 8W
+ER .
+apr
+'sv
+7. Find the magnitude of the current passing through 160
+il e O bemAL Hiaaz >
+sroemalé o @ ~wo
+| |
+
+---
+
+<!-- 100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20230905 WA0049.md -->
+## PHY 102-IMG 20230905 WA0049
+
+> Source: `PHY 102-IMG 20230905 WA0049.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+R Tt """f""""‘ms‘wumuw.r\db', A
+Mg 8 W A 2-A- BN 32 i) . . . i
+9, Equipotential surfaces (A) are dloser in regions of large electric fields compared to regions of lower
+electric felds. (8) will be more crowded near sharp edges of  conductor. (C) will always be equally
+
+spaced. (D) both () and (b) are correct
+T
+i ) st T ———— Biiiz =
+ro:maB¢ a~G
+L 4 > -
+L ' T
+= ] g ;
+h ’\" = ]
+
+---
+
+<!-- 100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20230905 WA0050.md -->
+## PHY 102-IMG 20230905 WA0050
+
+> Source: `PHY 102-IMG 20230905 WA0050.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+---
+
+<!-- 100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-WhatsApp Image 2023 06 29 At 18.01.12.md -->
+## PHY 102-WhatsApp Image 2023 06 29 At 18.01.12
+
+> Source: `PHY 102-WhatsApp Image 2023 06 29 At 18.01.12.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+.YI
+g BASIC SCIENCES UNIT
+- PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT
+~ CONTINUOUS ASSESSMENT, 2017/2018 ACADEMIC SESSION ~ TIME: 40 min
+' COURSE CODE AND TITLE: PHY102  (Elect, Magnetism and Modern Physics)
+INSTRUCTION: SHADE THE CORRECT ANSWERS IN THEV BOXES PROVIDED.
+) 1. With reference to Figure 1, find the electrostatic force on q1 due to the two other charges. :
+g (Q1=-1.0 uC; Q2=2.0 uC and Q3=4.0 uC)
+igure 1 ———a0em! | —
+(@) 20IN (b).091N (c). 1.8N (d). 27N
+2. An electric heater 220V and 440W has a resistance of (a) 2Q (b) 110Q (¢) 0.5Q (d)
+20Q
+3 The terminal potential difference (V) of a battery of internal resistance “r” and emf “&”
+supplying current Iis: (a)V=¢g+Ir (b) V=e—1Ir (V=(e-7)1 (d). WV(e-1)
+r 4. An ideal voltmeter would have an infinite (a) Current (b) Voltage (c) Resistance (d) None of
+- these
+. 5. Kirchhoff’s first rule is based on conservation of: (a) Energy (b) Voltage ¢) Charge d) Mass
+6 A wire of length 10m and a uniform area of 0. Imm? is made into a resistor. If the resistivity of
+the wire is S0pQ-cm, calculate the resistance.: (a). S00Q (b). 50Q (c) 5Q (d). 50009
+7 '._'I“'.‘ force of 15N acts on a charge of 3.5 x10°°C when placed in a uniform electric field. What is ‘
+he magnitude of this electric field? T
+T & e
+(@). 17 x107N/C (b).4.29x 10°N/C (c). 24 x10°N/C (d).52.5 x 10°N/C e
+8 A capacitor is charged by a 9.0V battery and receives a charge of 3.0 uC. What is the "
+citance of the capacitor? (a) 27. uF (b)3.0x 10°F (c).0.30. uF (d).0.33. pF
+air filled parallel plate capacitor has a plate separation of 0.15mm. -‘:f‘:""
+s *’? of 33uF? (ur 885 T 1072 CY/Nm?)
+ot (). 559w (). 438 wdf‘[‘?m m ;
+g — WMW
+(T
+
+---
+
+<!-- 100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102WhatsApp Image 2023 06 29 At 18.01.13.md -->
+## PHY 102WhatsApp Image 2023 06 29 At 18.01.13
+
+> Source: `PHY 102WhatsApp Image 2023 06 29 At 18.01.13.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+il T T SR VI
+== (i
+‘HH‘ il m‘;w'* \“““””M | o
+\‘N\u\lx ‘| I N,
+12. An ammeter of resistance 10 mE s used to measure the current through a 10 €2 resistor in k.
+. series with a 3V battery that has an intemal resistance of 0.5 ©2. What i the relative error caused
+m‘-‘; by the ammeter? (a) 0.001 (b).0.01 (c) 1.0 (d). 0.2
+il I
+* 13. Find the potential difforence VAR in the circuit dingram shown in Figure 2, 7
+B i i
+<'h i Figure 2
+‘ (a). 2633V (b). 13.17V (c). 26.67V (d). 80V
+14. Four charges q1, g2, g3 and g4 of magnitude -2.0 x 10 C, +2.0x 10 C, -2.0 x 10°C, and
++2.0 x 10°® C are arranged at the corners of a square ABCD respectively. The sides of the square
+are of length 4.0 cm. What is the net force exerted on a charge at B by the other three charges?
+(@ 20.55N, (b) 1123 N (c).31.78 N (d). 16.5N
+15. An uncharged capacitor of capacitance 5 uF, and a resistor of resistance 8 x 10°Q are
+connected in series to a battery of e.m.f 12 V. Find the time constant of the circuit.
+(@12s (b)6s (c)4s (d2s.
+16. A battery of e.m.f 18 V is connected across three resistors of 3, 6, and 9 Ohm’s in series.
+1 Calculate the power dissipated in the 6Q2 resistor (2) 36 W (b) 108 W (©)54W (d)72W
+17. Calculate the electric field at a distance of 3.0cm on a positive test charge due to a charge of
+20x10°C. (@20x10'NC' (b)60x10'NC" (c)54x 10N C" (d)4.05x 10"' N C! s
+18, What are the current and voltage in the 6 € resistor in Figure 3 (2) 3A and 12V (b) 3A and
+6V (c). 2A and 6V (d) 1A and 6V LA
+. 8y
+T \
+R
+/hat is the potential at the centre of the square shown in Figure 4, if the side of the.
+B il "h‘-,- Mt
+
+---
+
+<!-- 100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/Phy02 Pamo Ca2 202.md -->
+## BASIC SCIENCES UNIT
+
+> Source: `Phy02 Pamo Ca2 202.docx` · 1 sections · text 1 · OCR 0
+
+
+## Section 1
+
+BASIC SCIENCES UNIT
+PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT
+SECOND SEMESTER CONTINUOS ASSESSMENT: 2020/2021 ACADEMIC SESSION
+COURSE CODE AND TITLE: PHY102 (GENERAL PHYSICS II) TIME: 30 Mins INSTRUCTIONS: SHADE THE CORRECT ANSWER ON THE QUESTION PAPER
+NAME:…………………………………………MAT NO……………………DEPT
+1. The inductive reactance is: A) 𝑋𝐿 = 𝜔L2 B) 𝑋𝐿 = 𝜔𝐿 C) 𝑋𝐿 = 1/𝜔𝐶 D) 𝑋𝐿 = 1/𝜔𝐿
+2. Which of the following statement is true in pure resistive AC circuit, for the instantaneous value of voltage or current: A) Current lags behind voltage by B) Current leads voltage by 𝜋/2 C) Both are in-phase D) Voltage leads current by 𝜋/2
+3. At resonance, the value of current in RLC series circuit is equal to: A) 𝑉0 /R B) 𝑉0𝑅 C) 𝐼/2
+D) 𝑧𝑒𝑟𝑜
+4. The r.m.s. value of A.C current is A) 0.707Io B) 0.707 Vo C) 0.707Ro D) None
+5. The peak value of sinusoidal voltage in an AC circuit is 50V. The rms value of voltage is roughly equal to A) 70V B) 40V C) 35V D) 45V
+6. Kirchhoff’s first rule is based on conservation of: A) Energy B) Voltage C) Charge D) Mass
+7. A single-loop circuit contains two resistors and two batteries, as shown in the Figure below.
+Find the magnitude of the current in the circuit. A) 0.33A B.0.56 A C. 2.3 A D. 3.2 A
+8. Find the current which flows in the 18 Ω resistances of the circuit A 1.25A B. 0.5A C. 1.3A D. 0.75 A
+9. A voltmeter is connected in a _______ with the circuit component across which potential difference is to be measured? A. Parallel B Series C. Series or parallel d. None of the above 10. An ideal voltmeter would have an infinite A) Current B) Voltage C) Resistance D) None of these 11. .An ammeter is connected in __________ with the circuit element whose current we wish to measure? A. Series B. Parallel C. Series or parallel D. None of the above 12. A galvanometer gives a full scale deflection when a current of 10mA flows through it. What is the value of shunt needed to convert it to an ammeter capable of measuring 3A if the resistance of the galvanometer is 5Ω. (A) 0.0167 Ω (B) 0.054 Ω C. 0.01235 Ω (D) None of these. 13. In a meter wire bridge experiment, a balance point was found on the 55cm on the wire corresponding to a resistance, R when a resistance of 30Ω was connected to the other arm of the bridge. Find the value of R. A. 23.5Ω B. 36.67Ω C. 53.4Ω D. 45Ω 14. The algebraic sum of voltages changes around a closed circuit or loop is zero, is Kirchhoff’s A) 1st law B) 2nd law C) 3rd law D) 4th law 15. To convert a galvanometer into voltmeter, we connect it to a high resistance in ………to it. A) Series B) Parallel C) Series or parallel D) None
+
+---
+
+<!-- 100-level/2-second-semester/PHY 108 - Physics Practical II/Past Questions/PHY 108-IMG 20230830 WA0018.md -->
+## PHY 108-IMG 20230830 WA0018
+
+> Source: `PHY 108-IMG 20230830 WA0018.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+\ | |
+\ 1
+\ [
+% BASICS R
+\ A PAMO UNIVERSITY O \n.m((.{!‘.\s: xLx\\\(\;! PORTIARC
+\ B qmmss[[(’u.\mcommmx\m.\{\nw il
+\ \ b oD SEMESTER; 202008 ACADEAC & "
+R ‘OURSE CODE AN} 0 s SESSTONS.
+E \ NANE D(QlRSE‘mLPll\lm[“l\»\l(\l.\ﬂl‘ﬁ.\L‘ﬂ(lll] TIME: 30 MIN
+A\ e (T
+N\ | INSTRUCTION: CIRCLE OR SHADE THE CORRECT ANSWER
+L Whiatis Snell's law? (A) The incidentray, the refacted ey and ibe noms o he
+separating surface at the point of incidence all fi in the ssme plane (8) The inident g
+the nomal ray and the reflected ay, all e inthe sume plane ltis kncwnas Saell’s
+| (C) The ratio of sine of the angle of incidence () 1o the sine of angle of refraction (1) isa.
+constant. (D) None of the bove ) o o
+2 Inthe speinct 1o inc hepahafa S
+s U
+while placing P, and beads STRERS EEGHE e placing P i Lookadat heaik
+Py, P while placing Py and fect o P Jhile placing P iy Lookeda fet
+hile placing Py and fect ol the ins while pacini s
+SEREnAD, whlc TR Aheads of ll he pins while placing P The coueet
+of Py and Py while placiap P and
+I ‘
+|
+g f
+|
+
+---
+
+<!-- 100-level/2-second-semester/PHY 108 - Physics Practical II/Past Questions/PHY 108-IMG 20230830 WA0019.md -->
+## PHY 108-IMG 20230830 WA0019
+
+> Source: `PHY 108-IMG 20230830 WA0019.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+=
+2N
+® | (B) 05 reading iy
+(C) some reag " S e e o
+e | S Ping in the apepey Oty
+0 eV olimeter but po ey VOl
+' 12, To v
+N 12 Toventy Ohmsta e
+, % aw, the given i
+| YandZin the crat stand for - o WS R by 3 student Wit o
+Xespectively? - At What does X
+13. A student wanted to make a battery of 6 V of cells with em £1.5V each. The comect
+amangementis; Ly
+14, On whatprinciple does Meter bridgeworkon? A Ohm's Law B, Coloumb's law
+G Wheatstone Bridge D Potentiometer
+15, In themetre bridge calculate theresistance R
+1
+|
+l ' ‘
+| p
+k-
+|
+
+---
+
+<!-- 100-level/2-second-semester/PHY 108 - Physics Practical II/Past Questions/PHY 108-IMG 20230830 WA0020.md -->
+## PHY 108-IMG 20230830 WA0020
+
+> Source: `PHY 108-IMG 20230830 WA0020.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+1 ]
+| [ ol '” ] R »
+; | ® ()15,
+(8) 6
+i (© aq
+(0) 24
+|
+|
+|
+3 J |
+
+---
+
+<!-- 100-level/2-second-semester/PHY 108 - Physics Practical II/Past Questions/PHY 108-IMG 20230830 WA0021.md -->
+## PHY 108-IMG 20230830 WA0021
+
+> Source: `PHY 108-IMG 20230830 WA0021.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+|
+|
+|9 Forthereingg 3
+s 00 6f2 ray
+| S i
+¢ i £t cacanele of emery ey, 204355 piom g
+| e EITes ented by = Ceand the an, " 10mbeloy, the, :
+| i 4 £16 of detintion e of
+[ B €pectively b by
+[ &3 yac T
+J( & l
+| & W X zar
+g N
+\ CREe:
+\ D1 X ALz
+A\ 10 The current flowin,
+A ;i B htough a resistor conneaed ?
+diff 3 ected in an eleetrical cireu _
+A SSesteroped saross s edsi shown i the given g O
+I 100 S8y, 300 LEUR
+o=l o
+A 4 i
+The yalue ofresistance of theresistorin Obm is (A) 250 (B) 40 (C) 150 (D) 100
+11, For the circuit diagram shown belor, the student woukd obsenve
+T () s b e e el
+el ()0 g i e the s s he s
+i () s reaing e ot bl s rliy s it
+® 1) e resing i e el bt oo radng s
+l ‘
+| i
+
+---
+
+<!-- 100-level/2-second-semester/PHY 108 - Physics Practical II/Past Questions/PHY 108-IMG 20230830 WA0022.md -->
+## PHY 108-IMG 20230830 WA0022
+
+> Source: `PHY 108-IMG 20230830 WA0022.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+N \*
+b
+o
+i \ |
+i ‘ |
+|
+iy () BRUPEA (V)
+i ey (@) P (0) BRUTY
+i Fuof[o) 201 JO WA NWID SWHO UL 8
+femmn) (5) pue () A% 10 520p. b
+s respom (0) 33wt o] (7) SIS I (V) e[ pluoys n““"\“'_‘ _V L
+) 05 @ LIED ST HHOT ¥ <1
+STRILA LI 0 SpUI ABHRLATTRIST) 1 1O[DU2110 3B A DED ROL.
+SIS BRI Larpunog a4 w0 40 30 offee we e wRpERIE uGAN J0 ABLy O
+ustd wawpou jo ey Surmseaunoy Smp320ud patios 3y S ‘
+NANV T (e i I 6l
+WARV T () | |
+NANV N (1)) e -
+WANV (vy < “,i | Iy
+SHURGED o1 Kby, R
+PUE7 > 91 Spuodsa {
+‘f‘"ﬂlqlﬁ!l!!ml]w. o 10 Bunis 1335105 3 'qurs
+s 13 ““J“M!ld:q\ﬁ"nm“‘m qey: |
+29 g (@) M) RO v - S
+2 oy =0(g) 06 o
+Py =) 406 (v)
+PRI IO Sy, 3y g
+
+---
+
+<!-- 100-level/2-second-semester/PHY 108 - Physics Practical II/Past Questions/PHY 108-IMG 20230830 WA0023.md -->
+## PHY 108-IMG 20230830 WA0023
+
+> Source: `PHY 108-IMG 20230830 WA0023.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+(©)Thie ratio nsine Sftheangle opine
+Sanstant. (D £ U ofinddaace ) {otisine of
+B ®)None ofthe above Slaneleofefaciog Ol
+< N the experiment 1o g
+. ace the patly ofaay oflj
+PSPy Py Psandpy four students did\h:f :“‘a’l“.\“‘f"@lﬂmmgﬂ!u Ui ung
+while Placing Ps, andheads of Py Py and Ps “;\;\‘“‘j l Lﬂ;kﬂmhﬂds s
+e . » 22 304 while placing P4 i Looked t fectof
+B, P while Dplacing P; and feet of Py, Paand By \hile placing P i, Looked at heads
+nf»P\. and Py, while placing Ps and feet oFall the pins while placing P v, Lookedat feet
+| of Prand Pa while placing Ps and heads ofall thepins while placing P, The carrect
+; procedureis that of student @1 @i ©ii )i
+3. Ifthe anple ofincidenceis 07, the angle of refraction in the sume medinm il be
+(A) 008 ®) 0 (C) 180 (D) less than 0°
+1 Inan experiment on tracing the path ofa tay of light passing through a rectangulis gliss
+<lab, the correct setting of the protractor (D) for measuring the angle ofincidence £i and
+the angle of emergence Ze conesponds,tespectively to dagrant i
+s (A) K ANDM
+~ ©) K ANDN ‘
+(C) LANDM
+(1) LANDN
+i formeasuring the angle of indidence in prism is
+5. The correct proceditre formeasunis g theang
+1
+|
+\
+|
+
+---
+
+<!-- 100-level/2-second-semester/PHY 108 - Physics Practical II/Past Questions/PHY 108-IMG 20230905 WA0033.md -->
+## PHY 108-IMG 20230905 WA0033
+
+> Source: `PHY 108-IMG 20230905 WA0033.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+" -
+=
+5
+4. Inan experimentto determine currentandvoltage relatonship i ca m, the olowing
+readingswere obtaned
+(17— o oV ]
+e 00 5 |
+o 00 r* =
+o - — e
+e £ . =]
+[ 00 Ar = =
+Y E— YT} =
+10gis) = nlogic'+logK
+Queitions
+o ) Plot a graph of Log (1) against log,,V -
+. ( Determine the intercepton Loga(l) axis which s fog & L
+pa ) Write down the equation for the currant-voltage relationship for the car lamp -
+
+---
+
+<!-- 100-level/2-second-semester/PHY 108 - Physics Practical II/Past Questions/PHY 108-IMG 20230905 WA0034.md -->
+## PHY 108-IMG 20230905 WA0034
+
+> Source: `PHY 108-IMG 20230905 WA0034.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+2., 1038 dlectrical experiment to determine the equivalest vabue of resistances in paralel and
+eries e of resistance R1=2 Ohma, R2 = 3 Ohme and RY = 6 Obans and 4 6.0 volt
+(a) Draw a circuit diagram of the circuit when the three resistors are connected
+i) punlled ) in scries () Find the total resistance in each case
+i 3.1 a0 experiment o detirmine the intermal resstance of s crk the folowing readings wers oblaned
+Emf of the coll, & - 10V
+WOt [V von iV .
+& 1 12]
+: ;
+E
+i 7
+5 XY
+C— ‘
+7 ;
+G \
+Questions;
+i I omplete the table
+
+---
+
+<!-- 100-level/2-second-semester/PHY 108 - Physics Practical II/Past Questions/PHY 108-IMG 20230905 WA0035.md -->
+## PHY 108-IMG 20230905 WA0035
+
+> Source: `PHY 108-IMG 20230905 WA0035.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+BASIC SCIENCES UNTI{
+FAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT
+SECOND SEMESTER EXAMINATION: 20172018 ACADEMIC SESSION
+(COURSE CODE AND TITLE: PRY108 (PHYSICS PRACTICAL) TIME: 2 HRS
+INSTRUCTIONS: ANSWER ALL THE QUESTIONS.
+1 Give the symbel and the function of the following electical component
+Component Symbol Funci
+Amimcier
+1 ¥
+. Sheas,
+B i he cie
+| s
+
+---
+
+<!-- 100-level/2-second-semester/PHY 108 - Physics Practical II/Past Questions/PHY 108-QUESTIONS.md -->
+## PHY 108-QUESTIONS
+
+> Source: `PHY 108-QUESTIONS.jpg` · 1 page · text 0 · OCR 1
+
+
+## Page 1
+
+i B g -
+lew. Insart’ Format 20 Table  Window iy
+\ |  BCI
+A Q8 S & = e e
+Home [T NRS Phy 108 test
+L W_Design Layout _ Refershces Mailings  Review  View  Acrobar >
+ijt\esNewR N | TS | 7 -k S T = -
+e o Blis e s D e e poseecodee | mthccode || AaBbecD pssbecoas AaBb( ssusceouer assecomee S
+= s = g B T (R Tie Bblte  sumeensh. s
+3 Office Update To 8P up to date with seciirity Updates, fixes and improvements, choose Check — "
+iy verments, choose Chack for Updates o
+Checkf
+e [one
+BASIC SCIENCES UNIT
+PAMO UNIVERSITY OF MEDICAL SCIENCES PORT HARCOURT
+.\I‘.‘(‘O’\'D.\I‘I'\HCSTH Ct INUOS SSESSMENT: /21 > ) 2SS v
+COURSE CODE AND TITLE: TIME: Pry105 (Physics Practical I1): i:f mgm HUOS ASSESSMENT. 2018 S ADEMIC SESSION
+y a ): 30 Mins INSTRUCTION: SHADE THE CORRECT ANSWER ON THE QUESTION PAPER
+NAME%—‘——“WHTN(L.......A. e NDERT
+‘©/measure the current in a circuit, ammeter is always connected in: A) Parallel B) Series C) Somdiimes parallel sometimes series D) Neither series nor paralle]
+1'7-@
+2. The electrical component shown below is used for measuring A mmnmm B. Energy  C. Resistance D, Current
+3The clectrical component shown below is A Rheostat B. Resistor C. Potentiometer D, Ammeter
+4. An accurate measurement of emf of a cell is made by A) A voltmeter B) An ammeter C) A potentiometer D) All of them ,
+> A sheostat can be used 5 a A) Variable resistor B) Potential divider C) Both a and b D) None 3
+5. Ohmic components have a ... V- curve:A), linear B).Parabolic C). Non-lincar (D).sine
+7- What is the refractive index of a glass block if the angle of incidence and refraction are 409 and 26° respectively? A. 147 B.24 €05 D 12
+8 The dispersion can be noticed by passing a white light through A) glase. B) mic ©) water (D) prism m
+2 According to Snell's law in optics, ifa ray travels from dense medin to rarer media, what would be its direction w.r. the normal? A. Towirds B. Away C. Across D, Beside 10
+Snell’s Law describes: (A) interfercnce B) Mignification (C) Reflection (D) Refraction o
+A student traces the path of a ray of light passing through a rectangular gl ‘slab
+T~ <
+- measuring incidenc tion the protractor in the manner as shown in figure: (A) i (B) ii (C)fii (D) None : .
+‘{;: Lm"‘i‘."‘.ﬁ“f&"‘l‘fﬁ“&;ﬁlﬂf‘i?;i!ﬁ‘in.f e P et brdge IF the bolance poit is at 55 cm, theratio] R s (A) 4 (B) S/4.(C) 911 (D) 119
+A c i ch other. A voltmeter connected in parallel to resistor R2 measures voltage 06 V. What is the current throug h the battery?
+13 Three resistors: R = 5 Q.2 =3 0, and R3 ~ 4.0 are connccted in serics to eac 474 e i s e o e i () e e
+‘Ac‘ ).:fww‘“ ©: l‘,*‘ @64 - : - 15 L augle of devintion through o prism of angle 60%is 40 |
+‘angle af incidonce (being 6qual 10 angle entergence) would bes (A) S0° () 60° (C) 40° (D) Nono ofithese |
+]
+= m— —— —
+W T T e — I
+
+---
+
+<!-- 100-level/2-second-semester/PHY 108 - Physics Practical II/Past Questions/PHY 108.md -->
+## BASIC SCIENCES UNIT PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT. SECOND SEMESTER ,2nd CONTINUOUS ASSESSMENT: 2021/2022 ACADEMIC SESSIONS. COURSE CODE AND COURSE TITLE: PHY108 (PRACTICAL PHYSICS II) TIME: 30 MINUTES NAME---------------------------------------------MAT NO................................................DEPT
+
+> Source: `PHY 108.docx` · 2 sections · text 2 · OCR 0
+
+
+## Section 1
+
+BASIC SCIENCES UNIT PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT. SECOND SEMESTER ,2nd CONTINUOUS ASSESSMENT: 2021/2022 ACADEMIC SESSIONS. COURSE CODE AND COURSE TITLE: PHY108 (PRACTICAL PHYSICS II) TIME: 30 MINUTES NAME---------------------------------------------MAT NO................................................DEPT
+INSTRUCTION: CIRCLE OR SHADE THE CORRECT ANSWER
+1 When a ray of light is incident normally, then the angle of incident is A. 90O B. 0 O C 45O D None
+2 In the experiment to trace the path of a ray of light through a rectangular glass slab using pins P1, P2, P3 and P4, four students did the following: A. Looked at heads of P1 and P2, while placing P3, and heads of P1, P2 and P3 while placing P4 B. Looked at feet of P1, P2 while placing P3 and feet of P1, P2 and P3 while placing P4 . C. Looked at heads of P1 and P2, while placing P3 and feet of all the pins while placing P4. D. Looked at feet of P1 and P2 while placing P3 and heads of all the pins while placing P4. The correct procedure is that of student. (A) A (B) B (C) C (D) D.
+3, In these diagrams, the angle of refraction r is correctly marked in which diagram? A I B II C) III D IV
+4. A student traces the path of a ray of light passing through a rectangular glass slab. For measuring the angle of incidence, he must position the protractor in the manner shown in the figure: ANS: B
+5. A ray of light that enters the prism from a rarer medium, while entering the prism, at the point of incidence it will A go straight through the prism B bend towards the normal C bend away from the normal D none of these.
+6. The angle formed when the incident ray and the emergent ray produced backwards in prism is called A. Angle of incidence B, Angle of refraction C. Angle of deviation D. Angle of emergence.
+7. Which of the following figures shows the correct path of a ray of light travelling from air into a prism? ANS: D
+8. The current flowing through a resistor connected in an electric circuit and potential difference developed across its ends is shown in the diagram. Find the value of the resistance of the resistor? ANS: C
+9. To verify Ohm’s law the given circuit diagram was drawn by a student. What does X, Y and Z in the circuit stand for respectively? A Ammeter, Voltmeter and Resistance B Voltmeter, Ammeter and Resistance C Ammeter, Voltmeter and Rheostat
+
+## Section 2
+
+D Voltmeter, Ammeter and Rheostat 10 A student wanted to make a battery of 6 V of cells with e.m.f 1.5 V each. The correct arrangement is? ANS: B
+11 In the circuit given below the voltmeter and ammeter readings are respectively? ANS: C
+12. The given graph, is plotted for V-I to verify Ohm’s law. The resistance of the conductor used in the experiment is: A 1 Ω B 1.5 Ω C 3 Ω D 2 Ω
+13. Metre bridge is based on the principle of A Maxwell’s Rule B Potentiometer C Kirchhoff's node Rule D. Wheatstone bridge
+14 In a Wheatstone bridge method, the bridge is said to be balanced, when the current through the galvanometer is A 1 A B 0 A C Maximum D Half of the maximum value
+15 In a meter bridge experiment, two resistor 2Ω and 3Ω occupy the left and right gaps respectively. Find the balance point from the left side of the bridge A. 20cm B. 40cm C 60cm D. 80cm
 
 ---
 

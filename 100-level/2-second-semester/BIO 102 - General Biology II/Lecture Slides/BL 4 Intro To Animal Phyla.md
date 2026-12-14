@@ -1,6 +1,6 @@
 # INTRODUCTION TO ANIMAL DIVERSITY Diversity has to do with the different variety or forms of animals in existence (smalle
 
-> Source: `BL 4 Intro To Animal Phyla.pptx` · 22 pages · text 22 · OCR 0
+> Source: `.BL 4 Intro To Animal Phyla.pptx` · 22 pages · text 22 · OCR 0
 
 
 ## Page 1
@@ -56,7 +56,7 @@ In most cases tissue are organized into organ systems
 ## Page 6
 
 This means that their distribution of body parts is balanced along an axis.
-Additional characteristics include the number of tissue layers formed during development the presence or absence of an internal body cavity,
+Additional characteristics include the number of tissue layers formed during development, the presence or absence of an internal body cavity,
 and other features of embryological development, such as the origin of the mouth and anus.
 Animals are primarily classified according to morphological and developmental characteristics, such as a body plan.
 One of the most prominent features of the body plan of true animals is that they are morphologically symmetrical.
@@ -110,6 +110,7 @@ Evolution of Body cavity
 Third key evolution in the animal body plan
 Efficient organ system was not done until cavities emerged
 Cavities are for supporting organs, distributing materials and fostering complex interactions
+Cavities are fluid-filled spaces that protects and house the internal organs.
 The presence of the cavity allows digestive tracts to be larger and longer
 Longer passage allows for storage of undigested food, longer exposure to enzymes for complete digestion
 
@@ -118,6 +119,7 @@ Longer passage allows for storage of undigested food, longer exposure to enzymes
 Such arrangement allows the animal to eat well and then hide during the digestive period limiting exposure
 Flexible tube within digestive arrangement enabling freedom of movement
 Body cavities also provide good space for the gonads to expand enabling accumulation of many egg and sperm cells
+Gonads are responsible for producing gametes (egg and sperm) and sex hormones.
 Such storage capacity enable diverse modification of breeding styles among phyla
 Large number of gametes can be stored and released when conditions are favourable
 
