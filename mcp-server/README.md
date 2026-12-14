@@ -5,7 +5,7 @@ colorFrom: blue
 colorTo: green
 sdk: gradio
 python_version: '3.12'
-app_file: server.py
+app_file: app.py
 pinned: false
 ---
 
@@ -55,7 +55,8 @@ same `https://…/mcp` URL.
    ```bash
    git clone https://huggingface.co/spaces/<username>/<space-name>
    cp -r mcp-server/* <space-name>/
-   cd <space-name> && git add -A && git commit -m "AI MCP server" && git push
+   cd <space-name> && cp server.py app.py && rm server.py  # HF scans app.py
+   git add -A && git commit -m "AI MCP server" && git push
    ```
 
    (Password prompt = an access token from *Settings → Access Tokens*.)

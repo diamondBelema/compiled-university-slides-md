@@ -29,14 +29,27 @@ from starlette.responses import JSONResponse
 
 try:
     import spaces
+except Exception:  # `spaces` only exists on HF Spaces; identity fallback locally
+    class _FakeSpaces:
+        @staticmethod
+        def GPU(fn):
+            return fn
 
-    @spaces.GPU
-    def _gpu_warmup():
-        """Never called. HF free-tier (ZeroGPU) Spaces must declare a
-        @spaces.GPU function at startup or the runtime kills the app."""
-        return None
-except Exception:
-    pass
+    spaces = _FakeSpaces()
+
+
+@spaces.GPU
+def _gpu_warmup():
+    """HF free-tier (ZeroGPU) Spaces must declare a @spaces.GPU function
+    at startup or the runtime kills the app. Called once on HF only."""
+    return None
+
+
+if os.environ.get("HF_SPACE_HOST") or os.environ.get("SPACE_HOST"):
+    try:
+        _gpu_warmup()
+    except Exception as e:
+        print(f"GPU warmup skipped: {e}", flush=True)
 
 REPO_TARBALL = os.environ.get(
     "CORPUS_TARBALL_URL",
