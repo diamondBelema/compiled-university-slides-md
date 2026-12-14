@@ -1,6 +1,6 @@
 # Manifest
 
-308 lecture documents across 6 courses: text-only, page-aligned to the sources.
+309 lecture documents across 6 courses: text-only, page-aligned to the sources.
 
 ## How an agent should use this
 
@@ -36,20 +36,21 @@
 
 | Course | Files | Pages | ~Tokens |
 |---|---:|---:|---:|
-| Anatomy | 122 | 6,767 | 605,689 |
+| Anatomy | 123 | 6,770 | 608,774 |
 | Biochemistry | 57 | 2,425 | 287,451 |
 | Community Medicine | 19 | 677 | 81,723 |
 | Exam Questions | 43 | 321 | 95,616 |
 | Misc | 2 | 67 | 5,896 |
 | Physiology | 65 | 2,186 | 288,542 |
-| **All** | **308** | **12,443** | **1,364,917** |
+| **All** | **309** | **12,446** | **1,368,002** |
 
-## Anatomy (122 files)
+## Anatomy (123 files)
 
 | Path | Area | Region / Topic | Level | Sem | Pages | ~Tokens | OCR conf | Topics |
 |---|---|---|---:|---:|---:|---:|---:|---|
 | `anatomy/ABSORPTION IN THE SMALL INTESTINE.md` |  |  | 300 |  | 11 | 1,076 | — | abdomen, anatomy, digestive, gastrointestinal physiology |
 | `anatomy/Introduction of the small intestine.md` |  |  | 300 |  | 4 | 448 | — | abdomen, anatomy, digestive |
+| `anatomy/Kidney, Ureter and Suprarenal Glands (handwritten notes).md` |  |  |  |  | 3 | 3,085 | human | abdomen, anatomy, renal/urinary |
 | `anatomy/ANATOMY OF THE MANDIBULE.md` |  |  | 300 |  | 24 | 2,516 | — | anatomy |
 | `anatomy/CRANIAL FOSSA.md` |  | Head & Neck | 300 |  | 53 | 2,231 | — | anatomy, head & neck |
 | `anatomy/THE SKULL.md` |  | Head & Neck | 300 |  | 90 | 4,304 | — | anatomy, head & neck |

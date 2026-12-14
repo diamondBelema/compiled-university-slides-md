@@ -247,7 +247,8 @@ for path in sorted(glob.glob(os.path.join(ROOT, '**', '*.md'), recursive=True)):
         'tokens_est': round(chars / 4),
         'topics': topics(title, area if course == 'Anatomy' else None, region, course),
         'source_file': (os.path.relpath(src, ANAT_SRC if source_root == 'anatomy-needom-pdfs' else PHS_SRC) if src
-                        else ('DNA_RNA_by_DVC.docx' if 'dna' in name.lower()
+                        else ('Kidney and ureter note.pdf' if 'kidney' in name.lower()
+                              else 'DNA_RNA_by_DVC.docx' if 'dna' in name.lower()
                               else 'Biochemistry_Notes_Batch3.docx + Biochemistry_Notes_Final.docx'
                               if 'handwritten notes' in name.lower() else None)),
         'source_root': source_root or ('anatomy-handwritten' if 'handwritten notes' in name.lower() else None),

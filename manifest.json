@@ -1925,6 +1925,32 @@
   "verified_transcription": false
  },
  {
+  "path": "anatomy/Kidney, Ureter and Suprarenal Glands (handwritten notes).md",
+  "file": "Kidney, Ureter and Suprarenal Glands (handwritten notes).md",
+  "title": "Kidney, Ureter and Suprarenal Glands \u2014 handwritten notes",
+  "course": "Anatomy",
+  "area": "Anatomy",
+  "region": null,
+  "level": null,
+  "semester": null,
+  "course_code": null,
+  "pages": 3,
+  "text_pages": 3,
+  "ocr_pages": 0,
+  "tokens_est": 3085,
+  "topics": [
+   "abdomen",
+   "anatomy",
+   "renal/urinary"
+  ],
+  "source_file": "Kidney and ureter note.pdf",
+  "source_root": "anatomy-handwritten",
+  "split_part": null,
+  "ocr_confidence": null,
+  "low_confidence_pages": 0,
+  "verified_transcription": true
+ },
+ {
   "path": "anatomy/LIMBIC SYSTEM AND OLFACTORY.md",
   "file": "LIMBIC SYSTEM AND OLFACTORY.md",
   "title": "LIMBIC SYSTEM AND OLFACTORY",

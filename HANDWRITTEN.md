@@ -7,10 +7,9 @@ projected slides, so their text in the corpus would be noise. They are kept outs
 
 | Document | Pages | Why it is staged | Mean OCR confidence |
 |---|---:|---|---:|
-| Kidney and ureter note | 12 | Handwritten note | 35% |
 | Anatomy lecturer note | 14 | Handwritten/annotated note | 40% |
 
-Three documents have been transcribed by hand and are back in the corpus, marked
+Four documents have been transcribed by hand and are back in the corpus, marked
 `human-verified` in the manifest:
 
 - `anatomy/Cervical vertebrae.md`
@@ -18,6 +17,9 @@ Three documents have been transcribed by hand and are back in the corpus, marked
   (transcription of the Batch3 + Final scans, 19 sections, 2,678 words)
 - `biochemistry/nucliec-acid/DNA RNA conformations and modifications (handwritten notes).md`
   (transcription of the 48 photographed DNA/RNA slides, 48 pages, 3,597 words)
+- `anatomy/Kidney, Ureter and Suprarenal Glands (handwritten notes).md`
+  (transcription of the handwritten kidney/ureter note, 12 pages, 2,164 words;
+  split into 3 sections at the kidneys/ureter/suprarenal headings)
 
 Everything else that scored low (e.g. `Histology of Trachea and Lungs`, `PHALLUS ANATOMY`,
 `ANTERIOR TRIANGLE OF THE NECK`) was checked visually and is ordinary typed slides with large
