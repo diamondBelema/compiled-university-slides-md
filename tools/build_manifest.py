@@ -429,7 +429,8 @@ open(os.path.join(ROOT, 'llms.txt'), 'w').write(f"""# University Slides — Mark
 ## Notes
 - Images are intentionally omitted; this corpus is for AI context and retrieval.
 - OCR text may contain errors, especially on low-confidence pages; check `ocr_confidence`.
-- Handwritten notes are staged outside this repo for manual OCR.
+- Handwritten notes have been transcribed by hand and marked `human-verified` in the
+  manifest; only the source scans are staged outside this repo.
 - Slides are the lecturers' work. See NOTICE.md.
 """)
 
