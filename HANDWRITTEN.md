@@ -5,12 +5,14 @@ transcribed by hand and are back in the corpus (below). Their source scans remai
 the repo in `~/Documents/anatomy-handwritten/` (with page images in `scanned-pages/`) for
 provenance; nothing is currently staged awaiting transcription.
 
-Five documents have been transcribed by hand and are back in the corpus, marked
+These documents have been transcribed by hand and are back in the corpus, marked
 `human-verified` in the manifest:
 
 - `anatomy/Cervical vertebrae.md`
 - `biochemistry/amino-acid-chemistry/Amino acid and nitrogen metabolism (handwritten notes).md`
   (transcription of the Batch3 + Final scans, 19 sections, 2,678 words)
+- `biochemistry/amino-acid-chemistry/Nitrogen Metabolism and Amino Acid Biosynthesis (handwritten notes).md`
+  (fuller Batch 3 transcription, 9 sections, 1,681 words; complements the entry above)
 - `biochemistry/nucliec-acid/DNA RNA conformations and modifications (handwritten notes).md`
   (transcription of the 48 photographed DNA/RNA slides, 48 pages, 3,597 words)
 - `anatomy/Kidney, Ureter and Suprarenal Glands (handwritten notes).md`

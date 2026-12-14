@@ -1,6 +1,6 @@
 # Manifest
 
-310 lecture documents across 6 courses: text-only, page-aligned to the sources.
+311 lecture documents across 6 courses: text-only, page-aligned to the sources.
 
 ## How an agent should use this
 
@@ -37,12 +37,12 @@
 | Course | Files | Pages | ~Tokens |
 |---|---:|---:|---:|
 | Anatomy | 124 | 6,774 | 612,319 |
-| Biochemistry | 57 | 2,425 | 287,451 |
+| Biochemistry | 58 | 2,434 | 290,303 |
 | Community Medicine | 19 | 677 | 81,723 |
 | Exam Questions | 43 | 321 | 95,616 |
 | Misc | 2 | 67 | 5,896 |
 | Physiology | 65 | 2,186 | 288,542 |
-| **All** | **310** | **12,450** | **1,371,547** |
+| **All** | **311** | **12,459** | **1,374,399** |
 
 ## Anatomy (124 files)
 
@@ -173,7 +173,7 @@
 | `anatomy/The Auditory Pathway.md` | Neuroanatomy |  | 300 |  | 13 | 994 | 46% | neuroanatomy, special senses |
 | `anatomy/1 osteology of the skull.md` | Neuroanatomy | Head & Neck | 300 |  | 129 | 8,258 | 63% | head & neck, musculoskeletal, neuroanatomy |
 
-## Biochemistry (57 files)
+## Biochemistry (58 files)
 
 | Path | Area | Region / Topic | Level | Sem | Pages | ~Tokens | OCR conf | Topics |
 |---|---|---|---:|---:|---:|---:|---:|---|
@@ -208,6 +208,7 @@
 | `biochemistry/amino-acid-chemistry/BIOCHEMICAL BASIS OF INHERITED DISEASES AND MANAGEMENT BCH 228. 2022.md` |  | Amino Acid Chemistry | 200 |  | 60 | 5,973 | — | amino acids & proteins, molecular biology |
 | `biochemistry/amino-acid-chemistry/BCH 228 PUMS Inborn error of metab.md` |  | Amino Acid Chemistry | 200 |  | 49 | 3,023 | — | amino acids & proteins, molecular biology |
 | `biochemistry/amino-acid-chemistry/2. Inborn Errors of Metabolism.md` |  | Amino Acid Chemistry | 200 |  | 15 | 1,814 | — | amino acids & proteins, molecular biology |
+| `biochemistry/amino-acid-chemistry/Nitrogen Metabolism and Amino Acid Biosynthesis (handwritten notes).md` |  | Amino Acid Chemistry |  |  | 9 | 2,852 | human | amino acids & proteins |
 | `biochemistry/amino-acid-chemistry/PROTEIN STRUCTURE 1.md` |  | Amino Acid Chemistry | 200 |  | 22 | 1,226 | — | amino acids & proteins |
 | `biochemistry/bioenegertics/BCH 234.CCMAS PAMO 2026 Enzyme Assay in Clinical Medicine. June 2026..md` |  | Bioenegertics | 200 |  | 10 | 7,061 | — | amino acids & proteins |
 | `biochemistry/bioenegertics/BCH 234 mbbs.md` |  | Bioenegertics | 200 |  | 70 | 7,238 | — | general |
@@ -401,7 +402,7 @@ Canonical file first (most complete by page count).
   - `exam-questions/mb-300/1000307805.md` (60% vocabulary overlap)
   - `exam-questions/mb-300/IMG-20251123-WA0007.md` (60% vocabulary overlap)
 - **`exam-questions/mb-300/1000307823.md`**
-  - `exam-questions/mb-300/1000307802.md` (64% vocabulary overlap)
+  - `exam-questions/mb-300/1000307802.md` (63% vocabulary overlap)
 - **`exam-questions/mb-300/IMG-20251123-WA0006.md`**
   - `exam-questions/mb-300/1000307826.md` (51% vocabulary overlap)
 

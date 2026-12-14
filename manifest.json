@@ -3797,7 +3797,7 @@
   "topics": [
    "amino acids & proteins"
   ],
-  "source_file": "Biochemistry_Notes_Batch3.docx + Biochemistry_Notes_Final.docx",
+  "source_file": "Biochemistry_Notes_Batch3.docx",
   "source_root": "anatomy-handwritten",
   "split_part": null,
   "ocr_confidence": null,
@@ -3902,6 +3902,30 @@
   "ocr_confidence": null,
   "low_confidence_pages": 0,
   "verified_transcription": false
+ },
+ {
+  "path": "biochemistry/amino-acid-chemistry/Nitrogen Metabolism and Amino Acid Biosynthesis (handwritten notes).md",
+  "file": "Nitrogen Metabolism and Amino Acid Biosynthesis (handwritten notes).md",
+  "title": "Nitrogen Metabolism and Amino Acid Biosynthesis \u2014 handwritten notes",
+  "course": "Biochemistry",
+  "area": "Biochemistry",
+  "region": "Amino Acid Chemistry",
+  "level": null,
+  "semester": null,
+  "course_code": null,
+  "pages": 9,
+  "text_pages": 9,
+  "ocr_pages": 0,
+  "tokens_est": 2852,
+  "topics": [
+   "amino acids & proteins"
+  ],
+  "source_file": "Biochemistry_Notes_Batch3.docx",
+  "source_root": "anatomy-handwritten",
+  "split_part": null,
+  "ocr_confidence": null,
+  "low_confidence_pages": 0,
+  "verified_transcription": true
  },
  {
   "path": "biochemistry/amino-acid-chemistry/PROTEIN STRUCTURE 1.md",
@@ -5207,7 +5231,7 @@
   "low_confidence_pages": 0,
   "verified_transcription": false,
   "near_duplicate_of": "exam-questions/mb-300/1000307823.md",
-  "similarity": 0.64
+  "similarity": 0.63
  },
  {
   "path": "exam-questions/mb-300/1000307805.md",

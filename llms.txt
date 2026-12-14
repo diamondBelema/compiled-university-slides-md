@@ -1,6 +1,6 @@
 # University Slides — Markdown Notes
 
-> Text-only Markdown notes from 310 lecture documents (12,450 slides/pages, about 1,371,547 tokens) covering anatomy, biochemistry and physiology at 200/300 level.
+> Text-only Markdown notes from 311 lecture documents (12,459 slides/pages, about 1,374,399 tokens) covering anatomy, biochemistry and physiology at 200/300 level.
 
 ## Start here
 - MANIFEST.md: every document with course, area, region, level, pages, OCR confidence and topics.

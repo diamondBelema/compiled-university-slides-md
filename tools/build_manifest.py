@@ -248,6 +248,7 @@ for path in sorted(glob.glob(os.path.join(ROOT, '**', '*.md'), recursive=True)):
         'topics': topics(title, area if course == 'Anatomy' else None, region, course),
         'source_file': (os.path.relpath(src, ANAT_SRC if source_root == 'anatomy-needom-pdfs' else PHS_SRC) if src
                         else ('Anatomy lecturer note.pdf' if 'surface anatomy of the neck' in name.lower()
+                              else 'Biochemistry_Notes_Batch3.docx' if 'nitrogen metabolism' in name.lower()
                               else 'Kidney and ureter note.pdf' if 'kidney' in name.lower()
                               else 'DNA_RNA_by_DVC.docx' if 'dna' in name.lower()
                               else 'Biochemistry_Notes_Batch3.docx + Biochemistry_Notes_Final.docx'
