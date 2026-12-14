@@ -1,4 +1,4 @@
-# GENE • Gene is the unit of heredity that is transferred from parent to offsprings and is still retained to determine the
+# GENE Lecure Notes Pdf Version
 
 > Source: `GENE Lecure Notes Pdf Version.pdf` · 23 pages · text 18 · OCR 5
 

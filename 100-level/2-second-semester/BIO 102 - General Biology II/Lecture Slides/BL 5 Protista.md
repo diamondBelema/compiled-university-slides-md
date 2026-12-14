@@ -1,4 +1,4 @@
-# PROTISTA BASIC CHARACTERISTICS They are very diverse group of organisms widely distributed
+# BL 5 Protista
 
 > Source: `BL 5 Protista.pptx` · 25 pages · text 25 · OCR 0
 

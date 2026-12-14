@@ -1,4 +1,4 @@
-# What type of nucleic acid can a virus contain? Answer: DNA or RNA
+# Q&A Virus
 
 > Source: `Q&A Virus.docx` · 2 sections · text 2 · OCR 0
 

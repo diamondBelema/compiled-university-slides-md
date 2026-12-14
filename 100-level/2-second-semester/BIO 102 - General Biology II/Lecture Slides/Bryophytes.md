@@ -1,4 +1,4 @@
-# BRYOPHYTES They are intermediate between higher algae and lower pteridophytes There are numerous species of bryophytes k
+# Bryophytes
 
 > Source: `Bryophytes.pptx` · 24 pages · text 24 · OCR 0
 

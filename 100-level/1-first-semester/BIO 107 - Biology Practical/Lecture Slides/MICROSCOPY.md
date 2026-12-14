@@ -1,4 +1,4 @@
-# Microscopy Objective: To learn the different parts of the microscope and how it works. Microscope
+# MICROSCOPY
 
 > Source: `MICROSCOPY.pptx` · 27 pages · text 27 · OCR 0
 

@@ -1,4 +1,4 @@
-# METABOLIC REGULATIONS Anthony Fidelis Uwah BSc MBBCh, MSc, PhD Associate Professor
+# Integration of Metabolism BCM 313
 
 > Source: `Integration of Metabolism BCM 313.pptx` · 66 pages · text 27 · OCR 39
 

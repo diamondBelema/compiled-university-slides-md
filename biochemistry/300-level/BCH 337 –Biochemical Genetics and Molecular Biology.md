@@ -1,4 +1,4 @@
-# BCH 337 –Biochemical Genetics and Molecular Biology-2C Gene cloning and the application of recombinant DNA technology in
+# BCH 337 –Biochemical Genetics and Molecular Biology
 
 > Source: `BCH 337 –Biochemical Genetics and Molecular Biology.pptx` · 61 pages · text 57 · OCR 4
 

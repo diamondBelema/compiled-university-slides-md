@@ -1,4 +1,4 @@
-# ■■ GENERAL CHEMISTRY CHM 101 & CHM 107 – Practical Chemistry PAMO University of Medical Sciences (PUMS)
+# CHM101 107 QA StudyGuide SamuelSunny
 
 > Source: `CHM101 107 QA StudyGuide SamuelSunny.pdf` · 22 pages · text 22 · OCR 0
 

@@ -1,4 +1,4 @@
-# PROF. S. I. JAJA Department of Physiology PAMO University of Medical Sciences
+# RESP Vb (Control; MBBS.)
 
 > Source: `RESP Vb (Control; MBBS.)_070021.pptx` · 30 pages · text 24 · OCR 6
 

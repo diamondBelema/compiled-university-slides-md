@@ -1,4 +1,4 @@
-# Water -Water accounts for about 70% of a cell′s weight, and most intracellular reactions occur in an aqueous environment
+# Water, hydrogen bonding
 
 > Source: `Water, hydrogen bonding.pptx` · 22 pages · text 18 · OCR 4
 

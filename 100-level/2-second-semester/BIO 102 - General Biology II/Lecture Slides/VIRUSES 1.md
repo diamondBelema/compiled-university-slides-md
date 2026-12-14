@@ -1,4 +1,4 @@
-# BIO 102 – GENERAL BIOLOGY II Learning outcomes List the characteristics, methods of identification and classification of
+# VIRUSES 1
 
 > Source: `VIRUSES 1.pptx` · 22 pages · text 22 · OCR 0
 

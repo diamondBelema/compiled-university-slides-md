@@ -1,4 +1,4 @@
-# Certainly! Here are 35 technical subjective and fill-in-the-blank questions that require short answers:
+# Questions On Protists
 
 > Source: `Questions On Protists.docx` · 2 sections · text 2 · OCR 0
 

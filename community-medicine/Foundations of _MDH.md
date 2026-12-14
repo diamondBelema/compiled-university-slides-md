@@ -1,4 +1,4 @@
-# Foundations of Multidisciplinary Healthcare Dr Vivian I. Ogbonna MBBS, MPH, FWACP, Ph.D.
+# Foundations of MDH
 
 > Source: `Foundations of _MDH.pptx` · 27 pages · text 27 · OCR 0
 

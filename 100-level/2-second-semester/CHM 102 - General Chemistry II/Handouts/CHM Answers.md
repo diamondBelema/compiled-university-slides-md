@@ -1,4 +1,4 @@
-# PAMO University of Medical Sciences CHM 102 & CHM 211 — Complete Exam Answers CHM 102 — TEST 1 (2020/2021 Session)
+# CHM Answers
 
 > Source: `CHM Answers.pdf` · 8 pages · text 8 · OCR 0
 

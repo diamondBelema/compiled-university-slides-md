@@ -1,4 +1,4 @@
-# PAMO UNIVERSITY OF MEDICAL SCIENCES COURSE TITLE: Metabolism of Nucleic Acids and Protein Synthesis COURSE CODE: BCH 331
+# BCH 331 Metabolism of Nucleic acid and Protein Synthesis PAMO 2026
 
 > Source: `BCH_331_Metabolism_of_Nucleic_acid_and_Protein_Synthesis_PAMO_2026.pptx` · 60 pages · text 60 · OCR 0
 

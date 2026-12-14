@@ -150,10 +150,40 @@ def infer_region(title):
     return None
 
 
+def file_title(md):
+    """Human-readable title derived from the filename."""
+    stem = strip_ext(md).lstrip('.')
+    stem = re.sub(r'\s*\(\d+\)\s*$', '', stem)
+    stem = re.sub(r'[\s_]\d{5,}$', '', stem)
+    stem = re.sub(r'[\s_]+$', '', stem).replace('_', ' ')
+    return re.sub(r'\s+', ' ', stem).strip(' -')
+
+
+def junk_title(t):
+    """True if an H1 looks like a first-slide text dump rather than a title."""
+    if not t:
+        return True
+    if len(t) > 75 or len(t.split()) > 9:
+        return True
+    if '——' in t or '——' in t:
+        return True
+    if any(0xE000 <= ord(c) <= 0xF8FF for c in t):
+        return True
+    if t[0] in '■●•▪·':
+        return True
+    if re.search(r'\b(Dr|Prof)\.\s+[A-Z]', t) and len(t) > 45:
+        return True
+    return False
+
+
 def read_md(md):
     t = open(md, encoding='utf-8', errors='replace').read()
     first = t.splitlines()[0] if t else ''
-    title = clean_title(first[2:].strip() if first.startswith('# ') else strip_ext(md))
+    h1 = clean_title(first[2:].strip()) if first.startswith('# ') else ''
+    h1 = re.sub(r'^[\uE000-\uF8FF■●•▪·\s]+', '', h1)
+    ft = file_title(md)
+    numeric_file = bool(re.fullmatch(r'[\d\s\-]+', ft))
+    title = ft if (junk_title(h1) and ft and not numeric_file) else (h1 or ft)
     verified = 'human-verified' in t[:800]
     m = re.search(r'·\s*(\d+)\s+(?:pages?|sections?)\s+·\s*text (\d+)\s+·\s*OCR (\d+)', t)
     pages, textp, ocrp = (int(m.group(1)), int(m.group(2)), int(m.group(3))) if m else (0, 0, 0)
@@ -241,6 +271,14 @@ for path in sorted(glob.glob(os.path.join(ROOT, '**', '*.md'), recursive=True)):
     if course == '100 Level':
         course_code = rel.split(os.sep)[2].split(' - ')[0].replace('-', ' ').upper()
 
+    _bits = [course]
+    for _b in (area, region):
+        if _b and _b not in _bits:
+            _bits.append(_b)
+    if course == '100 Level' and course_code and course_code not in _bits:
+        _bits.append(course_code)
+    topic_path = ' > '.join(_bits)
+
     entries.append({
         'path': rel.replace(os.sep, '/'),
         'file': name,
@@ -257,6 +295,7 @@ for path in sorted(glob.glob(os.path.join(ROOT, '**', '*.md'), recursive=True)):
         'chars': chars,
         'tokens_est': round(chars / 4),
         'topics': topics(title, area if course == 'Anatomy' else None, region, course),
+        'topic_path': topic_path,
         'source_file': (os.path.relpath(src, {'anatomy-needom-pdfs': ANAT_SRC, 'Slidraa/100 Level': SLIDES_SRC}.get(source_root, PHS_SRC)) if src
                         else ('Anatomy lecturer note.pdf' if 'surface anatomy of the neck' in name.lower()
                               else 'Biochemistry_Notes_Batch3.docx' if 'nitrogen metabolism' in name.lower()

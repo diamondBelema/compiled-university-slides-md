@@ -1,4 +1,4 @@
-# BRYOPHYTES They are intermediate between higher algae and lower pteridophytes with many known species eg. mosses, liverw
+# BL 7 Bryophytes
 
 > Source: `BL 7 Bryophytes.pptx` · 27 pages · text 27 · OCR 0
 

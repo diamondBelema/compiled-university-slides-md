@@ -1,4 +1,4 @@
-# HISTORY OF MEDICINE — MED 111 | PAMO University of Medical Sciences HISTORY OF MEDICINE MED 111 — Complete Historical Da
+# MED111 Historical Dates Samuel Sunny
 
 > Source: `MED111 Historical Dates Samuel Sunny.pdf` · 12 pages · text 12 · OCR 0
 

@@ -1,4 +1,4 @@
-# Spermatophytes – The Seed Plants COURSE CODE: BIO 102 COURSE TITLE: GENERAL BIOLOGY II
+# Spermatophytes Presentation B10 102
 
 > Source: `Spermatophytes Presentation B10 102.pptx` · 12 pages · text 12 · OCR 0
 

@@ -1,4 +1,4 @@
-# uler|ecag Leqm.'aq_ Qudeorres ; ?J*}Be er\c] af Hd. couvae _S'bh‘-erv‘:s S\"Ot:;lcl be
+# COS 101 Slides
 
 > Source: `COS 101 Slides.pdf` · 44 pages · text 43 · OCR 1
 

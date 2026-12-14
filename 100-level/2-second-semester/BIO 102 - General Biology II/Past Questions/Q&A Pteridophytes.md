@@ -1,4 +1,4 @@
-# Which part of Nephrolepis contains the sporangium, and what does it produce?
+# Q&A Pteridophytes
 
 > Source: `Q&A Pteridophytes.docx` · 7 sections · text 7 · OCR 0
 

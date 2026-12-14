@@ -1,4 +1,4 @@
-#  Describe the symbiotic relationship in lichens.
+# Describe the symbiotic relationship in lichens.
 
 > Source: `Q&A Fungi.docx` · 18 sections · text 18 · OCR 0
 

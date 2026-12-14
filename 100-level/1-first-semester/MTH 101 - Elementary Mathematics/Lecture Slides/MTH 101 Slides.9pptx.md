@@ -1,4 +1,4 @@
-# PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT Course Code: MTH 101 Course Title: Elementary Mathematics l
+# MTH 101 Slides.9pptx
 
 > Source: `MTH 101 Slides.9pptx.pptx` · 46 pages · text 46 · OCR 0
 

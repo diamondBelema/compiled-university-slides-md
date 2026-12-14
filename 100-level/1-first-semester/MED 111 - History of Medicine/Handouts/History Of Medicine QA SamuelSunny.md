@@ -1,4 +1,4 @@
-# HISTORY OF MEDICINE MED 111 — Complete Q&A; Study Guide Organized from Beginning to End of Course Slides
+# History Of Medicine QA SamuelSunny
 
 > Source: `History Of Medicine QA SamuelSunny.pdf` · 31 pages · text 31 · OCR 0
 

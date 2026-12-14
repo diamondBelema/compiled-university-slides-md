@@ -1,4 +1,4 @@
-# PTERIDOPHYTES Sporophyte stage is more conspicuous than the gametophyte stage in the life cycle of pteridophytes There i
+# BL 8 PTERIDOPHYTES 1
 
 > Source: `BL 8 PTERIDOPHYTES 1.pptx` · 20 pages · text 20 · OCR 0
 

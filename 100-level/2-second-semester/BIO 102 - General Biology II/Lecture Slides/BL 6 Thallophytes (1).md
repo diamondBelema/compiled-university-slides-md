@@ -1,4 +1,4 @@
-# DIVERSITY OF ORGANISMS IN PLANTS \Plants are all living things that are not animals growing in a place and capable of ab
+# BL 6 Thallophytes
 
 > Source: `BL 6 Thallophytes (1).pptx` · 37 pages · text 37 · OCR 0
 

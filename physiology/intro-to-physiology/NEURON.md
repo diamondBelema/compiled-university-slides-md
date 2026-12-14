@@ -1,4 +1,4 @@
-# Neuron • The neuron is a nerve cell. It is the functional unit of the nervous system.
+# NEURON
 
 > Source: `NEURON.ppt` · 32 pages · text 28 · OCR 4
 

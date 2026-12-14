@@ -1,4 +1,4 @@
-# MLS 222: INTRODUCTION TO MEDICAL LABORATORY SCIENCES (3 credit units)
+# INTRODUCTION TO MLS 212 NEW
 
 > Source: `INTRODUCTION TO MLS 212 NEW                                                                       .pptx` · 63 pages · text 63 · OCR 0
 

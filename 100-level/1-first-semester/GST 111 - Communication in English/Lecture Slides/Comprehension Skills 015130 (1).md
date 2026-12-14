@@ -1,4 +1,4 @@
-# COMPREHENSION SKILLS What is the best way to process information?
+# Comprehension Skills
 
 > Source: `Comprehension Skills 015130 (1).pptx` · 22 pages · text 22 · OCR 0
 

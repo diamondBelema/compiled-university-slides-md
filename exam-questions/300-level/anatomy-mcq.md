@@ -1,4 +1,4 @@
-# ANATOMY General Questions 1. Which is an example of hyaline cartilage
+# anatomy-mcq
 
 > Source: `anatomy-mcq.pdf` · 63 pages · text 63 · OCR 0
 

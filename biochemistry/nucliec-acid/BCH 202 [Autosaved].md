@@ -1,4 +1,4 @@
-# STRUCTURE OF DNA and RNA By Dr. Beauty Nwakaku
+# BCH 202 [Autosaved]
 
 > Source: `BCH 202 [Autosaved].pptx` · 34 pages · text 5 · OCR 29
 

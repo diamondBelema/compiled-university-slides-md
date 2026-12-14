@@ -1,4 +1,4 @@
-# AUTONOMIC DSYFUNCTIONS DYSFUNCTIONS Following are the two fundamental types of lesion of autonomic nervous system
+# AUTONOMIC DYSFUNCTION
 
 > Source: `AUTONOMIC DYSFUNCTION.pptx` · 12 pages · text 12 · OCR 0
 

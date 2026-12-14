@@ -1,4 +1,4 @@
-# POST FERTILIZATION IN PLANTS The zygote forms from the fertilization of the egg cell with one male nucleus Fusion of the
+# BL 10 Germination
 
 > Source: `BL 10 Germination(1).pptx` · 30 pages · text 30 · OCR 0
 

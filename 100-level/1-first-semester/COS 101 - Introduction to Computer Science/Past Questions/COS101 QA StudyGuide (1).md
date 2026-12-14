@@ -1,4 +1,4 @@
-# COS 101 Introduction to Computer Science COMPREHENSIVE Q&A STUDY GUIDE
+# COS101 QA StudyGuide
 
 > Source: `COS101 QA StudyGuide (1).pdf` · 32 pages · text 32 · OCR 0
 

@@ -1,4 +1,4 @@
-# Plant Biology Masterclass Thallophytes · Bryophytes · Pteridophytes · Spermatophytes · Viruses
+# PlantBiology Masterclass
 
 > Source: `PlantBiology Masterclass.pptx` · 50 pages · text 50 · OCR 0
 

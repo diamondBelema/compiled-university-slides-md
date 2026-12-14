@@ -1,4 +1,4 @@
-# PHYLUM CHORDATA (CHORDATES) Chordates are deuterostome coelomates characterized by notochord, jointed appendages and seg
+# BL9 Chordate Fish Amphibians
 
 > Source: `BL9 Chordate Fish Amphibians.pptx` · 21 pages · text 21 · OCR 0
 

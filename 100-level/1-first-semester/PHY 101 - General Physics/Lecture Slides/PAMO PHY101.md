@@ -1,4 +1,4 @@
-# PHYSICS COURSE TITLE: GENERAL PHYSICS 1 (Mechanics) COURSE CODE: PHY 101
+# PAMO PHY101
 
 > Source: `PAMO PHY101.pptx` · 397 pages · text 397 · OCR 0
 

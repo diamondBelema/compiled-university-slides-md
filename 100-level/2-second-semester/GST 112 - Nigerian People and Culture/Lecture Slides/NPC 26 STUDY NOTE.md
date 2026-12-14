@@ -1,4 +1,4 @@
-# PAMO UNIVERSITY OF MEDICAL SCIENCES NPC 101 Nigerian Peoples & Cultures
+# NPC 26 STUDY NOTE
 
 > Source: `NPC 26 STUDY NOTE.pdf` · 21 pages · text 21 · OCR 0
 

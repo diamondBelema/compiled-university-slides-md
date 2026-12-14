@@ -1,4 +1,4 @@
-# HISTORY OF MEDICINE MED 111 — Comprehensive Q&A Study Guide From the Beginning to the Dawn of Scientific Medicine
+# History Of Medicine QA Guide
 
 > Source: `History Of Medicine QA Guide.pdf` · 32 pages · text 32 · OCR 0
 

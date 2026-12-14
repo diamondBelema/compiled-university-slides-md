@@ -1,4 +1,4 @@
-# ■ FUNGI BIO 102 · Complete Study Guide PAMO University of Medical Sciences
+# FUNGI BIO102 StudyGuide
 
 > Source: `FUNGI BIO102 StudyGuide.pdf` · 18 pages · text 18 · OCR 0
 

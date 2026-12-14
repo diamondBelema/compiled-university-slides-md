@@ -1,4 +1,4 @@
-# Characteristics of living things LEARNING OUTCOMES Students should be able to
+# 3 Xtics Of Living Things
 
 > Source: `3 Xtics Of Living Things.pptx` · 39 pages · text 39 · OCR 0
 

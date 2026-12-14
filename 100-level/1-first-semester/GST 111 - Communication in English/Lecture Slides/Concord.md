@@ -1,4 +1,4 @@
-# Concord Generally, concord refers to the agreement that exists between various elements of a sentence with respect to nu
+# Concord
 
 > Source: `Concord.pptx` · 43 pages · text 43 · OCR 0
 

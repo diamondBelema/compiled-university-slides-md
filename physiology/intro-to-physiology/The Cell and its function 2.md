@@ -1,4 +1,4 @@
-# INTRODUCTION TO PHYSIOLOGY /THE CELL AND ITS FUNCTION PHS 215 BY MISS JOY AMADI
+# The Cell and its function 2
 
 > Source: `The Cell and its function 2.pptx` · 56 pages · text 48 · OCR 8
 

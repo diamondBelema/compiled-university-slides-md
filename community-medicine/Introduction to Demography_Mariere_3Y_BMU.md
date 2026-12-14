@@ -1,4 +1,4 @@
-# INTRODUCTION TO DEMOGRAPHY Dr.UlunmaI.Mariere ConsultantPublicHealthPhysician
+# Introduction to Demography Mariere 3Y BMU
 
 > Source: `Introduction to Demography_Mariere_3Y_BMU.pdf` · 65 pages · text 61 · OCR 4
 

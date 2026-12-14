@@ -1,4 +1,4 @@
-# INTRODUCTION TO ANIMAL DIVERSITY Diversity has to do with the different variety or forms of animals in existence (smalle
+# BL 4 Intro To Animal Phyla
 
 > Source: `.BL 4 Intro To Animal Phyla.pptx` · 22 pages · text 22 · OCR 0
 

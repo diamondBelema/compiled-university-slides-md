@@ -1,4 +1,4 @@
-# Which social science examines human behavior, social life, and interactions within a group setting?
+# Q&A Med
 
 > Source: `Q&A Med.docx` · 12 sections · text 12 · OCR 0
 

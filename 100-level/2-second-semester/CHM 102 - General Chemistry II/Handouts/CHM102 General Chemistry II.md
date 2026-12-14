@@ -1,4 +1,4 @@
-# CHM 102 · General Chemistry II General Chemistry II Organic Chemistry, Carbon Chemistry & Group II Elements
+# CHM102 General Chemistry II
 
 > Source: `CHM102 General Chemistry II.pptx` · 30 pages · text 30 · OCR 0
 

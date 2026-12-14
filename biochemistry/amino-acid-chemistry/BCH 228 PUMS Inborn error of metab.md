@@ -1,4 +1,4 @@
-# INBORN ERROR OF METABOLISM BCH 228 ANTHONY FIDEL UWAH MBBCh, PhD
+# BCH 228 PUMS Inborn error of metab
 
 > Source: `BCH 228 PUMS Inborn error of metab.pptx` · 49 pages · text 6 · OCR 43
 

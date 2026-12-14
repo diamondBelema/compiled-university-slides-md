@@ -1,4 +1,4 @@
-# (1) PULMONARY CIRCULATION(2) VENTILATION-PERFUSION RATIOPROF SMITH I. JAJADepartment of PhysiologyFaculty of Basic Medic
+# Ventilation - Perfussion Ratio
 
 > Source: `Ventilation - Perfussion Ratio.pptx` · 16 pages · text 15 · OCR 1
 

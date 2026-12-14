@@ -1,4 +1,4 @@
-# 1. What is a library [ it is a building or space where collections of books and print materials are kept to be accessed 
+# LSI Practice Questions
 
 > Source: `LSI Practice Questions.pdf` · 3 pages · text 3 · OCR 0
 

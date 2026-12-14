@@ -1,4 +1,4 @@
-# Patient safety and quality improvement Multidisciplinary Healthcare — MDH 301 GROUP 9
+# Group 9
 
 > Source: `Group 9.pptx` · 38 pages · text 35 · OCR 3
 

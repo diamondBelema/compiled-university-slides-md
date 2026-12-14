@@ -1,4 +1,4 @@
-# PAMO UNIVERSITY OF MEDICAL SCIENCES COURSE TITLE: LIPID METABOLISM COURSE CODE: BCH 239
+# BCH 239 Lipid Metabolism PAMO new
 
 > Source: `BCH 239 Lipid Metabolism PAMO new.pptx` · 101 pages · text 31 · OCR 70
 

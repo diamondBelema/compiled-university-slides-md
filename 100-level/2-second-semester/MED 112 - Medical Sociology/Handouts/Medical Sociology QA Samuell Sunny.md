@@ -1,4 +1,4 @@
-# MEDICAL SOCIOLOGY MED 112 — E-Learning Study Guide Questions · Answers · Explanations
+# Medical Sociology QA Samuell Sunny
 
 > Source: `Medical Sociology QA Samuell Sunny.pdf` · 15 pages · text 15 · OCR 0
 

@@ -1,4 +1,4 @@
-# Ciliophora (Ciliates) They are heterotrophic unicellular protists Most members have numerous cilia and vary in sizes, sh
+# BL 6 Ciliophora
 
 > Source: `BL 6 Ciliophora.pptx` · 19 pages · text 19 · OCR 0
 

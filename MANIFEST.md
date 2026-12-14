@@ -49,9 +49,11 @@
 
 | Path | Area | Region / Topic | Level | Sem | Pages | ~Tokens | OCR conf | Topics |
 |---|---|---|---:|---:|---:|---:|---:|---|
-| `100-level/1-first-semester/MED 111 - History of Medicine/Handouts/H Med Practice Questions.md` |  | First Semester | 100 | 1 | 5 | 2,904 | — | general |
-| `100-level/1-first-semester/LSI 109 - Use of Library/Past Questions/LSI Practice Questions.md` |  | First Semester | 100 | 1 | 3 | 1,656 | — | general |
-| `100-level/1-first-semester/CHM 101 - General Chemistry/Past Questions/Chem C.A 1 And 2 Questions.md` |  | First Semester | 100 | 1 | 1 | 146 | — | general |
+| `100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/1a Cell Struct And Fxn 1.md` |  | First Semester | 100 | 1 | 22 | 1,502 | — | general |
+| `100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/1c Cell Str And Fxn 1.md` |  | First Semester | 100 | 1 | 39 | 2,259 | — | general |
+| `100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/2 Cell Interations 1.md` |  | First Semester | 100 | 1 | 19 | 1,343 | — | general |
+| `100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/3 Xtics Of Living Things.md` |  | First Semester | 100 | 1 | 39 | 3,050 | — | general |
+| `100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/6 General Reproduction.md` |  | First Semester | 100 | 1 | 31 | 2,670 | — | reproductive |
 | `100-level/1-first-semester/PHY 101 - General Physics/Past Questions/Phy I0i Ca22.md` |  | First Semester | 100 | 1 | 2 | 823 | — | general |
 | `100-level/1-first-semester/BIO 101 - General Biology/Past Questions/BIO 101- 20201028 194108 Copy.md` |  | First Semester | 100 | 1 | 1 | 397 | — | general |
 | `100-level/1-first-semester/BIO 101 - General Biology/Past Questions/BIO 101- 20201028 194117 Copy.md` |  | First Semester | 100 | 1 | 1 | 466 | — | general |
@@ -61,29 +63,30 @@
 | `100-level/1-first-semester/BIO 101 - General Biology/Past Questions/BIO 101-20201028 194046 Copy.md` |  | First Semester | 100 | 1 | 1 | 474 | — | general |
 | `100-level/1-first-semester/BIO 101 - General Biology/Past Questions/BIO 101-20201028 194128 Copy.md` |  | First Semester | 100 | 1 | 1 | 413 | — | general |
 | `100-level/1-first-semester/BIO 107 - Biology Practical/Lecture Slides/BIOLOGICAL DRAWINGS 1.md` |  | First Semester | 100 | 1 | 23 | 2,135 | — | general |
+| `100-level/1-first-semester/BIO 101 - General Biology/Other Resources/Biology.md` |  | First Semester | 100 | 1 | 22 | 1,484 | — | general |
+| `100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/BL 3 HEREDITY AND EVOLUTION 091915.md` |  | First Semester | 100 | 1 | 41 | 2,851 | — | general |
+| `100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/BL 3a Cell.md` |  | First Semester | 100 | 1 | 20 | 1,338 | — | general |
 | `100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/BL 3b Cell Str And Fxn 2.md` |  | First Semester | 100 | 1 | 34 | 2,284 | — | general |
-| `100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/2 Cell Interations 1.md` |  | First Semester | 100 | 1 | 19 | 1,343 | — | general |
+| `100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/BL 3c Cell Str And Fxn 1.md` |  | First Semester | 100 | 1 | 39 | 2,259 | — | general ⧉ `100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/1c Cell Str And Fxn 1.md` |
 | `100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/BL 4 Cell Interations.md` |  | First Semester | 100 | 1 | 16 | 1,128 | — | general |
-| `100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/3 Xtics Of Living Things.md` |  | First Semester | 100 | 1 | 39 | 3,050 | — | general |
+| `100-level/1-first-semester/CHM 101 - General Chemistry/Past Questions/Chem C.A 1 And 2 Questions.md` |  | First Semester | 100 | 1 | 1 | 146 | — | general |
+| `100-level/1-first-semester/CHM 101 - General Chemistry/Past Questions/Chemistry QA SamuelSunny.md` |  | First Semester | 100 | 1 | 19 | 14,981 | — | general |
+| `100-level/1-first-semester/CHM 101 - General Chemistry/Past Questions/CHM101 107 QA StudyGuide SamuelSunny.md` |  | First Semester | 100 | 1 | 22 | 14,968 | — | general |
 | `100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/Chromosomes LN (1) Pdf Version 1.md` |  | First Semester | 100 | 1 | 23 | 1,878 | — | genetics |
 | `100-level/1-first-semester/GST 111 - Communication in English/Lecture Slides/Collocations.md` |  | First Semester | 100 | 1 | 9 | 541 | — | general |
 | `100-level/1-first-semester/GST 111 - Communication in English/Lecture Slides/Comprehension Skills 015130 (1).md` |  | First Semester | 100 | 1 | 22 | 2,822 | — | general |
 | `100-level/1-first-semester/GST 111 - Communication in English/Lecture Slides/Concord.md` |  | First Semester | 100 | 1 | 43 | 3,952 | — | general |
 | `100-level/1-first-semester/LSI 109 - Use of Library/Lecture Slides/Copyright And Its Implications.md` |  | First Semester | 100 | 1 | 28 | 2,383 | — | general |
 | `100-level/1-first-semester/COS 101 - Introduction to Computer Science/Handouts/COS 101 First 34 Pages Questions And Answers.md` |  | First Semester | 100 | 1 | 3 | 937 | — | general |
+| `100-level/1-first-semester/COS 101 - Introduction to Computer Science/Lecture Slides/COS 101 Slides.md` |  | First Semester | 100 | 1 | 44 | 20,704 | — | general |
 | `100-level/1-first-semester/COS 101 - Introduction to Computer Science/Past Questions/COS101 QA StudyGuide (1).md` |  | First Semester | 100 | 1 | 32 | 16,203 | — | general |
-| `100-level/1-first-semester/GST 111 - Communication in English/Lecture Slides/Sound Patterns In English Week One.md` |  | First Semester | 100 | 1 | 56 | 4,819 | — | general |
-| `100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/1c Cell Str And Fxn 1.md` |  | First Semester | 100 | 1 | 39 | 2,259 | — | general |
-| `100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/BL 3c Cell Str And Fxn 1.md` |  | First Semester | 100 | 1 | 39 | 2,259 | — | general ⧉ `100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/1c Cell Str And Fxn 1.md` |
 | `100-level/1-first-semester/GST 111 - Communication in English/Lecture Slides/English Word Classes WEEK 2A.md` |  | First Semester | 100 | 1 | 55 | 5,048 | — | general |
 | `100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/GENE Lecure Notes Pdf Version.md` |  | First Semester | 100 | 1 | 23 | 2,458 | — | general |
 | `100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/GENE QA SamuellSunny.md` |  | First Semester | 100 | 1 | 14 | 5,387 | — | general |
-| `100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/6 General Reproduction.md` |  | First Semester | 100 | 1 | 31 | 2,670 | — | reproductive |
-| `100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/BL 3 HEREDITY AND EVOLUTION 091915.md` |  | First Semester | 100 | 1 | 41 | 2,851 | — | general |
+| `100-level/1-first-semester/MED 111 - History of Medicine/Handouts/H Med Practice Questions.md` |  | First Semester | 100 | 1 | 5 | 2,904 | — | general |
 | `100-level/1-first-semester/MED 111 - History of Medicine/Lecture Slides/HISTORY OF MEDICINE (MED 111). Edited 1.md` |  | First Semester | 100 | 1 | 82 | 11,372 | — | general |
-| `100-level/1-first-semester/MED 111 - History of Medicine/Handouts/History Of Medicine QA SamuelSunny.md` |  | First Semester | 100 | 1 | 31 | 14,836 | — | general |
 | `100-level/1-first-semester/MED 111 - History of Medicine/Handouts/History Of Medicine QA Guide.md` |  | First Semester | 100 | 1 | 32 | 12,335 | — | general |
-| `100-level/1-first-semester/MED 111 - History of Medicine/Handouts/MED111 Historical Dates Samuel Sunny.md` |  | First Semester | 100 | 1 | 12 | 6,626 | — | general |
+| `100-level/1-first-semester/MED 111 - History of Medicine/Handouts/History Of Medicine QA SamuelSunny.md` |  | First Semester | 100 | 1 | 31 | 14,836 | — | general |
 | `100-level/1-first-semester/CHM 101 - General Chemistry/Past Questions/IMG 20201018 150925 258.md` |  | First Semester | 100 | 1 | 1 | 388 | — | general |
 | `100-level/1-first-semester/CHM 101 - General Chemistry/Past Questions/IMG 20210623 WA0005.md` |  | First Semester | 100 | 1 | 1 | 259 | — | general |
 | `100-level/1-first-semester/CHM 101 - General Chemistry/Past Questions/IMG 20210623 WA0006.md` |  | First Semester | 100 | 1 | 1 | 288 | — | general |
@@ -95,8 +98,10 @@
 | `100-level/1-first-semester/CHM 101 - General Chemistry/Past Questions/IMG 20210704 140706 0.md` |  | First Semester | 100 | 1 | 1 | 474 | human | general |
 | `100-level/1-first-semester/CHM 101 - General Chemistry/Past Questions/IMG 2436.md` |  | First Semester | 100 | 1 | 1 | 402 | — | general |
 | `100-level/1-first-semester/COS 101 - Introduction to Computer Science/Lecture Slides/1.CSC101 Course Pamo.md` |  | First Semester | 100 | 1 | 15 | 9,641 | — | general |
-| `100-level/1-first-semester/BIO 107 - Biology Practical/Lecture Slides/MICROSCOPY.md` |  | First Semester | 100 | 1 | 27 | 2,758 | — | general |
 | `100-level/1-first-semester/BIO 107 - Biology Practical/Lecture Slides/LAB HAZARD AND SAFETY.md` |  | First Semester | 100 | 1 | 28 | 4,487 | — | general |
+| `100-level/1-first-semester/LSI 109 - Use of Library/Past Questions/LSI Practice Questions.md` |  | First Semester | 100 | 1 | 3 | 1,656 | — | general |
+| `100-level/1-first-semester/MED 111 - History of Medicine/Handouts/MED111 Historical Dates Samuel Sunny.md` |  | First Semester | 100 | 1 | 12 | 6,626 | — | general |
+| `100-level/1-first-semester/BIO 107 - Biology Practical/Lecture Slides/MICROSCOPY.md` |  | First Semester | 100 | 1 | 27 | 2,758 | — | general |
 | `100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides 3(1).md` |  | First Semester | 100 | 1 | 42 | 702 | — | general ⧉ `100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides 5.md` |
 | `100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides 4.md` |  | First Semester | 100 | 1 | 41 | 670 | — | general ⧉ `100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides 5.md` |
 | `100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides 5.md` |  | First Semester | 100 | 1 | 75 | 1,062 | — | general |
@@ -104,18 +109,13 @@
 | `100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides.10pptx..md` |  | First Semester | 100 | 1 | 30 | 559 | — | general ⧉ `100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides 5.md` |
 | `100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides.6.md` |  | First Semester | 100 | 1 | 42 | 693 | — | general ⧉ `100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides 5.md` |
 | `100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides.9pptx.md` |  | First Semester | 100 | 1 | 46 | 753 | — | general ⧉ `100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides 5.md` |
-| `100-level/1-first-semester/PHY 101 - General Physics/Past Questions/PHY101 Solutions.md` |  | First Semester | 100 | 1 | 5 | 2,494 | — | general |
 | `100-level/1-first-semester/PHY 101 - General Physics/Lecture Slides/PAMO PHY101.md` |  | First Semester | 100 | 1 | 397 | 21,318 | — | general |
-| `100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/BL 3a Cell.md` |  | First Semester | 100 | 1 | 20 | 1,338 | — | general |
+| `100-level/1-first-semester/PHY 101 - General Physics/Past Questions/PHY101 Solutions.md` |  | First Semester | 100 | 1 | 5 | 2,494 | — | general |
+| `100-level/1-first-semester/GST 111 - Communication in English/Lecture Slides/Sound Patterns In English Week One.md` |  | First Semester | 100 | 1 | 56 | 4,819 | — | general |
 | `100-level/1-first-semester/GST 111 - Communication in English/Lecture Slides/The English Sentence (Types) Week Four 125524.md` |  | First Semester | 100 | 1 | 14 | 1,184 | — | general |
 | `100-level/1-first-semester/GST 111 - Communication in English/Lecture Slides/The English Sentence (Structure) Week 4 125528.md` |  | First Semester | 100 | 1 | 21 | 1,530 | — | general |
 | `100-level/1-first-semester/GST 111 - Communication in English/Lecture Slides/WORD CLASSES THE CLOSED CLASS 010813.md` |  | First Semester | 100 | 1 | 43 | 3,328 | — | general |
-| `100-level/1-first-semester/COS 101 - Introduction to Computer Science/Lecture Slides/COS 101 Slides.md` |  | First Semester | 100 | 1 | 44 | 20,704 | — | general |
 | `100-level/1-first-semester/LSI 109 - Use of Library/Past Questions/Use Of Library QA Samuel Sunny.md` |  | First Semester | 100 | 1 | 34 | 14,895 | — | general |
-| `100-level/1-first-semester/CHM 101 - General Chemistry/Past Questions/Chemistry QA SamuelSunny.md` |  | First Semester | 100 | 1 | 19 | 14,981 | — | general |
-| `100-level/1-first-semester/CHM 101 - General Chemistry/Past Questions/CHM101 107 QA StudyGuide SamuelSunny.md` |  | First Semester | 100 | 1 | 22 | 14,968 | — | general |
-| `100-level/1-first-semester/BIO 101 - General Biology/Other Resources/Biology.md` |  | First Semester | 100 | 1 | 22 | 1,484 | — | general ⧉ `100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/1a Cell Struct And Fxn 1.md` |
-| `100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/1a Cell Struct And Fxn 1.md` |  | First Semester | 100 | 1 | 22 | 1,502 | — | general |
 | `100-level/2-second-semester/CHM 102 - General Chemistry II/Lecture Slides/25 26 CHEM 102 COURSE OUTLINE.md` |  | Second Semester | 100 | 2 | 1 | 388 | — | general |
 | `100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/2nd Test-IMG 20211009 121211 5 (1).md` |  | Second Semester | 100 | 2 | 1 | 471 | — | general |
 | `100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/2nd Test-IMG 20211009 121223 8 (1).md` |  | Second Semester | 100 | 2 | 1 | 336 | — | general |
@@ -127,34 +127,45 @@
 | `100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/2nd Test-IMG 20211109 WA0083.md` |  | Second Semester | 100 | 2 | 1 | 338 | human | general |
 | `100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/2nd Test-IMG 20211109 WA0084.md` |  | Second Semester | 100 | 2 | 1 | 162 | — | general |
 | `100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/2nd Test-IMG 20211109 WA0085.md` |  | Second Semester | 100 | 2 | 1 | 366 | — | general |
-| `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL12 Aves.md` |  | Second Semester | 100 | 2 | 13 | 1,256 | — | general |
+| `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/Bacteria LN 2 (1).md` |  | Second Semester | 100 | 2 | 27 | 3,047 | — | general |
 | `100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102 CA 1.md` |  | Second Semester | 100 | 2 | 2 | 685 | — | general |
 | `100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/Phy02 Pamo Ca2 202.md` |  | Second Semester | 100 | 2 | 1 | 649 | — | general |
-| `100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102 CA 2 2022.md` |  | Second Semester | 100 | 2 | 1 | 636 | — | general |
-| `100-level/2-second-semester/PHY 108 - Physics Practical II/Past Questions/PHY 108.md` |  | Second Semester | 100 | 2 | 2 | 804 | — | general |
-| `100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102 CA 2.md` |  | Second Semester | 100 | 2 | 2 | 812 | — | general |
 | `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Lecture Slides/BASIC STRATEGIES OF COLONIAL DOMINATION.md` |  | Second Semester | 100 | 2 | 7 | 3,918 | — | general |
-| `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/VIRUSES 1.md` |  | Second Semester | 100 | 2 | 22 | 2,058 | — | general |
 | `100-level/2-second-semester/BIO 102 - General Biology II/Past Questions/Biology Exam. Subjectivedocx.md` |  | Second Semester | 100 | 2 | 12 | 9,181 | — | past questions |
 | `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/Bio 102 Updated.md` |  | Second Semester | 100 | 2 | 9 | 5,804 | — | general |
-| `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/Bryophytes.md` |  | Second Semester | 100 | 2 | 24 | 1,617 | — | general ⧉ `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 7 Bryophytes.md` |
-| `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 7 Bryophytes.md` |  | Second Semester | 100 | 2 | 27 | 1,622 | — | general |
-| `100-level/2-second-semester/BIO 102 - General Biology II/Past Questions/Questions On Protists.md` |  | Second Semester | 100 | 2 | 2 | 1,228 | — | general |
-| `100-level/2-second-semester/CHM 102 - General Chemistry II/Handouts/CHM102 General Chemistry II.md` |  | Second Semester | 100 | 2 | 30 | 3,697 | — | general |
-| `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 6 Ciliophora.md` |  | Second Semester | 100 | 2 | 19 | 2,207 | — | general |
-| `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL16 Circulatory System.md` |  | Second Semester | 100 | 2 | 29 | 1,504 | — | general |
-| `100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/PAMO ONLINE MEDICAL SOCIOLOGY 1ST CA YEAR 1 2ND SEMESTER.md` |  | Second Semester | 100 | 2 | 2 | 881 | — | general |
-| `100-level/2-second-semester/BIO 102 - General Biology II/Past Questions/Questions On Ciliphora.md` |  | Second Semester | 100 | 2 | 2 | 1,328 | — | general |
-| `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL14 Digestion And Absorbtion Mammals.md` |  | Second Semester | 100 | 2 | 29 | 1,868 | — | gastrointestinal physiology |
-| `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 6 Thallophytes (1).md` |  | Second Semester | 100 | 2 | 37 | 2,387 | — | general |
+| `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 10 Germination(1).md` |  | Second Semester | 100 | 2 | 30 | 2,556 | — | general |
+| `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 4 Intro To Animal Phyla.md` |  | Second Semester | 100 | 2 | 22 | 2,227 | — | general |
 | `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 4 Thallophytes (1).md` |  | Second Semester | 100 | 2 | 37 | 2,386 | — | general ⧉ `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 6 Thallophytes (1).md` |
+| `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 5 Plant Tissues.md` |  | Second Semester | 100 | 2 | 25 | 1,933 | — | general |
+| `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 5 Protista.md` |  | Second Semester | 100 | 2 | 25 | 2,137 | — | general |
+| `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 6 Ciliophora.md` |  | Second Semester | 100 | 2 | 19 | 2,207 | — | general |
+| `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 6 Thallophytes (1).md` |  | Second Semester | 100 | 2 | 37 | 2,387 | — | general |
 | `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 6 Thallophytes (1) 1749228695960.md` |  | Second Semester | 100 | 2 | 37 | 2,386 | — | general ⧉ `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 6 Thallophytes (1).md` |
+| `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 7 Bryophytes.md` |  | Second Semester | 100 | 2 | 27 | 1,622 | — | general |
+| `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 7 Eumatazoans.md` |  | Second Semester | 100 | 2 | 29 | 2,491 | — | general |
+| `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 8 Nematods Molluscs (1).md` |  | Second Semester | 100 | 2 | 29 | 1,871 | — | general |
+| `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 8 PTERIDOPHYTES 1.md` |  | Second Semester | 100 | 2 | 20 | 1,282 | — | general |
+| `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 9 Spermetophyte.md` |  | Second Semester | 100 | 2 | 22 | 1,113 | — | general |
+| `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 9 Spermetophyte 2.md` |  | Second Semester | 100 | 2 | 22 | 1,109 | — | general ⧉ `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 9 Spermetophyte.md` |
+| `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL10 Chordate Fish Amphibians.md` |  | Second Semester | 100 | 2 | 32 | 2,462 | — | general |
+| `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL11 Reptilia.md` |  | Second Semester | 100 | 2 | 15 | 1,650 | — | general |
+| `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL12 Annelids.md` |  | Second Semester | 100 | 2 | 21 | 2,064 | — | general |
+| `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL12 Aves.md` |  | Second Semester | 100 | 2 | 13 | 1,256 | — | general |
+| `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL14 Digestion And Absorbtion Mammals.md` |  | Second Semester | 100 | 2 | 29 | 1,868 | — | gastrointestinal physiology |
+| `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL15 Respiratory System.md` |  | Second Semester | 100 | 2 | 21 | 1,401 | — | respiratory, respiratory physiology |
+| `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL16 Circulatory System.md` |  | Second Semester | 100 | 2 | 29 | 1,504 | — | general |
+| `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL2 Ani Diver 1.md` |  | Second Semester | 100 | 2 | 26 | 1,998 | — | general |
 | `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL3 Diversity In Plants 1.md` |  | Second Semester | 100 | 2 | 36 | 2,390 | — | general ⧉ `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 6 Thallophytes (1).md` |
-| `100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/MEDICAL SOCIOLOGY 2025-26.md` |  | Second Semester | 100 | 2 | 69 | 7,063 | — | general ⧉ `100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/MEDICAL SOCIOLOGY 2020 E LEARNING.md` |
-| `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 7 Eumatazoans.md` |  | Second Semester | 100 | 2 | 29 | 2,491 | — | neuroanatomy |
-| `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/LN 3 FUNGI.md` |  | Second Semester | 100 | 2 | 39 | 3,527 | — | general |
+| `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL9 Chordate Fish Amphibians.md` |  | Second Semester | 100 | 2 | 21 | 1,808 | — | general ⧉ `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL10 Chordate Fish Amphibians.md` |
+| `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/Bryophytes.md` |  | Second Semester | 100 | 2 | 24 | 1,617 | — | general ⧉ `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 7 Bryophytes.md` |
 | `100-level/2-second-semester/CHM 102 - General Chemistry II/Lecture Slides/CHEM 102 MADE EASY.md` |  | Second Semester | 100 | 2 | 5 | 854 | — | general |
-| `100-level/2-second-semester/PHY 102 - General Physics II/Lecture Slides/Phy102.md` |  | Second Semester | 100 | 2 | 338 | 13,102 | — | general |
+| `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/Chisegum Owhoeli MTH 102 Slides.md` |  | Second Semester | 100 | 2 | 21 | 1,400 | — | general |
+| `100-level/2-second-semester/CHM 102 - General Chemistry II/Handouts/CHM Answers.md` |  | Second Semester | 100 | 2 | 8 | 2,896 | — | general |
+| `100-level/2-second-semester/CHM 102 - General Chemistry II/Handouts/CHM102 General Chemistry II.md` |  | Second Semester | 100 | 2 | 30 | 3,697 | — | general |
+| `100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/PAMO ONLINE MEDICAL SOCIOLOGY 1ST CA YEAR 1 2ND SEMESTER.md` |  | Second Semester | 100 | 2 | 2 | 881 | — | general |
+| `100-level/2-second-semester/BIO 102 - General Biology II/Past Questions/Q&A Fungi.md` |  | Second Semester | 100 | 2 | 18 | 13,190 | — | general |
+| `100-level/2-second-semester/BIO 102 - General Biology II/Past Questions/Questions On Ciliphora.md` |  | Second Semester | 100 | 2 | 2 | 1,328 | — | general |
+| `100-level/2-second-semester/BIO 102 - General Biology II/Handouts/FUNGI BIO102 StudyGuide.md` |  | Second Semester | 100 | 2 | 18 | 8,459 | — | general |
 | `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Past Questions/IMG 20200601 WA0024.md` |  | Second Semester | 100 | 2 | 1 | 413 | — | general |
 | `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0096.md` |  | Second Semester | 100 | 2 | 1 | 105 | — | general |
 | `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0097.md` |  | Second Semester | 100 | 2 | 1 | 82 | — | general |
@@ -203,31 +214,20 @@
 | `100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/IMG 4471.md` |  | Second Semester | 100 | 2 | 1 | 260 | — | general |
 | `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Past Questions/InkedIMG 20211026 WA0043 LI.md` |  | Second Semester | 100 | 2 | 1 | 213 | — | general |
 | `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Past Questions/InkedInkedIMG 20211026 WA0043 LI.md` |  | Second Semester | 100 | 2 | 1 | 232 | — | general |
-| `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL2 Ani Diver 1.md` |  | Second Semester | 100 | 2 | 26 | 1,998 | — | general |
-| `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 4 Intro To Animal Phyla.md` |  | Second Semester | 100 | 2 | 22 | 2,227 | — | general |
-| `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Lecture Slides/NPC.md` |  | Second Semester | 100 | 2 | 7 | 2,620 | — | general |
-| `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 5 Plant Tissues.md` |  | Second Semester | 100 | 2 | 25 | 1,933 | — | general |
+| `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/LN 3 FUNGI.md` |  | Second Semester | 100 | 2 | 39 | 3,527 | — | general |
 | `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL13 Summary Of Mammals.md` |  | Second Semester | 100 | 2 | 6 | 523 | — | general |
 | `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/Mathssss.md` |  | Second Semester | 100 | 2 | 1 | 253 | — | general |
-| `100-level/2-second-semester/MED 112 - Medical Sociology/Handouts/MED112 Medical Sociology CA With Answers.md` |  | Second Semester | 100 | 2 | 8 | 4,114 | — | past questions |
-| `100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/Med Question 1.md` |  | Second Semester | 100 | 2 | 1 | 449 | — | general |
 | `100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/MED 112-EXAM-PREP.md` |  | Second Semester | 100 | 2 | 22 | 11,818 | — | past questions |
-| `100-level/2-second-semester/MED 112 - Medical Sociology/Handouts/Medical Sociology QA SamuelSunny.md` |  | Second Semester | 100 | 2 | 19 | 6,107 | — | general |
+| `100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/Med Question 1.md` |  | Second Semester | 100 | 2 | 1 | 449 | — | general |
+| `100-level/2-second-semester/MED 112 - Medical Sociology/Handouts/MED112 Medical Sociology CA With Answers.md` |  | Second Semester | 100 | 2 | 8 | 4,114 | — | general |
+| `100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/MEDICAL SOCIOLOGY 2020 E LEARNING.md` |  | Second Semester | 100 | 2 | 69 | 7,182 | — | general |
+| `100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/MEDICAL SOCIOLOGY 2021 YEAR 2.md` |  | Second Semester | 100 | 2 | 67 | 6,314 | — | general ⧉ `100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/MEDICAL SOCIOLOGY 2020 E LEARNING.md` |
+| `100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/MEDICAL SOCIOLOGY 2025-26.md` |  | Second Semester | 100 | 2 | 69 | 7,063 | — | general ⧉ `100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/MEDICAL SOCIOLOGY 2020 E LEARNING.md` |
 | `100-level/2-second-semester/MED 112 - Medical Sociology/Handouts/Medical Sociology QA Samuell Sunny.md` |  | Second Semester | 100 | 2 | 15 | 8,758 | — | general |
+| `100-level/2-second-semester/MED 112 - Medical Sociology/Handouts/Medical Sociology QA SamuelSunny.md` |  | Second Semester | 100 | 2 | 19 | 6,107 | — | general |
 | `100-level/2-second-semester/MED 112 - Medical Sociology/Handouts/MedSociology QA Guide.md` |  | Second Semester | 100 | 2 | 42 | 4,792 | — | general |
 | `100-level/2-second-semester/BIO 102 - General Biology II/Handouts/Microbiology Masterclass(bacteria,virus,protista,fungi).md` |  | Second Semester | 100 | 2 | 45 | 8,740 | — | general |
-| `100-level/2-second-semester/CHM 102 - General Chemistry II/Lecture Slides/Nomenclature 1.md` |  | Second Semester | 100 | 2 | 35 | 2,846 | — | general |
-| `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/Npc 1.md` |  | Second Semester | 100 | 2 | 1 | 704 | — | general |
-| `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/Npc 2.md` |  | Second Semester | 100 | 2 | 1 | 620 | — | general |
-| `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/Npc Past Question.md` |  | Second Semester | 100 | 2 | 1 | 617 | human | past questions ⧉ `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/Npc 2.md` |
-| `100-level/2-second-semester/CHM 102 - General Chemistry II/Handouts/CHM Answers.md` |  | Second Semester | 100 | 2 | 8 | 2,896 | — | past questions |
-| `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Lecture Slides/NPC EXAM PREP(2025 26).md` |  | Second Semester | 100 | 2 | 14 | 7,164 | — | past questions |
-| `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Lecture Slides/NPC 101 List And Explain QA.md` |  | Second Semester | 100 | 2 | 13 | 6,496 | — | general |
-| `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Lecture Slides/NPC 101 (25 26) Study Guide Updated.md` |  | Second Semester | 100 | 2 | 35 | 19,041 | — | general |
-| `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Lecture Slides/NPC 26 STUDY NOTE.md` |  | Second Semester | 100 | 2 | 21 | 14,555 | — | general ⧉ `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Lecture Slides/NPC 101 (25 26) Study Guide Updated.md` |
-| `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Lecture Slides/Course Notes For Nigerian People And Culture.md` |  | Second Semester | 100 | 2 | 31 | 18,460 | — | general |
-| `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.3 PDFpptx.md` |  | Second Semester | 100 | 2 | 133 | 7,065 | — | general |
-| `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/Chisegum Owhoeli MTH 102 Slides.md` |  | Second Semester | 100 | 2 | 21 | 1,400 | — | general |
+| `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.md` |  | Second Semester | 100 | 2 | 48 | 2,108 | — | general ⧉ `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides 1.md` |
 | `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides 1 (1).md` |  | Second Semester | 100 | 2 | 49 | 2,624 | — | general ⧉ `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides 1.md` |
 | `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides 1.md` |  | Second Semester | 100 | 2 | 49 | 2,746 | — | general |
 | `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides 4.md` |  | Second Semester | 100 | 2 | 63 | 1,588 | — | general |
@@ -236,15 +236,27 @@
 | `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides. INT APPLICATIONS.md` |  | Second Semester | 100 | 2 | 34 | 651 | — | general ⧉ `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.9 APPLICATIONS.md` |
 | `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.2pptx (2).md` |  | Second Semester | 100 | 2 | 35 | 1,054 | — | general ⧉ `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.2pptx 1.md` |
 | `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.2pptx 1.md` |  | Second Semester | 100 | 2 | 40 | 1,658 | — | general |
-| `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.3pptx (1).md` |  | Second Semester | 100 | 2 | 133 | 2,968 | — | general ⧉ `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.3 PDFpptx.md` |
-| `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.3pptx Comprehensive.md` |  | Second Semester | 100 | 2 | 133 | 4,360 | — | general ⧉ `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.3 PDFpptx.md` |
-| `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.6 Pptx Int 1.md` |  | Second Semester | 100 | 2 | 35 | 604 | — | general ⧉ `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.Integration 1ptx.md` |
-| `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.7 Ppt Int 2.md` |  | Second Semester | 100 | 2 | 27 | 418 | — | general ⧉ `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides Integration 2.md` |
+| `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.3 PDFpptx.md` |  | Second Semester | 100 | 2 | 133 | 7,065 | — | general |
+| `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.3pptx (1).md` |  | Second Semester | 100 | 2 | 133 | 2,968 | — | general ⧉ `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.3pptx Comprehensive.md` |
+| `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.3pptx Comprehensive.md` |  | Second Semester | 100 | 2 | 133 | 4,360 | — | general |
+| `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.6 Pptx Int 1.md` |  | Second Semester | 100 | 2 | 35 | 604 | — | general |
+| `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.7 Ppt Int 2.md` |  | Second Semester | 100 | 2 | 27 | 418 | — | general |
 | `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.9 APPLICATIONS.md` |  | Second Semester | 100 | 2 | 34 | 652 | — | general |
-| `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.Integration 1ptx.md` |  | Second Semester | 100 | 2 | 35 | 616 | — | general |
 | `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.Integration.md` |  | Second Semester | 100 | 2 | 130 | 2,498 | — | general |
-| `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.md` |  | Second Semester | 100 | 2 | 48 | 2,108 | — | general ⧉ `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides 1.md` |
+| `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.Integration 1ptx.md` |  | Second Semester | 100 | 2 | 35 | 616 | — | general |
 | `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Tutorial Slides....X.md` |  | Second Semester | 100 | 2 | 58 | 849 | — | general |
+| `100-level/2-second-semester/CHM 102 - General Chemistry II/Lecture Slides/Nomenclature 1.md` |  | Second Semester | 100 | 2 | 35 | 2,846 | — | general |
+| `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Lecture Slides/NPC.md` |  | Second Semester | 100 | 2 | 7 | 2,620 | — | general |
+| `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/Npc 1.md` |  | Second Semester | 100 | 2 | 1 | 704 | — | general |
+| `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Lecture Slides/NPC 101 (25 26) Study Guide Updated.md` |  | Second Semester | 100 | 2 | 35 | 19,041 | — | general |
+| `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Lecture Slides/NPC 101 List And Explain QA.md` |  | Second Semester | 100 | 2 | 13 | 6,496 | — | general |
+| `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/Npc 2.md` |  | Second Semester | 100 | 2 | 1 | 620 | — | general |
+| `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Lecture Slides/NPC 26 STUDY NOTE.md` |  | Second Semester | 100 | 2 | 21 | 14,555 | — | general ⧉ `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Lecture Slides/NPC 101 (25 26) Study Guide Updated.md` |
+| `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Lecture Slides/NPC EXAM PREP(2025 26).md` |  | Second Semester | 100 | 2 | 14 | 7,164 | — | past questions |
+| `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/Npc Past Question.md` |  | Second Semester | 100 | 2 | 1 | 617 | human | past questions ⧉ `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/Npc 2.md` |
+| `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Lecture Slides/Course Notes For Nigerian People And Culture.md` |  | Second Semester | 100 | 2 | 31 | 18,460 | — | general |
+| `100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102 CA 2.md` |  | Second Semester | 100 | 2 | 2 | 812 | — | general |
+| `100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102 CA 2 2022.md` |  | Second Semester | 100 | 2 | 1 | 636 | — | general |
 | `100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0150.md` |  | Second Semester | 100 | 2 | 1 | 73 | human | general |
 | `100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0154.md` |  | Second Semester | 100 | 2 | 1 | 57 | human | general |
 | `100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0155.md` |  | Second Semester | 100 | 2 | 1 | 62 | — | general |
@@ -267,6 +279,7 @@
 | `100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20230905 WA0050.md` |  | Second Semester | 100 | 2 | 1 | 298 | human | general |
 | `100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-WhatsApp Image 2023 06 29 At 18.01.12.md` |  | Second Semester | 100 | 2 | 1 | 416 | — | general |
 | `100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102WhatsApp Image 2023 06 29 At 18.01.13.md` |  | Second Semester | 100 | 2 | 1 | 400 | — | general |
+| `100-level/2-second-semester/PHY 108 - Physics Practical II/Past Questions/PHY 108.md` |  | Second Semester | 100 | 2 | 2 | 804 | — | general |
 | `100-level/2-second-semester/PHY 108 - Physics Practical II/Past Questions/PHY 108-IMG 20230830 WA0018.md` |  | Second Semester | 100 | 2 | 1 | 257 | — | general |
 | `100-level/2-second-semester/PHY 108 - Physics Practical II/Past Questions/PHY 108-IMG 20230830 WA0019.md` |  | Second Semester | 100 | 2 | 1 | 132 | — | general |
 | `100-level/2-second-semester/PHY 108 - Physics Practical II/Past Questions/PHY 108-IMG 20230830 WA0020.md` |  | Second Semester | 100 | 2 | 1 | 62 | human | general |
@@ -277,38 +290,25 @@
 | `100-level/2-second-semester/PHY 108 - Physics Practical II/Past Questions/PHY 108-IMG 20230905 WA0034.md` |  | Second Semester | 100 | 2 | 1 | 132 | — | general |
 | `100-level/2-second-semester/PHY 108 - Physics Practical II/Past Questions/PHY 108-IMG 20230905 WA0035.md` |  | Second Semester | 100 | 2 | 1 | 90 | — | general |
 | `100-level/2-second-semester/PHY 108 - Physics Practical II/Past Questions/PHY 108-QUESTIONS.md` |  | Second Semester | 100 | 2 | 1 | 673 | — | general |
-| `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL10 Chordate Fish Amphibians.md` |  | Second Semester | 100 | 2 | 32 | 2,462 | — | general |
-| `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL9 Chordate Fish Amphibians.md` |  | Second Semester | 100 | 2 | 21 | 1,808 | — | general |
+| `100-level/2-second-semester/PHY 102 - General Physics II/Lecture Slides/Phy102.md` |  | Second Semester | 100 | 2 | 338 | 13,102 | — | general |
 | `100-level/2-second-semester/BIO 102 - General Biology II/Handouts/PlantBiology Masterclass.md` |  | Second Semester | 100 | 2 | 50 | 7,972 | — | general |
-| `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 10 Germination(1).md` |  | Second Semester | 100 | 2 | 30 | 2,556 | — | reproductive |
-| `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 5 Protista.md` |  | Second Semester | 100 | 2 | 25 | 2,137 | — | general |
-| `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 8 Nematods Molluscs (1).md` |  | Second Semester | 100 | 2 | 29 | 1,871 | — | general |
-| `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 8 PTERIDOPHYTES 1.md` |  | Second Semester | 100 | 2 | 20 | 1,282 | — | general |
-| `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL11 Reptilia.md` |  | Second Semester | 100 | 2 | 15 | 1,650 | — | general |
-| `100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/MEDICAL SOCIOLOGY 2020 E LEARNING.md` |  | Second Semester | 100 | 2 | 69 | 7,182 | — | general |
-| `100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/MEDICAL SOCIOLOGY 2021 YEAR 2.md` |  | Second Semester | 100 | 2 | 67 | 6,314 | — | general ⧉ `100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/MEDICAL SOCIOLOGY 2020 E LEARNING.md` |
-| `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL12 Annelids.md` |  | Second Semester | 100 | 2 | 21 | 2,064 | — | general |
+| `100-level/2-second-semester/BIO 102 - General Biology II/Past Questions/Q&A Bacteria.md` |  | Second Semester | 100 | 2 | 6 | 4,386 | — | general |
+| `100-level/2-second-semester/BIO 102 - General Biology II/Past Questions/Q&A Bryophytes.md` |  | Second Semester | 100 | 2 | 6 | 3,859 | — | general |
+| `100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/Q&A Med.md` |  | Second Semester | 100 | 2 | 12 | 8,933 | — | general |
+| `100-level/2-second-semester/BIO 102 - General Biology II/Past Questions/Q&A Pteridophytes.md` |  | Second Semester | 100 | 2 | 7 | 4,921 | — | general |
+| `100-level/2-second-semester/BIO 102 - General Biology II/Past Questions/Q&A Thallophytes.md` |  | Second Semester | 100 | 2 | 6 | 4,559 | — | general |
+| `100-level/2-second-semester/BIO 102 - General Biology II/Past Questions/Q&A Virus.md` |  | Second Semester | 100 | 2 | 2 | 1,018 | — | general |
+| `100-level/2-second-semester/BIO 102 - General Biology II/Past Questions/Questions On Protists.md` |  | Second Semester | 100 | 2 | 2 | 1,228 | — | general |
 | `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/Sir F.md` |  | Second Semester | 100 | 2 | 1 | 614 | — | general |
 | `100-level/2-second-semester/BIO 102 - General Biology II/Past Questions/Bio 102 2nd Test. Q A.md` |  | Second Semester | 100 | 2 | 48 | 26,750 | — | general |
 | `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Past Questions/Snapchat 1328630741.md` |  | Second Semester | 100 | 2 | 1 | 293 | human | general |
 | `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Past Questions/Snapchat 396835842.md` |  | Second Semester | 100 | 2 | 1 | 274 | human | general |
 | `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Past Questions/Snapchat 475330777.md` |  | Second Semester | 100 | 2 | 1 | 66 | — | general |
-| `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 9 Spermetophyte 2.md` |  | Second Semester | 100 | 2 | 22 | 1,109 | — | reproductive ⧉ `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 9 Spermetophyte.md` |
-| `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 9 Spermetophyte.md` |  | Second Semester | 100 | 2 | 22 | 1,113 | — | reproductive |
 | `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/Spermatophytes Presentation B10 102.md` |  | Second Semester | 100 | 2 | 12 | 701 | — | general |
 | `100-level/2-second-semester/BIO 102 - General Biology II/Past Questions/Fungi Questions.md` |  | Second Semester | 100 | 2 | 4 | 2,376 | — | general |
-| `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL15 Respiratory System.md` |  | Second Semester | 100 | 2 | 21 | 1,401 | — | cardiovascular, respiratory, respiratory physiology |
-| `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/VIRUSES.md` |  | Second Semester | 100 | 2 | 20 | 1,479 | — | amino acids & proteins, nucleic acids |
-| `100-level/2-second-semester/BIO 102 - General Biology II/Past Questions/Q&A Virus.md` |  | Second Semester | 100 | 2 | 2 | 1,018 | — | genetics, nucleic acids |
+| `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/VIRUSES.md` |  | Second Semester | 100 | 2 | 20 | 1,479 | — | general |
+| `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/VIRUSES 1.md` |  | Second Semester | 100 | 2 | 22 | 2,058 | — | general |
 | `100-level/2-second-semester/CHM 102 - General Chemistry II/Past Questions/WhatsApp Image 2023 06 29 At 18.04.24.md` |  | Second Semester | 100 | 2 | 1 | 180 | — | general |
-| `100-level/2-second-semester/BIO 102 - General Biology II/Past Questions/Q&A Bryophytes.md` |  | Second Semester | 100 | 2 | 6 | 3,859 | — | general |
-| `100-level/2-second-semester/BIO 102 - General Biology II/Past Questions/Q&A Pteridophytes.md` |  | Second Semester | 100 | 2 | 7 | 4,921 | — | general |
-| `100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/Q&A Med.md` |  | Second Semester | 100 | 2 | 12 | 8,933 | — | general |
-| `100-level/2-second-semester/BIO 102 - General Biology II/Past Questions/Q&A Thallophytes.md` |  | Second Semester | 100 | 2 | 6 | 4,559 | — | general |
-| `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/Bacteria LN 2 (1).md` |  | Second Semester | 100 | 2 | 27 | 3,047 | — | general |
-| `100-level/2-second-semester/BIO 102 - General Biology II/Handouts/FUNGI BIO102 StudyGuide.md` |  | Second Semester | 100 | 2 | 18 | 8,459 | — | general |
-| `100-level/2-second-semester/BIO 102 - General Biology II/Past Questions/Q&A Fungi.md` |  | Second Semester | 100 | 2 | 18 | 13,190 | — | general |
-| `100-level/2-second-semester/BIO 102 - General Biology II/Past Questions/Q&A Bacteria.md` |  | Second Semester | 100 | 2 | 6 | 4,386 | — | general |
 | `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/Functions  Limits and continuity - Slidra.md` |  | Second Semester | 100 | 2 | 20 | 2,295 | — | general |
 
 ## Anatomy (124 files)
@@ -446,45 +446,45 @@
 |---|---|---|---:|---:|---:|---:|---:|---|
 | `biochemistry/300-level/BCH 339, Special topics PAMO 2026.md` |  | 300 Level | 300 |  | 4 | 3,002 | — | general |
 | `biochemistry/300-level/BCH 331. Metabolism of Nucleic Acids and Protein Synthesis. PAMO.2025.md` |  | 300 Level | 300 |  | 7 | 4,820 | — | general |
-| `biochemistry/300-level/immunology slide [Autosaved].md` |  | 300 Level | 300 |  | 80 | 13,296 | — | general |
-| `biochemistry/300-level/BCH 228-MBBS PROTEIN SYNTHESIS CONTROL AND REGULATION OF PROTEIN SYNTHESIS.md` |  | 300 Level | 300 |  | 90 | 10,583 | — | genetics, nucleic acids |
+| `biochemistry/300-level/BCH 228-MBBS PROTEIN SYNTHESIS CONTROL AND REGULATION OF PROTEIN SYNTHESIS.md` |  | 300 Level | 300 |  | 90 | 10,583 | — | amino acids & proteins |
+| `biochemistry/300-level/BCH 319 Hargreaves2020 Skeletal muscle energy metabolism during exercise.md` |  | 300 Level | 300 |  | 12 | 22,676 | — | muscle physiology, musculoskeletal |
 | `biochemistry/300-level/001 Nutrition.md` |  | 300 Level | 300 |  | 92 | 8,613 | — | general |
+| `biochemistry/300-level/BCH_331_Metabolism_of_Nucleic_acid_and_Protein_Synthesis_PAMO_2026.md` |  | 300 Level | 300 |  | 60 | 2,396 | — | amino acids & proteins, nucleic acids |
+| `biochemistry/300-level/BCH 331 pamo 2025.md` |  | 300 Level | 300 |  | 4 | 1,157 | — | general |
+| `biochemistry/300-level/BCH 331 PURINE pamo 2025 BIOSYNTHESIS.md` |  | 300 Level | 300 |  | 5 | 1,328 | — | nucleic acids |
 | `biochemistry/300-level/BCH 337 –Biochemical Genetics and Molecular Biology.md` |  | 300 Level | 300 |  | 61 | 5,106 | — | genetics, molecular biology |
-| `biochemistry/300-level/BCH 337-111.md` |  | 300 Level | 300 |  | 95 | 10,725 | — | genetics, molecular biology |
-| `biochemistry/300-level/BCH 337-11-2025.md` |  | 300 Level | 300 |  | 80 | 7,946 | — | genetics, molecular biology |
+| `biochemistry/300-level/BCH 337-11-2025.md` |  | 300 Level | 300 |  | 80 | 7,946 | — | general |
+| `biochemistry/300-level/BCH 337-111.md` |  | 300 Level | 300 |  | 95 | 10,725 | — | general |
 | `biochemistry/300-level/MBBS 319.md` |  | 300 Level | 300 |  | 90 | 12,526 | — | general |
 | `biochemistry/300-level/CANCER BCH 337.md` |  | 300 Level | 300 |  | 32 | 2,982 | — | general |
 | `biochemistry/300-level/BCH 337 BIOCHEMICAL GENETICES.md` |  | 300 Level | 300 |  | 95 | 6,853 | — | genetics, molecular biology |
 | `biochemistry/300-level/BCH 319 part 2_Dr Francis.md` |  | 300 Level | 300 |  | 17 | 2,252 | — | musculoskeletal |
 | `biochemistry/300-level/bch 319 mbbs- Dr Francis.md` |  | 300 Level | 300 |  | 31 | 4,326 | — | musculoskeletal |
-| `biochemistry/300-level/BCH 331 pamo 2025.md` |  | 300 Level | 300 |  | 4 | 1,157 | — | nucleic acids |
 | `biochemistry/300-level/CANCER.md` |  | 300 Level | 300 |  | 13 | 2,958 | — | general |
+| `biochemistry/300-level/Dr_Obinna_Oje_BCH_339_BCH_319_SPECIAL_TOPICS_IN_BIOCHEMISTRY_PAMO.md` |  | 300 Level | 300 |  | 44 | 4,271 | — | general |
 | `biochemistry/300-level/G-Proteins BCH 339- BCH319. Special Topics PAMO. Nov. 2025.md` |  | 300 Level | 300 |  | 3 | 1,518 | — | amino acids & proteins |
 | `biochemistry/300-level/BCH 339-319 HORMONAL CONTROL OF GLYCOGEN AND ADIPOSE TISSUE METABOLISM. PAMO NOV 2025.md` |  | 300 Level | 300 |  | 1 | 566 | — | carbohydrate metabolism, endocrine |
+| `biochemistry/300-level/immunology slide [Autosaved].md` |  | 300 Level | 300 |  | 80 | 13,296 | — | general |
 | `biochemistry/300-level/Integration of Metabolism BCM 313.md` |  | 300 Level | 300 |  | 66 | 3,687 | — | general |
-| `biochemistry/300-level/BCH 331 PURINE pamo 2025 BIOSYNTHESIS.md` |  | 300 Level | 300 |  | 5 | 1,328 | — | nucleic acids |
 | `biochemistry/300-level/BCH 335 NUTRITION MBBS.md` |  | 300 Level | 300 |  | 48 | 4,081 | — | general |
-| `biochemistry/300-level/BCH_331_Metabolism_of_Nucleic_acid_and_Protein_Synthesis_PAMO_2026.md` |  | 300 Level | 300 |  | 60 | 2,396 | — | amino acids & proteins, nucleic acids |
-| `biochemistry/300-level/Dr_Obinna_Oje_BCH_339_BCH_319_SPECIAL_TOPICS_IN_BIOCHEMISTRY_PAMO.md` |  | 300 Level | 300 |  | 44 | 4,271 | — | general |
-| `biochemistry/300-level/BCH 319 Hargreaves2020 Skeletal muscle energy metabolism during exercise.md` |  | 300 Level | 300 |  | 12 | 22,676 | — | muscle physiology, musculoskeletal |
 | `biochemistry/300-level/BCH 339-BCH 319 Special Topics. Second Messenger. PAMO . November .2025.md` |  | 300 Level | 300 |  | 2 | 1,323 | — | general |
 | `biochemistry/300-level/BCH 319 PAMO Special Topics February 2020.md` |  | 300 Level | 300 |  | 28 | 5,350 | — | general |
 | `biochemistry/amino-acid-chemistry/Amino acid and nitrogen metabolism (handwritten notes).md` |  | Amino Acid Chemistry |  |  | 19 | 4,652 | human | amino acids & proteins |
 | `biochemistry/amino-acid-chemistry/BCH 235 AMINO ACID CHEMISTRY.md` |  | Amino Acid Chemistry | 200 |  | 16 | 1,120 | — | amino acids & proteins |
-| `biochemistry/amino-acid-chemistry/BCH 235 –MINO ACID CHEMISTRY MBBS-2023-34.md` |  | Amino Acid Chemistry | 200 |  | 41 | 4,450 | — | amino acids & proteins, gastrointestinal physiology |
-| `biochemistry/amino-acid-chemistry/BIOCHEMICAL BASIS OF INHERITED DISEASES AND MANAGEMENT BCH 228. 2022.md` |  | Amino Acid Chemistry | 200 |  | 60 | 5,973 | — | amino acids & proteins, molecular biology |
 | `biochemistry/amino-acid-chemistry/BCH 228 PUMS Inborn error of metab.md` |  | Amino Acid Chemistry | 200 |  | 49 | 3,023 | — | amino acids & proteins, molecular biology |
+| `biochemistry/amino-acid-chemistry/BCH 235 –MINO ACID CHEMISTRY MBBS-2023-34.md` |  | Amino Acid Chemistry | 200 |  | 41 | 4,450 | — | amino acids & proteins |
+| `biochemistry/amino-acid-chemistry/BIOCHEMICAL BASIS OF INHERITED DISEASES AND MANAGEMENT BCH 228. 2022.md` |  | Amino Acid Chemistry | 200 |  | 60 | 5,973 | — | amino acids & proteins |
 | `biochemistry/amino-acid-chemistry/2. Inborn Errors of Metabolism.md` |  | Amino Acid Chemistry | 200 |  | 15 | 1,814 | — | amino acids & proteins, molecular biology |
 | `biochemistry/amino-acid-chemistry/Nitrogen Metabolism and Amino Acid Biosynthesis (handwritten notes).md` |  | Amino Acid Chemistry |  |  | 9 | 2,852 | human | amino acids & proteins |
 | `biochemistry/amino-acid-chemistry/PROTEIN STRUCTURE 1.md` |  | Amino Acid Chemistry | 200 |  | 22 | 1,226 | — | amino acids & proteins |
+| `biochemistry/bioenegertics/BCH 204 - BCH 234 MBBS.md` |  | Bioenegertics | 200 |  | 58 | 4,378 | — | general |
 | `biochemistry/bioenegertics/BCH 234.CCMAS PAMO 2026 Enzyme Assay in Clinical Medicine. June 2026..md` |  | Bioenegertics | 200 |  | 10 | 7,061 | — | amino acids & proteins |
 | `biochemistry/bioenegertics/BCH 234 mbbs.md` |  | Bioenegertics | 200 |  | 70 | 7,238 | — | general |
 | `biochemistry/bioenegertics/bch 234 mbbs enzymes.md` |  | Bioenegertics | 200 |  | 49 | 5,541 | — | general |
 | `biochemistry/bioenegertics/bch 234 oxidatiive phosphorylation.md` |  | Bioenegertics | 200 |  | 43 | 5,456 | — | general |
-| `biochemistry/bioenegertics/BCH 204 - BCH 234 MBBS.md` |  | Bioenegertics | 200 |  | 58 | 4,378 | — | amino acids & proteins |
-| `biochemistry/carbohydrate-1/BCH 233 PAMO 2025 DR NWAKAKU-1.md` |  | Carbohydrate 1 | 200 |  | 42 | 5,344 | — | carbohydrate metabolism |
-| `biochemistry/carbohydrate-1/BCH 203 MBBS Reactions of sugars.md` |  | Carbohydrate 1 | 200 |  | 57 | 5,390 | — | carbohydrate metabolism |
 | `biochemistry/carbohydrate-1/BCH 203-CARBS.md` |  | Carbohydrate 1 | 200 |  | 36 | 4,876 | — | carbohydrate metabolism |
+| `biochemistry/carbohydrate-1/BCH 203 MBBS Reactions of sugars.md` |  | Carbohydrate 1 | 200 |  | 57 | 5,390 | — | carbohydrate metabolism |
+| `biochemistry/carbohydrate-1/BCH 233 PAMO 2025 DR NWAKAKU-1.md` |  | Carbohydrate 1 | 200 |  | 42 | 5,344 | — | carbohydrate metabolism |
 | `biochemistry/carbohydrate-biochemistry/BCH 208 MBBS.md` |  | Carbohydrate Biochemistry | 200 |  | 69 | 12,054 | — | carbohydrate metabolism |
 | `biochemistry/carbohydrate-biochemistry/BCH 208 URONIC ACID_091127.md` |  | Carbohydrate Biochemistry | 200 |  | 102 | 9,358 | — | carbohydrate metabolism, neuroanatomy |
 | `biochemistry/carbohydrate-biochemistry/BCH 208 CORI AND ALANINE CYCLES.md` |  | Carbohydrate Biochemistry | 200 |  | 22 | 1,712 | — | carbohydrate metabolism |
@@ -494,35 +494,35 @@
 | `biochemistry/carbohydrate-biochemistry/4 BCH 208 GLYCOGENESIS PAMO 2025.md` |  | Carbohydrate Biochemistry | 200 |  | 12 | 130 | — | carbohydrate metabolism |
 | `biochemistry/carbohydrate-biochemistry/5 BCH 208 GLYCOGENOLYSIS PAMO 2025.md` |  | Carbohydrate Biochemistry | 200 |  | 7 | 622 | — | carbohydrate metabolism |
 | `biochemistry/carbohydrate-biochemistry/6 BCH 208 HEXOSE MONOPHOSPHATE SHUNT PAMO 2025.md` |  | Carbohydrate Biochemistry | 200 |  | 20 | 2,395 | — | carbohydrate metabolism |
-| `biochemistry/cell-buffer-and-ph/BCH 217 2023(water).md` |  | Cell Buffer And Ph | 200 |  | 40 | 3,367 | — | carbohydrate metabolism |
+| `biochemistry/cell-buffer-and-ph/BCH 217 2023(water).md` |  | Cell Buffer And Ph | 200 |  | 40 | 3,367 | — | general |
 | `biochemistry/cell-buffer-and-ph/Biomolecules PUMS 231.md` |  | Cell Buffer And Ph | 200 |  | 70 | 5,101 | — | general |
 | `biochemistry/cell-buffer-and-ph/BCH 220.md` |  | Cell Buffer And Ph | 200 |  | 11 | 1,410 | — | general |
 | `biochemistry/cell-buffer-and-ph/Water, hydrogen bonding.md` |  | Cell Buffer And Ph | 200 |  | 22 | 1,832 | — | general |
 | `biochemistry/lipid-biochemistry/fqtty acid oxidation.md` |  | Lipid Biochemistry | 200 |  | 64 | 5,591 | — | lipid metabolism |
 | `biochemistry/lipid-biochemistry/BCH 239 Lipid Metabolism PAMO new.md` |  | Lipid Biochemistry | 200 |  | 101 | 11,507 | — | lipid metabolism |
+| `biochemistry/nucliec-acid/BCH 202 [Autosaved].md` |  | Nucliec Acid | 200 |  | 34 | 2,519 | — | general |
 | `biochemistry/nucliec-acid/DNA RNA conformations and modifications (handwritten notes).md` |  | Nucliec Acid |  |  | 48 | 5,497 | human | genetics |
-| `biochemistry/nucliec-acid/BCH 202 [Autosaved].md` |  | Nucliec Acid | 200 |  | 34 | 2,519 | — | genetics |
 
 ## Community Medicine (19 files)
 
 | Path | Area | Region / Topic | Level | Sem | Pages | ~Tokens | OCR conf | Topics |
 |---|---|---|---:|---:|---:|---:|---:|---|
 | `community-medicine/Group 2.md` |  | 300 Level | 300 |  | 26 | 4,001 | — | general |
-| `community-medicine/Group 7.md` |  | 300 Level | 300 |  | 29 | 3,308 | — | general |
 | `community-medicine/pdf_Comm_diag_Research_PAMO_Mariere.md` |  | 300 Level | 300 |  | 39 | 3,848 | — | research methods |
 | `community-medicine/group 4.md` |  | 300 Level | 300 |  | 31 | 2,122 | — | general |
 | `community-medicine/Foundations of _MDH.md` |  | 300 Level | 300 |  | 27 | 2,431 | — | general |
 | `community-medicine/MDH.md` |  | 300 Level | 300 |  | 23 | 12,161 | — | general |
+| `community-medicine/Group 1.md` |  | 300 Level | 300 |  | 31 | 1,967 | — | general |
+| `community-medicine/Group 7.md` |  | 300 Level | 300 |  | 29 | 3,308 | — | general |
 | `community-medicine/Group 8 MDH.md` |  | 300 Level | 300 |  | 32 | 3,540 | — | general |
+| `community-medicine/Group 9.md` |  | 300 Level | 300 |  | 38 | 3,982 | — | general |
 | `community-medicine/Group 5.md` |  | 300 Level | 300 |  | 43 | 4,900 | — | general |
 | `community-medicine/Introduction to Demography_Mariere_3Y_BMU.md` |  | 300 Level | 300 |  | 65 | 6,418 | — | demography |
 | `community-medicine/ENV301_Introduction to Environmental Health_300L.md` |  | 300 Level | 300 |  | 21 | 2,127 | — | environmental health |
 | `community-medicine/COM308_Introduction to General_Epidemiology_300L-3rd class.md` |  | 300 Level | 300 |  | 36 | 2,105 | — | epidemiology |
-| `community-medicine/Group 1.md` |  | 300 Level | 300 |  | 31 | 1,967 | — | general |
 | `community-medicine/Group 10.md` |  | 300 Level | 300 |  | 46 | 5,382 | — | general |
 | `community-medicine/Group 3.md` |  | 300 Level | 300 |  | 33 | 5,281 | — | general |
 | `community-medicine/Group 12.md` |  | 300 Level | 300 |  | 56 | 6,548 | — | general |
-| `community-medicine/Group 9.md` |  | 300 Level | 300 |  | 38 | 3,982 | — | general |
 | `community-medicine/Group 11.md` |  | 300 Level | 300 |  | 49 | 5,710 | — | general |
 | `community-medicine/Group 13.md` |  | 300 Level | 300 |  | 28 | 2,995 | — | research methods |
 | `community-medicine/Group 6.md` |  | 300 Level | 300 |  | 24 | 2,897 | — | general |
@@ -588,12 +588,12 @@
 |---|---|---|---:|---:|---:|---:|---:|---|
 | `physiology/300-level/git-physiology/GIT GROUP 12 - The Stomach.pptx.md` |  | 300 Level | 300 |  | 64 | 5,194 | — | abdomen, digestive, gastrointestinal physiology |
 | `physiology/300-level/git-physiology/GIT GROUP 4.md` |  | 300 Level | 300 |  | 22 | 2,550 | — | carbohydrate metabolism |
-| `physiology/300-level/git-physiology/GIT GROUP 2.md` |  | 300 Level | 300 |  | 120 | 16,882 | — | digestive |
 | `physiology/300-level/Feedback Mechanisms in Neuroendocrinology.md` |  | 300 Level | 300 |  | 1 | 660 | — | homeostasis |
 | `physiology/300-level/git-physiology/INTRODUCTION TO GIT.md` |  | 300 Level | 300 |  | 25 | 4,920 | — | gastrointestinal physiology |
+| `physiology/300-level/git-physiology/GIT GROUP 2.md` |  | 300 Level | 300 |  | 120 | 16,882 | — | gastrointestinal physiology |
 | `physiology/300-level/git-physiology/GIT HORMONES.md` |  | 300 Level | 300 |  | 16 | 2,665 | — | endocrine, gastrointestinal physiology |
 | `physiology/300-level/git-physiology/GIT GROUP 3.md` |  | 300 Level | 300 |  | 47 | 9,177 | — | endocrine, gastrointestinal physiology |
-| `physiology/300-level/neuroendocrinology/HISTORICAL ORIGINS AND CURRENT CONCEPTS OF CHANNELS OF...-1.md` |  | 300 Level | 300 |  | 58 | 7,059 | — | endocrine |
+| `physiology/300-level/neuroendocrinology/HISTORICAL ORIGINS AND CURRENT CONCEPTS OF CHANNELS OF...-1.md` |  | 300 Level | 300 |  | 58 | 7,059 | — | general |
 | `physiology/300-level/git-physiology/GIT GROUP 8.md` |  | 300 Level | 300 |  | 65 | 6,399 | — | abdomen, digestive |
 | `physiology/300-level/git-physiology/GIT GROUP 6.md` |  | 300 Level | 300 |  | 39 | 5,356 | — | gastrointestinal physiology, lipid metabolism |
 | `physiology/300-level/git-physiology/GIT GROUP 7.md` |  | 300 Level | 300 |  | 62 | 9,257 | — | gastrointestinal physiology |
@@ -619,12 +619,11 @@
 | `physiology/blood-physiology/HEMOGLOBIN.md` |  | Blood Physiology | 200 |  | 7 | 964 | — | amino acids & proteins, blood physiology |
 | `physiology/blood-physiology/Lecture note on Platelets.md` |  | Blood Physiology | 200 |  | 128 | 9,009 | — | blood physiology |
 | `physiology/blood-physiology/reticuloendothelialsystem.md` |  | Blood Physiology | 200 |  | 34 | 1,728 | — | blood physiology |
-| `physiology/cardiovascular-system/PHS 212 and 216.md` |  | Cardiovascular System | 200 |  | 34 | 4,079 | — | cardiovascular |
 | `physiology/cardiovascular-system/PHS 205 (MBBS) - CVS.md` |  | Cardiovascular System | 200 |  | 69 | 9,313 | — | cardiovascular |
-| `physiology/intro-to-physiology/AUTONOMIC DYSFUNCTION.md` |  | Intro To Physiology | 200 |  | 12 | 1,708 | — | neuroanatomy, neurophysiology |
+| `physiology/cardiovascular-system/PHS 212 and 216.md` |  | Cardiovascular System | 200 |  | 34 | 4,079 | — | cardiovascular |
+| `physiology/intro-to-physiology/AUTONOMIC DYSFUNCTION.md` |  | Intro To Physiology | 200 |  | 12 | 1,708 | — | neuroanatomy |
 | `physiology/intro-to-physiology/CARDIAC MUSCLE.md` |  | Intro To Physiology | 200 |  | 23 | 3,492 | — | cardiovascular, musculoskeletal |
 | `physiology/intro-to-physiology/HOMEOSTASIS.md` |  | Intro To Physiology | 200 |  | 11 | 1,990 | — | homeostasis |
-| `physiology/intro-to-physiology/The Cell and its function 2.md` |  | Intro To Physiology | 200 |  | 56 | 8,337 | — | general |
 | `physiology/intro-to-physiology/Mechanism of Skeletal.md` |  | Intro To Physiology | 200 |  | 34 | 5,960 | — | muscle physiology, musculoskeletal |
 | `physiology/intro-to-physiology/NEURON.md` |  | Intro To Physiology | 200 |  | 32 | 6,066 | — | neuroanatomy |
 | `physiology/intro-to-physiology/INTRODUCTION TO PHYSIOLOGY OF EXCITABLE TISSUE.md` |  | Intro To Physiology | 200 |  | 10 | 1,336 | — | general |
@@ -632,6 +631,7 @@
 | `physiology/intro-to-physiology/SMOOTH MUSCLE.md` |  | Intro To Physiology | 200 |  | 20 | 3,706 | — | muscle physiology, musculoskeletal |
 | `physiology/intro-to-physiology/Sympathetic and Parasympathetic blockers.md` |  | Intro To Physiology | 200 |  | 24 | 1,836 | — | general |
 | `physiology/intro-to-physiology/Synaptic Transmission.md` |  | Intro To Physiology | 200 |  | 26 | 4,255 | — | neuroanatomy, neurophysiology |
+| `physiology/intro-to-physiology/The Cell and its function 2.md` |  | Intro To Physiology | 200 |  | 56 | 8,337 | — | general |
 | `physiology/intro-to-physiology/TRANSPORT OF SUBSTANCE THROUGH THE CELL MEMBRANE [Autosaved].md` |  | Intro To Physiology | 200 |  | 52 | 8,976 | — | general |
 | `physiology/neuro-physiology/NEUROPHYSIOLOGY.md` |  | Neuro Physiology | 200 |  | 22 | 3,902 | — | neuroanatomy |
 | `physiology/neuro-physiology/HYPOTHALAMUS_075537.md` |  | Neuro Physiology | 200 |  | 14 | 3,399 | — | endocrine, neuroanatomy |
@@ -641,23 +641,21 @@
 | `physiology/neuro-physiology/REFELEX ACTIVITY_075612.md` |  | Neuro Physiology | 200 |  | 17 | 3,599 | — | neuroanatomy |
 | `physiology/neuro-physiology/sensory system_075645.md` |  | Neuro Physiology | 200 |  | 40 | 6,688 | — | neuroanatomy |
 | `physiology/neuro-physiology/VESTIBULAR APPARATUS_075822.md` |  | Neuro Physiology | 200 |  | 25 | 6,267 | — | neuroanatomy |
-| `physiology/renal-physiology/RENAL PHYSIOLOGY_084631.md` |  | Renal Physiology | 200 |  | 64 | 11,687 | — | renal physiology, renal/urinary |
 | `physiology/renal-physiology/BODY FLUID_084128.md` |  | Renal Physiology | 200 |  | 17 | 3,001 | — | renal physiology, renal/urinary |
-| `physiology/respiratory-physiology/Ventilation - Perfussion Ratio.md` |  | Respiratory Physiology | 200 |  | 16 | 1,405 | — | cardiovascular, respiratory, respiratory physiology |
+| `physiology/renal-physiology/RENAL PHYSIOLOGY_084631.md` |  | Renal Physiology | 200 |  | 64 | 11,687 | — | renal physiology, renal/urinary |
 | `physiology/respiratory-physiology/Resp IV (Pics)_072357.md` |  | Respiratory Physiology | 200 |  | 9 | 716 | — | respiratory, respiratory physiology |
-| `physiology/respiratory-physiology/RESP VI (Appl Physiol)_070036.md` |  | Respiratory Physiology | 200 |  | 8 | 695 | — | respiratory, respiratory physiology |
+| `physiology/respiratory-physiology/RESP III (Gas Ex).md` |  | Respiratory Physiology | 200 |  | 10 | 854 | — | respiratory, respiratory physiology |
 | `physiology/respiratory-physiology/RESP Vb (Control; MBBS.)_070021.md` |  | Respiratory Physiology | 200 |  | 30 | 2,562 | — | respiratory, respiratory physiology |
-| `physiology/respiratory-physiology/RESP IV (Transp)_072425.md` |  | Respiratory Physiology | 200 |  | 24 | 2,092 | — | respiratory, respiratory physiology |
-| `physiology/respiratory-physiology/RESP III (Gas Ex).md` |  | Respiratory Physiology | 200 |  | 10 | 854 | — | respiratory, respiratory physiology, thorax |
+| `physiology/respiratory-physiology/RESP VI (Appl Physiol)_070036.md` |  | Respiratory Physiology | 200 |  | 8 | 695 | — | respiratory, respiratory physiology |
 | `physiology/respiratory-physiology/RESP VIa (Deep Sea + High Altitude)_070038.md` |  | Respiratory Physiology | 200 |  | 16 | 1,230 | — | respiratory, respiratory physiology |
 | `physiology/respiratory-physiology/RESP VIb (EXERCISE AND RESPIRATION)_070043.md` |  | Respiratory Physiology | 200 |  | 8 | 517 | — | respiratory, respiratory physiology |
+| `physiology/respiratory-physiology/RESP IV (Transp)_072425.md` |  | Respiratory Physiology | 200 |  | 24 | 2,092 | — | respiratory, respiratory physiology |
+| `physiology/respiratory-physiology/Ventilation - Perfussion Ratio.md` |  | Respiratory Physiology | 200 |  | 16 | 1,405 | — | respiratory, respiratory physiology |
 
 ## Duplicate groups
 
 Canonical file first (most complete by page count).
 
-- **`100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/1a Cell Struct And Fxn 1.md`**
-  - `100-level/1-first-semester/BIO 101 - General Biology/Other Resources/Biology.md` (48% vocabulary overlap)
 - **`100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/1c Cell Str And Fxn 1.md`**
   - `100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/BL 3c Cell Str And Fxn 1.md` (53% vocabulary overlap)
 - **`100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides 5.md`**
@@ -675,6 +673,8 @@ Canonical file first (most complete by page count).
   - `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/Bryophytes.md` (53% vocabulary overlap)
 - **`100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 9 Spermetophyte.md`**
   - `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 9 Spermetophyte 2.md` (58% vocabulary overlap)
+- **`100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL10 Chordate Fish Amphibians.md`**
+  - `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL9 Chordate Fish Amphibians.md` (46% vocabulary overlap)
 - **`100-level/2-second-semester/GST 112 - Nigerian People and Culture/Lecture Slides/NPC 101 (25 26) Study Guide Updated.md`**
   - `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Lecture Slides/NPC 26 STUDY NOTE.md` (60% vocabulary overlap)
 - **`100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0096.md`**
@@ -715,17 +715,12 @@ Canonical file first (most complete by page count).
 - **`100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides 1.md`**
   - `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides 1 (1).md` (54% vocabulary overlap)
   - `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.md` (54% vocabulary overlap)
-- **`100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides Integration 2.md`**
-  - `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.7 Ppt Int 2.md` (51% vocabulary overlap)
 - **`100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.2pptx 1.md`**
   - `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.2pptx (2).md` (49% vocabulary overlap)
-- **`100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.3 PDFpptx.md`**
+- **`100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.3pptx Comprehensive.md`**
   - `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.3pptx (1).md` (54% vocabulary overlap)
-  - `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.3pptx Comprehensive.md` (54% vocabulary overlap)
 - **`100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.9 APPLICATIONS.md`**
   - `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides. INT APPLICATIONS.md` (52% vocabulary overlap)
-- **`100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.Integration 1ptx.md`**
-  - `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.6 Pptx Int 1.md` (52% vocabulary overlap)
 - **`100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0156.md`**
   - `100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0158.md` (50% vocabulary overlap)
 - **`anatomy/Urinary System.md`**

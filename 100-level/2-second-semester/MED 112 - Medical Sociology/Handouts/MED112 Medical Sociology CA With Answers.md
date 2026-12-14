@@ -1,4 +1,4 @@
-# MED 112 - Medical Sociology 1st Continuous Assessment - Past Questions with Answers & Explanations Compiled and Answered
+# MED112 Medical Sociology CA With Answers
 
 > Source: `MED112 Medical Sociology CA With Answers.pdf` · 8 pages · text 8 · OCR 0
 

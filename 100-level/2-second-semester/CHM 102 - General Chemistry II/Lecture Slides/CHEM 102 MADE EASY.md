@@ -1,4 +1,4 @@
-# GENEfd CHEMSTRY 2 [ /Om1 103 R Funetion Al Rm(ﬁc&g Rencent Protucr [F gy \ ite XAMPLE
+# CHEM 102 MADE EASY
 
 > Source: `CHEM 102 MADE EASY.pdf` · 5 pages · text 0 · OCR 5
 

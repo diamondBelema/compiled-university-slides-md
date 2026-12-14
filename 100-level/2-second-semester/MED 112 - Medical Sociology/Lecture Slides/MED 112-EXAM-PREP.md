@@ -1,4 +1,4 @@
-# MEDICAL SOCIOLOGY Complete Study Guide: Definitions, Revision Questions & Exam-Style Practice Source: MEDICAL SOCIOLOGY 
+# MED 112-EXAM-PREP
 
 > Source: `MED 112-EXAM-PREP.pdf` · 22 pages · text 22 · OCR 0
 

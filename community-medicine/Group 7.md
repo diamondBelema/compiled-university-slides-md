@@ -1,4 +1,4 @@
-# COMMUNICATION IN MULTIDISCIPLINARY SETTINGS Presentation by group 7 Nwokafor Kodilichukwu- MED/23/0001040 Nwidee Meesua 
+# Group 7
 
 > Source: `Group 7.pptx` · 29 pages · text 25 · OCR 4
 

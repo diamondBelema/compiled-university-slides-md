@@ -1,4 +1,4 @@
-# GENE: STUDY Q&A Comprehensive Question & Answer Review | 205 Questions Created by: Samuell Sunny
+# GENE QA SamuellSunny
 
 > Source: `GENE QA SamuellSunny.pdf` · 14 pages · text 14 · OCR 0
 

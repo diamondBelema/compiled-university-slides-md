@@ -1,4 +1,4 @@
-# BCH 212/319 SPECIAL TOPICSCourse Outline Chemistry of the immune system. Antibody and antigens.
+# immunology slide [Autosaved]
 
 > Source: `immunology slide [Autosaved].pptx` · 80 pages · text 74 · OCR 6
 

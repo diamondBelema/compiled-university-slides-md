@@ -1,4 +1,4 @@
-# PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT Course Code: MTH 102
+# MTH 102 Slides.3 PDFpptx
 
 > Source: `MTH 102 Slides.3 PDFpptx.pdf` · 133 pages · text 132 · OCR 1
 

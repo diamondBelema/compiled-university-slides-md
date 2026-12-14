@@ -1,4 +1,4 @@
-# . [ C_Ost h ance ([‘ ( ( ?\ \ (L \ | \ \X\(\ h \ L proc “-\H\ Wl"‘ ‘—T
+# 300lvl gross manual
 
 > Source: `300lvl gross manual.pdf` · 71 pages · text 0 · OCR 71
 

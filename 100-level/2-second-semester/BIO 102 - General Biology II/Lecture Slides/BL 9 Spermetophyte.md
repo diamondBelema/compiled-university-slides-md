@@ -1,4 +1,4 @@
-# SPERMATOPHYTES (Higher Plants) GYMNOSPERMS Gymnosperms are plants that have seeds unprotected by an ovary or fruit, incl
+# BL 9 Spermetophyte
 
 > Source: `BL 9 Spermetophyte.pptx` · 22 pages · text 22 · OCR 0
 

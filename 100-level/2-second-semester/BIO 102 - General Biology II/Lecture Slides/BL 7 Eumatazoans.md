@@ -1,4 +1,4 @@
-# EUMETAZOA Include all animals except sponges (parazoans) and a few others (placozoans) They have neurons
+# BL 7 Eumatazoans
 
 > Source: `BL 7 Eumatazoans.pptx` · 29 pages · text 29 · OCR 0
 

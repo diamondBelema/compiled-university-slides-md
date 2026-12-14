@@ -1,4 +1,4 @@
-# RESPIRATION:GASEOUS EXCHANGE IN THE LUNG BY PROF. S. I. JAJA
+# RESP III (Gas Ex)
 
 > Source: `RESP III (Gas Ex).pptx` · 10 pages · text 8 · OCR 2
 

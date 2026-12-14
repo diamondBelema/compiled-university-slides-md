@@ -122,6 +122,8 @@ for entry in DOCS:
 db.commit()
 print(f"Indexed {INDEXED} pages from {len(DOCS)} documents", flush=True)
 
+ENTRY = {e["path"]: e for e in DOCS}
+
 mcp = FastMCP(
     "compiled-university-slides-md",
     instructions=(
@@ -164,11 +166,18 @@ def search_notes(query: str, course: str | None = None, limit: int = 8) -> list[
     for title, crs, path, kind, number, snip, _rank in rows:
         if course_l and crs.lower() != course_l:
             continue
+        e = ENTRY.get(path, {})
         out.append(
             {
                 "title": title,
                 "path": path,
                 "course": crs,
+                "topic_path": e.get("topic_path", crs),
+                "region": e.get("region"),
+                "area": e.get("area"),
+                "course_code": e.get("course_code"),
+                "level": e.get("level"),
+                "topics": e.get("topics", []),
                 "page": f"{kind} {number}",
                 "snippet": snip,
             }
@@ -187,7 +196,9 @@ def get_page(path: str, page: int, kind: str = "Page") -> str:
     title, text = hit
     if not text:
         return f"# {title}\n\n{kind} {page}: (no extractable text on this page — figure/diagram slide)"
-    return f"# {title}\n\n{kind} {page} of {path}\n\n" + text[:8000]
+    e = ENTRY.get(path, {})
+    crumb = e.get("topic_path") or e.get("course", "")
+    return f"# {title}\n\n{crumb} > {kind} {page} · {path}\n\n" + text[:8000]
 
 
 @mcp.tool()
@@ -207,6 +218,9 @@ def list_documents(
                 "title": e["title"],
                 "path": e["path"],
                 "course": e["course"],
+                "topic_path": e.get("topic_path", e["course"]),
+                "level": e.get("level"),
+                "course_code": e.get("course_code"),
                 "pages": e["pages"],
                 "topics": e.get("topics", []),
             }
@@ -214,6 +228,28 @@ def list_documents(
         if len(out) >= limit:
             break
     return out
+
+
+@mcp.tool()
+def browse_topics(
+    course: str | None = None, contains: str | None = None, limit: int = 100
+) -> list[dict]:
+    """Browse the course > topic hierarchy (e.g. 'Physiology > Renal Physiology')
+    with document/page counts per topic. Filter with course= or contains=."""
+    limit = max(1, min(limit, 300))
+    agg = {}
+    for e in DOCS:
+        if course and e["course"].lower() != course.lower():
+            continue
+        tp = e.get("topic_path") or e["course"]
+        if contains and contains.lower() not in tp.lower():
+            continue
+        a = agg.setdefault(
+            tp, {"topic_path": tp, "course": e["course"], "documents": 0, "pages": 0}
+        )
+        a["documents"] += 1
+        a["pages"] += e.get("pages", 0)
+    return [agg[k] for k in sorted(agg)][:limit]
 
 
 @mcp.tool()

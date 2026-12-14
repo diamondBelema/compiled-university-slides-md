@@ -1,4 +1,4 @@
-# CELL-CELL INTERACTIONS Cell–cell interaction deals with the direct and indirect interactions between cells which is very
+# 2 Cell Interations 1
 
 > Source: `2 Cell Interations 1.pptx` · 19 pages · text 19 · OCR 0
 

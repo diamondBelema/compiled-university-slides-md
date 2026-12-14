@@ -6,20 +6,20 @@
 
 ### 100 Level (261)
 
--  First Semester course content  Cell structure and organisation  Functions of cellular organelles — `100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/1a Cell Struct And Fxn 1.md`
-- Endoplasmic reticulum (ER)  The ER is a system of membranous tubules and sacs — `100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/1c Cell Str And Fxn 1.md`
-- CELL-CELL INTERACTIONS Cell–cell interaction deals with the direct and indirect interactions between cells which is very — `100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/2 Cell Interations 1.md`
-- Characteristics of living things LEARNING OUTCOMES Students should be able to — `100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/3 Xtics Of Living Things.md`
-- GENERAL REPRODUCTION What is Reproduction? • Reproduction is a biological process by which an — `100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/6 General Reproduction.md`
-- HEREDITY AND EVOLUTION Heredity: Is the transmission of traits from the parents to progeny. Heredity process is responsi — `100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/BL 3 HEREDITY AND EVOLUTION 091915.md`
-- THE CELL What is a cell? •The cell is the basic unit of life — `100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/BL 3a Cell.md`
-- Cell Structure and Function •A cell is the smallest/fundamental working unit of all living organisms capable of performi — `100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/BL 3b Cell Str And Fxn 2.md`
-- Endoplasmic reticulum (ER)  The ER is a system of membranous tubules and sacs — `100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/BL 3c Cell Str And Fxn 1.md`
-- CELL-CELL INTERACTIONS This has to do with communication between cells in nature transmitting signals and influencing on — `100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/BL 4 Cell Interations.md`
+- 1a Cell Struct And Fxn 1 — `100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/1a Cell Struct And Fxn 1.md`
+- 1c Cell Str And Fxn 1 — `100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/1c Cell Str And Fxn 1.md`
+- 2 Cell Interations 1 — `100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/2 Cell Interations 1.md`
+- 3 Xtics Of Living Things — `100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/3 Xtics Of Living Things.md`
+- 6 General Reproduction — `100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/6 General Reproduction.md`
+- BL 3 HEREDITY AND EVOLUTION — `100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/BL 3 HEREDITY AND EVOLUTION 091915.md`
+- BL 3a Cell — `100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/BL 3a Cell.md`
+- BL 3b Cell Str And Fxn 2 — `100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/BL 3b Cell Str And Fxn 2.md`
+- BL 3c Cell Str And Fxn 1 — `100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/BL 3c Cell Str And Fxn 1.md`
+- BL 4 Cell Interations — `100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/BL 4 Cell Interations.md`
 - CHROMOSOPMES Objectives • Describe the structure of a chromosome — `100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/Chromosomes LN (1) Pdf Version 1.md`
-- GENE • Gene is the unit of heredity that is transferred from parent to offsprings and is still retained to determine the — `100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/GENE Lecure Notes Pdf Version.md`
-- GENE: STUDY Q&A Comprehensive Question & Answer Review | 205 Questions Created by: Samuell Sunny — `100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/GENE QA SamuellSunny.md`
-- ◼ First Semester course content ◼ Cell structure and organisation ◼ Functions of cellular organelles — `100-level/1-first-semester/BIO 101 - General Biology/Other Resources/Biology.md`
+- GENE Lecure Notes Pdf Version — `100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/GENE Lecure Notes Pdf Version.md`
+- GENE QA SamuellSunny — `100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/GENE QA SamuellSunny.md`
+- Biology — `100-level/1-first-semester/BIO 101 - General Biology/Other Resources/Biology.md`
 - BIO 101- 20201028 194108 Copy — `100-level/1-first-semester/BIO 101 - General Biology/Past Questions/BIO 101- 20201028 194108 Copy.md`
 - BIO 101- 20201028 194117 Copy — `100-level/1-first-semester/BIO 101 - General Biology/Past Questions/BIO 101- 20201028 194117 Copy.md`
 - BIO 101- IMG 20220509 WA0023 — `100-level/1-first-semester/BIO 101 - General Biology/Past Questions/BIO 101- IMG 20220509 WA0023.md`
@@ -28,11 +28,11 @@
 - BIO 101-20201028 194046 Copy — `100-level/1-first-semester/BIO 101 - General Biology/Past Questions/BIO 101-20201028 194046 Copy.md`
 - BIO 101-20201028 194128 Copy — `100-level/1-first-semester/BIO 101 - General Biology/Past Questions/BIO 101-20201028 194128 Copy.md`
 - BIOLOGICAL DRAWINGS AIM draw biological diagrams and illustrations; and — `100-level/1-first-semester/BIO 107 - Biology Practical/Lecture Slides/BIOLOGICAL DRAWINGS 1.md`
-- PAMO UNIVERSITY OF MEDICAL SCIENCES PORT HARCOURT BASIC SCIENCES UNIT — `100-level/1-first-semester/BIO 107 - Biology Practical/Lecture Slides/LAB HAZARD AND SAFETY.md`
-- Microscopy Objective: To learn the different parts of the microscope and how it works. Microscope — `100-level/1-first-semester/BIO 107 - Biology Practical/Lecture Slides/MICROSCOPY.md`
-- 1.Calculate the weighted atomic mass of neon with the provided information — `100-level/1-first-semester/CHM 101 - General Chemistry/Past Questions/Chem C.A 1 And 2 Questions.md`
-- ■■ CHEMISTRY Comprehensive Q&A; Study Guide PAMO University of Medical Sciences — `100-level/1-first-semester/CHM 101 - General Chemistry/Past Questions/Chemistry QA SamuelSunny.md`
-- ■■ GENERAL CHEMISTRY CHM 101 & CHM 107 – Practical Chemistry PAMO University of Medical Sciences (PUMS) — `100-level/1-first-semester/CHM 101 - General Chemistry/Past Questions/CHM101 107 QA StudyGuide SamuelSunny.md`
+- LAB HAZARD AND SAFETY — `100-level/1-first-semester/BIO 107 - Biology Practical/Lecture Slides/LAB HAZARD AND SAFETY.md`
+- MICROSCOPY — `100-level/1-first-semester/BIO 107 - Biology Practical/Lecture Slides/MICROSCOPY.md`
+- Chem C.A 1 And 2 Questions — `100-level/1-first-semester/CHM 101 - General Chemistry/Past Questions/Chem C.A 1 And 2 Questions.md`
+- Chemistry QA SamuelSunny — `100-level/1-first-semester/CHM 101 - General Chemistry/Past Questions/Chemistry QA SamuelSunny.md`
+- CHM101 107 QA StudyGuide SamuelSunny — `100-level/1-first-semester/CHM 101 - General Chemistry/Past Questions/CHM101 107 QA StudyGuide SamuelSunny.md`
 - IMG 20201018 150925 258 — `100-level/1-first-semester/CHM 101 - General Chemistry/Past Questions/IMG 20201018 150925 258.md`
 - IMG 20210623 WA0005 — `100-level/1-first-semester/CHM 101 - General Chemistry/Past Questions/IMG 20210623 WA0005.md`
 - IMG 20210623 WA0006 — `100-level/1-first-semester/CHM 101 - General Chemistry/Past Questions/IMG 20210623 WA0006.md`
@@ -43,100 +43,100 @@
 - IMG 20210704 140700 3 — `100-level/1-first-semester/CHM 101 - General Chemistry/Past Questions/IMG 20210704 140700 3.md`
 - IMG 20210704 140706 0 — `100-level/1-first-semester/CHM 101 - General Chemistry/Past Questions/IMG 20210704 140706 0.md`
 - IMG 2436 — `100-level/1-first-semester/CHM 101 - General Chemistry/Past Questions/IMG 2436.md`
-- COS 101 - Questions and Answers (First 34 Pages) SECTION A: SUBJECTIVE QUESTIONS AND ANSWERS 1. A computer is an electro — `100-level/1-first-semester/COS 101 - Introduction to Computer Science/Handouts/COS 101 First 34 Pages Questions And Answers.md`
+- COS 101 First 34 Pages Questions And Answers — `100-level/1-first-semester/COS 101 - Introduction to Computer Science/Handouts/COS 101 First 34 Pages Questions And Answers.md`
 - INTRODUCTION TO COMPUTER CSC 101 (PUMS) — `100-level/1-first-semester/COS 101 - Introduction to Computer Science/Lecture Slides/1.CSC101 Course Pamo.md`
-- uler|ecag Leqm.'aq_ Qudeorres ; ?J*}Be er\c] af Hd. couvae _S'bh‘-erv‘:s S\"Ot:;lcl be — `100-level/1-first-semester/COS 101 - Introduction to Computer Science/Lecture Slides/COS 101 Slides.md`
-- COS 101 Introduction to Computer Science COMPREHENSIVE Q&A STUDY GUIDE — `100-level/1-first-semester/COS 101 - Introduction to Computer Science/Past Questions/COS101 QA StudyGuide (1).md`
+- COS 101 Slides — `100-level/1-first-semester/COS 101 - Introduction to Computer Science/Lecture Slides/COS 101 Slides.md`
+- COS101 QA StudyGuide — `100-level/1-first-semester/COS 101 - Introduction to Computer Science/Past Questions/COS101 QA StudyGuide (1).md`
 - Collocations Words that naturally follow other words — `100-level/1-first-semester/GST 111 - Communication in English/Lecture Slides/Collocations.md`
-- COMPREHENSION SKILLS What is the best way to process information? — `100-level/1-first-semester/GST 111 - Communication in English/Lecture Slides/Comprehension Skills 015130 (1).md`
-- Concord Generally, concord refers to the agreement that exists between various elements of a sentence with respect to nu — `100-level/1-first-semester/GST 111 - Communication in English/Lecture Slides/Concord.md`
+- Comprehension Skills — `100-level/1-first-semester/GST 111 - Communication in English/Lecture Slides/Comprehension Skills 015130 (1).md`
+- Concord — `100-level/1-first-semester/GST 111 - Communication in English/Lecture Slides/Concord.md`
 - ENGLISH WORD CLASSES — `100-level/1-first-semester/GST 111 - Communication in English/Lecture Slides/English Word Classes WEEK 2A.md`
-- COURSE TITLE: COMMUNICATION IN ENGLISH-GST 111 COURSE LECTURERS- DR NWIZUG, SUMENENUA SUZI — `100-level/1-first-semester/GST 111 - Communication in English/Lecture Slides/Sound Patterns In English Week One.md`
+- Sound Patterns In English Week One — `100-level/1-first-semester/GST 111 - Communication in English/Lecture Slides/Sound Patterns In English Week One.md`
 - The English Sentence Meaning Types — `100-level/1-first-semester/GST 111 - Communication in English/Lecture Slides/The English Sentence (Structure) Week 4 125528.md`
 - The English Sentence (Types) — `100-level/1-first-semester/GST 111 - Communication in English/Lecture Slides/The English Sentence (Types) Week Four 125524.md`
 - THE GRAMMATICAL(FUNCTION) CLASS — `100-level/1-first-semester/GST 111 - Communication in English/Lecture Slides/WORD CLASSES THE CLOSED CLASS 010813.md`
 - Copyright and Intellectual Property GST: 133 — `100-level/1-first-semester/LSI 109 - Use of Library/Lecture Slides/Copyright And Its Implications.md`
-- 1. What is a library [ it is a building or space where collections of books and print materials are kept to be accessed — `100-level/1-first-semester/LSI 109 - Use of Library/Past Questions/LSI Practice Questions.md`
-- ■ USE OF LIBRARY Comprehensive Q&A Study Guide PAMO University of Medical Sciences — `100-level/1-first-semester/LSI 109 - Use of Library/Past Questions/Use Of Library QA Samuel Sunny.md`
-- 1. Medicine is derived recently from____(social and behavioural sciences) 2. What are the goals of modern medicine__(dis — `100-level/1-first-semester/MED 111 - History of Medicine/Handouts/H Med Practice Questions.md`
-- HISTORY OF MEDICINE MED 111 — Comprehensive Q&A Study Guide From the Beginning to the Dawn of Scientific Medicine — `100-level/1-first-semester/MED 111 - History of Medicine/Handouts/History Of Medicine QA Guide.md`
-- HISTORY OF MEDICINE MED 111 — Complete Q&A; Study Guide Organized from Beginning to End of Course Slides — `100-level/1-first-semester/MED 111 - History of Medicine/Handouts/History Of Medicine QA SamuelSunny.md`
-- HISTORY OF MEDICINE — MED 111 | PAMO University of Medical Sciences HISTORY OF MEDICINE MED 111 — Complete Historical Da — `100-level/1-first-semester/MED 111 - History of Medicine/Handouts/MED111 Historical Dates Samuel Sunny.md`
-- HISTORY OF MEDICINE (MED 111) DR ONYECHE GIFT COMMUNITY MEDICINE DEPARTMENT — `100-level/1-first-semester/MED 111 - History of Medicine/Lecture Slides/HISTORY OF MEDICINE (MED 111). Edited 1.md`
-- PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT Course Code: MTH 101 Course Title: Elementary Mathematics l — `100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides 3(1).md`
-- PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT Course Code: MTH 101 Course Title: Elementary Mathematics l — `100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides 4.md`
-- PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT Course Code: MTH 101 Course Title: Elementary Mathematics l — `100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides 5.md`
-- PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT Course Code: MTH 101 Course Title: Elementary Mathematics l — `100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides 7.md`
-- PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT Course Code: MTH 101 Course Title: Elementary Mathematics l — `100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides.10pptx..md`
-- PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT Course Code: MTH 101 Course Title: Elementary Mathematics l — `100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides.6.md`
-- PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT Course Code: MTH 101 Course Title: Elementary Mathematics l — `100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides.9pptx.md`
-- PHYSICS COURSE TITLE: GENERAL PHYSICS 1 (Mechanics) COURSE CODE: PHY 101 — `100-level/1-first-semester/PHY 101 - General Physics/Lecture Slides/PAMO PHY101.md`
+- LSI Practice Questions — `100-level/1-first-semester/LSI 109 - Use of Library/Past Questions/LSI Practice Questions.md`
+- Use Of Library QA Samuel Sunny — `100-level/1-first-semester/LSI 109 - Use of Library/Past Questions/Use Of Library QA Samuel Sunny.md`
+- H Med Practice Questions — `100-level/1-first-semester/MED 111 - History of Medicine/Handouts/H Med Practice Questions.md`
+- History Of Medicine QA Guide — `100-level/1-first-semester/MED 111 - History of Medicine/Handouts/History Of Medicine QA Guide.md`
+- History Of Medicine QA SamuelSunny — `100-level/1-first-semester/MED 111 - History of Medicine/Handouts/History Of Medicine QA SamuelSunny.md`
+- MED111 Historical Dates Samuel Sunny — `100-level/1-first-semester/MED 111 - History of Medicine/Handouts/MED111 Historical Dates Samuel Sunny.md`
+- HISTORY OF MEDICINE (MED 111). Edited 1 — `100-level/1-first-semester/MED 111 - History of Medicine/Lecture Slides/HISTORY OF MEDICINE (MED 111). Edited 1.md`
+- MTH 101 Slides 3 — `100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides 3(1).md`
+- MTH 101 Slides 4 — `100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides 4.md`
+- MTH 101 Slides 5 — `100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides 5.md`
+- MTH 101 Slides 7 — `100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides 7.md`
+- MTH 101 Slides.10pptx. — `100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides.10pptx..md`
+- MTH 101 Slides.6 — `100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides.6.md`
+- MTH 101 Slides.9pptx — `100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides.9pptx.md`
+- PAMO PHY101 — `100-level/1-first-semester/PHY 101 - General Physics/Lecture Slides/PAMO PHY101.md`
 - BASIC SCIENCES UNIT — `100-level/1-first-semester/PHY 101 - General Physics/Past Questions/Phy I0i Ca22.md`
 - PHY101 - General Physics 1 — `100-level/1-first-semester/PHY 101 - General Physics/Past Questions/PHY101 Solutions.md`
-- ■ FUNGI BIO 102 · Complete Study Guide PAMO University of Medical Sciences — `100-level/2-second-semester/BIO 102 - General Biology II/Handouts/FUNGI BIO102 StudyGuide.md`
+- FUNGI BIO102 StudyGuide — `100-level/2-second-semester/BIO 102 - General Biology II/Handouts/FUNGI BIO102 StudyGuide.md`
 - Microbiology Masterclass Viruses · Bacteria · Fungi · Protista — `100-level/2-second-semester/BIO 102 - General Biology II/Handouts/Microbiology Masterclass(bacteria,virus,protista,fungi).md`
-- Plant Biology Masterclass Thallophytes · Bryophytes · Pteridophytes · Spermatophytes · Viruses — `100-level/2-second-semester/BIO 102 - General Biology II/Handouts/PlantBiology Masterclass.md`
-- • Bacteria are very ancient and are like the first forms of life on earth • Very numerous ubiquitous — `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/Bacteria LN 2 (1).md`
+- PlantBiology Masterclass — `100-level/2-second-semester/BIO 102 - General Biology II/Handouts/PlantBiology Masterclass.md`
+- Bacteria LN 2 — `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/Bacteria LN 2 (1).md`
 - Biology pseudo test — `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/Bio 102 Updated.md`
-- POST FERTILIZATION IN PLANTS The zygote forms from the fertilization of the egg cell with one male nucleus Fusion of the — `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 10 Germination(1).md`
-- INTRODUCTION TO ANIMAL DIVERSITY Diversity has to do with the different variety or forms of animals in existence (smalle — `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 4 Intro To Animal Phyla.md`
-- DIVERSITY OF ORGANISMS IN PLANTS Plants are all living things that are not animals growing in a place and capable of abs — `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 4 Thallophytes (1).md`
-- LEVELS OF ORGANISATIONS (CELL-TISSUE-ORGAN) Life exist at different levels of organisation. Atoms are organized into mol — `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 5 Plant Tissues.md`
-- PROTISTA BASIC CHARACTERISTICS They are very diverse group of organisms widely distributed — `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 5 Protista.md`
-- Ciliophora (Ciliates) They are heterotrophic unicellular protists Most members have numerous cilia and vary in sizes, sh — `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 6 Ciliophora.md`
-- DIVERSITY OF ORGANISMS IN PLANTS Plants are all living things that are not animals growing in a place and capable of abs — `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 6 Thallophytes (1) 1749228695960.md`
-- DIVERSITY OF ORGANISMS IN PLANTS \Plants are all living things that are not animals growing in a place and capable of ab — `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 6 Thallophytes (1).md`
-- BRYOPHYTES They are intermediate between higher algae and lower pteridophytes with many known species eg. mosses, liverw — `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 7 Bryophytes.md`
-- EUMETAZOA Include all animals except sponges (parazoans) and a few others (placozoans) They have neurons — `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 7 Eumatazoans.md`
-- PSEUDOCOELOMATES All bilaterians have internal body cavity (3rd key transition) except solid worms Pseudocoel serve as a — `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 8 Nematods Molluscs (1).md`
-- PTERIDOPHYTES Sporophyte stage is more conspicuous than the gametophyte stage in the life cycle of pteridophytes There i — `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 8 PTERIDOPHYTES 1.md`
-- SPERMATOPHYTES (Higher Plants) GYMNOSPERMS Gymnosperms are plants that have seeds unprotected by an ovary or fruit, incl — `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 9 Spermetophyte 2.md`
-- SPERMATOPHYTES (Higher Plants) GYMNOSPERMS Gymnosperms are plants that have seeds unprotected by an ovary or fruit, incl — `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 9 Spermetophyte.md`
-- PHYLUM CHORDATA (CHORDATES) Animals of the large phylum Chordata, comprising the vertebrates together with the sea squir — `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL10 Chordate Fish Amphibians.md`
-- REPTILES They are group of cold blooded tetrapod animals in the class Reptilia Appeared more than 300 million years ago — `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL11 Reptilia.md`
-- SEGMENTED ANIMALS Segmentation – Body built with repeated units from series of similar segments Annelids were the first — `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL12 Annelids.md`
-- BASIC FEATURES OF AVES (BIRDS) Fig. 1: External Features of a bird — `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL12 Aves.md`
+- BL 10 Germination — `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 10 Germination(1).md`
+- BL 4 Intro To Animal Phyla — `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 4 Intro To Animal Phyla.md`
+- BL 4 Thallophytes — `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 4 Thallophytes (1).md`
+- BL 5 Plant Tissues — `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 5 Plant Tissues.md`
+- BL 5 Protista — `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 5 Protista.md`
+- BL 6 Ciliophora — `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 6 Ciliophora.md`
+- BL 6 Thallophytes (1) — `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 6 Thallophytes (1) 1749228695960.md`
+- BL 6 Thallophytes — `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 6 Thallophytes (1).md`
+- BL 7 Bryophytes — `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 7 Bryophytes.md`
+- BL 7 Eumatazoans — `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 7 Eumatazoans.md`
+- BL 8 Nematods Molluscs — `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 8 Nematods Molluscs (1).md`
+- BL 8 PTERIDOPHYTES 1 — `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 8 PTERIDOPHYTES 1.md`
+- BL 9 Spermetophyte 2 — `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 9 Spermetophyte 2.md`
+- BL 9 Spermetophyte — `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 9 Spermetophyte.md`
+- BL10 Chordate Fish Amphibians — `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL10 Chordate Fish Amphibians.md`
+- BL11 Reptilia — `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL11 Reptilia.md`
+- BL12 Annelids — `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL12 Annelids.md`
+- BL12 Aves — `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL12 Aves.md`
 - MAMMALS Basic Characteristics a warm-blooded vertebrate class of animals — `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL13 Summary Of Mammals.md`
-- DIGESTION What are to be digested NUTRIENTS: chemical substances necessary for proper functioning of the body — `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL14 Digestion And Absorbtion Mammals.md`
-- THE RESPIRATORY SYSTEM Functions to transport gases to and from the cardiovascular system Two aspect of the system — `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL15 Respiratory System.md`
-- CIRCULATORY SYSTEM (CS) Most cells not in direct contact with the environment. The CS act as transport service to them — `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL16 Circulatory System.md`
-- INTRODUCTION TO ANIMAL DIVERSITY Animal diversity has to do with the different variety or forms of animals in existence — `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL2 Ani Diver 1.md`
-- DIVERSITY OF ORGANISMS IN PLANTS Plants are all living things that are not animals growing in a place and capable of abs — `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL3 Diversity In Plants 1.md`
-- PHYLUM CHORDATA (CHORDATES) Chordates are deuterostome coelomates characterized by notochord, jointed appendages and seg — `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL9 Chordate Fish Amphibians.md`
-- BRYOPHYTES They are intermediate between higher algae and lower pteridophytes There are numerous species of bryophytes k — `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/Bryophytes.md`
-- FUNGI • In the sixth kingdom of classification, FUNGI are on their own kingdom • They differ from other organisms in str — `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/LN 3 FUNGI.md`
-- Spermatophytes – The Seed Plants COURSE CODE: BIO 102 COURSE TITLE: GENERAL BIOLOGY II — `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/Spermatophytes Presentation B10 102.md`
-- BIO 102 – GENERAL BIOLOGY II Learning outcomes List the characteristics, methods of identification and classification of — `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/VIRUSES 1.md`
-- VIRUSES A virus is a non living particle composed of nucleic acid and a protein coat We are interested in them because t — `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/VIRUSES.md`
+- BL14 Digestion And Absorbtion Mammals — `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL14 Digestion And Absorbtion Mammals.md`
+- BL15 Respiratory System — `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL15 Respiratory System.md`
+- BL16 Circulatory System — `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL16 Circulatory System.md`
+- BL2 Ani Diver 1 — `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL2 Ani Diver 1.md`
+- BL3 Diversity In Plants 1 — `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL3 Diversity In Plants 1.md`
+- BL9 Chordate Fish Amphibians — `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL9 Chordate Fish Amphibians.md`
+- Bryophytes — `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/Bryophytes.md`
+- LN 3 FUNGI — `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/LN 3 FUNGI.md`
+- Spermatophytes Presentation B10 102 — `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/Spermatophytes Presentation B10 102.md`
+- VIRUSES 1 — `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/VIRUSES 1.md`
+- VIRUSES — `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/VIRUSES.md`
 - SLIDRA • SAMUELL SUNNY Zoology Subjective Q&A Study Guide — `100-level/2-second-semester/BIO 102 - General Biology II/Past Questions/Bio 102 2nd Test. Q A.md`
 - Biology Exam: Short-Answer Subjective Questions and Answers — `100-level/2-second-semester/BIO 102 - General Biology II/Past Questions/Biology Exam. Subjectivedocx.md`
 - Technical Subjective Questions — `100-level/2-second-semester/BIO 102 - General Biology II/Past Questions/Fungi Questions.md`
--  What unique component do Archaebacteria have in their cell membranes? — `100-level/2-second-semester/BIO 102 - General Biology II/Past Questions/Q&A Bacteria.md`
-- Which group of bryophytes contains species that have a thallus body structure with air chambers and fixed pores? — `100-level/2-second-semester/BIO 102 - General Biology II/Past Questions/Q&A Bryophytes.md`
--  Describe the symbiotic relationship in lichens. — `100-level/2-second-semester/BIO 102 - General Biology II/Past Questions/Q&A Fungi.md`
-- Which part of Nephrolepis contains the sporangium, and what does it produce? — `100-level/2-second-semester/BIO 102 - General Biology II/Past Questions/Q&A Pteridophytes.md`
-- Which type of algae have no specialized conducting tissues except in large forms where membranous nature assists in water conduction? — `100-level/2-second-semester/BIO 102 - General Biology II/Past Questions/Q&A Thallophytes.md`
-- What type of nucleic acid can a virus contain? Answer: DNA or RNA — `100-level/2-second-semester/BIO 102 - General Biology II/Past Questions/Q&A Virus.md`
+- Q&A Bacteria — `100-level/2-second-semester/BIO 102 - General Biology II/Past Questions/Q&A Bacteria.md`
+- Q&A Bryophytes — `100-level/2-second-semester/BIO 102 - General Biology II/Past Questions/Q&A Bryophytes.md`
+- Describe the symbiotic relationship in lichens. — `100-level/2-second-semester/BIO 102 - General Biology II/Past Questions/Q&A Fungi.md`
+- Q&A Pteridophytes — `100-level/2-second-semester/BIO 102 - General Biology II/Past Questions/Q&A Pteridophytes.md`
+- Q&A Thallophytes — `100-level/2-second-semester/BIO 102 - General Biology II/Past Questions/Q&A Thallophytes.md`
+- Q&A Virus — `100-level/2-second-semester/BIO 102 - General Biology II/Past Questions/Q&A Virus.md`
 - Describe the unique feature of ciliates and its arrangement. — `100-level/2-second-semester/BIO 102 - General Biology II/Past Questions/Questions On Ciliphora.md`
-- Certainly! Here are 35 technical subjective and fill-in-the-blank questions that require short answers: — `100-level/2-second-semester/BIO 102 - General Biology II/Past Questions/Questions On Protists.md`
-- PAMO University of Medical Sciences CHM 102 & CHM 211 — Complete Exam Answers CHM 102 — TEST 1 (2020/2021 Session) — `100-level/2-second-semester/CHM 102 - General Chemistry II/Handouts/CHM Answers.md`
-- CHM 102 · General Chemistry II General Chemistry II Organic Chemistry, Carbon Chemistry & Group II Elements — `100-level/2-second-semester/CHM 102 - General Chemistry II/Handouts/CHM102 General Chemistry II.md`
+- Questions On Protists — `100-level/2-second-semester/BIO 102 - General Biology II/Past Questions/Questions On Protists.md`
+- CHM Answers — `100-level/2-second-semester/CHM 102 - General Chemistry II/Handouts/CHM Answers.md`
+- CHM102 General Chemistry II — `100-level/2-second-semester/CHM 102 - General Chemistry II/Handouts/CHM102 General Chemistry II.md`
 - 25 26 CHEM 102 COURSE OUTLINE — `100-level/2-second-semester/CHM 102 - General Chemistry II/Lecture Slides/25 26 CHEM 102 COURSE OUTLINE.md`
-- GENEfd CHEMSTRY 2 [ /Om1 103 R Funetion Al Rm(ﬁc&g Rencent Protucr [F gy \ ite XAMPLE — `100-level/2-second-semester/CHM 102 - General Chemistry II/Lecture Slides/CHEM 102 MADE EASY.md`
-- NOMENCLATURE (Alkane, Alkenes, Alcohol, Alkyl Halides, Alkynes) Class: F.Y.B.Pharm — `100-level/2-second-semester/CHM 102 - General Chemistry II/Lecture Slides/Nomenclature 1.md`
+- CHEM 102 MADE EASY — `100-level/2-second-semester/CHM 102 - General Chemistry II/Lecture Slides/CHEM 102 MADE EASY.md`
+- Nomenclature 1 — `100-level/2-second-semester/CHM 102 - General Chemistry II/Lecture Slides/Nomenclature 1.md`
 - IMG 20201122 WA0004 — `100-level/2-second-semester/CHM 102 - General Chemistry II/Past Questions/IMG 20201122 WA0004.md`
 - IMG 20201122 WA0005 — `100-level/2-second-semester/CHM 102 - General Chemistry II/Past Questions/IMG 20201122 WA0005.md`
 - IMG 20230716 WA0037 — `100-level/2-second-semester/CHM 102 - General Chemistry II/Past Questions/IMG 20230716 WA0037.md`
 - IMG 20240125 WA0004 — `100-level/2-second-semester/CHM 102 - General Chemistry II/Past Questions/IMG 20240125 WA0004.md`
 - IMG 20240125 WA0005 — `100-level/2-second-semester/CHM 102 - General Chemistry II/Past Questions/IMG 20240125 WA0005.md`
 - WhatsApp Image 2023 06 29 At 18.04.24 — `100-level/2-second-semester/CHM 102 - General Chemistry II/Past Questions/WhatsApp Image 2023 06 29 At 18.04.24.md`
-- BASIC STRATEGIES OF COLONIAL DOMINATION of NIGERIAN INDIGENOUS PEOPLES (NPC COURSE NOTES BY DR. TETE) — `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Lecture Slides/BASIC STRATEGIES OF COLONIAL DOMINATION.md`
+- BASIC STRATEGIES OF COLONIAL DOMINATION — `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Lecture Slides/BASIC STRATEGIES OF COLONIAL DOMINATION.md`
 - PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT — `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Lecture Slides/Course Notes For Nigerian People And Culture.md`
-- PAMO UNIVERSITY OF MEDICAL SCIENCES NPC 101 Nigerian Peoples & Cultures — `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Lecture Slides/NPC 101 (25 26) Study Guide Updated.md`
-- PAMO UNIVERSITY OF MEDICAL SCIENCES NPC 101 List & Explain Question Bank — `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Lecture Slides/NPC 101 List And Explain QA.md`
-- PAMO UNIVERSITY OF MEDICAL SCIENCES NPC 101 Nigerian Peoples & Cultures — `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Lecture Slides/NPC 26 STUDY NOTE.md`
-- PAMO UNIVERSITY OF MEDICAL SCIENCES NPC 101 Exam Q&A Master Study Guide — `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Lecture Slides/NPC EXAM PREP(2025 26).md`
-- INTRODUCTION We would scarcely call anyone "educated" who had no knowledge whatsoever of history; we all recognize that — `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Lecture Slides/NPC.md`
+- NPC 101 (25 26) Study Guide Updated — `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Lecture Slides/NPC 101 (25 26) Study Guide Updated.md`
+- NPC 101 List And Explain QA — `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Lecture Slides/NPC 101 List And Explain QA.md`
+- NPC 26 STUDY NOTE — `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Lecture Slides/NPC 26 STUDY NOTE.md`
+- NPC EXAM PREP(2025 26) — `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Lecture Slides/NPC EXAM PREP(2025 26).md`
+- NPC — `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Lecture Slides/NPC.md`
 - IMG 20200601 WA0096 — `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0096.md`
 - IMG 20200601 WA0097 — `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0097.md`
 - IMG 20200601 WA0098 — `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0098.md`
@@ -164,10 +164,10 @@
 - Npc 2 — `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/Npc 2.md`
 - Npc Past Question — `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/Npc Past Question.md`
 - Sir F — `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/Sir F.md`
-- MED 112 - Medical Sociology 1st Continuous Assessment - Past Questions with Answers & Explanations Compiled and Answered — `100-level/2-second-semester/MED 112 - Medical Sociology/Handouts/MED112 Medical Sociology CA With Answers.md`
-- MEDICAL SOCIOLOGY MED 112 — E-Learning Study Guide Questions · Answers · Explanations — `100-level/2-second-semester/MED 112 - Medical Sociology/Handouts/Medical Sociology QA Samuell Sunny.md`
-- MEDICAL SOCIOLOGY Comprehensive Question & Answer Study Guide Course Code: SL-MED112 | Discipline: Social & Community Me — `100-level/2-second-semester/MED 112 - Medical Sociology/Handouts/Medical Sociology QA SamuelSunny.md`
-- MEDICAL SOCIOLOGY Q & A Study Guide Covering: Social Sciences · Social Medicine · Health Sociology — `100-level/2-second-semester/MED 112 - Medical Sociology/Handouts/MedSociology QA Guide.md`
+- MED112 Medical Sociology CA With Answers — `100-level/2-second-semester/MED 112 - Medical Sociology/Handouts/MED112 Medical Sociology CA With Answers.md`
+- Medical Sociology QA Samuell Sunny — `100-level/2-second-semester/MED 112 - Medical Sociology/Handouts/Medical Sociology QA Samuell Sunny.md`
+- Medical Sociology QA SamuelSunny — `100-level/2-second-semester/MED 112 - Medical Sociology/Handouts/Medical Sociology QA SamuelSunny.md`
+- MedSociology QA Guide — `100-level/2-second-semester/MED 112 - Medical Sociology/Handouts/MedSociology QA Guide.md`
 - 2nd Test-IMG 20211009 121211 5 (1) — `100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/2nd Test-IMG 20211009 121211 5 (1).md`
 - 2nd Test-IMG 20211009 121223 8 (1) — `100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/2nd Test-IMG 20211009 121223 8 (1).md`
 - 2nd Test-IMG 20211009 121232 3 (1) — `100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/2nd Test-IMG 20211009 121232 3 (1).md`
@@ -178,10 +178,10 @@
 - 2nd Test-IMG 20211109 WA0083 — `100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/2nd Test-IMG 20211109 WA0083.md`
 - 2nd Test-IMG 20211109 WA0084 — `100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/2nd Test-IMG 20211109 WA0084.md`
 - 2nd Test-IMG 20211109 WA0085 — `100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/2nd Test-IMG 20211109 WA0085.md`
-- MEDICAL SOCIOLOGY Complete Study Guide: Definitions, Revision Questions & Exam-Style Practice Source: MEDICAL SOCIOLOGY — `100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/MED 112-EXAM-PREP.md`
-- REV. PROF. OSAELOKA C. EKWUEME COMMUNITY MEDICINE DEPARTMENT PAMO UNIVERSITY OF MEDICAL SCIENCES — `100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/MEDICAL SOCIOLOGY 2020 E LEARNING.md`
-- REV. PROF. OSAELOKA C. EKWUEME COMMUNITY MEDICINE DEPARTMENT PAMO UNIVERSITY OF MEDICAL SCIENCES — `100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/MEDICAL SOCIOLOGY 2021 YEAR 2.md`
-- DR ONYECHE GIFT .O (MBBS, FWACP) COMMUNITY MEDICINE DEPARTMENT PAMO UNIVERSITY OF MEDICAL SCIENCES — `100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/MEDICAL SOCIOLOGY 2025-26.md`
+- MED 112-EXAM-PREP — `100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/MED 112-EXAM-PREP.md`
+- MEDICAL SOCIOLOGY 2020 E LEARNING — `100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/MEDICAL SOCIOLOGY 2020 E LEARNING.md`
+- MEDICAL SOCIOLOGY 2021 YEAR 2 — `100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/MEDICAL SOCIOLOGY 2021 YEAR 2.md`
+- MEDICAL SOCIOLOGY 2025-26 — `100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/MEDICAL SOCIOLOGY 2025-26.md`
 - IMG 20200602 WA0354 — `100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/IMG 20200602 WA0354.md`
 - IMG 20200602 WA0355 — `100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/IMG 20200602 WA0355.md`
 - IMG 20200602 WA0356 — `100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/IMG 20200602 WA0356.md`
@@ -195,28 +195,28 @@
 - IMG 4471 — `100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/IMG 4471.md`
 - Med Question 1 — `100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/Med Question 1.md`
 - COMMUNITY MEDICINE DEPARTMENT PAMO UNIVERSITY, PORTHARCOURT RIVERS STATE — `100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/PAMO ONLINE MEDICAL SOCIOLOGY 1ST CA YEAR 1 2ND SEMESTER.md`
-- Which social science examines human behavior, social life, and interactions within a group setting? — `100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/Q&A Med.md`
-- PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT Course Code: MTH 102 Course Title: Elementary Mathematics ll — `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/Chisegum Owhoeli MTH 102 Slides.md`
+- Q&A Med — `100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/Q&A Med.md`
+- Chisegum Owhoeli MTH 102 Slides — `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/Chisegum Owhoeli MTH 102 Slides.md`
 - 📐 MTH 102 Functions, — `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/Functions  Limits and continuity - Slidra.md`
 - Mathssss — `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/Mathssss.md`
-- PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT Course Code: MTH 102 Course Title: Elementary Mathematics ll — `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides 1 (1).md`
-- PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT Course Code: MTH 102 Course Title: Elementary Mathematics ll — `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides 1.md`
-- PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT Course Code: MTH 102 Course Title: Elementary Mathematics ll — `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides 4.md`
-- PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT Course Code: MTH 102 Course Title: Elementary Mathematics ll — `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides 5.md`
-- PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT Course Code: MTH 102 Course Title: Elementary Mathematics ll — `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides Integration 2.md`
-- PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT Course Code: MTH 102 Course Title: Elementary Mathematics ll — `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides. INT APPLICATIONS.md`
-- PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT Course Code: MTH 102 Course Title: Elementary Mathematics ll — `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.2pptx (2).md`
-- PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT Course Code: MTH 102 Course Title: Elementary Mathematics ll — `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.2pptx 1.md`
-- PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT Course Code: MTH 102 — `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.3 PDFpptx.md`
-- PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT Course Code: MTH 102 Course Title: Elementary Mathematics ll — `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.3pptx (1).md`
-- PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT Course Code: MTH 102 Course Title: Elementary Mathematics ll — `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.3pptx Comprehensive.md`
-- PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT Course Code: MTH 102 Course Title: Elementary Mathematics ll — `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.6 Pptx Int 1.md`
-- PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT Course Code: MTH 102 Course Title: Elementary Mathematics ll — `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.7 Ppt Int 2.md`
-- PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT Course Code: MTH 102 Course Title: Elementary Mathematics ll — `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.9 APPLICATIONS.md`
-- PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT Course Code: MTH 102 Course Title: Elementary Mathematics ll — `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.Integration 1ptx.md`
-- PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT Course Code: MTH 102 Course Title: Elementary Mathematics ll — `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.Integration.md`
-- PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT Course Code: MTH 102 Course Title: Elementary Mathematics ll — `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.md`
-- PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT Course Code: MTH 102 Course Title: Elementary Mathematics ll — `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Tutorial Slides....X.md`
+- MTH 102 Slides 1 — `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides 1 (1).md`
+- MTH 102 Slides 1 — `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides 1.md`
+- MTH 102 Slides 4 — `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides 4.md`
+- MTH 102 Slides 5 — `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides 5.md`
+- MTH 102 Slides Integration 2 — `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides Integration 2.md`
+- MTH 102 Slides. INT APPLICATIONS — `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides. INT APPLICATIONS.md`
+- MTH 102 Slides.2pptx — `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.2pptx (2).md`
+- MTH 102 Slides.2pptx 1 — `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.2pptx 1.md`
+- MTH 102 Slides.3 PDFpptx — `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.3 PDFpptx.md`
+- MTH 102 Slides.3pptx — `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.3pptx (1).md`
+- MTH 102 Slides.3pptx Comprehensive — `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.3pptx Comprehensive.md`
+- MTH 102 Slides.6 Pptx Int 1 — `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.6 Pptx Int 1.md`
+- MTH 102 Slides.7 Ppt Int 2 — `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.7 Ppt Int 2.md`
+- MTH 102 Slides.9 APPLICATIONS — `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.9 APPLICATIONS.md`
+- MTH 102 Slides.Integration 1ptx — `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.Integration 1ptx.md`
+- MTH 102 Slides.Integration — `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.Integration.md`
+- MTH 102 Slides — `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.md`
+- MTH 102 Tutorial Slides....X — `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Tutorial Slides....X.md`
 - IMG 20200601 WA0024 — `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Past Questions/IMG 20200601 WA0024.md`
 - IMG 20211109 WA0104 — `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Past Questions/IMG 20211109 WA0104.md`
 - IMG 20211129 WA0020 — `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Past Questions/IMG 20211129 WA0020.md`
@@ -229,10 +229,10 @@
 - Snapchat 1328630741 — `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Past Questions/Snapchat 1328630741.md`
 - Snapchat 396835842 — `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Past Questions/Snapchat 396835842.md`
 - Snapchat 475330777 — `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Past Questions/Snapchat 475330777.md`
-- GENERAL PHYSICS II COURSE CODE: PHY102 COURSE TITLE: ELECTRICITY AND MAGNETISM — `100-level/2-second-semester/PHY 102 - General Physics II/Lecture Slides/Phy102.md`
+- Phy102 — `100-level/2-second-semester/PHY 102 - General Physics II/Lecture Slides/Phy102.md`
 - BASIC SCIENCES UNIT — `100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102 CA 1.md`
-- BASIC SCIENCES UNIT PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT. SECOND CONTINUOUS ASSESSMENT — `100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102 CA 2 2022.md`
-- BASIC SCIENCES UNIT PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT. SECOND SEMESTER, 2nd CONTINUOUS ASSESSMENT: 2021/2022 ACADEMIC SESSIONS. COURSE CODE AND COURSE TITLE: PHY102 (GENERAL PHYSICS II) TIME: 40 MINUTES NAME---------------------------------------------MAT NO................................................DEPT — `100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102 CA 2.md`
+- PHY 102 CA 2 2022 — `100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102 CA 2 2022.md`
+- PHY 102 CA 2 — `100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102 CA 2.md`
 - PHY 102-IMG 20200602 WA0150 — `100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0150.md`
 - PHY 102-IMG 20200602 WA0154 — `100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0154.md`
 - PHY 102-IMG 20200602 WA0155 — `100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0155.md`
@@ -266,7 +266,7 @@
 - PHY 108-IMG 20230905 WA0034 — `100-level/2-second-semester/PHY 108 - Physics Practical II/Past Questions/PHY 108-IMG 20230905 WA0034.md`
 - PHY 108-IMG 20230905 WA0035 — `100-level/2-second-semester/PHY 108 - Physics Practical II/Past Questions/PHY 108-IMG 20230905 WA0035.md`
 - PHY 108-QUESTIONS — `100-level/2-second-semester/PHY 108 - Physics Practical II/Past Questions/PHY 108-QUESTIONS.md`
-- BASIC SCIENCES UNIT PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT. SECOND SEMESTER ,2nd CONTINUOUS ASSESSMENT: 2021/2022 ACADEMIC SESSIONS. COURSE CODE AND COURSE TITLE: PHY108 (PRACTICAL PHYSICS II) TIME: 30 MINUTES NAME---------------------------------------------MAT NO................................................DEPT — `100-level/2-second-semester/PHY 108 - Physics Practical II/Past Questions/PHY 108.md`
+- PHY 108 — `100-level/2-second-semester/PHY 108 - Physics Practical II/Past Questions/PHY 108.md`
 
 ### Anatomy (124)
 
@@ -344,7 +344,7 @@
 - INTEGUMENTARY — `anatomy/INTEGUMENTARY.md`
 - INTRO. TO NERVOUS SYSTEM Real — `anatomy/INTRO. TO NERVOUS SYSTEM Real.md`
 - INTRODUCTION ,HISTORICAL AND MEDICAL IMPORTANCE OF GENETICS IJEOMA — `anatomy/INTRODUCTION ,HISTORICAL AND MEDICAL IMPORTANCE OF GENETICS IJEOMA.md`
-- Introduction of the small intestine Introduction of the small intestine Introduction of the small intestine — `anatomy/Introduction of the small intestine.md`
+- Introduction of the small intestine — `anatomy/Introduction of the small intestine.md`
 - INTRODUCTION TO EPITHELIAL TISSUES '23 — `anatomy/INTRODUCTION TO EPITHELIAL TISSUES '23.md`
 - Kidney, Ureter and Suprarenal Glands — handwritten notes — `anatomy/Kidney, Ureter and Suprarenal Glands (handwritten notes).md`
 - LIMBIC SYSTEM AND OLFACTORY — `anatomy/LIMBIC SYSTEM AND OLFACTORY.md`
@@ -375,7 +375,7 @@
 - SCROTUM_081031 — `anatomy/SCROTUM_081031.md`
 - SECOND WEEK OF HUMAN DEVELOPMENT — `anatomy/SECOND WEEK OF HUMAN DEVELOPMENT.md`
 - Spinal Cord for 3rd year — `anatomy/Spinal Cord for 3rd year.md`
-- Surface Marking & Surface Anatomy of the Neck — handwritten notes — `anatomy/Surface Anatomy of the Neck (handwritten notes).md`
+- Surface Anatomy of the Neck (handwritten notes) — `anatomy/Surface Anatomy of the Neck (handwritten notes).md`
 - TEMPORAL INFRA TEM — `anatomy/TEMPORAL INFRA TEM.md`
 - Thalamus 2026 — `anatomy/Thalamus 2026.md`
 - The Anterior and Medial Thigh regions & — `anatomy/The Anterior and Medial Thigh regions &.md`
@@ -398,46 +398,46 @@
 ### Biochemistry (58)
 
 - BCH 319 SPECIAL TOPICS — `biochemistry/300-level/001 Nutrition.md`
-- BCH 228 GENETIC CODE DNA TRANSCRIPTION AND THE DIFFERRENT RNA PRODUCTS OF TRANSCRIPTION AND TRANSLATION — `biochemistry/300-level/BCH 228-MBBS PROTEIN SYNTHESIS CONTROL AND REGULATION OF PROTEIN SYNTHESIS.md`
-- Review Article https://doi.org/10.1038/s42255-020-0251-4 Skeletal muscle energy metabolism during — `biochemistry/300-level/BCH 319 Hargreaves2020 Skeletal muscle energy metabolism during exercise.md`
+- BCH 228-MBBS PROTEIN SYNTHESIS CONTROL AND REGULATION OF PROTEIN SYNTHESIS — `biochemistry/300-level/BCH 228-MBBS PROTEIN SYNTHESIS CONTROL AND REGULATION OF PROTEIN SYNTHESIS.md`
+- BCH 319 Hargreaves2020 Skeletal muscle energy metabolism during exercise — `biochemistry/300-level/BCH 319 Hargreaves2020 Skeletal muscle energy metabolism during exercise.md`
 - Biochemistry of Muscles By Dr Francis Umeoguaju — `biochemistry/300-level/bch 319 mbbs- Dr Francis.md`
 - SPECIAL TOPICS — `biochemistry/300-level/BCH 319 PAMO Special Topics February 2020.md`
 - Biochemistry of Muscles By Dr Francis Umeoguaju — `biochemistry/300-level/BCH 319 part 2_Dr Francis.md`
-- BIOSYNTHESIS OF PYRIMIDINE RIBONUCLEOTIDES The synthesis of pyrimidines is a much simpler process compared to that of — `biochemistry/300-level/BCH 331 pamo 2025.md`
-- Nucleotide metabolism Pyrimidine and purine are the names of the parent compounds of two types of — `biochemistry/300-level/BCH 331 PURINE pamo 2025 BIOSYNTHESIS.md`
+- BCH 331 pamo 2025 — `biochemistry/300-level/BCH 331 pamo 2025.md`
+- BCH 331 PURINE pamo 2025 BIOSYNTHESIS — `biochemistry/300-level/BCH 331 PURINE pamo 2025 BIOSYNTHESIS.md`
 - Background — `biochemistry/300-level/BCH 331. Metabolism of Nucleic Acids and Protein Synthesis. PAMO.2025.md`
 - NUTRITIONBYDR. BEAUTY N. — `biochemistry/300-level/BCH 335 NUTRITION MBBS.md`
 - BIOCHEMICAL GENETICS AND MOLECULAR BIOLOGY BY DR. BEAUTY NWAKAKU — `biochemistry/300-level/BCH 337 BIOCHEMICAL GENETICES.md`
-- BCH 337 –Biochemical Genetics and Molecular Biology-2C Gene cloning and the application of recombinant DNA technology in — `biochemistry/300-level/BCH 337 –Biochemical Genetics and Molecular Biology.md`
-- BCH 337:I. Tools of Genetic Engineering(Molecular Biology). Hybridization, molecular cloning, southern blotting and rela — `biochemistry/300-level/BCH 337-11-2025.md`
-- BCH 337 –III: Biochemical Genetics and Molecular Biology-2C Molecular and biochemical basis of inheritance of common dis — `biochemistry/300-level/BCH 337-111.md`
+- BCH 337 –Biochemical Genetics and Molecular Biology — `biochemistry/300-level/BCH 337 –Biochemical Genetics and Molecular Biology.md`
+- BCH 337-11-2025 — `biochemistry/300-level/BCH 337-11-2025.md`
+- BCH 337-111 — `biochemistry/300-level/BCH 337-111.md`
 - Abnormalities associated with Adrenals — `biochemistry/300-level/BCH 339, Special topics PAMO 2026.md`
 - HORMONAL CONTROL OF GLYCOGEN AND ADIPOSE TISSUE METABOLISM — `biochemistry/300-level/BCH 339-319 HORMONAL CONTROL OF GLYCOGEN AND ADIPOSE TISSUE METABOLISM. PAMO NOV 2025.md`
 - Second Messenger — `biochemistry/300-level/BCH 339-BCH 319 Special Topics. Second Messenger. PAMO . November .2025.md`
-- PAMO UNIVERSITY OF MEDICAL SCIENCES COURSE TITLE: Metabolism of Nucleic Acids and Protein Synthesis COURSE CODE: BCH 331 — `biochemistry/300-level/BCH_331_Metabolism_of_Nucleic_acid_and_Protein_Synthesis_PAMO_2026.md`
+- BCH 331 Metabolism of Nucleic acid and Protein Synthesis PAMO 2026 — `biochemistry/300-level/BCH_331_Metabolism_of_Nucleic_acid_and_Protein_Synthesis_PAMO_2026.md`
 - BIOCHEMICAL ASPECTS OF CANCER BY DR. BEAUTY NWAKAKU — `biochemistry/300-level/CANCER BCH 337.md`
 - CANCER — `biochemistry/300-level/CANCER.md`
-- PAMO UNIVERSITY OF MEDICAL SCIENCES COURSE TITLE: SPECIAL TOPICS COURSE CODE: BCH 339/BCH 319 — `biochemistry/300-level/Dr_Obinna_Oje_BCH_339_BCH_319_SPECIAL_TOPICS_IN_BIOCHEMISTRY_PAMO.md`
+- Dr Obinna Oje BCH 339 BCH 319 SPECIAL TOPICS IN BIOCHEMISTRY PAMO — `biochemistry/300-level/Dr_Obinna_Oje_BCH_339_BCH_319_SPECIAL_TOPICS_IN_BIOCHEMISTRY_PAMO.md`
 - G-Proteins — `biochemistry/300-level/G-Proteins BCH 339- BCH319. Special Topics PAMO. Nov. 2025.md`
-- BCH 212/319 SPECIAL TOPICSCourse Outline Chemistry of the immune system. Antibody and antigens. — `biochemistry/300-level/immunology slide [Autosaved].md`
-- METABOLIC REGULATIONS Anthony Fidelis Uwah BSc MBBCh, MSc, PhD Associate Professor — `biochemistry/300-level/Integration of Metabolism BCM 313.md`
+- immunology slide [Autosaved] — `biochemistry/300-level/immunology slide [Autosaved].md`
+- Integration of Metabolism BCM 313 — `biochemistry/300-level/Integration of Metabolism BCM 313.md`
 - BCH 339/319 SPECIAL TOPICS Dr E. C. Kalu (Ph.D) — `biochemistry/300-level/MBBS 319.md`
 - INBORN ERRORS OF METABOLISM EKE, IJEOMA N — `biochemistry/amino-acid-chemistry/2. Inborn Errors of Metabolism.md`
 - Amino Acid & Nitrogen Metabolism — handwritten notes — `biochemistry/amino-acid-chemistry/Amino acid and nitrogen metabolism (handwritten notes).md`
-- INBORN ERROR OF METABOLISM BCH 228 ANTHONY FIDEL UWAH MBBCh, PhD — `biochemistry/amino-acid-chemistry/BCH 228 PUMS Inborn error of metab.md`
+- BCH 228 PUMS Inborn error of metab — `biochemistry/amino-acid-chemistry/BCH 228 PUMS Inborn error of metab.md`
 - AMINO ACID CHEMISTRYBCH 235 Dr. I.N. EKE — `biochemistry/amino-acid-chemistry/BCH 235 AMINO ACID CHEMISTRY.md`
-- BCH 235 –MBBS Amino Acid Chemistry -2C DIGESTION AND ABSORPTION OF PROTEINS AND PEPTIDES. ABSORPTION AND TRANSPORT OF AM — `biochemistry/amino-acid-chemistry/BCH 235 –MINO ACID CHEMISTRY MBBS-2023-34.md`
-- BIOCHEMICAL BASIS OF INHERITED DISEASES (INBORN ERROR OF METABOLISM) AND MANAGEMENT. BCH 228 — `biochemistry/amino-acid-chemistry/BIOCHEMICAL BASIS OF INHERITED DISEASES AND MANAGEMENT BCH 228. 2022.md`
+- BCH 235 –MINO ACID CHEMISTRY MBBS-2023-34 — `biochemistry/amino-acid-chemistry/BCH 235 –MINO ACID CHEMISTRY MBBS-2023-34.md`
+- BIOCHEMICAL BASIS OF INHERITED DISEASES AND MANAGEMENT BCH 228. 2022 — `biochemistry/amino-acid-chemistry/BIOCHEMICAL BASIS OF INHERITED DISEASES AND MANAGEMENT BCH 228. 2022.md`
 - Nitrogen Metabolism and Amino Acid Biosynthesis — handwritten notes — `biochemistry/amino-acid-chemistry/Nitrogen Metabolism and Amino Acid Biosynthesis (handwritten notes).md`
 - Proteins and Amino Acids Dr. I.N.Eke — `biochemistry/amino-acid-chemistry/PROTEIN STRUCTURE 1.md`
-- PAMO UNIVERSITY OF MEDICAL SCIENCES COURSE TITLE: Enzymes, Coenzymes, and Bioenergetics (3 Credits) CCMAS COURSE CODE: B — `biochemistry/bioenegertics/BCH 204 - BCH 234 MBBS.md`
+- BCH 204 - BCH 234 MBBS — `biochemistry/bioenegertics/BCH 204 - BCH 234 MBBS.md`
 - PAMO UNIVERSITY OF MEDICAL SCIENCES BIOCHEMISTRY DEPARTMENT — `biochemistry/bioenegertics/bch 234 mbbs enzymes.md`
 - PAMO UNIVERSITY OF MEDICAL SCIENCES BIOCHEMISTRY DEPARTMENT — `biochemistry/bioenegertics/BCH 234 mbbs.md`
 - PAMO UNIVERSITY OF MEDICAL SCIENCES BIOCHEMISTRY DEPARTMENT — `biochemistry/bioenegertics/bch 234 oxidatiive phosphorylation.md`
 - Enzyme Assay in Clinical Medicine — `biochemistry/bioenegertics/BCH 234.CCMAS PAMO 2026 Enzyme Assay in Clinical Medicine. June 2026..md`
 - BCH 233 CARBOHYDRATE METABOLISM — `biochemistry/carbohydrate-1/BCH 203 MBBS Reactions of sugars.md`
-- Introduction Carbohydrates are the single most abundant class of organic molecules found in nature. By definition, they — `biochemistry/carbohydrate-1/BCH 203-CARBS.md`
-- BCH 203 Polysaccharides: Structure and Linkages of starch, glycogen and cellulose. Functions of oligosaccharides and pol — `biochemistry/carbohydrate-1/BCH 233 PAMO 2025 DR NWAKAKU-1.md`
+- BCH 203-CARBS — `biochemistry/carbohydrate-1/BCH 203-CARBS.md`
+- BCH 233 PAMO 2025 DR NWAKAKU-1 — `biochemistry/carbohydrate-1/BCH 233 PAMO 2025 DR NWAKAKU-1.md`
 - Galactose Metabolism — `biochemistry/carbohydrate-biochemistry/2 BCH 208 PAMO 2025.docxPresentation Lecturing.md`
 - GLUCONEOGENESIS — `biochemistry/carbohydrate-biochemistry/3 GLUCONEOGENESIS BCH 208 PAMO 2025.md`
 - GLYCOGENESIS — `biochemistry/carbohydrate-biochemistry/4 BCH 208 GLYCOGENESIS PAMO 2025.md`
@@ -446,22 +446,22 @@
 - BCH 208-CORI AND ALANINE CYCLESGLUCONEOGESIS PROF IFEOMA IRENE IJEH — `biochemistry/carbohydrate-biochemistry/BCH 208 CORI AND ALANINE CYCLES.md`
 - BCH 208 CARBOHYDRATE METABOLISM 2 — `biochemistry/carbohydrate-biochemistry/BCH 208 MBBS.md`
 - BCH 208 URONIC ACID PATHWAY — `biochemistry/carbohydrate-biochemistry/BCH 208 URONIC ACID_091127.md`
-- BCM 208 -GLYCOLYSIS, OBLIGATORY DECARBOXYLATION OF PYRUVATE, KREBS CYCLE PROF IFEOMA IRENE IJEH — `biochemistry/carbohydrate-biochemistry/BCH 208-MBBS-GLYCOLYSIS &TCA.md`
-- BCH 217INTRODUCTION TO BIOCHEMISTRY AND METABOLISM OF CARBOHYDRATES Dr. EKE, I.N — `biochemistry/cell-buffer-and-ph/BCH 217 2023(water).md`
+- BCH 208-MBBS-GLYCOLYSIS &TCA — `biochemistry/carbohydrate-biochemistry/BCH 208-MBBS-GLYCOLYSIS &TCA.md`
+- BCH 217 2023(water) — `biochemistry/cell-buffer-and-ph/BCH 217 2023(water).md`
 - GENERAL BIOCHEMISTRY IIBCH 220 EKE, I.N — `biochemistry/cell-buffer-and-ph/BCH 220.md`
 - CHEMISTRY OF BIOMOLECULES BY — `biochemistry/cell-buffer-and-ph/Biomolecules PUMS 231.md`
-- Water -Water accounts for about 70% of a cell′s weight, and most intracellular reactions occur in an aqueous environment — `biochemistry/cell-buffer-and-ph/Water, hydrogen bonding.md`
-- PAMO UNIVERSITY OF MEDICAL SCIENCES COURSE TITLE: LIPID METABOLISM COURSE CODE: BCH 239 — `biochemistry/lipid-biochemistry/BCH 239 Lipid Metabolism PAMO new.md`
+- Water, hydrogen bonding — `biochemistry/cell-buffer-and-ph/Water, hydrogen bonding.md`
+- BCH 239 Lipid Metabolism PAMO new — `biochemistry/lipid-biochemistry/BCH 239 Lipid Metabolism PAMO new.md`
 - ACYLGLYCEROL Oxidation — `biochemistry/lipid-biochemistry/fqtty acid oxidation.md`
-- STRUCTURE OF DNA and RNA By Dr. Beauty Nwakaku — `biochemistry/nucliec-acid/BCH 202 [Autosaved].md`
+- BCH 202 [Autosaved] — `biochemistry/nucliec-acid/BCH 202 [Autosaved].md`
 - DNA/RNA Conformations, Hydrolysis, Synthesis and Modification — `biochemistry/nucliec-acid/DNA RNA conformations and modifications (handwritten notes).md`
 
 ### Community Medicine (19)
 
 - Introduction to General Epidemiology Dr Nera Kadiri-Eneh — `community-medicine/COM308_Introduction to General_Epidemiology_300L-3rd class.md`
 - Introduction to Environmental Health Dr Nera Kadiri-Eneh — `community-medicine/ENV301_Introduction to Environmental Health_300L.md`
-- Foundations of Multidisciplinary Healthcare Dr Vivian I. Ogbonna MBBS, MPH, FWACP, Ph.D. — `community-medicine/Foundations of _MDH.md`
-- MORAL PHILOSOPHY, ETHICS AND PROFESSIONALISM PRESENTATION BY GROUP 1 PREPARED BY ONUMBU DESTINY — `community-medicine/Group 1.md`
+- Foundations of MDH — `community-medicine/Foundations of _MDH.md`
+- Group 1 — `community-medicine/Group 1.md`
 - MULTIDISCIPLINARY MANAGEMENT OF SELECT CONDITIONS — `community-medicine/Group 10.md`
 - PSYCHOSOCIAL AND COMMUNITY-BASED MULTIDISCIPLINARY CARE MDH GROUP 11 — `community-medicine/Group 11.md`
 - Nigeria’s Health System Structure (Primary–Secondary–Tertiary) — `community-medicine/Group 12.md`
@@ -471,18 +471,18 @@
 - COMMUNITY MEDICINE — `community-medicine/group 4.md`
 - INTRODUCTIO N TO CRITICAL CARE — `community-medicine/Group 5.md`
 - ﬂ/\ MEDICAL JURISPRUDENCE AND PROFESSIONAL — `community-medicine/Group 6.md`
-- COMMUNICATION IN MULTIDISCIPLINARY SETTINGS Presentation by group 7 Nwokafor Kodilichukwu- MED/23/0001040 Nwidee Meesua — `community-medicine/Group 7.md`
+- Group 7 — `community-medicine/Group 7.md`
 - GROUP 8 COLLABORATIVE CLINICAL DECISION-MAKING — `community-medicine/Group 8 MDH.md`
-- Patient safety and quality improvement Multidisciplinary Healthcare — MDH 301 GROUP 9 — `community-medicine/Group 9.md`
-- INTRODUCTION TO DEMOGRAPHY Dr.UlunmaI.Mariere ConsultantPublicHealthPhysician — `community-medicine/Introduction to Demography_Mariere_3Y_BMU.md`
+- Group 9 — `community-medicine/Group 9.md`
+- Introduction to Demography Mariere 3Y BMU — `community-medicine/Introduction to Demography_Mariere_3Y_BMU.md`
 - FOUNDATIONS — VALUES, ROLES & COMMUNICATION — `community-medicine/MDH.md`
 - Community Diagnosis and Research Methods Dr.UlunmaI.Mariere — `community-medicine/pdf_Comm_diag_Research_PAMO_Mariere.md`
 
 ### Exam Questions (43)
 
-- [ C_Ost h ance ([‘ ( ( ?\ \ (L \ | \ \X\(\ h \ L proc “-\H\ Wl"‘ ‘—T — `exam-questions/300-level/300lvl gross manual.md`
+- 300lvl gross manual — `exam-questions/300-level/300lvl gross manual.md`
 - ISBN: 978-93-88170-05-5 Anatomy MCQ: Thorax, Abdomen and Pelvis — `exam-questions/300-level/Anatomy-MCQ-ThoraxAbdomenandPelvis.md`
-- ANATOMY General Questions 1. Which is an example of hyaline cartilage — `exam-questions/300-level/anatomy-mcq.md`
+- anatomy-mcq — `exam-questions/300-level/anatomy-mcq.md`
 - Exam questions — 1000138511 — `exam-questions/mb-300/1000138511.md`
 - Exam questions — 1000306953 — `exam-questions/mb-300/1000306953.md`
 - Exam questions — 1000307095 — `exam-questions/mb-300/1000307095.md`
@@ -527,7 +527,7 @@
 ### Misc (2)
 
 - DISORDERS — `misc/300-level/DISORDERS.md`
-- MLS 222: INTRODUCTION TO MEDICAL LABORATORY SCIENCES (3 credit units) — `misc/300-level/INTRODUCTION TO MLS 212 NEW.md`
+- INTRODUCTION TO MLS 212 NEW — `misc/300-level/INTRODUCTION TO MLS 212 NEW.md`
 
 ### Physiology (65)
 
@@ -541,7 +541,7 @@
 - PANCREAS GASTROINTESTINAL PHYSIOLOGY GROUP 11 PRESENTATION — `physiology/300-level/git-physiology/GIT GROUP 11.md`
 - - The Stomach Group 12 GIT — `physiology/300-level/git-physiology/GIT GROUP 12 - The Stomach.pptx.md`
 - v 444_ ~ gy — `physiology/300-level/git-physiology/GIT GROUP 13.md`
-- DISORDERS OF THE MOUTH, ESOPHAGUS AND SALIVARY GLANDS 1 GROUP 2 — `physiology/300-level/git-physiology/GIT GROUP 2.md`
+- GIT GROUP 2 — `physiology/300-level/git-physiology/GIT GROUP 2.md`
 - GIT HORMONES 1 — `physiology/300-level/git-physiology/GIT GROUP 3.md`
 - Carbohydrate metabolism Presentation by group 4 — `physiology/300-level/git-physiology/GIT GROUP 4.md`
 - PROTEIN DIGESTION, ABSORPTION AND METABOLISM GROUP 5 1 — `physiology/300-level/git-physiology/GIT GROUP 5.md`
@@ -553,7 +553,7 @@
 - GASTROINTESTINAL SYSTEM — `physiology/300-level/git-physiology/INTRODUCTION TO GIT.md`
 - MOVEMENTS OFGASTROINTESTINAL TRACT — `physiology/300-level/git-physiology/MOVEMENT IN THE SMALL INTESTINE.md`
 - THE MOUTH- SALIVARY GLAND — `physiology/300-level/git-physiology/SALIVARY GLAND.md`
-- HISTORICAL ORIGINS AND CURRENT CONCEPTS OF CHANNELS OF COMMUNICATION BETWEEN HYPOTHALAMUS AND PITUITARY GLAND GROUP 1 NE — `physiology/300-level/neuroendocrinology/HISTORICAL ORIGINS AND CURRENT CONCEPTS OF CHANNELS OF...-1.md`
+- HISTORICAL ORIGINS AND CURRENT CONCEPTS OF CHANNELS OF...-1 — `physiology/300-level/neuroendocrinology/HISTORICAL ORIGINS AND CURRENT CONCEPTS OF CHANNELS OF...-1.md`
 - Neuroendo x Pineal gland by Dr Nwangwa — `physiology/300-level/neuroendocrinology/Neuroendo x Pineal gland by Dr Nwangwa.md`
 - NEUROENDOCRINOLOGY — `physiology/300-level/neuroendocrinology/Neuroendocrine.md`
 - OVARIAN PHYSIOLOGY AND OOGENESIS — `physiology/300-level/OVARIAN PHYSIOLOGY AND OOGENESIS.md`
@@ -565,18 +565,18 @@
 - Platelets — `physiology/blood-physiology/Lecture note on Platelets.md`
 - Reticuloendothelial S Ystem (RES) — `physiology/blood-physiology/reticuloendothelialsystem.md`
 - PHS 205 (MBBS) The Cardiovascular System Lecturers: — `physiology/cardiovascular-system/PHS 205 (MBBS) - CVS.md`
-- COURSE CODE: PHS 212 COURSE TITLE: CARDIOVASCULAR PHYSIOLOGY BY MRS AMADI N. G — `physiology/cardiovascular-system/PHS 212 and 216.md`
-- AUTONOMIC DSYFUNCTIONS DYSFUNCTIONS Following are the two fundamental types of lesion of autonomic nervous system — `physiology/intro-to-physiology/AUTONOMIC DYSFUNCTION.md`
+- PHS 212 and 216 — `physiology/cardiovascular-system/PHS 212 and 216.md`
+- AUTONOMIC DYSFUNCTION — `physiology/intro-to-physiology/AUTONOMIC DYSFUNCTION.md`
 - CARDIAC MUSCLE — `physiology/intro-to-physiology/CARDIAC MUSCLE.md`
 - HOMEOSTASIS — `physiology/intro-to-physiology/HOMEOSTASIS.md`
 - PHYSIOLOGY OF EXCITABLE TISSUES BY MISS J.E. AMADI — `physiology/intro-to-physiology/INTRODUCTION TO PHYSIOLOGY OF EXCITABLE TISSUE.md`
 - MECHANISM OF SKELETAL MUSCLE CONTRACTION — `physiology/intro-to-physiology/Mechanism of Skeletal.md`
-- Neuron • The neuron is a nerve cell. It is the functional unit of the nervous system. — `physiology/intro-to-physiology/NEURON.md`
+- NEURON — `physiology/intro-to-physiology/NEURON.md`
 - SKELETAL MUSCLE — `physiology/intro-to-physiology/skeletal muscle.md`
 - SMOOTH MUSCLE — `physiology/intro-to-physiology/SMOOTH MUSCLE.md`
 - SYMPATHETIC, PARASYMPATHETIC AND GANGLION BLOCKERS — `physiology/intro-to-physiology/Sympathetic and Parasympathetic blockers.md`
 - SYNAPTIC TRANSMISSION INCENTRAL NERVOUS SYSTEM BY MISS JOY AMADI — `physiology/intro-to-physiology/Synaptic Transmission.md`
-- INTRODUCTION TO PHYSIOLOGY /THE CELL AND ITS FUNCTION PHS 215 BY MISS JOY AMADI — `physiology/intro-to-physiology/The Cell and its function 2.md`
+- The Cell and its function 2 — `physiology/intro-to-physiology/The Cell and its function 2.md`
 - TRANSPORT OF SUBSTANCE THROUGH THE CELL MEMBRANE — `physiology/intro-to-physiology/TRANSPORT OF SUBSTANCE THROUGH THE CELL MEMBRANE [Autosaved].md`
 - HYPOTHALAMUS — `physiology/neuro-physiology/HYPOTHALAMUS_075537.md`
 - NEUROPHYSIOLOGY — `physiology/neuro-physiology/INTRODUCTION to neurophysiology.md`
@@ -587,21 +587,21 @@
 - SOMATOSENSORY SYSTEM and SOMATOSENSORY CORTEX — `physiology/neuro-physiology/sensory system_075645.md`
 - VESTIBULAR APPARATUS — `physiology/neuro-physiology/VESTIBULAR APPARATUS_075822.md`
 - PHS 202 DR. INIOBONG ATING ANTE — `physiology/renal-physiology/BODY FLUID_084128.md`
-- Bladder — Urethrga—————— I Dr. Iniobong Ating Ante — `physiology/renal-physiology/RENAL PHYSIOLOGY_084631.md`
-- RESPIRATION:GASEOUS EXCHANGE IN THE LUNG BY PROF. S. I. JAJA — `physiology/respiratory-physiology/RESP III (Gas Ex).md`
+- RENAL PHYSIOLOGY — `physiology/renal-physiology/RENAL PHYSIOLOGY_084631.md`
+- RESP III (Gas Ex) — `physiology/respiratory-physiology/RESP III (Gas Ex).md`
 - Amount of O, 5 unicaded o .g tissues — `physiology/respiratory-physiology/Resp IV (Pics)_072357.md`
 - RESPIRATION: TRANSPORT OF GASES BY PROF. S. I. JAJA — `physiology/respiratory-physiology/RESP IV (Transp)_072425.md`
-- PROF. S. I. JAJA Department of Physiology PAMO University of Medical Sciences — `physiology/respiratory-physiology/RESP Vb (Control; MBBS.)_070021.md`
-- APPLIED RESPIRATORY PHYSIOLOGYRESPIRATORY ADJUSTMENTS IN HEALTH AND IN DISEASE (I) HYPOXIA AND HYPERCAPNEA PROF S. I. JA — `physiology/respiratory-physiology/RESP VI (Appl Physiol)_070036.md`
-- RESPIRATORY ADJUSTMENTS IN HEALTH AND DISEASE (II)EFFECT OF PRESSURE ON RESPIRATION (DEEP SEA DIVING AND HIGH ALTITUDE) — `physiology/respiratory-physiology/RESP VIa (Deep Sea + High Altitude)_070038.md`
-- RESPIRATORY ADJUSTMENTS IN HEALTH AND DISEASE (III)EXERCISE AND RESPIRATION PROF. S.I. JAJA Dept. of Physiology, — `physiology/respiratory-physiology/RESP VIb (EXERCISE AND RESPIRATION)_070043.md`
-- (1) PULMONARY CIRCULATION(2) VENTILATION-PERFUSION RATIOPROF SMITH I. JAJADepartment of PhysiologyFaculty of Basic Medic — `physiology/respiratory-physiology/Ventilation - Perfussion Ratio.md`
+- RESP Vb (Control; MBBS.) — `physiology/respiratory-physiology/RESP Vb (Control; MBBS.)_070021.md`
+- RESP VI (Appl Physiol) — `physiology/respiratory-physiology/RESP VI (Appl Physiol)_070036.md`
+- RESP VIa (Deep Sea + High Altitude) — `physiology/respiratory-physiology/RESP VIa (Deep Sea + High Altitude)_070038.md`
+- RESP VIb (EXERCISE AND RESPIRATION) — `physiology/respiratory-physiology/RESP VIb (EXERCISE AND RESPIRATION)_070043.md`
+- Ventilation - Perfussion Ratio — `physiology/respiratory-physiology/Ventilation - Perfussion Ratio.md`
 
 
 # 100 Level
 
 <!-- 100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/1a Cell Struct And Fxn 1.md -->
-##  First Semester course content  Cell structure and organisation  Functions of cellular organelles
+## 1a Cell Struct And Fxn 1
 
 > Source: `1a Cell Struct And Fxn 1.ppt` · 22 pages · text 21 · OCR 1
 
@@ -855,7 +855,7 @@ organisms eg sponges, liver cell, humans
 ---
 
 <!-- 100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/1c Cell Str And Fxn 1.md -->
-## Endoplasmic reticulum (ER)  The ER is a system of membranous tubules and sacs
+## 1c Cell Str And Fxn 1
 
 > Source: `1c Cell Str And Fxn 1.ppt` · 39 pages · text 31 · OCR 8
 
@@ -1282,7 +1282,7 @@ parts of the plant like roots eg Amyloplasts
 ---
 
 <!-- 100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/2 Cell Interations 1.md -->
-## CELL-CELL INTERACTIONS Cell–cell interaction deals with the direct and indirect interactions between cells which is very
+## 2 Cell Interations 1
 
 > Source: `2 Cell Interations 1.pptx` · 19 pages · text 19 · OCR 0
 
@@ -1408,7 +1408,7 @@ The neurotransmitters that are released into the chemical synapse are quickly de
 ---
 
 <!-- 100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/3 Xtics Of Living Things.md -->
-## Characteristics of living things LEARNING OUTCOMES Students should be able to
+## 3 Xtics Of Living Things
 
 > Source: `3 Xtics Of Living Things.pptx` · 39 pages · text 39 · OCR 0
 
@@ -1776,7 +1776,7 @@ Taxonomy of human being
 ---
 
 <!-- 100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/6 General Reproduction.md -->
-## GENERAL REPRODUCTION What is Reproduction? • Reproduction is a biological process by which an
+## 6 General Reproduction
 
 > Source: `6 General Reproduction.pdf` · 31 pages · text 29 · OCR 2
 
@@ -2130,7 +2130,7 @@ females were isolated from the males.
 ---
 
 <!-- 100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/BL 3 HEREDITY AND EVOLUTION 091915.md -->
-## HEREDITY AND EVOLUTION Heredity: Is the transmission of traits from the parents to progeny. Heredity process is responsi
+## BL 3 HEREDITY AND EVOLUTION
 
 > Source: `BL 3 HEREDITY AND EVOLUTION 091915.pptx` · 41 pages · text 41 · OCR 0
 
@@ -2403,7 +2403,7 @@ Fig.9 Contd. Illustration of Evolution
 ---
 
 <!-- 100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/BL 3a Cell.md -->
-## THE CELL What is a cell? •The cell is the basic unit of life
+## BL 3a Cell
 
 > Source: `BL 3a Cell.ppt` · 20 pages · text 19 · OCR 1
 
@@ -2635,7 +2635,7 @@ organisms eg sponges, liver cell, humans
 ---
 
 <!-- 100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/BL 3b Cell Str And Fxn 2.md -->
-## Cell Structure and Function •A cell is the smallest/fundamental working unit of all living organisms capable of performi
+## BL 3b Cell Str And Fxn 2
 
 > Source: `BL 3b Cell Str And Fxn 2.ppt` · 34 pages · text 27 · OCR 7
 
@@ -3060,7 +3060,7 @@ throughout the cell.
 ---
 
 <!-- 100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/BL 3c Cell Str And Fxn 1.md -->
-## Endoplasmic reticulum (ER)  The ER is a system of membranous tubules and sacs
+## BL 3c Cell Str And Fxn 1
 
 > Source: `BL 3c Cell Str And Fxn 1.ppt` · 39 pages · text 31 · OCR 8
 
@@ -3487,7 +3487,7 @@ parts of the plant like roots eg Amyloplasts
 ---
 
 <!-- 100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/BL 4 Cell Interations.md -->
-## CELL-CELL INTERACTIONS This has to do with communication between cells in nature transmitting signals and influencing on
+## BL 4 Cell Interations
 
 > Source: `BL 4 Cell Interations.pptx` · 16 pages · text 16 · OCR 0
 
@@ -3857,7 +3857,7 @@ chromosomes
 ---
 
 <!-- 100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/GENE Lecure Notes Pdf Version.md -->
-## GENE • Gene is the unit of heredity that is transferred from parent to offsprings and is still retained to determine the
+## GENE Lecure Notes Pdf Version
 
 > Source: `GENE Lecure Notes Pdf Version.pdf` · 23 pages · text 18 · OCR 5
 
@@ -4139,7 +4139,7 @@ usually single-stranded.
 ---
 
 <!-- 100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/GENE QA SamuellSunny.md -->
-## GENE: STUDY Q&A Comprehensive Question & Answer Review | 205 Questions Created by: Samuell Sunny
+## GENE QA SamuellSunny
 
 > Source: `GENE QA SamuellSunny.pdf` · 14 pages · text 14 · OCR 0
 
@@ -4641,7 +4641,7 @@ Answer: (uracil)
 ---
 
 <!-- 100-level/1-first-semester/BIO 101 - General Biology/Other Resources/Biology.md -->
-## ◼ First Semester course content ◼ Cell structure and organisation ◼ Functions of cellular organelles
+## Biology
 
 > Source: `Biology.pdf` · 22 pages · text 21 · OCR 1
 
@@ -5307,7 +5307,7 @@ It is an excellent learning tool that helps students with their projects and aid
 ---
 
 <!-- 100-level/1-first-semester/BIO 107 - Biology Practical/Lecture Slides/LAB HAZARD AND SAFETY.md -->
-## PAMO UNIVERSITY OF MEDICAL SCIENCES PORT HARCOURT BASIC SCIENCES UNIT
+## LAB HAZARD AND SAFETY
 
 > Source: `LAB HAZARD AND SAFETY.pptx` · 28 pages · text 28 · OCR 0
 
@@ -5603,7 +5603,7 @@ Magnification = magnification of eyepiece x magnification of objective lens
 ---
 
 <!-- 100-level/1-first-semester/BIO 107 - Biology Practical/Lecture Slides/MICROSCOPY.md -->
-## Microscopy Objective: To learn the different parts of the microscope and how it works. Microscope
+## MICROSCOPY
 
 > Source: `MICROSCOPY.pptx` · 27 pages · text 27 · OCR 0
 
@@ -5839,7 +5839,7 @@ When the microscope is placed in the cabin .the microscope's arm/pillar must fac
 ---
 
 <!-- 100-level/1-first-semester/CHM 101 - General Chemistry/Past Questions/Chem C.A 1 And 2 Questions.md -->
-## 1.Calculate the weighted atomic mass of neon with the provided information
+## Chem C.A 1 And 2 Questions
 
 > Source: `Chem C.A 1 And 2 Questions.docx` · 1 sections · text 1 · OCR 0
 
@@ -5860,7 +5860,7 @@ Neon 20 | 19.99 | 0.90
 ---
 
 <!-- 100-level/1-first-semester/CHM 101 - General Chemistry/Past Questions/Chemistry QA SamuelSunny.md -->
-## ■■ CHEMISTRY Comprehensive Q&A; Study Guide PAMO University of Medical Sciences
+## Chemistry QA SamuelSunny
 
 > Source: `Chemistry QA SamuelSunny.pdf` · 19 pages · text 19 · OCR 0
 
@@ -6701,7 +6701,7 @@ Chemistry Q&A Guide | Samuel Sunny | PAMO University Page 19
 ---
 
 <!-- 100-level/1-first-semester/CHM 101 - General Chemistry/Past Questions/CHM101 107 QA StudyGuide SamuelSunny.md -->
-## ■■ GENERAL CHEMISTRY CHM 101 & CHM 107 – Practical Chemistry PAMO University of Medical Sciences (PUMS)
+## CHM101 107 QA StudyGuide SamuelSunny
 
 > Source: `CHM101 107 QA StudyGuide SamuelSunny.pdf` · 22 pages · text 22 · OCR 0
 
@@ -7976,7 +7976,7 @@ N (G0 MUY (y
 ---
 
 <!-- 100-level/1-first-semester/COS 101 - Introduction to Computer Science/Handouts/COS 101 First 34 Pages Questions And Answers.md -->
-## COS 101 - Questions and Answers (First 34 Pages) SECTION A: SUBJECTIVE QUESTIONS AND ANSWERS 1. A computer is an electro
+## COS 101 First 34 Pages Questions And Answers
 
 > Source: `COS 101 First 34 Pages Questions And Answers.pdf` · 3 pages · text 3 · OCR 0
 
@@ -8461,7 +8461,7 @@ Allow for audience reaction and interaction: if the presentation topic is intere
 ---
 
 <!-- 100-level/1-first-semester/COS 101 - Introduction to Computer Science/Lecture Slides/COS 101 Slides.md -->
-## uler|ecag Leqm.'aq_ Qudeorres ; ?J*}Be er\c] af Hd. couvae _S'bh‘-erv‘:s S\"Ot:;lcl be
+## COS 101 Slides
 
 > Source: `COS 101 Slides.pdf` · 44 pages · text 43 · OCR 1
 
@@ -9733,7 +9733,7 @@ types of objects such as links to web pages or other application in a slide pres
 ---
 
 <!-- 100-level/1-first-semester/COS 101 - Introduction to Computer Science/Past Questions/COS101 QA StudyGuide (1).md -->
-## COS 101 Introduction to Computer Science COMPREHENSIVE Q&A STUDY GUIDE
+## COS101 QA StudyGuide
 
 > Source: `COS101 QA StudyGuide (1).pdf` · 32 pages · text 32 · OCR 0
 
@@ -10976,7 +10976,7 @@ Nimi sat outside in the terrible heat, holding a cup of cold water. In his villa
 ---
 
 <!-- 100-level/1-first-semester/GST 111 - Communication in English/Lecture Slides/Comprehension Skills 015130 (1).md -->
-## COMPREHENSION SKILLS What is the best way to process information?
+## Comprehension Skills
 
 > Source: `Comprehension Skills 015130 (1).pptx` · 22 pages · text 22 · OCR 0
 
@@ -11118,7 +11118,7 @@ In an academic context, reading is crucial and is essential for tackling dense a
 ---
 
 <!-- 100-level/1-first-semester/GST 111 - Communication in English/Lecture Slides/Concord.md -->
-## Concord Generally, concord refers to the agreement that exists between various elements of a sentence with respect to nu
+## Concord
 
 > Source: `Concord.pptx` · 43 pages · text 43 · OCR 0
 
@@ -12159,7 +12159,7 @@ Far-farther-Farthest
 ---
 
 <!-- 100-level/1-first-semester/GST 111 - Communication in English/Lecture Slides/Sound Patterns In English Week One.md -->
-## COURSE TITLE: COMMUNICATION IN ENGLISH-GST 111 COURSE LECTURERS- DR NWIZUG, SUMENENUA SUZI
+## Sound Patterns In English Week One
 
 > Source: `Sound Patterns In English Week One.pptx` · 56 pages · text 56 · OCR 0
 
@@ -13869,7 +13869,7 @@ THANK YOU!
 ---
 
 <!-- 100-level/1-first-semester/LSI 109 - Use of Library/Past Questions/LSI Practice Questions.md -->
-## 1. What is a library [ it is a building or space where collections of books and print materials are kept to be accessed 
+## LSI Practice Questions
 
 > Source: `LSI Practice Questions.pdf` · 3 pages · text 3 · OCR 0
 
@@ -13993,7 +13993,7 @@ check the availability of current materials]
 ---
 
 <!-- 100-level/1-first-semester/LSI 109 - Use of Library/Past Questions/Use Of Library QA Samuel Sunny.md -->
-## ■ USE OF LIBRARY Comprehensive Q&A Study Guide PAMO University of Medical Sciences
+## Use Of Library QA Samuel Sunny
 
 > Source: `Use Of Library QA Samuel Sunny.pdf` · 34 pages · text 34 · OCR 0
 
@@ -14975,7 +14975,7 @@ This study guide is compiled from lecture notes for academic use only. All defin
 ---
 
 <!-- 100-level/1-first-semester/MED 111 - History of Medicine/Handouts/H Med Practice Questions.md -->
-## 1. Medicine is derived recently from____(social and behavioural sciences) 2. What are the goals of modern medicine__(dis
+## H Med Practice Questions
 
 > Source: `H Med Practice Questions.pdf` · 5 pages · text 5 · OCR 0
 
@@ -15176,7 +15176,7 @@ planning, era of rolling plan and new democratic dispensation)
 ---
 
 <!-- 100-level/1-first-semester/MED 111 - History of Medicine/Handouts/History Of Medicine QA Guide.md -->
-## HISTORY OF MEDICINE MED 111 — Comprehensive Q&A Study Guide From the Beginning to the Dawn of Scientific Medicine
+## History Of Medicine QA Guide
 
 > Source: `History Of Medicine QA Guide.pdf` · 32 pages · text 32 · OCR 0
 
@@ -16181,7 +16181,7 @@ Created by: Samuell Sunny | History of Medicine MED 111 | Community Medicine Dep
 ---
 
 <!-- 100-level/1-first-semester/MED 111 - History of Medicine/Handouts/History Of Medicine QA SamuelSunny.md -->
-## HISTORY OF MEDICINE MED 111 — Complete Q&A; Study Guide Organized from Beginning to End of Course Slides
+## History Of Medicine QA SamuelSunny
 
 > Source: `History Of Medicine QA SamuelSunny.pdf` · 31 pages · text 31 · OCR 0
 
@@ -17175,7 +17175,7 @@ Community Medicine Department | Dr. Onyeche Gift
 ---
 
 <!-- 100-level/1-first-semester/MED 111 - History of Medicine/Handouts/MED111 Historical Dates Samuel Sunny.md -->
-## HISTORY OF MEDICINE — MED 111 | PAMO University of Medical Sciences HISTORY OF MEDICINE MED 111 — Complete Historical Da
+## MED111 Historical Dates Samuel Sunny
 
 > Source: `MED111 Historical Dates Samuel Sunny.pdf` · 12 pages · text 12 · OCR 0
 
@@ -17626,7 +17626,7 @@ MED 111 — History of Medicine | Samuel Sunny Page 12
 ---
 
 <!-- 100-level/1-first-semester/MED 111 - History of Medicine/Lecture Slides/HISTORY OF MEDICINE (MED 111). Edited 1.md -->
-## HISTORY OF MEDICINE (MED 111) DR ONYECHE GIFT COMMUNITY MEDICINE DEPARTMENT
+## HISTORY OF MEDICINE (MED 111). Edited 1
 
 > Source: `HISTORY OF MEDICINE (MED 111). Edited 1.pptx` · 82 pages · text 82 · OCR 0
 
@@ -18446,7 +18446,7 @@ In Nigeria, vision of becoming one of the leading 20 economies of the world is c
 ---
 
 <!-- 100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides 3(1).md -->
-## PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT Course Code: MTH 101 Course Title: Elementary Mathematics l
+## MTH 101 Slides 3
 
 > Source: `MTH 101 Slides 3(1).pptx` · 42 pages · text 42 · OCR 0
 
@@ -18643,7 +18643,7 @@ Problems and Solutions
 ---
 
 <!-- 100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides 4.md -->
-## PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT Course Code: MTH 101 Course Title: Elementary Mathematics l
+## MTH 101 Slides 4
 
 > Source: `MTH 101 Slides 4.pptx` · 41 pages · text 41 · OCR 0
 
@@ -18837,7 +18837,7 @@ Exercises
 ---
 
 <!-- 100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides 5.md -->
-## PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT Course Code: MTH 101 Course Title: Elementary Mathematics l
+## MTH 101 Slides 5
 
 > Source: `MTH 101 Slides 5.pptx` · 75 pages · text 75 · OCR 0
 
@@ -19179,7 +19179,7 @@ Lecture Slides by Dr. Zuonaki Ongodiebi
 ---
 
 <!-- 100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides 7.md -->
-## PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT Course Code: MTH 101 Course Title: Elementary Mathematics l
+## MTH 101 Slides 7
 
 > Source: `MTH 101 Slides 7.pptx` · 29 pages · text 29 · OCR 0
 
@@ -19333,7 +19333,7 @@ Lecture Slides by Dr. Zuonaki Ongodiebi
 ---
 
 <!-- 100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides.10pptx..md -->
-## PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT Course Code: MTH 101 Course Title: Elementary Mathematics l
+## MTH 101 Slides.10pptx.
 
 > Source: `MTH 101 Slides.10pptx..pptx` · 30 pages · text 30 · OCR 0
 
@@ -19490,7 +19490,7 @@ Lecture Slides by Dr. Zuonaki Ongodiebi
 ---
 
 <!-- 100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides.6.md -->
-## PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT Course Code: MTH 101 Course Title: Elementary Mathematics l
+## MTH 101 Slides.6
 
 > Source: `MTH 101 Slides.6.pptx` · 42 pages · text 42 · OCR 0
 
@@ -19699,7 +19699,7 @@ Lecture Slides by Dr. Zuonaki Ongodiebi
 ---
 
 <!-- 100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides.9pptx.md -->
-## PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT Course Code: MTH 101 Course Title: Elementary Mathematics l
+## MTH 101 Slides.9pptx
 
 > Source: `MTH 101 Slides.9pptx.pptx` · 46 pages · text 46 · OCR 0
 
@@ -19925,7 +19925,7 @@ Lecture Slides by Dr. Zuonaki Ongodiebi
 ---
 
 <!-- 100-level/1-first-semester/PHY 101 - General Physics/Lecture Slides/PAMO PHY101.md -->
-## PHYSICS COURSE TITLE: GENERAL PHYSICS 1 (Mechanics) COURSE CODE: PHY 101
+## PAMO PHY101
 
 > Source: `PAMO PHY101.pptx` · 397 pages · text 397 · OCR 0
 
@@ -23176,7 +23176,7 @@ Remember: Physics is just the universe telling us how it works — one equation 
 ---
 
 <!-- 100-level/2-second-semester/BIO 102 - General Biology II/Handouts/FUNGI BIO102 StudyGuide.md -->
-## ■ FUNGI BIO 102 · Complete Study Guide PAMO University of Medical Sciences
+## FUNGI BIO102 StudyGuide
 
 > Source: `FUNGI BIO102 StudyGuide.pdf` · 18 pages · text 18 · OCR 0
 
@@ -24728,7 +24728,7 @@ Created by: Samuell Sunny | PAMO UniMed Biology
 ---
 
 <!-- 100-level/2-second-semester/BIO 102 - General Biology II/Handouts/PlantBiology Masterclass.md -->
-## Plant Biology Masterclass Thallophytes · Bryophytes · Pteridophytes · Spermatophytes · Viruses
+## PlantBiology Masterclass
 
 > Source: `PlantBiology Masterclass.pptx` · 50 pages · text 50 · OCR 0
 
@@ -25724,7 +25724,7 @@ Created by: Samuell Sunny | PAMO UniMed | BIO 102 Plant Diversity
 ---
 
 <!-- 100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/Bacteria LN 2 (1).md -->
-## • Bacteria are very ancient and are like the first forms of life on earth • Very numerous ubiquitous
+## Bacteria LN 2
 
 > Source: `Bacteria LN 2 (1).ppt` · 27 pages · text 25 · OCR 2
 
@@ -26472,7 +26472,7 @@ The maximum survival temperature of Giardia is [65 degrees celcius]
 ---
 
 <!-- 100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 10 Germination(1).md -->
-## POST FERTILIZATION IN PLANTS The zygote forms from the fertilization of the egg cell with one male nucleus Fusion of the
+## BL 10 Germination
 
 > Source: `BL 10 Germination(1).pptx` · 30 pages · text 30 · OCR 0
 
@@ -26739,7 +26739,7 @@ If leaves experience water stress, ABA amounts increases, causing the stomata to
 ---
 
 <!-- 100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 4 Intro To Animal Phyla.md -->
-## INTRODUCTION TO ANIMAL DIVERSITY Diversity has to do with the different variety or forms of animals in existence (smalle
+## BL 4 Intro To Animal Phyla
 
 > Source: `.BL 4 Intro To Animal Phyla.pptx` · 22 pages · text 22 · OCR 0
 
@@ -26927,7 +26927,7 @@ Locomotion is more effective when each segment moves independently due to flexib
 ---
 
 <!-- 100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 4 Thallophytes (1).md -->
-## DIVERSITY OF ORGANISMS IN PLANTS Plants are all living things that are not animals growing in a place and capable of abs
+## BL 4 Thallophytes
 
 > Source: `BL 4 Thallophytes (1).pptx` · 37 pages · text 37 · OCR 0
 
@@ -27200,7 +27200,7 @@ Fig.9: Chlamydomonas – Life cycle
 ---
 
 <!-- 100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 5 Plant Tissues.md -->
-## LEVELS OF ORGANISATIONS (CELL-TISSUE-ORGAN) Life exist at different levels of organisation. Atoms are organized into mol
+## BL 5 Plant Tissues
 
 > Source: `BL 5 Plant Tissues.pptx` · 25 pages · text 25 · OCR 0
 
@@ -27387,7 +27387,7 @@ Fig. 8: Parts of the plant Leaf
 ---
 
 <!-- 100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 5 Protista.md -->
-## PROTISTA BASIC CHARACTERISTICS They are very diverse group of organisms widely distributed
+## BL 5 Protista
 
 > Source: `BL 5 Protista.pptx` · 25 pages · text 25 · OCR 0
 
@@ -27600,7 +27600,7 @@ Dogs readily contract and spread the disease and should be controlled from wild 
 ---
 
 <!-- 100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 6 Ciliophora.md -->
-## Ciliophora (Ciliates) They are heterotrophic unicellular protists Most members have numerous cilia and vary in sizes, sh
+## BL 6 Ciliophora
 
 > Source: `BL 6 Ciliophora.pptx` · 19 pages · text 19 · OCR 0
 
@@ -27811,7 +27811,7 @@ Fig 1. Anatomy of the sponge and chaonocytes
 ---
 
 <!-- 100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 6 Thallophytes (1) 1749228695960.md -->
-## DIVERSITY OF ORGANISMS IN PLANTS Plants are all living things that are not animals growing in a place and capable of abs
+## BL 6 Thallophytes (1)
 
 > Source: `.BL 6 Thallophytes (1) 1749228695960.pptx` · 37 pages · text 37 · OCR 0
 
@@ -28084,7 +28084,7 @@ Fig.9: Chlamydomonas – Life cycle
 ---
 
 <!-- 100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 6 Thallophytes (1).md -->
-## DIVERSITY OF ORGANISMS IN PLANTS \Plants are all living things that are not animals growing in a place and capable of ab
+## BL 6 Thallophytes
 
 > Source: `BL 6 Thallophytes (1).pptx` · 37 pages · text 37 · OCR 0
 
@@ -28357,7 +28357,7 @@ Fig.9: Chlamydomonas – Life cycle
 ---
 
 <!-- 100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 7 Bryophytes.md -->
-## BRYOPHYTES They are intermediate between higher algae and lower pteridophytes with many known species eg. mosses, liverw
+## BL 7 Bryophytes
 
 > Source: `BL 7 Bryophytes.pptx` · 27 pages · text 27 · OCR 0
 
@@ -28549,7 +28549,7 @@ Fig. 6: Life cycle of Funaria plant
 ---
 
 <!-- 100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 7 Eumatazoans.md -->
-## EUMETAZOA Include all animals except sponges (parazoans) and a few others (placozoans) They have neurons
+## BL 7 Eumatazoans
 
 > Source: `BL 7 Eumatazoans.pptx` · 29 pages · text 29 · OCR 0
 
@@ -28823,7 +28823,7 @@ Fig. 3: Life Cycle of Tapeworm
 ---
 
 <!-- 100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 8 Nematods Molluscs (1).md -->
-## PSEUDOCOELOMATES All bilaterians have internal body cavity (3rd key transition) except solid worms Pseudocoel serve as a
+## BL 8 Nematods Molluscs
 
 > Source: `BL 8 Nematods Molluscs (1).pptx` · 29 pages · text 29 · OCR 0
 
@@ -29058,7 +29058,7 @@ Fig 8: Cephalopods
 ---
 
 <!-- 100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 8 PTERIDOPHYTES 1.md -->
-## PTERIDOPHYTES Sporophyte stage is more conspicuous than the gametophyte stage in the life cycle of pteridophytes There i
+## BL 8 PTERIDOPHYTES 1
 
 > Source: `BL 8 PTERIDOPHYTES 1.pptx` · 20 pages · text 20 · OCR 0
 
@@ -29213,7 +29213,7 @@ Fig. 7: Life Cycle of Selaginella plant
 ---
 
 <!-- 100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 9 Spermetophyte 2.md -->
-## SPERMATOPHYTES (Higher Plants) GYMNOSPERMS Gymnosperms are plants that have seeds unprotected by an ovary or fruit, incl
+## BL 9 Spermetophyte 2
 
 > Source: `BL 9 Spermetophyte 2.pptx` · 22 pages · text 22 · OCR 0
 
@@ -29376,7 +29376,7 @@ Fig. 11 Development of the fertilized ovary
 ---
 
 <!-- 100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 9 Spermetophyte.md -->
-## SPERMATOPHYTES (Higher Plants) GYMNOSPERMS Gymnosperms are plants that have seeds unprotected by an ovary or fruit, incl
+## BL 9 Spermetophyte
 
 > Source: `BL 9 Spermetophyte.pptx` · 22 pages · text 22 · OCR 0
 
@@ -29539,7 +29539,7 @@ Fig. 11 Development of the fertilized ovary
 ---
 
 <!-- 100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL10 Chordate Fish Amphibians.md -->
-## PHYLUM CHORDATA (CHORDATES) Animals of the large phylum Chordata, comprising the vertebrates together with the sea squir
+## BL10 Chordate Fish Amphibians
 
 > Source: `BL10 Chordate Fish Amphibians.pptx` · 32 pages · text 32 · OCR 0
 
@@ -29814,7 +29814,7 @@ Apoda – Gymnophiona (Burrowing legless and worm-likes amphibians
 ---
 
 <!-- 100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL11 Reptilia.md -->
-## REPTILES They are group of cold blooded tetrapod animals in the class Reptilia Appeared more than 300 million years ago
+## BL11 Reptilia
 
 > Source: `BL11 Reptilia.pptx` · 15 pages · text 15 · OCR 0
 
@@ -29995,7 +29995,7 @@ Have valve that prevent water into the air passage while under water
 ---
 
 <!-- 100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL12 Annelids.md -->
-## SEGMENTED ANIMALS Segmentation – Body built with repeated units from series of similar segments Annelids were the first 
+## BL12 Annelids
 
 > Source: `BL12 Annelids.pptx` · 21 pages · text 21 · OCR 0
 
@@ -30211,7 +30211,7 @@ Insecta (insects)
 ---
 
 <!-- 100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL12 Aves.md -->
-## BASIC FEATURES OF AVES (BIRDS) Fig. 1: External Features of a bird
+## BL12 Aves
 
 > Source: `BL12 Aves.pptx` · 13 pages · text 13 · OCR 0
 
@@ -30458,7 +30458,7 @@ Chiroptera eg Bats
 ---
 
 <!-- 100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL14 Digestion And Absorbtion Mammals.md -->
-## DIGESTION What are to be digested NUTRIENTS: chemical substances necessary for proper functioning of the body
+## BL14 Digestion And Absorbtion Mammals
 
 > Source: `BL14 Digestion And Absorbtion Mammals.pptx` · 29 pages · text 29 · OCR 0
 
@@ -30689,7 +30689,7 @@ Which of the six basic nutrients might a patient need to avoid after a surgery t
 ---
 
 <!-- 100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL15 Respiratory System.md -->
-## THE RESPIRATORY SYSTEM Functions to transport gases to and from the cardiovascular system Two aspect of the system
+## BL15 Respiratory System
 
 > Source: `BL15 Respiratory System.pptx` · 21 pages · text 21 · OCR 0
 
@@ -30843,7 +30843,7 @@ That is why we can swim in water for short periods and also sleep without concer
 ---
 
 <!-- 100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL16 Circulatory System.md -->
-## CIRCULATORY SYSTEM (CS) Most cells not in direct contact with the environment. The CS act as transport service to them
+## BL16 Circulatory System
 
 > Source: `BL16 Circulatory System.pptx` · 29 pages · text 29 · OCR 0
 
@@ -31055,7 +31055,7 @@ Infection leads to swelling of nodes due to increased number of lymphocytes
 ---
 
 <!-- 100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL2 Ani Diver 1.md -->
-## INTRODUCTION TO ANIMAL DIVERSITY Animal diversity has to do with the different variety or forms of animals in existence 
+## BL2 Ani Diver 1
 
 > Source: `BL2 Ani Diver 1.pptx` · 26 pages · text 26 · OCR 0
 
@@ -31247,7 +31247,7 @@ Locomotion is more effective when each segment moves independently due to flexib
 ---
 
 <!-- 100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL3 Diversity In Plants 1.md -->
-## DIVERSITY OF ORGANISMS IN PLANTS Plants are all living things that are not animals growing in a place and capable of abs
+## BL3 Diversity In Plants 1
 
 > Source: `BL3 Diversity In Plants 1.pptx` · 36 pages · text 36 · OCR 0
 
@@ -31518,7 +31518,7 @@ Fig.9: Chlamydomonas – Life cycle
 ---
 
 <!-- 100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL9 Chordate Fish Amphibians.md -->
-## PHYLUM CHORDATA (CHORDATES) Chordates are deuterostome coelomates characterized by notochord, jointed appendages and seg
+## BL9 Chordate Fish Amphibians
 
 > Source: `BL9 Chordate Fish Amphibians.pptx` · 21 pages · text 21 · OCR 0
 
@@ -31721,7 +31721,7 @@ Apoda – Gymnophiona (Burrowing legless and worm-likes amphibians
 ---
 
 <!-- 100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/Bryophytes.md -->
-## BRYOPHYTES They are intermediate between higher algae and lower pteridophytes There are numerous species of bryophytes k
+## Bryophytes
 
 > Source: `Bryophytes.pptx` · 24 pages · text 24 · OCR 0
 
@@ -31910,7 +31910,7 @@ Fig. 6: Life cycle of Funanaria plant
 ---
 
 <!-- 100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/LN 3 FUNGI.md -->
-## FUNGI • In the sixth kingdom of classification, FUNGI are on their own kingdom • They differ from other organisms in str
+## LN 3 FUNGI
 
 > Source: `LN 3 FUNGI.ppt` · 39 pages · text 32 · OCR 7
 
@@ -32422,7 +32422,7 @@ Breads Saccharomyces cerevisiae
 ---
 
 <!-- 100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/Spermatophytes Presentation B10 102.md -->
-## Spermatophytes – The Seed Plants COURSE CODE: BIO 102 COURSE TITLE: GENERAL BIOLOGY II
+## Spermatophytes Presentation B10 102
 
 > Source: `Spermatophytes Presentation B10 102.pptx` · 12 pages · text 12 · OCR 0
 
@@ -32569,7 +32569,7 @@ Ecological role: Oxygen release, carbon capture, habitats
 ---
 
 <!-- 100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/VIRUSES 1.md -->
-## BIO 102 – GENERAL BIOLOGY II Learning outcomes List the characteristics, methods of identification and classification of
+## VIRUSES 1
 
 > Source: `VIRUSES 1.pptx` · 22 pages · text 22 · OCR 0
 
@@ -32827,7 +32827,7 @@ Cervical cancer
 ---
 
 <!-- 100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/VIRUSES.md -->
-## VIRUSES A virus is a non living particle composed of nucleic acid and a protein coat We are interested in them because t
+## VIRUSES
 
 > Source: `VIRUSES.pptx` · 20 pages · text 20 · OCR 0
 
@@ -35125,7 +35125,7 @@ The eight haploid nuclei in Ascomycota develop into _______ that are released in
 ---
 
 <!-- 100-level/2-second-semester/BIO 102 - General Biology II/Past Questions/Q&A Bacteria.md -->
-##  What unique component do Archaebacteria have in their cell membranes?
+## Q&A Bacteria
 
 > Source: `Q&A Bacteria.docx` · 6 sections · text 6 · OCR 0
 
@@ -35511,7 +35511,7 @@ Lactobacilli
 ---
 
 <!-- 100-level/2-second-semester/BIO 102 - General Biology II/Past Questions/Q&A Bryophytes.md -->
-## Which group of bryophytes contains species that have a thallus body structure with air chambers and fixed pores?
+## Q&A Bryophytes
 
 > Source: `Q&A Bryophytes.docx` · 6 sections · text 6 · OCR 0
 
@@ -35756,7 +35756,7 @@ How does the dependency of the sporophyte on the gametophyte impact bryophyte re
 ---
 
 <!-- 100-level/2-second-semester/BIO 102 - General Biology II/Past Questions/Q&A Fungi.md -->
-##  Describe the symbiotic relationship in lichens.
+## Describe the symbiotic relationship in lichens.
 
 > Source: `Q&A Fungi.docx` · 18 sections · text 18 · OCR 0
 
@@ -36340,7 +36340,7 @@ Answer: Decomposing dead organic matter.
 ---
 
 <!-- 100-level/2-second-semester/BIO 102 - General Biology II/Past Questions/Q&A Pteridophytes.md -->
-## Which part of Nephrolepis contains the sporangium, and what does it produce?
+## Q&A Pteridophytes
 
 > Source: `Q&A Pteridophytes.docx` · 7 sections · text 7 · OCR 0
 
@@ -36568,7 +36568,7 @@ Discuss the role of the strobilus in the life cycle of Selaginella. - The strobi
 ---
 
 <!-- 100-level/2-second-semester/BIO 102 - General Biology II/Past Questions/Q&A Thallophytes.md -->
-## Which type of algae have no specialized conducting tissues except in large forms where membranous nature assists in water conduction?
+## Q&A Thallophytes
 
 > Source: `Q&A Thallophytes.docx` · 6 sections · text 6 · OCR 0
 
@@ -36790,7 +36790,7 @@ Answer: Rhodophyceae,
 ---
 
 <!-- 100-level/2-second-semester/BIO 102 - General Biology II/Past Questions/Q&A Virus.md -->
-## What type of nucleic acid can a virus contain? Answer: DNA or RNA
+## Q&A Virus
 
 > Source: `Q&A Virus.docx` · 2 sections · text 2 · OCR 0
 
@@ -36952,7 +36952,7 @@ Bottom of Form
 ---
 
 <!-- 100-level/2-second-semester/BIO 102 - General Biology II/Past Questions/Questions On Protists.md -->
-## Certainly! Here are 35 technical subjective and fill-in-the-blank questions that require short answers:
+## Questions On Protists
 
 > Source: `Questions On Protists.docx` · 2 sections · text 2 · OCR 0
 
@@ -37038,7 +37038,7 @@ Sure, here are more fill-in-the-blank questions based on the text to cover all d
 ---
 
 <!-- 100-level/2-second-semester/CHM 102 - General Chemistry II/Handouts/CHM Answers.md -->
-## PAMO University of Medical Sciences CHM 102 & CHM 211 — Complete Exam Answers CHM 102 — TEST 1 (2020/2021 Session)
+## CHM Answers
 
 > Source: `CHM Answers.pdf` · 8 pages · text 8 · OCR 0
 
@@ -37286,7 +37286,7 @@ Full marks require all four elements.
 ---
 
 <!-- 100-level/2-second-semester/CHM 102 - General Chemistry II/Handouts/CHM102 General Chemistry II.md -->
-## CHM 102 · General Chemistry II General Chemistry II Organic Chemistry, Carbon Chemistry & Group II Elements
+## CHM102 General Chemistry II
 
 > Source: `CHM102 General Chemistry II.pptx` · 30 pages · text 30 · OCR 0
 
@@ -37680,7 +37680,7 @@ group 1A, ITA and IVA elements. Introduction to transition metal chem 6
 ---
 
 <!-- 100-level/2-second-semester/CHM 102 - General Chemistry II/Lecture Slides/CHEM 102 MADE EASY.md -->
-## GENEfd CHEMSTRY 2 [ /Om1 103 R Funetion Al Rm(ﬁc&g Rencent Protucr [F gy \ ite XAMPLE
+## CHEM 102 MADE EASY
 
 > Source: `CHEM 102 MADE EASY.pdf` · 5 pages · text 0 · OCR 5
 
@@ -37856,7 +37856,7 @@ CamScanner
 ---
 
 <!-- 100-level/2-second-semester/CHM 102 - General Chemistry II/Lecture Slides/Nomenclature 1.md -->
-## NOMENCLATURE (Alkane, Alkenes, Alcohol, Alkyl Halides, Alkynes) Class: F.Y.B.Pharm
+## Nomenclature 1
 
 > Source: `Nomenclature 1.pdf` · 35 pages · text 29 · OCR 6
 
@@ -38458,7 +38458,7 @@ c. Homolytic cleavage of chlorine molecule in the presence of UV radiation
 ---
 
 <!-- 100-level/2-second-semester/GST 112 - Nigerian People and Culture/Lecture Slides/BASIC STRATEGIES OF COLONIAL DOMINATION.md -->
-## BASIC STRATEGIES OF COLONIAL DOMINATION of NIGERIAN INDIGENOUS PEOPLES (NPC COURSE NOTES BY DR. TETE)
+## BASIC STRATEGIES OF COLONIAL DOMINATION
 
 > Source: `BASIC STRATEGIES OF COLONIAL DOMINATION.docx` · 7 sections · text 7 · OCR 0
 
@@ -38828,7 +38828,7 @@ Di John, Jonathan (2010), ‘The Concept, Causes and Consequences of Failed Stat
 ---
 
 <!-- 100-level/2-second-semester/GST 112 - Nigerian People and Culture/Lecture Slides/NPC 101 (25 26) Study Guide Updated.md -->
-## PAMO UNIVERSITY OF MEDICAL SCIENCES NPC 101 Nigerian Peoples & Cultures
+## NPC 101 (25 26) Study Guide Updated
 
 > Source: `NPC 101 (25 26) Study Guide Updated.pdf` · 35 pages · text 35 · OCR 0
 
@@ -39948,7 +39948,7 @@ expanded colonial background in Unit 2, from lecture text photographs.
 ---
 
 <!-- 100-level/2-second-semester/GST 112 - Nigerian People and Culture/Lecture Slides/NPC 101 List And Explain QA.md -->
-## PAMO UNIVERSITY OF MEDICAL SCIENCES NPC 101 List & Explain Question Bank
+## NPC 101 List And Explain QA
 
 > Source: `NPC 101 List And Explain QA.pdf` · 13 pages · text 13 · OCR 0
 
@@ -40386,7 +40386,7 @@ PAMO University of Medical Sciences · NPC 101 · Compiled Study Aid, 2026 Units
 ---
 
 <!-- 100-level/2-second-semester/GST 112 - Nigerian People and Culture/Lecture Slides/NPC 26 STUDY NOTE.md -->
-## PAMO UNIVERSITY OF MEDICAL SCIENCES NPC 101 Nigerian Peoples & Cultures
+## NPC 26 STUDY NOTE
 
 > Source: `NPC 26 STUDY NOTE.pdf` · 21 pages · text 21 · OCR 0
 
@@ -41297,7 +41297,7 @@ revision.
 ---
 
 <!-- 100-level/2-second-semester/GST 112 - Nigerian People and Culture/Lecture Slides/NPC EXAM PREP(2025 26).md -->
-## PAMO UNIVERSITY OF MEDICAL SCIENCES NPC 101 Exam Q&A Master Study Guide
+## NPC EXAM PREP(2025 26)
 
 > Source: `NPC EXAM PREP(2025 26).pdf` · 14 pages · text 14 · OCR 0
 
@@ -41771,7 +41771,7 @@ NPC 101 Master Study Guide · Compiled for MARX · Samuell Software · 2026
 ---
 
 <!-- 100-level/2-second-semester/GST 112 - Nigerian People and Culture/Lecture Slides/NPC.md -->
-## INTRODUCTION We would scarcely call anyone "educated" who had no knowledge whatsoever of history; we all recognize that 
+## NPC
 
 > Source: `NPC.pptx` · 7 pages · text 7 · OCR 0
 
@@ -42745,7 +42745,7 @@ A Colonialism B. Siave 1rade C. Trade m Go e
 ---
 
 <!-- 100-level/2-second-semester/MED 112 - Medical Sociology/Handouts/MED112 Medical Sociology CA With Answers.md -->
-## MED 112 - Medical Sociology 1st Continuous Assessment - Past Questions with Answers & Explanations Compiled and Answered
+## MED112 Medical Sociology CA With Answers
 
 > Source: `MED112 Medical Sociology CA With Answers.pdf` · 8 pages · text 8 · OCR 0
 
@@ -43096,7 +43096,7 @@ For academic use only. Always verify with your course lecturer.
 ---
 
 <!-- 100-level/2-second-semester/MED 112 - Medical Sociology/Handouts/Medical Sociology QA Samuell Sunny.md -->
-## MEDICAL SOCIOLOGY MED 112 — E-Learning Study Guide Questions · Answers · Explanations
+## Medical Sociology QA Samuell Sunny
 
 > Source: `Medical Sociology QA Samuell Sunny.pdf` · 15 pages · text 15 · OCR 0
 
@@ -43646,7 +43646,7 @@ Page 15
 ---
 
 <!-- 100-level/2-second-semester/MED 112 - Medical Sociology/Handouts/Medical Sociology QA SamuelSunny.md -->
-## MEDICAL SOCIOLOGY Comprehensive Question & Answer Study Guide Course Code: SL-MED112 | Discipline: Social & Community Me
+## Medical Sociology QA SamuelSunny
 
 > Source: `Medical Sociology QA SamuelSunny.pdf` · 19 pages · text 19 · OCR 0
 
@@ -44344,7 +44344,7 @@ Page 19
 ---
 
 <!-- 100-level/2-second-semester/MED 112 - Medical Sociology/Handouts/MedSociology QA Guide.md -->
-## MEDICAL SOCIOLOGY Q & A Study Guide Covering: Social Sciences · Social Medicine · Health Sociology
+## MedSociology QA Guide
 
 > Source: `MedSociology QA Guide.pptx` · 42 pages · text 42 · OCR 0
 
@@ -45387,7 +45387,7 @@ Ry p - b N
 ---
 
 <!-- 100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/MED 112-EXAM-PREP.md -->
-## MEDICAL SOCIOLOGY Complete Study Guide: Definitions, Revision Questions & Exam-Style Practice Source: MEDICAL SOCIOLOGY 
+## MED 112-EXAM-PREP
 
 > Source: `MED 112-EXAM-PREP.pdf` · 22 pages · text 22 · OCR 0
 
@@ -46188,7 +46188,7 @@ End of Study Guide — compiled from the MEDICAL SOCIOLOGY 2020 E-LEARNING slide
 ---
 
 <!-- 100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/MEDICAL SOCIOLOGY 2020 E LEARNING.md -->
-## REV. PROF. OSAELOKA C. EKWUEME COMMUNITY MEDICINE DEPARTMENT PAMO UNIVERSITY OF MEDICAL SCIENCES
+## MEDICAL SOCIOLOGY 2020 E LEARNING
 
 > Source: `MEDICAL SOCIOLOGY 2020 E LEARNING.ppt` · 69 pages · text 68 · OCR 1
 
@@ -47104,7 +47104,7 @@ stages of the management process.
 ---
 
 <!-- 100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/MEDICAL SOCIOLOGY 2021 YEAR 2.md -->
-## REV. PROF. OSAELOKA C. EKWUEME COMMUNITY MEDICINE DEPARTMENT PAMO UNIVERSITY OF MEDICAL SCIENCES
+## MEDICAL SOCIOLOGY 2021 YEAR 2
 
 > Source: `MEDICAL SOCIOLOGY 2021 YEAR 2.ppt` · 67 pages · text 65 · OCR 2
 
@@ -47930,7 +47930,7 @@ stages of the management process.
 ---
 
 <!-- 100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/MEDICAL SOCIOLOGY 2025-26.md -->
-## DR ONYECHE GIFT .O (MBBS, FWACP) COMMUNITY MEDICINE DEPARTMENT PAMO UNIVERSITY OF MEDICAL SCIENCES
+## MEDICAL SOCIOLOGY 2025-26
 
 > Source: `MEDICAL SOCIOLOGY 2025-26.ppt` · 69 pages · text 68 · OCR 1
 
@@ -49456,7 +49456,7 @@ Only A and C are correct
 ---
 
 <!-- 100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/Q&A Med.md -->
-## Which social science examines human behavior, social life, and interactions within a group setting?
+## Q&A Med
 
 > Source: `Q&A Med.docx` · 12 sections · text 12 · OCR 0
 
@@ -50258,7 +50258,7 @@ Answer: B) Sociology
 ---
 
 <!-- 100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/Chisegum Owhoeli MTH 102 Slides.md -->
-## PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT Course Code: MTH 102 Course Title: Elementary Mathematics ll
+## Chisegum Owhoeli MTH 102 Slides
 
 > Source: `Chisegum Owhoeli MTH 102 Slides.pptx` · 21 pages · text 21 · OCR 0
 
@@ -50835,7 +50835,7 @@ Ba® 15 15 @10 5 I
 ---
 
 <!-- 100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides 1 (1).md -->
-## PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT Course Code: MTH 102 Course Title: Elementary Mathematics ll
+## MTH 102 Slides 1
 
 > Source: `MTH 102 Slides 1 (1).pptx` · 49 pages · text 49 · OCR 0
 
@@ -51241,7 +51241,7 @@ Determine the domain of the following functions:
 ---
 
 <!-- 100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides 1.md -->
-## PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT Course Code: MTH 102 Course Title: Elementary Mathematics ll
+## MTH 102 Slides 1
 
 > Source: `MTH 102 Slides 1.pptx` · 49 pages · text 49 · OCR 0
 
@@ -51696,7 +51696,7 @@ Determine the domain of the following functions:
 ---
 
 <!-- 100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides 4.md -->
-## PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT Course Code: MTH 102 Course Title: Elementary Mathematics ll
+## MTH 102 Slides 4
 
 > Source: `MTH 102 Slides 4.pptx` · 63 pages · text 63 · OCR 0
 
@@ -52114,7 +52114,7 @@ Class Work: Past Exam Questions
 ---
 
 <!-- 100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides 5.md -->
-## PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT Course Code: MTH 102 Course Title: Elementary Mathematics ll
+## MTH 102 Slides 5
 
 > Source: `MTH 102 Slides 5.pptx` · 52 pages · text 52 · OCR 0
 
@@ -52533,7 +52533,7 @@ Class Work: Past Examination Question
 ---
 
 <!-- 100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides Integration 2.md -->
-## PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT Course Code: MTH 102 Course Title: Elementary Mathematics ll
+## MTH 102 Slides Integration 2
 
 > Source: `MTH 102 Slides Integration 2.pptx` · 27 pages · text 27 · OCR 0
 
@@ -52672,7 +52672,7 @@ Class Work
 ---
 
 <!-- 100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides. INT APPLICATIONS.md -->
-## PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT Course Code: MTH 102 Course Title: Elementary Mathematics ll
+## MTH 102 Slides. INT APPLICATIONS
 
 > Source: `MTH 102 Slides. INT APPLICATIONS.pptx` · 34 pages · text 34 · OCR 0
 
@@ -52871,7 +52871,7 @@ Cheers! I Love U All
 ---
 
 <!-- 100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.2pptx (2).md -->
-## PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT Course Code: MTH 102 Course Title: Elementary Mathematics ll
+## MTH 102 Slides.2pptx
 
 > Source: `MTH 102 Slides.2pptx (2).pptx` · 35 pages · text 35 · OCR 0
 
@@ -53144,7 +53144,7 @@ continuous at
 ---
 
 <!-- 100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.2pptx 1.md -->
-## PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT Course Code: MTH 102 Course Title: Elementary Mathematics ll
+## MTH 102 Slides.2pptx 1
 
 > Source: `MTH 102 Slides.2pptx 1.pptx` · 40 pages · text 40 · OCR 0
 
@@ -53571,7 +53571,7 @@ continuous at
 ---
 
 <!-- 100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.3 PDFpptx.md -->
-## PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT Course Code: MTH 102
+## MTH 102 Slides.3 PDFpptx
 
 > Source: `MTH 102 Slides.3 PDFpptx.pdf` · 133 pages · text 132 · OCR 1
 
@@ -55664,7 +55664,7 @@ the particle at t=2s
 ---
 
 <!-- 100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.3pptx (1).md -->
-## PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT Course Code: MTH 102 Course Title: Elementary Mathematics ll
+## MTH 102 Slides.3pptx
 
 > Source: `MTH 102 Slides.3pptx (1).pptx` · 133 pages · text 133 · OCR 0
 
@@ -56474,7 +56474,7 @@ Class Work: Past Examination Question
 ---
 
 <!-- 100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.3pptx Comprehensive.md -->
-## PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT Course Code: MTH 102 Course Title: Elementary Mathematics ll
+## MTH 102 Slides.3pptx Comprehensive
 
 > Source: `MTH 102 Slides.3pptx Comprehensive.pptx` · 133 pages · text 133 · OCR 0
 
@@ -57547,7 +57547,7 @@ Class Work: Past Examination Question
 ---
 
 <!-- 100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.6 Pptx Int 1.md -->
-## PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT Course Code: MTH 102 Course Title: Elementary Mathematics ll
+## MTH 102 Slides.6 Pptx Int 1
 
 > Source: `MTH 102 Slides.6 Pptx Int 1.pptx` · 35 pages · text 35 · OCR 0
 
@@ -57737,7 +57737,7 @@ Class Work: Past Examination Questions
 ---
 
 <!-- 100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.7 Ppt Int 2.md -->
-## PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT Course Code: MTH 102 Course Title: Elementary Mathematics ll
+## MTH 102 Slides.7 Ppt Int 2
 
 > Source: `MTH 102 Slides.7 Ppt Int 2.pptx` · 27 pages · text 27 · OCR 0
 
@@ -57875,7 +57875,7 @@ Class Work
 ---
 
 <!-- 100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.9 APPLICATIONS.md -->
-## PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT Course Code: MTH 102 Course Title: Elementary Mathematics ll
+## MTH 102 Slides.9 APPLICATIONS
 
 > Source: `MTH 102 Slides.9 APPLICATIONS.pptx` · 34 pages · text 34 · OCR 0
 
@@ -58074,7 +58074,7 @@ Cheers! I Love U All
 ---
 
 <!-- 100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.Integration 1ptx.md -->
-## PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT Course Code: MTH 102 Course Title: Elementary Mathematics ll
+## MTH 102 Slides.Integration 1ptx
 
 > Source: `MTH 102 Slides.Integration 1ptx.pptx` · 35 pages · text 35 · OCR 0
 
@@ -58264,7 +58264,7 @@ Class Work: Past Examination Questions
 ---
 
 <!-- 100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.Integration.md -->
-## PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT Course Code: MTH 102 Course Title: Elementary Mathematics ll
+## MTH 102 Slides.Integration
 
 > Source: `MTH 102 Slides.Integration.pptx` · 130 pages · text 130 · OCR 0
 
@@ -58984,7 +58984,7 @@ Class Work: Past Examination Question
 ---
 
 <!-- 100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.md -->
-## PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT Course Code: MTH 102 Course Title: Elementary Mathematics ll
+## MTH 102 Slides
 
 > Source: `MTH 102 Slides.pptx` · 48 pages · text 48 · OCR 0
 
@@ -59335,7 +59335,7 @@ Determine the domain of the following functions:
 ---
 
 <!-- 100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Tutorial Slides....X.md -->
-## PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT Course Code: MTH 102 Course Title: Elementary Mathematics ll
+## MTH 102 Tutorial Slides....X
 
 > Source: `MTH 102 Tutorial Slides....X.pptx` · 58 pages · text 58 · OCR 0
 
@@ -60165,7 +60165,7 @@ i)
 ---
 
 <!-- 100-level/2-second-semester/PHY 102 - General Physics II/Lecture Slides/Phy102.md -->
-## GENERAL PHYSICS II COURSE CODE: PHY102 COURSE TITLE: ELECTRICITY AND MAGNETISM
+## Phy102
 
 > Source: `Phy102.pptx` · 338 pages · text 338 · OCR 0
 
@@ -62375,7 +62375,7 @@ DEPARTMENT ----------------------------------- MAT NO:…………………. …
 ---
 
 <!-- 100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102 CA 2 2022.md -->
-## BASIC SCIENCES UNIT PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT. SECOND CONTINUOUS ASSESSMENT
+## PHY 102 CA 2 2022
 
 > Source: `PHY 102 CA 2 2022.docx` · 1 sections · text 1 · OCR 0
 
@@ -62391,7 +62391,7 @@ Instruction: circle or shade the correct option
 ---
 
 <!-- 100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102 CA 2.md -->
-## BASIC SCIENCES UNIT PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT. SECOND SEMESTER, 2nd CONTINUOUS ASSESSMENT: 2021/2022 ACADEMIC SESSIONS. COURSE CODE AND COURSE TITLE: PHY102 (GENERAL PHYSICS II) TIME: 40 MINUTES NAME---------------------------------------------MAT NO................................................DEPT
+## PHY 102 CA 2
 
 > Source: `PHY 102 CA 2.docx` · 2 sections · text 2 · OCR 0
 
@@ -63348,7 +63348,7 @@ W T T e — I
 ---
 
 <!-- 100-level/2-second-semester/PHY 108 - Physics Practical II/Past Questions/PHY 108.md -->
-## BASIC SCIENCES UNIT PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT. SECOND SEMESTER ,2nd CONTINUOUS ASSESSMENT: 2021/2022 ACADEMIC SESSIONS. COURSE CODE AND COURSE TITLE: PHY108 (PRACTICAL PHYSICS II) TIME: 30 MINUTES NAME---------------------------------------------MAT NO................................................DEPT
+## PHY 108
 
 > Source: `PHY 108.docx` · 2 sections · text 2 · OCR 0
 
@@ -131398,7 +131398,7 @@ gene
 ---
 
 <!-- anatomy/Introduction of the small intestine.md -->
-## Introduction of the small intestine Introduction of the small intestine Introduction of the small intestine
+## Introduction of the small intestine
 
 > Source: `Introduction of the small intestine.pptx` · 4 pages · text 4 · OCR 0
 
@@ -159516,7 +159516,7 @@ listening
 ---
 
 <!-- anatomy/Surface Anatomy of the Neck (handwritten notes).md -->
-## Surface Marking & Surface Anatomy of the Neck — handwritten notes
+## Surface Anatomy of the Neck (handwritten notes)
 
 > Source: `Anatomy lecturer note.pdf` · 4 sections · text 4 · OCR 0 · human-verified transcription
 
@@ -179099,7 +179099,7 @@ Malnutrition as "the cellular imbalance between the supply of nutrients and ener
 ---
 
 <!-- biochemistry/300-level/BCH 228-MBBS PROTEIN SYNTHESIS CONTROL AND REGULATION OF PROTEIN SYNTHESIS.md -->
-## BCH 228 GENETIC CODE DNA TRANSCRIPTION AND THE DIFFERRENT RNA PRODUCTS OF TRANSCRIPTION AND TRANSLATION
+## BCH 228-MBBS PROTEIN SYNTHESIS CONTROL AND REGULATION OF PROTEIN SYNTHESIS
 
 > Source: `BCH 228-MBBS PROTEIN SYNTHESIS CONTROL AND REGULATION OF PROTEIN SYNTHESIS.pptx` · 90 pages · text 80 · OCR 10
 
@@ -179979,7 +179979,7 @@ The activated cAMP–Crp complex induces the promoters of enzymes that catabolis
 ---
 
 <!-- biochemistry/300-level/BCH 319 Hargreaves2020 Skeletal muscle energy metabolism during exercise.md -->
-## Review Article https://doi.org/10.1038/s42255-020-0251-4 Skeletal muscle energy metabolism during
+## BCH 319 Hargreaves2020 Skeletal muscle energy metabolism during exercise
 
 > Source: `BCH 319 Hargreaves2020 Skeletal muscle energy metabolism during exercise.pdf` · 12 pages · text 12 · OCR 0
 
@@ -181942,7 +181942,7 @@ THE END.
 ---
 
 <!-- biochemistry/300-level/BCH 331 pamo 2025.md -->
-## . BIOSYNTHESIS OF PYRIMIDINE RIBONUCLEOTIDES The synthesis of pyrimidines is a much simpler process compared to that of 
+## BCH 331 pamo 2025
 
 > Source: `BCH 331 pamo 2025.pdf` · 4 pages · text 4 · OCR 0
 
@@ -182027,7 +182027,7 @@ methylmalonylsemialdehyde is further degraded to succinyl-CoA.
 ---
 
 <!-- biochemistry/300-level/BCH 331 PURINE pamo 2025 BIOSYNTHESIS.md -->
-## Nucleotide metabolism Pyrimidine and purine are the names of the parent compounds of two types of
+## BCH 331 PURINE pamo 2025 BIOSYNTHESIS
 
 > Source: `BCH 331 PURINE pamo 2025 BIOSYNTHESIS.pdf` · 5 pages · text 5 · OCR 0
 
@@ -184033,7 +184033,7 @@ Visit www.PEDIAA .com
 ---
 
 <!-- biochemistry/300-level/BCH 337 –Biochemical Genetics and Molecular Biology.md -->
-## BCH 337 –Biochemical Genetics and Molecular Biology-2C Gene cloning and the application of recombinant DNA technology in
+## BCH 337 –Biochemical Genetics and Molecular Biology
 
 > Source: `BCH 337 –Biochemical Genetics and Molecular Biology.pptx` · 61 pages · text 57 · OCR 4
 
@@ -184560,7 +184560,7 @@ vitamin A enriched bananas.
 ---
 
 <!-- biochemistry/300-level/BCH 337-11-2025.md -->
-## BCH 337:I. Tools of Genetic Engineering(Molecular Biology). Hybridization, molecular cloning, southern blotting and rela
+## BCH 337-11-2025
 
 > Source: `BCH 337-11-2025.pptx` · 80 pages · text 73 · OCR 7
 
@@ -185265,7 +185265,7 @@ While each DNA repair mechanism employs different DNA repair enzymes, they share
 ---
 
 <!-- biochemistry/300-level/BCH 337-111.md -->
-## BCH 337 –III: Biochemical Genetics and Molecular Biology-2C Molecular and biochemical basis of inheritance of common dis
+## BCH 337-111
 
 > Source: `BCH 337-111.pptx` · 95 pages · text 83 · OCR 12
 
@@ -186454,7 +186454,7 @@ Calcium ions are one type of second messengers and are responsible for many impo
 ---
 
 <!-- biochemistry/300-level/BCH_331_Metabolism_of_Nucleic_acid_and_Protein_Synthesis_PAMO_2026.md -->
-## PAMO UNIVERSITY OF MEDICAL SCIENCES COURSE TITLE: Metabolism of Nucleic Acids and Protein Synthesis COURSE CODE: BCH 331
+## BCH 331 Metabolism of Nucleic acid and Protein Synthesis PAMO 2026
 
 > Source: `BCH_331_Metabolism_of_Nucleic_acid_and_Protein_Synthesis_PAMO_2026.pptx` · 60 pages · text 60 · OCR 0
 
@@ -187614,7 +187614,7 @@ develop cancer vaccines.
 ---
 
 <!-- biochemistry/300-level/Dr_Obinna_Oje_BCH_339_BCH_319_SPECIAL_TOPICS_IN_BIOCHEMISTRY_PAMO.md -->
-## PAMO UNIVERSITY OF MEDICAL SCIENCES COURSE TITLE: SPECIAL TOPICS COURSE CODE: BCH 339/BCH 319
+## Dr Obinna Oje BCH 339 BCH 319 SPECIAL TOPICS IN BIOCHEMISTRY PAMO
 
 > Source: `Dr_Obinna_Oje_BCH_339_BCH_319_SPECIAL_TOPICS_IN_BIOCHEMISTRY_PAMO.pptx` · 44 pages · text 21 · OCR 23
 
@@ -188146,7 +188146,7 @@ The Gα subunit will eventually hydrolyze the attached GTP to GDP by its inheren
 ---
 
 <!-- biochemistry/300-level/immunology slide [Autosaved].md -->
-## BCH 212/319 SPECIAL TOPICSCourse Outline Chemistry of the immune system. Antibody and antigens.
+## immunology slide [Autosaved]
 
 > Source: `immunology slide [Autosaved].pptx` · 80 pages · text 74 · OCR 6
 
@@ -188903,7 +188903,7 @@ Nervous system disorders
 ---
 
 <!-- biochemistry/300-level/Integration of Metabolism BCM 313.md -->
-## METABOLIC REGULATIONS Anthony Fidelis Uwah BSc MBBCh, MSc, PhD Associate Professor
+## Integration of Metabolism BCM 313
 
 > Source: `Integration of Metabolism BCM 313.pptx` · 66 pages · text 27 · OCR 39
 
@@ -191092,7 +191092,7 @@ Cysteine
 ---
 
 <!-- biochemistry/amino-acid-chemistry/BCH 228 PUMS Inborn error of metab.md -->
-## INBORN ERROR OF METABOLISM BCH 228 ANTHONY FIDEL UWAH MBBCh, PhD
+## BCH 228 PUMS Inborn error of metab
 
 > Source: `BCH 228 PUMS Inborn error of metab.pptx` · 49 pages · text 6 · OCR 43
 
@@ -191836,7 +191836,7 @@ Decarboxylation is the reaction by which CO2 is removed from the COOH group of a
 ---
 
 <!-- biochemistry/amino-acid-chemistry/BCH 235 –MINO ACID CHEMISTRY MBBS-2023-34.md -->
-## BCH 235 –MBBS Amino Acid Chemistry -2C DIGESTION AND ABSORPTION OF PROTEINS AND PEPTIDES. ABSORPTION AND TRANSPORT OF AM
+## BCH 235 –MINO ACID CHEMISTRY MBBS-2023-34
 
 > Source: `BCH 235 –MINO ACID CHEMISTRY  MBBS-2023-34.pptx` · 41 pages · text 40 · OCR 1
 
@@ -192246,7 +192246,7 @@ can improve the digestibility of plant proteins by breaking down antinutrients a
 ---
 
 <!-- biochemistry/amino-acid-chemistry/BIOCHEMICAL BASIS OF INHERITED DISEASES AND MANAGEMENT BCH 228. 2022.md -->
-## BIOCHEMICAL BASIS OF INHERITED DISEASES (INBORN ERROR OF METABOLISM) AND MANAGEMENT. BCH 228
+## BIOCHEMICAL BASIS OF INHERITED DISEASES AND MANAGEMENT BCH 228. 2022
 
 > Source: `BIOCHEMICAL BASIS OF INHERITED DISEASES AND MANAGEMENT BCH 228. 2022.pptx` · 60 pages · text 57 · OCR 3
 
@@ -193352,7 +193352,7 @@ the protein
 ---
 
 <!-- biochemistry/bioenegertics/BCH 204 - BCH 234 MBBS.md -->
-## PAMO UNIVERSITY OF MEDICAL SCIENCES COURSE TITLE: Enzymes, Coenzymes, and Bioenergetics (3 Credits) CCMAS COURSE CODE: B
+## BCH 204 - BCH 234 MBBS
 
 > Source: `BCH 204 - BCH 234 MBBS.pptx` · 58 pages · text 53 · OCR 5
 
@@ -197155,7 +197155,7 @@ In type-AB blood, both kinds of oligosaccharide are present.
 ---
 
 <!-- biochemistry/carbohydrate-1/BCH 203-CARBS.md -->
-## Introduction Carbohydrates are the single most abundant class of organic molecules found in nature. By definition, they 
+## BCH 203-CARBS
 
 > Source: `BCH 203-CARBS.pptx` · 36 pages · text 24 · OCR 12
 
@@ -197526,7 +197526,7 @@ The new bond between the anomeric carbon atom and the oxygen atom of the alcohol
 ---
 
 <!-- biochemistry/carbohydrate-1/BCH 233 PAMO 2025 DR NWAKAKU-1.md -->
-## BCH 203 Polysaccharides: Structure and Linkages of starch, glycogen and cellulose. Functions of oligosaccharides and pol
+## BCH 233 PAMO 2025 DR NWAKAKU-1
 
 > Source: `BCH 233 PAMO 2025 DR NWAKAKU-1.pptx` · 42 pages · text 39 · OCR 3
 
@@ -201607,7 +201607,7 @@ FOR THE LOVERS OF BIOCHEMISTRY
 ---
 
 <!-- biochemistry/carbohydrate-biochemistry/BCH 208-MBBS-GLYCOLYSIS &TCA.md -->
-## BCM 208 -GLYCOLYSIS, OBLIGATORY DECARBOXYLATION OF PYRUVATE, KREBS CYCLE PROF IFEOMA IRENE IJEH
+## BCH 208-MBBS-GLYCOLYSIS &TCA
 
 > Source: `BCH 208-MBBS-GLYCOLYSIS &TCA.pptx` · 91 pages · text 79 · OCR 12
 
@@ -202540,7 +202540,7 @@ Inhibited by Succinyl CoA & NADH also high-energy charge.
 ---
 
 <!-- biochemistry/cell-buffer-and-ph/BCH 217 2023(water).md -->
-## BCH 217INTRODUCTION TO BIOCHEMISTRY AND METABOLISM OF CARBOHYDRATES Dr. EKE, I.N
+## BCH 217 2023(water)
 
 > Source: `BCH 217 2023(water).pptx` · 40 pages · text 18 · OCR 22
 
@@ -203959,7 +203959,7 @@ The End
 ---
 
 <!-- biochemistry/cell-buffer-and-ph/Water, hydrogen bonding.md -->
-## Water -Water accounts for about 70% of a cell′s weight, and most intracellular reactions occur in an aqueous environment
+## Water, hydrogen bonding
 
 > Source: `Water, hydrogen bonding.pptx` · 22 pages · text 18 · OCR 4
 
@@ -204159,7 +204159,7 @@ kw = 10-14
 ---
 
 <!-- biochemistry/lipid-biochemistry/BCH 239 Lipid Metabolism PAMO new.md -->
-## PAMO UNIVERSITY OF MEDICAL SCIENCES COURSE TITLE: LIPID METABOLISM COURSE CODE: BCH 239
+## BCH 239 Lipid Metabolism PAMO new
 
 > Source: `BCH 239 Lipid Metabolism PAMO new.pptx` · 101 pages · text 31 · OCR 70
 
@@ -206448,7 +206448,7 @@ Thank you for your attention
 ---
 
 <!-- biochemistry/nucliec-acid/BCH 202 [Autosaved].md -->
-## STRUCTURE OF DNA and RNA By Dr. Beauty Nwakaku
+## BCH 202 [Autosaved]
 
 > Source: `BCH 202 [Autosaved].pptx` · 34 pages · text 5 · OCR 29
 
@@ -208112,7 +208112,7 @@ refuse disposal
 ---
 
 <!-- community-medicine/Foundations of _MDH.md -->
-## Foundations of Multidisciplinary Healthcare Dr Vivian I. Ogbonna MBBS, MPH, FWACP, Ph.D.
+## Foundations of MDH
 
 > Source: `Foundations of _MDH.pptx` · 27 pages · text 27 · OCR 0
 
@@ -208392,7 +208392,7 @@ MDT collaborates on stabilization
 ---
 
 <!-- community-medicine/Group 1.md -->
-## MORAL PHILOSOPHY, ETHICS AND PROFESSIONALISM PRESENTATION BY GROUP 1 PREPARED BY ONUMBU DESTINY
+## Group 1
 
 > Source: `Group 1.pptx` · 31 pages · text 31 · OCR 0
 
@@ -212406,7 +212406,7 @@ World Health Organization. (2016). Patient Safety Curriculum Guide.
 ---
 
 <!-- community-medicine/Group 7.md -->
-## COMMUNICATION IN MULTIDISCIPLINARY SETTINGS Presentation by group 7 Nwokafor Kodilichukwu- MED/23/0001040 Nwidee Meesua 
+## Group 7
 
 > Source: `Group 7.pptx` · 29 pages · text 25 · OCR 4
 
@@ -213041,7 +213041,7 @@ REFERENCES
 ---
 
 <!-- community-medicine/Group 9.md -->
-## Patient safety and quality improvement Multidisciplinary Healthcare — MDH 301 GROUP 9
+## Group 9
 
 > Source: `Group 9.pptx` · 38 pages · text 35 · OCR 3
 
@@ -213461,7 +213461,7 @@ WHO patient safety curriculum guide for medical schools.
 ---
 
 <!-- community-medicine/Introduction to Demography_Mariere_3Y_BMU.md -->
-## INTRODUCTION TO DEMOGRAPHY Dr.UlunmaI.Mariere ConsultantPublicHealthPhysician
+## Introduction to Demography Mariere 3Y BMU
 
 > Source: `Introduction to Demography_Mariere_3Y_BMU.pdf` · 65 pages · text 61 · OCR 4
 
@@ -215344,7 +215344,7 @@ are most welcome
 # Exam Questions
 
 <!-- exam-questions/300-level/300lvl gross manual.md -->
-## . [ C_Ost h ance ([‘ ( ( ?\ \ (L \ | \ \X\(\ h \ L proc “-\H\ Wl"‘ ‘—T
+## 300lvl gross manual
 
 > Source: `300lvl gross manual.pdf` · 71 pages · text 0 · OCR 71
 
@@ -221096,7 +221096,7 @@ www.avidscience.com 145
 ---
 
 <!-- exam-questions/300-level/anatomy-mcq.md -->
-## ANATOMY General Questions 1. Which is an example of hyaline cartilage
+## anatomy-mcq
 
 > Source: `anatomy-mcq.pdf` · 63 pages · text 63 · OCR 0
 
@@ -225810,7 +225810,7 @@ Lactose Intolerance: Lactase supplements, dairy alternatives.
 ---
 
 <!-- misc/300-level/INTRODUCTION TO MLS 212 NEW.md -->
-## MLS 222: INTRODUCTION TO MEDICAL LABORATORY SCIENCES (3 credit units)
+## INTRODUCTION TO MLS 212 NEW
 
 > Source: `INTRODUCTION TO MLS 212 NEW                                                                       .pptx` · 63 pages · text 63 · OCR 0
 
@@ -229744,7 +229744,7 @@ Drug-Induced Liver Injury (DILI)
 ---
 
 <!-- physiology/300-level/git-physiology/GIT GROUP 2.md -->
-## DISORDERS OF THE MOUTH, ESOPHAGUS AND SALIVARY GLANDS 1 GROUP 2
+## GIT GROUP 2
 
 > Source: `GIT GROUP 2.pptx` · 120 pages · text 105 · OCR 15
 
@@ -235721,7 +235721,7 @@ Xerostomia causes difficulties in mastication, swallowing and speech. It also ca
 ---
 
 <!-- physiology/300-level/neuroendocrinology/HISTORICAL ORIGINS AND CURRENT CONCEPTS OF CHANNELS OF...-1.md -->
-## HISTORICAL ORIGINS AND CURRENT CONCEPTS OF CHANNELS OF COMMUNICATION BETWEEN HYPOTHALAMUS AND PITUITARY GLAND GROUP 1 NE
+## HISTORICAL ORIGINS AND CURRENT CONCEPTS OF CHANNELS OF...-1
 
 > Source: `HISTORICAL ORIGINS AND CURRENT CONCEPTS OF CHANNELS OF...-1.pptx` · 58 pages · text 44 · OCR 14
 
@@ -241715,7 +241715,7 @@ capillaries
 ---
 
 <!-- physiology/cardiovascular-system/PHS 212 and 216.md -->
-## COURSE CODE: PHS 212 COURSE TITLE: CARDIOVASCULAR PHYSIOLOGY BY MRS AMADI N. G
+## PHS 212 and 216
 
 > Source: `PHS 212 and 216.pptx` · 34 pages · text 31 · OCR 3
 
@@ -241980,7 +241980,7 @@ In some patients, severe myocardial disease can cause permanent or semi permanen
 ---
 
 <!-- physiology/intro-to-physiology/AUTONOMIC DYSFUNCTION.md -->
-## AUTONOMIC DSYFUNCTIONS DYSFUNCTIONS Following are the two fundamental types of lesion of autonomic nervous system
+## AUTONOMIC DYSFUNCTION
 
 > Source: `AUTONOMIC DYSFUNCTION.pptx` · 12 pages · text 12 · OCR 0
 
@@ -243213,7 +243213,7 @@ as Ca++ level raises with each action potential.
 ---
 
 <!-- physiology/intro-to-physiology/NEURON.md -->
-## Neuron • The neuron is a nerve cell. It is the functional unit of the nervous system.
+## NEURON
 
 > Source: `NEURON.ppt` · 32 pages · text 28 · OCR 4
 
@@ -245433,7 +245433,7 @@ Determination of synaptic delay helps to find out whether the pathway for a refl
 ---
 
 <!-- physiology/intro-to-physiology/The Cell and its function 2.md -->
-## INTRODUCTION TO PHYSIOLOGY /THE CELL AND ITS FUNCTION PHS 215 BY MISS JOY AMADI
+## The Cell and its function 2
 
 > Source: `The Cell and its function 2.pptx` · 56 pages · text 48 · OCR 8
 
@@ -248640,7 +248640,7 @@ Na+.
 ---
 
 <!-- physiology/renal-physiology/RENAL PHYSIOLOGY_084631.md -->
-## Bladder — Urethrga—————— I Dr. Iniobong Ating Ante
+## RENAL PHYSIOLOGY
 
 > Source: `RENAL PHYSIOLOGY_084631.pptx` · 64 pages · text 58 · OCR 6
 
@@ -249363,7 +249363,7 @@ NOCTURNAL MICTURITION: Is the involuntary voiding of urine at night. It is other
 ---
 
 <!-- physiology/respiratory-physiology/RESP III (Gas Ex).md -->
-## RESPIRATION:GASEOUS EXCHANGE IN THE LUNG BY PROF. S. I. JAJA
+## RESP III (Gas Ex)
 
 > Source: `RESP III (Gas Ex).pptx` · 10 pages · text 8 · OCR 2
 
@@ -249988,7 +249988,7 @@ climinated 1n the exhaled aar.
 ---
 
 <!-- physiology/respiratory-physiology/RESP Vb (Control; MBBS.)_070021.md -->
-## PROF. S. I. JAJA Department of Physiology PAMO University of Medical Sciences
+## RESP Vb (Control; MBBS.)
 
 > Source: `RESP Vb (Control; MBBS.)_070021.pptx` · 30 pages · text 24 · OCR 6
 
@@ -250338,7 +250338,7 @@ FACTORS AFFECTING THE RESPIRATORY CENTER
 ---
 
 <!-- physiology/respiratory-physiology/RESP VI (Appl Physiol)_070036.md -->
-## APPLIED RESPIRATORY PHYSIOLOGYRESPIRATORY ADJUSTMENTS IN HEALTH AND IN DISEASE (I) HYPOXIA AND HYPERCAPNEA PROF S. I. JA
+## RESP VI (Appl Physiol)
 
 > Source: `RESP VI (Appl Physiol)_070036.pptx` · 8 pages · text 8 · OCR 0
 
@@ -250410,7 +250410,7 @@ In asphyxia and drowning, hypoxia and hypercapnea are present. There is increase
 ---
 
 <!-- physiology/respiratory-physiology/RESP VIa (Deep Sea + High Altitude)_070038.md -->
-## RESPIRATORY ADJUSTMENTS IN HEALTH AND DISEASE (II)EFFECT OF PRESSURE ON RESPIRATION (DEEP SEA DIVING AND HIGH ALTITUDE) 
+## RESP VIa (Deep Sea + High Altitude)
 
 > Source: `RESP VIa (Deep Sea + High Altitude)_070038.pptx` · 16 pages · text 15 · OCR 1
 
@@ -250587,7 +250587,7 @@ Most people recover within days or weeks if moved to a lower altitude.
 ---
 
 <!-- physiology/respiratory-physiology/RESP VIb (EXERCISE AND RESPIRATION)_070043.md -->
-## RESPIRATORY ADJUSTMENTS IN HEALTH AND DISEASE (III)EXERCISE AND RESPIRATION PROF. S.I. JAJA Dept. of Physiology,
+## RESP VIb (EXERCISE AND RESPIRATION)
 
 > Source: `RESP VIb (EXERCISE AND RESPIRATION)_070043.pptx` · 8 pages · text 7 · OCR 1
 
@@ -250673,7 +250673,7 @@ Accumulation of interstitial fluid in muscles during exertion
 ---
 
 <!-- physiology/respiratory-physiology/Ventilation - Perfussion Ratio.md -->
-## (1) PULMONARY CIRCULATION(2) VENTILATION-PERFUSION RATIOPROF SMITH I. JAJADepartment of PhysiologyFaculty of Basic Medic
+## Ventilation - Perfussion Ratio
 
 > Source: `Ventilation - Perfussion Ratio.pptx` · 16 pages · text 15 · OCR 1
 

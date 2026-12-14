@@ -1,4 +1,4 @@
-# INTRODUCTION We would scarcely call anyone "educated" who had no knowledge whatsoever of history; we all recognize that 
+# NPC
 
 > Source: `NPC.pptx` · 7 pages · text 7 · OCR 0
 

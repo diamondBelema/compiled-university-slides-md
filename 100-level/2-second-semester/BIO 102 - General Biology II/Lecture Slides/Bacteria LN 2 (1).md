@@ -1,4 +1,4 @@
-# • Bacteria are very ancient and are like the first forms of life on earth • Very numerous ubiquitous
+# Bacteria LN 2
 
 > Source: `Bacteria LN 2 (1).ppt` · 27 pages · text 25 · OCR 2
 

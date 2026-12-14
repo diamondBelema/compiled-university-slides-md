@@ -1,4 +1,4 @@
-# Introduction Carbohydrates are the single most abundant class of organic molecules found in nature. By definition, they 
+# BCH 203-CARBS
 
 > Source: `BCH 203-CARBS.pptx` · 36 pages · text 24 · OCR 12
 

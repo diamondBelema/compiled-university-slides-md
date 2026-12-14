@@ -1,4 +1,4 @@
-# COS 101 - Questions and Answers (First 34 Pages) SECTION A: SUBJECTIVE QUESTIONS AND ANSWERS 1. A computer is an electro
+# COS 101 First 34 Pages Questions And Answers
 
 > Source: `COS 101 First 34 Pages Questions And Answers.pdf` · 3 pages · text 3 · OCR 0
 

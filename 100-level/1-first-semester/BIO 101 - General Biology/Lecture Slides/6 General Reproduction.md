@@ -1,4 +1,4 @@
-# GENERAL REPRODUCTION What is Reproduction? • Reproduction is a biological process by which an
+# 6 General Reproduction
 
 > Source: `6 General Reproduction.pdf` · 31 pages · text 29 · OCR 2
 

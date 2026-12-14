@@ -1,4 +1,4 @@
-# DIGESTION What are to be digested NUTRIENTS: chemical substances necessary for proper functioning of the body
+# BL14 Digestion And Absorbtion Mammals
 
 > Source: `BL14 Digestion And Absorbtion Mammals.pptx` · 29 pages · text 29 · OCR 0
 

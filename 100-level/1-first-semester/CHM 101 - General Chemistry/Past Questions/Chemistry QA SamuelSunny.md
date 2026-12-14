@@ -1,4 +1,4 @@
-# ■■ CHEMISTRY Comprehensive Q&A; Study Guide PAMO University of Medical Sciences
+# Chemistry QA SamuelSunny
 
 > Source: `Chemistry QA SamuelSunny.pdf` · 19 pages · text 19 · OCR 0
 

@@ -1,4 +1,4 @@
-# ■ USE OF LIBRARY Comprehensive Q&A Study Guide PAMO University of Medical Sciences
+# Use Of Library QA Samuel Sunny
 
 > Source: `Use Of Library QA Samuel Sunny.pdf` · 34 pages · text 34 · OCR 0
 

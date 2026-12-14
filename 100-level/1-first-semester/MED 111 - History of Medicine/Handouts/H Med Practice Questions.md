@@ -1,4 +1,4 @@
-# 1. Medicine is derived recently from____(social and behavioural sciences) 2. What are the goals of modern medicine__(dis
+# H Med Practice Questions
 
 > Source: `H Med Practice Questions.pdf` · 5 pages · text 5 · OCR 0
 

@@ -1,4 +1,4 @@
-# PAMO UNIVERSITY OF MEDICAL SCIENCES NPC 101 List & Explain Question Bank
+# NPC 101 List And Explain QA
 
 > Source: `NPC 101 List And Explain QA.pdf` · 13 pages · text 13 · OCR 0
 

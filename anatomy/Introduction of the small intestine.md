@@ -1,4 +1,4 @@
-# Introduction of the small intestine Introduction of the small intestine Introduction of the small intestine
+# Introduction of the small intestine
 
 > Source: `Introduction of the small intestine.pptx` · 4 pages · text 4 · OCR 0
 

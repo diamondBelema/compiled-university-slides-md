@@ -1,4 +1,4 @@
-# Bladder — Urethrga—————— I Dr. Iniobong Ating Ante
+# RENAL PHYSIOLOGY
 
 > Source: `RENAL PHYSIOLOGY_084631.pptx` · 64 pages · text 58 · OCR 6
 

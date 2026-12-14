@@ -1,4 +1,4 @@
-# MEDICAL SOCIOLOGY Comprehensive Question & Answer Study Guide Course Code: SL-MED112 | Discipline: Social & Community Me
+# Medical Sociology QA SamuelSunny
 
 > Source: `Medical Sociology QA SamuelSunny.pdf` · 19 pages · text 19 · OCR 0
 

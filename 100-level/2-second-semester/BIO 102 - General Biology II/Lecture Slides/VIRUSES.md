@@ -1,4 +1,4 @@
-# VIRUSES A virus is a non living particle composed of nucleic acid and a protein coat We are interested in them because t
+# VIRUSES
 
 > Source: `VIRUSES.pptx` · 20 pages · text 20 · OCR 0
 

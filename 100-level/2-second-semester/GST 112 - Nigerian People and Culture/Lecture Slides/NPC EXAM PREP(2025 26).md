@@ -1,4 +1,4 @@
-# PAMO UNIVERSITY OF MEDICAL SCIENCES NPC 101 Exam Q&A Master Study Guide
+# NPC EXAM PREP(2025 26)
 
 > Source: `NPC EXAM PREP(2025 26).pdf` · 14 pages · text 14 · OCR 0
 

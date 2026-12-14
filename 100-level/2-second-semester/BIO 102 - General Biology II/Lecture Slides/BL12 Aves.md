@@ -1,4 +1,4 @@
-# BASIC FEATURES OF AVES (BIRDS) Fig. 1: External Features of a bird
+# BL12 Aves
 
 > Source: `BL12 Aves.pptx` · 13 pages · text 13 · OCR 0
 

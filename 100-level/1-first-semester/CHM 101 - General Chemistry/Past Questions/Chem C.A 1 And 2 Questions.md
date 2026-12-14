@@ -1,4 +1,4 @@
-# 1.Calculate the weighted atomic mass of neon with the provided information
+# Chem C.A 1 And 2 Questions
 
 > Source: `Chem C.A 1 And 2 Questions.docx` · 1 sections · text 1 · OCR 0
 

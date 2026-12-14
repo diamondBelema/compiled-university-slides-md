@@ -1,4 +1,4 @@
-#  First Semester course content  Cell structure and organisation  Functions of cellular organelles
+# 1a Cell Struct And Fxn 1
 
 > Source: `1a Cell Struct And Fxn 1.ppt` · 22 pages · text 21 · OCR 1
 

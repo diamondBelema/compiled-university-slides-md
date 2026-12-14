@@ -1,4 +1,4 @@
-# Cell Structure and Function •A cell is the smallest/fundamental working unit of all living organisms capable of performi
+# BL 3b Cell Str And Fxn 2
 
 > Source: `BL 3b Cell Str And Fxn 2.ppt` · 34 pages · text 27 · OCR 7
 

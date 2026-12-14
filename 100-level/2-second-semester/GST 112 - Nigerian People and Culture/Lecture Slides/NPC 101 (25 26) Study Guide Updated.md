@@ -1,4 +1,4 @@
-# PAMO UNIVERSITY OF MEDICAL SCIENCES NPC 101 Nigerian Peoples & Cultures
+# NPC 101 (25 26) Study Guide Updated
 
 > Source: `NPC 101 (25 26) Study Guide Updated.pdf` · 35 pages · text 35 · OCR 0
 

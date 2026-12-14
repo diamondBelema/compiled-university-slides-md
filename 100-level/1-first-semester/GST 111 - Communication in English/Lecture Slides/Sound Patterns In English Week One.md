@@ -1,4 +1,4 @@
-# COURSE TITLE: COMMUNICATION IN ENGLISH-GST 111 COURSE LECTURERS- DR NWIZUG, SUMENENUA SUZI
+# Sound Patterns In English Week One
 
 > Source: `Sound Patterns In English Week One.pptx` · 56 pages · text 56 · OCR 0
 

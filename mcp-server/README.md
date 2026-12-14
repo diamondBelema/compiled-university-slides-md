@@ -25,7 +25,8 @@ relevant snippets and single pages — typically a few hundred tokens per query.
 
 | Tool | What it returns |
 |---|---|
-| `search_notes(query, course?, limit?)` | Ranked snippets with title, path, course and page number |
+| `search_notes(query, course?, limit?)` | Ranked snippets with title, path, course, topic path (e.g. `Physiology > Renal Physiology`) and page number |
+| `browse_topics(course?, contains?, limit?)` | Course → topic hierarchy with document/page counts per topic |
 | `get_page(path, page, kind?)` | Full text of one `## Page N` (or `## Section N`) |
 | `list_documents(course?, topic?, limit?)` | Document listing filtered by course/topic |
 | `corpus_stats()` | Document/page counts per course |

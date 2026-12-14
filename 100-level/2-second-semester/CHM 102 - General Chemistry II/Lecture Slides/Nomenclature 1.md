@@ -1,4 +1,4 @@
-# NOMENCLATURE (Alkane, Alkenes, Alcohol, Alkyl Halides, Alkynes) Class: F.Y.B.Pharm
+# Nomenclature 1
 
 > Source: `Nomenclature 1.pdf` · 35 pages · text 29 · OCR 6
 

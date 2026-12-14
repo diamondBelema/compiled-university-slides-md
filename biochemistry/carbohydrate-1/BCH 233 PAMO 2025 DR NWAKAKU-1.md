@@ -1,4 +1,4 @@
-# BCH 203 Polysaccharides: Structure and Linkages of starch, glycogen and cellulose. Functions of oligosaccharides and pol
+# BCH 233 PAMO 2025 DR NWAKAKU-1
 
 > Source: `BCH 233 PAMO 2025 DR NWAKAKU-1.pptx` · 42 pages · text 39 · OCR 3
 

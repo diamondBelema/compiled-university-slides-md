@@ -1,4 +1,4 @@
-# FUNGI • In the sixth kingdom of classification, FUNGI are on their own kingdom • They differ from other organisms in str
+# LN 3 FUNGI
 
 > Source: `LN 3 FUNGI.ppt` · 39 pages · text 32 · OCR 7
 

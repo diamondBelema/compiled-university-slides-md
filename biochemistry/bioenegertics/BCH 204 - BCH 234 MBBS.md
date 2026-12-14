@@ -1,4 +1,4 @@
-# PAMO UNIVERSITY OF MEDICAL SCIENCES COURSE TITLE: Enzymes, Coenzymes, and Bioenergetics (3 Credits) CCMAS COURSE CODE: B
+# BCH 204 - BCH 234 MBBS
 
 > Source: `BCH 204 - BCH 234 MBBS.pptx` · 58 pages · text 53 · OCR 5
 

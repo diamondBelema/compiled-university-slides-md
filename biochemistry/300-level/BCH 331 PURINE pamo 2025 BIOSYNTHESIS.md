@@ -1,4 +1,4 @@
-# Nucleotide metabolism Pyrimidine and purine are the names of the parent compounds of two types of
+# BCH 331 PURINE pamo 2025 BIOSYNTHESIS
 
 > Source: `BCH 331 PURINE pamo 2025 BIOSYNTHESIS.pdf` · 5 pages · text 5 · OCR 0
 

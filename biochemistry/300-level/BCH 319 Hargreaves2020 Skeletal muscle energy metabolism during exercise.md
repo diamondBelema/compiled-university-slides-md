@@ -1,4 +1,4 @@
-# Review Article https://doi.org/10.1038/s42255-020-0251-4 Skeletal muscle energy metabolism during
+# BCH 319 Hargreaves2020 Skeletal muscle energy metabolism during exercise
 
 > Source: `BCH 319 Hargreaves2020 Skeletal muscle energy metabolism during exercise.pdf` · 12 pages · text 12 · OCR 0
 

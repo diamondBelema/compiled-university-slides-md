@@ -1,4 +1,4 @@
-# HEREDITY AND EVOLUTION Heredity: Is the transmission of traits from the parents to progeny. Heredity process is responsi
+# BL 3 HEREDITY AND EVOLUTION
 
 > Source: `BL 3 HEREDITY AND EVOLUTION 091915.pptx` · 41 pages · text 41 · OCR 0
 

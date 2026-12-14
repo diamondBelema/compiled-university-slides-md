@@ -1,4 +1,4 @@
-# CELL-CELL INTERACTIONS This has to do with communication between cells in nature transmitting signals and influencing on
+# BL 4 Cell Interations
 
 > Source: `BL 4 Cell Interations.pptx` · 16 pages · text 16 · OCR 0
 

@@ -1,4 +1,4 @@
-# DIVERSITY OF ORGANISMS IN PLANTS Plants are all living things that are not animals growing in a place and capable of abs
+# BL3 Diversity In Plants 1
 
 > Source: `BL3 Diversity In Plants 1.pptx` · 36 pages · text 36 · OCR 0
 

@@ -1,4 +1,4 @@
-# MEDICAL SOCIOLOGY Q & A Study Guide Covering: Social Sciences · Social Medicine · Health Sociology
+# MedSociology QA Guide
 
 > Source: `MedSociology QA Guide.pptx` · 42 pages · text 42 · OCR 0
 

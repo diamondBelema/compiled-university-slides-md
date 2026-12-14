@@ -1,4 +1,4 @@
-# Surface Marking & Surface Anatomy of the Neck — handwritten notes
+# Surface Anatomy of the Neck (handwritten notes)
 
 > Source: `Anatomy lecturer note.pdf` · 4 sections · text 4 · OCR 0 · human-verified transcription
 
