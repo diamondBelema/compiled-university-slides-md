@@ -1,16 +1,24 @@
-# University Slides — Anatomy Notes
+# University Slides — Markdown Notes
 
-> Text-only Markdown notes extracted from 119 anatomy lecture PDFs (anatomy, histology, embryology, genetics, neuroanatomy), with page markers kept and text-in-image pages OCR'd.
+> Text-only Markdown notes from 309 lecture documents (12,471 slides/pages, about 1,365,148 tokens) covering anatomy, biochemistry and physiology at 200/300 level.
 
 ## Start here
-- [MANIFEST.md](https://raw.githubusercontent.com/diamondBelema/university-slides-md/main/MANIFEST.md): index of every file with area, region, level, semester, pages, token estimate and topics.
-- [manifest.json](https://raw.githubusercontent.com/diamondBelema/university-slides-md/main/manifest.json): the same index as machine-readable JSON.
+- MANIFEST.md: every document with course, area, region, level, pages, OCR confidence and topics.
+- manifest.json: the same index as JSON (use this programmatically).
+
+## Layout
+- anatomy/            gross anatomy, histology, embryology, genetics, neuroanatomy
+- biochemistry/       amino acids, carbohydrates, lipids, nucleic acids, nutrition, 300-level
+- physiology/         blood, cardiovascular, respiratory, renal, GIT, neuro, endocrine
+- community-medicine/ epidemiology, demography, environmental health, research methods
+- exam-questions/     past papers and MCQ collections
 
 ## Files
-- One Markdown file per lecture, named `<lecture title>.md`, with `## Page N` sections that match the source slides.
-- [ALL-NOTES.md](https://raw.githubusercontent.com/diamondBelema/university-slides-md/main/ALL-NOTES.md): every lecture in one file with a table of contents. Large; use only when the whole corpus is needed.
+- One Markdown file per lecture; `## Page N` matches the source slides (`## Section N` for Word files).
+- ALL-NOTES.md: everything in one file (large; whole-corpus use only).
 
 ## Notes
-- Images are intentionally omitted; this corpus is for AI context, search, retrieval and question generation.
-- OCR text from image-only slides may contain errors, especially on handwritten pages.
+- Images are intentionally omitted; this corpus is for AI context and retrieval.
+- OCR text may contain errors, especially on low-confidence pages; check `ocr_confidence`.
+- Handwritten notes are staged outside this repo for manual OCR.
 - Slides are the lecturers' work. See NOTICE.md.
