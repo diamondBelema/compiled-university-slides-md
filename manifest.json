@@ -349,9 +349,9 @@
   "level": 100,
   "semester": 1,
   "course_code": "BIO 101",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 397,
   "topics": [
    "general"
@@ -373,9 +373,9 @@
   "level": 100,
   "semester": 1,
   "course_code": "BIO 101",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 466,
   "topics": [
    "general"
@@ -397,10 +397,10 @@
   "level": 100,
   "semester": 1,
   "course_code": "BIO 101",
-  "pages": 0,
-  "text_pages": 0,
+  "pages": 1,
+  "text_pages": 1,
   "ocr_pages": 0,
-  "tokens_est": 2,
+  "tokens_est": 74,
   "topics": [
    "general"
   ],
@@ -409,7 +409,7 @@
   "split_part": null,
   "ocr_confidence": null,
   "low_confidence_pages": 0,
-  "verified_transcription": false
+  "verified_transcription": true
  },
  {
   "path": "100-level/1-first-semester/BIO 101 - General Biology/Past Questions/BIO 101- IMG 20220509 WA0024.md",
@@ -421,10 +421,10 @@
   "level": 100,
   "semester": 1,
   "course_code": "BIO 101",
-  "pages": 0,
-  "text_pages": 0,
+  "pages": 1,
+  "text_pages": 1,
   "ocr_pages": 0,
-  "tokens_est": 6,
+  "tokens_est": 101,
   "topics": [
    "general"
   ],
@@ -433,7 +433,7 @@
   "split_part": null,
   "ocr_confidence": null,
   "low_confidence_pages": 0,
-  "verified_transcription": false
+  "verified_transcription": true
  },
  {
   "path": "100-level/1-first-semester/BIO 101 - General Biology/Past Questions/BIO 101- IMG 20220509 WA0025.md",
@@ -445,10 +445,10 @@
   "level": 100,
   "semester": 1,
   "course_code": "BIO 101",
-  "pages": 0,
-  "text_pages": 0,
+  "pages": 1,
+  "text_pages": 1,
   "ocr_pages": 0,
-  "tokens_est": 32,
+  "tokens_est": 180,
   "topics": [
    "general"
   ],
@@ -457,7 +457,7 @@
   "split_part": null,
   "ocr_confidence": null,
   "low_confidence_pages": 0,
-  "verified_transcription": false
+  "verified_transcription": true
  },
  {
   "path": "100-level/1-first-semester/BIO 101 - General Biology/Past Questions/BIO 101-20201028 194046 Copy.md",
@@ -469,9 +469,9 @@
   "level": 100,
   "semester": 1,
   "course_code": "BIO 101",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 474,
   "topics": [
    "general"
@@ -493,9 +493,9 @@
   "level": 100,
   "semester": 1,
   "course_code": "BIO 101",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 413,
   "topics": [
    "general"
@@ -661,9 +661,9 @@
   "level": 100,
   "semester": 1,
   "course_code": "CHM 101",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 388,
   "topics": [
    "general"
@@ -685,9 +685,9 @@
   "level": 100,
   "semester": 1,
   "course_code": "CHM 101",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 259,
   "topics": [
    "general"
@@ -709,9 +709,9 @@
   "level": 100,
   "semester": 1,
   "course_code": "CHM 101",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 288,
   "topics": [
    "general"
@@ -733,9 +733,9 @@
   "level": 100,
   "semester": 1,
   "course_code": "CHM 101",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 290,
   "topics": [
    "general"
@@ -757,9 +757,9 @@
   "level": 100,
   "semester": 1,
   "course_code": "CHM 101",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 121,
   "topics": [
    "general"
@@ -781,9 +781,9 @@
   "level": 100,
   "semester": 1,
   "course_code": "CHM 101",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 123,
   "topics": [
    "general"
@@ -805,9 +805,9 @@
   "level": 100,
   "semester": 1,
   "course_code": "CHM 101",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 68,
   "topics": [
    "general"
@@ -829,9 +829,9 @@
   "level": 100,
   "semester": 1,
   "course_code": "CHM 101",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 105,
   "topics": [
    "general"
@@ -853,10 +853,10 @@
   "level": 100,
   "semester": 1,
   "course_code": "CHM 101",
-  "pages": 0,
-  "text_pages": 0,
+  "pages": 1,
+  "text_pages": 1,
   "ocr_pages": 0,
-  "tokens_est": 71,
+  "tokens_est": 474,
   "topics": [
    "general"
   ],
@@ -865,7 +865,7 @@
   "split_part": null,
   "ocr_confidence": null,
   "low_confidence_pages": 0,
-  "verified_transcription": false
+  "verified_transcription": true
  },
  {
   "path": "100-level/1-first-semester/CHM 101 - General Chemistry/Past Questions/IMG 2436.md",
@@ -877,9 +877,9 @@
   "level": 100,
   "semester": 1,
   "course_code": "CHM 101",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 402,
   "topics": [
    "general"
@@ -1395,7 +1395,7 @@
   "low_confidence_pages": 0,
   "verified_transcription": false,
   "near_duplicate_of": "100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides 5.md",
-  "similarity": 0.61
+  "similarity": 0.59
  },
  {
   "path": "100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides 4.md",
@@ -1421,7 +1421,7 @@
   "low_confidence_pages": 0,
   "verified_transcription": false,
   "near_duplicate_of": "100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides 5.md",
-  "similarity": 0.61
+  "similarity": 0.59
  },
  {
   "path": "100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides 5.md",
@@ -1471,7 +1471,7 @@
   "low_confidence_pages": 0,
   "verified_transcription": false,
   "near_duplicate_of": "100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides 5.md",
-  "similarity": 0.61
+  "similarity": 0.59
  },
  {
   "path": "100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides.10pptx..md",
@@ -1497,7 +1497,7 @@
   "low_confidence_pages": 0,
   "verified_transcription": false,
   "near_duplicate_of": "100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides 5.md",
-  "similarity": 0.61
+  "similarity": 0.59
  },
  {
   "path": "100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides.6.md",
@@ -1523,7 +1523,7 @@
   "low_confidence_pages": 0,
   "verified_transcription": false,
   "near_duplicate_of": "100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides 5.md",
-  "similarity": 0.61
+  "similarity": 0.59
  },
  {
   "path": "100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides.9pptx.md",
@@ -1549,7 +1549,7 @@
   "low_confidence_pages": 0,
   "verified_transcription": false,
   "near_duplicate_of": "100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides 5.md",
-  "similarity": 0.61
+  "similarity": 0.59
  },
  {
   "path": "100-level/1-first-semester/PHY 101 - General Physics/Lecture Slides/PAMO PHY101.md",
@@ -2799,9 +2799,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "CHM 102",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 388,
   "topics": [
    "general"
@@ -2871,9 +2871,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "CHM 102",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 318,
   "topics": [
    "general"
@@ -2895,9 +2895,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "CHM 102",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 174,
   "topics": [
    "general"
@@ -2919,9 +2919,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "CHM 102",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 118,
   "topics": [
    "general"
@@ -2943,9 +2943,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "CHM 102",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 204,
   "topics": [
    "general"
@@ -2967,9 +2967,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "CHM 102",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 150,
   "topics": [
    "general"
@@ -2991,9 +2991,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "CHM 102",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 180,
   "topics": [
    "general"
@@ -3185,9 +3185,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "GST 112",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 105,
   "topics": [
    "general"
@@ -3209,9 +3209,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "GST 112",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 82,
   "topics": [
    "general"
@@ -3233,9 +3233,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "GST 112",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 56,
   "topics": [
    "general"
@@ -3259,9 +3259,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "GST 112",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 67,
   "topics": [
    "general"
@@ -3285,9 +3285,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "GST 112",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 64,
   "topics": [
    "general"
@@ -3311,9 +3311,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "GST 112",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 96,
   "topics": [
    "general"
@@ -3335,9 +3335,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "GST 112",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 88,
   "topics": [
    "general"
@@ -3359,9 +3359,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "GST 112",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 87,
   "topics": [
    "general"
@@ -3383,9 +3383,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "GST 112",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 74,
   "topics": [
    "general"
@@ -3409,9 +3409,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "GST 112",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 102,
   "topics": [
    "general"
@@ -3435,9 +3435,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "GST 112",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 87,
   "topics": [
    "general"
@@ -3461,9 +3461,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "GST 112",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 76,
   "topics": [
    "general"
@@ -3485,9 +3485,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "GST 112",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 56,
   "topics": [
    "general"
@@ -3511,9 +3511,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "GST 112",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 100,
   "topics": [
    "general"
@@ -3537,9 +3537,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "GST 112",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 87,
   "topics": [
    "general"
@@ -3563,9 +3563,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "GST 112",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 71,
   "topics": [
    "general"
@@ -3587,9 +3587,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "GST 112",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 105,
   "topics": [
    "general"
@@ -3613,9 +3613,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "GST 112",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 96,
   "topics": [
    "general"
@@ -3639,9 +3639,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "GST 112",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 90,
   "topics": [
    "general"
@@ -3663,9 +3663,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "GST 112",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 88,
   "topics": [
    "general"
@@ -3689,9 +3689,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "GST 112",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 64,
   "topics": [
    "general"
@@ -3713,10 +3713,10 @@
   "level": 100,
   "semester": 2,
   "course_code": "GST 112",
-  "pages": 0,
-  "text_pages": 0,
+  "pages": 1,
+  "text_pages": 1,
   "ocr_pages": 0,
-  "tokens_est": 0,
+  "tokens_est": 67,
   "topics": [
    "general"
   ],
@@ -3725,7 +3725,7 @@
   "split_part": null,
   "ocr_confidence": null,
   "low_confidence_pages": 0,
-  "verified_transcription": false
+  "verified_transcription": true
  },
  {
   "path": "100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 2410.md",
@@ -3737,9 +3737,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "GST 112",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 365,
   "topics": [
    "general"
@@ -3761,9 +3761,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "GST 112",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 704,
   "topics": [
    "general"
@@ -3785,9 +3785,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "GST 112",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 620,
   "topics": [
    "general"
@@ -3809,10 +3809,10 @@
   "level": 100,
   "semester": 2,
   "course_code": "GST 112",
-  "pages": 0,
-  "text_pages": 0,
+  "pages": 1,
+  "text_pages": 1,
   "ocr_pages": 0,
-  "tokens_est": 0,
+  "tokens_est": 617,
   "topics": [
    "past questions"
   ],
@@ -3821,7 +3821,9 @@
   "split_part": null,
   "ocr_confidence": null,
   "low_confidence_pages": 0,
-  "verified_transcription": false
+  "verified_transcription": true,
+  "near_duplicate_of": "100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/Npc 2.md",
+  "similarity": 0.64
  },
  {
   "path": "100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/Sir F.md",
@@ -3833,9 +3835,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "GST 112",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 614,
   "topics": [
    "general"
@@ -3953,9 +3955,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "MED 112",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 471,
   "topics": [
    "general"
@@ -3977,9 +3979,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "MED 112",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 336,
   "topics": [
    "general"
@@ -4001,9 +4003,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "MED 112",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 328,
   "topics": [
    "general"
@@ -4025,9 +4027,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "MED 112",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 419,
   "topics": [
    "general"
@@ -4049,9 +4051,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "MED 112",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 248,
   "topics": [
    "general"
@@ -4073,10 +4075,10 @@
   "level": 100,
   "semester": 2,
   "course_code": "MED 112",
-  "pages": 0,
-  "text_pages": 0,
+  "pages": 1,
+  "text_pages": 1,
   "ocr_pages": 0,
-  "tokens_est": 32,
+  "tokens_est": 316,
   "topics": [
    "general"
   ],
@@ -4085,7 +4087,9 @@
   "split_part": null,
   "ocr_confidence": null,
   "low_confidence_pages": 0,
-  "verified_transcription": false
+  "verified_transcription": true,
+  "near_duplicate_of": "100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/2nd Test-IMG 20211109 WA0083.md",
+  "similarity": 0.45
  },
  {
   "path": "100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/2nd Test-IMG 20211109 WA0073 (1).md",
@@ -4097,9 +4101,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "MED 112",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 175,
   "topics": [
    "general"
@@ -4121,10 +4125,10 @@
   "level": 100,
   "semester": 2,
   "course_code": "MED 112",
-  "pages": 0,
-  "text_pages": 0,
+  "pages": 1,
+  "text_pages": 1,
   "ocr_pages": 0,
-  "tokens_est": 34,
+  "tokens_est": 338,
   "topics": [
    "general"
   ],
@@ -4133,7 +4137,7 @@
   "split_part": null,
   "ocr_confidence": null,
   "low_confidence_pages": 0,
-  "verified_transcription": false
+  "verified_transcription": true
  },
  {
   "path": "100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/2nd Test-IMG 20211109 WA0084.md",
@@ -4145,9 +4149,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "MED 112",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 162,
   "topics": [
    "general"
@@ -4169,9 +4173,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "MED 112",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 366,
   "topics": [
    "general"
@@ -4293,9 +4297,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "MED 112",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 334,
   "topics": [
    "general"
@@ -4319,9 +4323,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "MED 112",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 260,
   "topics": [
    "general"
@@ -4343,9 +4347,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "MED 112",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 294,
   "topics": [
    "general"
@@ -4369,9 +4373,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "MED 112",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 537,
   "topics": [
    "general"
@@ -4393,9 +4397,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "MED 112",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 539,
   "topics": [
    "general"
@@ -4417,9 +4421,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "MED 112",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 257,
   "topics": [
    "general"
@@ -4441,9 +4445,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "MED 112",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 452,
   "topics": [
    "general"
@@ -4465,9 +4469,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "MED 112",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 528,
   "topics": [
    "general"
@@ -4489,9 +4493,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "MED 112",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 295,
   "topics": [
    "general"
@@ -4513,9 +4517,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "MED 112",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 335,
   "topics": [
    "general"
@@ -4537,9 +4541,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "MED 112",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 260,
   "topics": [
    "general"
@@ -4561,9 +4565,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "MED 112",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 449,
   "topics": [
    "general"
@@ -4817,7 +4821,7 @@
   "low_confidence_pages": 0,
   "verified_transcription": false,
   "near_duplicate_of": "100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.9 APPLICATIONS.md",
-  "similarity": 0.53
+  "similarity": 0.52
  },
  {
   "path": "100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.2pptx (2).md",
@@ -4917,7 +4921,7 @@
   "low_confidence_pages": 0,
   "verified_transcription": false,
   "near_duplicate_of": "100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.3 PDFpptx.md",
-  "similarity": 0.55
+  "similarity": 0.54
  },
  {
   "path": "100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.3pptx Comprehensive.md",
@@ -4943,7 +4947,7 @@
   "low_confidence_pages": 0,
   "verified_transcription": false,
   "near_duplicate_of": "100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.3 PDFpptx.md",
-  "similarity": 0.55
+  "similarity": 0.54
  },
  {
   "path": "100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.6 Pptx Int 1.md",
@@ -4969,7 +4973,7 @@
   "low_confidence_pages": 0,
   "verified_transcription": false,
   "near_duplicate_of": "100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.Integration 1ptx.md",
-  "similarity": 0.53
+  "similarity": 0.52
  },
  {
   "path": "100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.7 Ppt Int 2.md",
@@ -4995,7 +4999,7 @@
   "low_confidence_pages": 0,
   "verified_transcription": false,
   "near_duplicate_of": "100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides Integration 2.md",
-  "similarity": 0.52
+  "similarity": 0.51
  },
  {
   "path": "100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.9 APPLICATIONS.md",
@@ -5129,9 +5133,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "MTH 102",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 253,
   "topics": [
    "general"
@@ -5153,9 +5157,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "MTH 102",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 413,
   "topics": [
    "general"
@@ -5177,9 +5181,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "MTH 102",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 512,
   "topics": [
    "general"
@@ -5201,9 +5205,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "MTH 102",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 482,
   "topics": [
    "general"
@@ -5225,9 +5229,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "MTH 102",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 428,
   "topics": [
    "general"
@@ -5249,9 +5253,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "MTH 102",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 116,
   "topics": [
    "general"
@@ -5273,9 +5277,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "MTH 102",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 443,
   "topics": [
    "general"
@@ -5297,9 +5301,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "MTH 102",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 335,
   "topics": [
    "general"
@@ -5321,9 +5325,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "MTH 102",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 213,
   "topics": [
    "general"
@@ -5345,9 +5349,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "MTH 102",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 232,
   "topics": [
    "general"
@@ -5369,10 +5373,10 @@
   "level": 100,
   "semester": 2,
   "course_code": "MTH 102",
-  "pages": 0,
-  "text_pages": 0,
+  "pages": 1,
+  "text_pages": 1,
   "ocr_pages": 0,
-  "tokens_est": 20,
+  "tokens_est": 293,
   "topics": [
    "general"
   ],
@@ -5381,7 +5385,7 @@
   "split_part": null,
   "ocr_confidence": null,
   "low_confidence_pages": 0,
-  "verified_transcription": false
+  "verified_transcription": true
  },
  {
   "path": "100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Past Questions/Snapchat 396835842.md",
@@ -5393,10 +5397,10 @@
   "level": 100,
   "semester": 2,
   "course_code": "MTH 102",
-  "pages": 0,
-  "text_pages": 0,
+  "pages": 1,
+  "text_pages": 1,
   "ocr_pages": 0,
-  "tokens_est": 2,
+  "tokens_est": 274,
   "topics": [
    "general"
   ],
@@ -5405,7 +5409,7 @@
   "split_part": null,
   "ocr_confidence": null,
   "low_confidence_pages": 0,
-  "verified_transcription": false
+  "verified_transcription": true
  },
  {
   "path": "100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Past Questions/Snapchat 475330777.md",
@@ -5417,9 +5421,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "MTH 102",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 66,
   "topics": [
    "general"
@@ -5537,10 +5541,10 @@
   "level": 100,
   "semester": 2,
   "course_code": "PHY 102",
-  "pages": 0,
-  "text_pages": 0,
+  "pages": 1,
+  "text_pages": 1,
   "ocr_pages": 0,
-  "tokens_est": 12,
+  "tokens_est": 73,
   "topics": [
    "general"
   ],
@@ -5549,7 +5553,7 @@
   "split_part": null,
   "ocr_confidence": null,
   "low_confidence_pages": 0,
-  "verified_transcription": false
+  "verified_transcription": true
  },
  {
   "path": "100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0154.md",
@@ -5561,10 +5565,10 @@
   "level": 100,
   "semester": 2,
   "course_code": "PHY 102",
-  "pages": 0,
-  "text_pages": 0,
+  "pages": 1,
+  "text_pages": 1,
   "ocr_pages": 0,
-  "tokens_est": 24,
+  "tokens_est": 57,
   "topics": [
    "general"
   ],
@@ -5573,7 +5577,7 @@
   "split_part": null,
   "ocr_confidence": null,
   "low_confidence_pages": 0,
-  "verified_transcription": false
+  "verified_transcription": true
  },
  {
   "path": "100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0155.md",
@@ -5585,9 +5589,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "PHY 102",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 62,
   "topics": [
    "general"
@@ -5609,10 +5613,10 @@
   "level": 100,
   "semester": 2,
   "course_code": "PHY 102",
-  "pages": 0,
-  "text_pages": 0,
+  "pages": 1,
+  "text_pages": 1,
   "ocr_pages": 0,
-  "tokens_est": 21,
+  "tokens_est": 50,
   "topics": [
    "general"
   ],
@@ -5621,7 +5625,7 @@
   "split_part": null,
   "ocr_confidence": null,
   "low_confidence_pages": 0,
-  "verified_transcription": false
+  "verified_transcription": true
  },
  {
   "path": "100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0158.md",
@@ -5633,10 +5637,10 @@
   "level": 100,
   "semester": 2,
   "course_code": "PHY 102",
-  "pages": 0,
-  "text_pages": 0,
+  "pages": 1,
+  "text_pages": 1,
   "ocr_pages": 0,
-  "tokens_est": 36,
+  "tokens_est": 42,
   "topics": [
    "general"
   ],
@@ -5645,7 +5649,9 @@
   "split_part": null,
   "ocr_confidence": null,
   "low_confidence_pages": 0,
-  "verified_transcription": false
+  "verified_transcription": true,
+  "near_duplicate_of": "100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0156.md",
+  "similarity": 0.5
  },
  {
   "path": "100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0159.md",
@@ -5657,9 +5663,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "PHY 102",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 75,
   "topics": [
    "general"
@@ -5681,10 +5687,10 @@
   "level": 100,
   "semester": 2,
   "course_code": "PHY 102",
-  "pages": 0,
-  "text_pages": 0,
+  "pages": 1,
+  "text_pages": 1,
   "ocr_pages": 0,
-  "tokens_est": 24,
+  "tokens_est": 76,
   "topics": [
    "general"
   ],
@@ -5693,7 +5699,7 @@
   "split_part": null,
   "ocr_confidence": null,
   "low_confidence_pages": 0,
-  "verified_transcription": false
+  "verified_transcription": true
  },
  {
   "path": "100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0163.md",
@@ -5705,10 +5711,10 @@
   "level": 100,
   "semester": 2,
   "course_code": "PHY 102",
-  "pages": 0,
-  "text_pages": 0,
+  "pages": 1,
+  "text_pages": 1,
   "ocr_pages": 0,
-  "tokens_est": 25,
+  "tokens_est": 74,
   "topics": [
    "general"
   ],
@@ -5717,7 +5723,7 @@
   "split_part": null,
   "ocr_confidence": null,
   "low_confidence_pages": 0,
-  "verified_transcription": false
+  "verified_transcription": true
  },
  {
   "path": "100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0164.md",
@@ -5729,10 +5735,10 @@
   "level": 100,
   "semester": 2,
   "course_code": "PHY 102",
-  "pages": 0,
-  "text_pages": 0,
+  "pages": 1,
+  "text_pages": 1,
   "ocr_pages": 0,
-  "tokens_est": 38,
+  "tokens_est": 66,
   "topics": [
    "general"
   ],
@@ -5741,7 +5747,7 @@
   "split_part": null,
   "ocr_confidence": null,
   "low_confidence_pages": 0,
-  "verified_transcription": false
+  "verified_transcription": true
  },
  {
   "path": "100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0165.md",
@@ -5753,10 +5759,10 @@
   "level": 100,
   "semester": 2,
   "course_code": "PHY 102",
-  "pages": 0,
-  "text_pages": 0,
+  "pages": 1,
+  "text_pages": 1,
   "ocr_pages": 0,
-  "tokens_est": 20,
+  "tokens_est": 54,
   "topics": [
    "general"
   ],
@@ -5765,7 +5771,7 @@
   "split_part": null,
   "ocr_confidence": null,
   "low_confidence_pages": 0,
-  "verified_transcription": false
+  "verified_transcription": true
  },
  {
   "path": "100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0166.md",
@@ -5777,10 +5783,10 @@
   "level": 100,
   "semester": 2,
   "course_code": "PHY 102",
-  "pages": 0,
-  "text_pages": 0,
+  "pages": 1,
+  "text_pages": 1,
   "ocr_pages": 0,
-  "tokens_est": 19,
+  "tokens_est": 129,
   "topics": [
    "general"
   ],
@@ -5789,7 +5795,7 @@
   "split_part": null,
   "ocr_confidence": null,
   "low_confidence_pages": 0,
-  "verified_transcription": false
+  "verified_transcription": true
  },
  {
   "path": "100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0167.md",
@@ -5801,10 +5807,10 @@
   "level": 100,
   "semester": 2,
   "course_code": "PHY 102",
-  "pages": 0,
-  "text_pages": 0,
+  "pages": 1,
+  "text_pages": 1,
   "ocr_pages": 0,
-  "tokens_est": 19,
+  "tokens_est": 50,
   "topics": [
    "general"
   ],
@@ -5813,7 +5819,7 @@
   "split_part": null,
   "ocr_confidence": null,
   "low_confidence_pages": 0,
-  "verified_transcription": false
+  "verified_transcription": true
  },
  {
   "path": "100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0168.md",
@@ -5825,10 +5831,10 @@
   "level": 100,
   "semester": 2,
   "course_code": "PHY 102",
-  "pages": 0,
-  "text_pages": 0,
+  "pages": 1,
+  "text_pages": 1,
   "ocr_pages": 0,
-  "tokens_est": 48,
+  "tokens_est": 44,
   "topics": [
    "general"
   ],
@@ -5837,7 +5843,7 @@
   "split_part": null,
   "ocr_confidence": null,
   "low_confidence_pages": 0,
-  "verified_transcription": false
+  "verified_transcription": true
  },
  {
   "path": "100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0169.md",
@@ -5849,10 +5855,10 @@
   "level": 100,
   "semester": 2,
   "course_code": "PHY 102",
-  "pages": 0,
-  "text_pages": 0,
+  "pages": 1,
+  "text_pages": 1,
   "ocr_pages": 0,
-  "tokens_est": 36,
+  "tokens_est": 77,
   "topics": [
    "general"
   ],
@@ -5861,7 +5867,7 @@
   "split_part": null,
   "ocr_confidence": null,
   "low_confidence_pages": 0,
-  "verified_transcription": false
+  "verified_transcription": true
  },
  {
   "path": "100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20210913 WA0007.md",
@@ -5873,9 +5879,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "PHY 102",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 258,
   "topics": [
    "general"
@@ -5897,9 +5903,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "PHY 102",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 180,
   "topics": [
    "general"
@@ -5921,9 +5927,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "PHY 102",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 238,
   "topics": [
    "general"
@@ -5945,9 +5951,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "PHY 102",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 144,
   "topics": [
    "general"
@@ -5969,9 +5975,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "PHY 102",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 94,
   "topics": [
    "general"
@@ -5993,10 +5999,10 @@
   "level": 100,
   "semester": 2,
   "course_code": "PHY 102",
-  "pages": 0,
-  "text_pages": 0,
+  "pages": 1,
+  "text_pages": 1,
   "ocr_pages": 0,
-  "tokens_est": 0,
+  "tokens_est": 298,
   "topics": [
    "general"
   ],
@@ -6005,7 +6011,7 @@
   "split_part": null,
   "ocr_confidence": null,
   "low_confidence_pages": 0,
-  "verified_transcription": false
+  "verified_transcription": true
  },
  {
   "path": "100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-WhatsApp Image 2023 06 29 At 18.01.12.md",
@@ -6017,9 +6023,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "PHY 102",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 416,
   "topics": [
    "general"
@@ -6041,9 +6047,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "PHY 102",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 400,
   "topics": [
    "general"
@@ -6089,9 +6095,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "PHY 108",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 257,
   "topics": [
    "general"
@@ -6113,9 +6119,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "PHY 108",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 132,
   "topics": [
    "general"
@@ -6137,10 +6143,10 @@
   "level": 100,
   "semester": 2,
   "course_code": "PHY 108",
-  "pages": 0,
-  "text_pages": 0,
+  "pages": 1,
+  "text_pages": 1,
   "ocr_pages": 0,
-  "tokens_est": 16,
+  "tokens_est": 62,
   "topics": [
    "general"
   ],
@@ -6149,7 +6155,7 @@
   "split_part": null,
   "ocr_confidence": null,
   "low_confidence_pages": 0,
-  "verified_transcription": false
+  "verified_transcription": true
  },
  {
   "path": "100-level/2-second-semester/PHY 108 - Physics Practical II/Past Questions/PHY 108-IMG 20230830 WA0021.md",
@@ -6161,9 +6167,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "PHY 108",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 171,
   "topics": [
    "general"
@@ -6185,9 +6191,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "PHY 108",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 158,
   "topics": [
    "general"
@@ -6209,9 +6215,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "PHY 108",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 292,
   "topics": [
    "general"
@@ -6233,9 +6239,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "PHY 108",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 100,
   "topics": [
    "general"
@@ -6257,9 +6263,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "PHY 108",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 132,
   "topics": [
    "general"
@@ -6281,9 +6287,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "PHY 108",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 90,
   "topics": [
    "general"
@@ -6305,9 +6311,9 @@
   "level": 100,
   "semester": 2,
   "course_code": "PHY 108",
-  "pages": 0,
+  "pages": 1,
   "text_pages": 0,
-  "ocr_pages": 0,
+  "ocr_pages": 1,
   "tokens_est": 673,
   "topics": [
    "general"

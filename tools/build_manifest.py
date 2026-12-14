@@ -155,7 +155,7 @@ def read_md(md):
     first = t.splitlines()[0] if t else ''
     title = clean_title(first[2:].strip() if first.startswith('# ') else strip_ext(md))
     verified = 'human-verified' in t[:800]
-    m = re.search(r'·\s*(\d+)\s+(?:pages|sections)\s+·\s*text (\d+)\s+·\s*OCR (\d+)', t)
+    m = re.search(r'·\s*(\d+)\s+(?:pages?|sections?)\s+·\s*text (\d+)\s+·\s*OCR (\d+)', t)
     pages, textp, ocrp = (int(m.group(1)), int(m.group(2)), int(m.group(3))) if m else (0, 0, 0)
     body = re.sub(r'^#.*$|^>.*$|^## (?:Page|Section) \d+.*$|^<!--.*-->$', '', t, flags=re.M)
     return title, pages, textp, ocrp, len(body.strip()), body, verified

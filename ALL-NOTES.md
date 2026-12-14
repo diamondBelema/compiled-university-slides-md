@@ -4987,40 +4987,64 @@ T, ® @
 <!-- 100-level/1-first-semester/BIO 101 - General Biology/Past Questions/BIO 101- IMG 20220509 WA0023.md -->
 ## BIO 101- IMG 20220509 WA0023
 
-> Source: `BIO 101- IMG 20220509 WA0023.jpg` · 1 page · text 0 · OCR 1
+> Source: `BIO 101- IMG 20220509 WA0023.jpg` · 1 pages · text 1 · OCR 0 · human-verified transcription
 
 
 ## Page 1
 
-gt
-e N m—
+BIO 107 Practical Biology — First Semester Exam (photo of printed paper, page 1)
+
+1. Make a simple sketch of a plant cell
+
+2. Label any five parts of the plant cell
+
+Figure (a) printed below the question is a diagram of a compound microscope with leader lines (labels not legible in the photo).
 
 ---
 
 <!-- 100-level/1-first-semester/BIO 101 - General Biology/Past Questions/BIO 101- IMG 20220509 WA0024.md -->
 ## BIO 101- IMG 20220509 WA0024
 
-> Source: `BIO 101- IMG 20220509 WA0024.jpg` · 1 page · text 0 · OCR 1
+> Source: `BIO 101- IMG 20220509 WA0024.jpg` · 1 pages · text 1 · OCR 0 · human-verified transcription
 
 
 ## Page 1
 
-< P
-S v\\':nj' E—
-ot -
+BIO 107 Practical Biology (photo of printed paper, page 4)
+
+19. What was the chief difference between the onion cell and the Tradescantia cell as observed in the laboratory..................
+
+20. After your dissection of an angiosperm in the lab, you observed this structure. Label any five parts.
+
+(The figure shows a longitudinal section of a flower with leader lines; labels not legible in the photo.)
 
 ---
 
 <!-- 100-level/1-first-semester/BIO 101 - General Biology/Past Questions/BIO 101- IMG 20220509 WA0025.md -->
 ## BIO 101- IMG 20220509 WA0025
 
-> Source: `BIO 101- IMG 20220509 WA0025.jpg` · 1 page · text 0 · OCR 1
+> Source: `BIO 101- IMG 20220509 WA0025.jpg` · 1 pages · text 1 · OCR 0 · human-verified transcription
 
 
 ## Page 1
 
-10 Whatis et by the resolving pover ofhe nstrument you earlier idenified
-1. List three Iboratary safety les you pacticed in he lab
+BIO 107 Practical Biology (photo of printed paper, page 2)
+
+3. Identify correctly the figure "a" above...................
+4. Label any six parts indicated by the shown lines...................
+5. State the functions of the parts labeled...................
+
+6. What is the exact function of the instrument you identified?
+
+7. How did you determine the magnification of the object you observed with the instrument
+
+8. What exactly is oil immersion as explained in the laboratory
+
+9. You were told in the lab NOT to manipulate the coarse adjustment at high power lens why?
+
+10. What is meant by the resolving power of the instrument you earlier identified
+
+11. List three laboratory safety rules you practiced in the lab.
 
 ---
 
@@ -7856,29 +7880,51 @@ vi )
 <!-- 100-level/1-first-semester/CHM 101 - General Chemistry/Past Questions/IMG 20210704 140706 0.md -->
 ## IMG 20210704 140706 0
 
-> Source: `IMG 20210704 140706 0.jpg` · 1 page · text 0 · OCR 1
+> Source: `IMG 20210704 140706 0.jpg` · 1 pages · text 1 · OCR 0 · human-verified transcription
 
 
 ## Page 1
 
-) omol™ . What mass of the base il he Fequirecio AW
-| vumetric {lask?
-. *
-1. Q,;
-Y
-U d. NH4Cl e o4
-d. o
-A 1
-S \ I1RJ RN
-~
-Ooratory Class Was
-\ 1 ATRY T .
-LINTUIR €. 5% Qratic i
-| \ N ] 3 A\
-.} 1. O Wi SOl an ] V1L
-. U LU ) A R LS A8 i % I 1
-MIUUCL i 1MC K il i . > ) >
-1 nbL solution )
+9. The molar mass of sodium hydroxide is 40 gmol^-1. What mass of the base will be required to prepare 0.5M solution of the base in a 250 mL volumetric flask?
+a. 40. b. 5. c. 0.5. d. 10
+
+10. Which of these is the correct meaning of molarity?
+a. Number of moles per litre of solvent
+b. Number of moles per kilogram of solution
+c. Number of moles per litre of solution
+d. Number of moles per 250mL of solution
+
+11. Which of the following sublimed during your practical class?
+a. SiO2. b. NaCl. c. Salt. d. NH4Cl
+
+12. Which of the following is the SI unit of mass?
+a. Kg. b. m. c. mg. d. g
+
+13. Filling a volumetric flask to mark with distill water implies,
+a. Marking the level of the water in the flask with a marking
+b. Adding the water above the mark
+c. Adding the water until it reaches the mark point in the flask
+d. Adding the water below the mark
+
+14. When you operated the spectrometer, the cuvet was used to;
+a. Store the test solution
+b. Adjust the wavelength of the instrument
+c. Transfer the test solution
+d. Hold the test solution during analysis
+
+15. The data obtained from the spectrometer during the laboratory class was
+a. Concentration. b. Density. c. Absorbance. d. Calibration plot.
+
+SECTION B (30 marks)
+1. Define the following
+a. Sublimation, b. Extraction, c. Decantation, d. Mixture, e. Evaporation, f. Standard solution, g. Blank solution, h. Calibration plot, i. Stock solution, j. Molarity
+
+SECTION C
+1. Describe how you can weigh a solid sample in the laboratory by difference (7 marks)
+2. How do decantation and filtration differ? (7 marks)
+3. During your laboratory class describe how you conducted flame test for metals. (7 marks)
+4. With a 1000 µL micro pipette how can you transfer 4.5 mL solution into a 50 mL volumetric flask? (7 marks)
+5. What is the utility of equation of the line and R² obtained from the calibration plot using the Excel worksheet? (7 marks)
 
 ---
 
@@ -42422,10 +42468,16 @@ B O 189
 <!-- 100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 2405.md -->
 ## IMG 2405
 
-> Source: `IMG 2405.jpg` · 1 page · text 0 · OCR 1
+> Source: `IMG 2405.jpg` · 1 pages · text 1 · OCR 0 · human-verified transcription
 
 
 ## Page 1
+
+22. Aside from English, the following languages also enjoy high global status except.... (a) French (b) Spanish (c) German (d) Russian.
+
+23. The distinction between Nouns and verbs was first made by...
+
+(Photo is a tight crop; question 23 continues outside the frame.)
 
 ---
 
@@ -42597,12 +42649,44 @@ Omoregbe (c) A. N. Azikiwe (d) O. Awolowo
 <!-- 100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/Npc Past Question.md -->
 ## Npc Past Question
 
-> Source: `Npc Past Question.jpg` · 1 page · text 0 · OCR 1
+> Source: `Npc Past Question.jpg` · 1 pages · text 1 · OCR 0 · human-verified transcription
 
 
 ## Page 1
 
-—
+PAMO UNIVERSITY OF MEDICAL SCIENCES
+SECOND SEMESTER 2020/2021 — FIRST/MID CONTINUOUS ASSESSMENT
+TIME ALLOWED: 15 MINUTES
+
+1. The coup that got Ironsi killed and replaced by Gowon took place in ____ (a) January 1966 (b) January 1967 (c) July 1966 (d) July 1967
+
+2. The London constitutional conference held ahead of Nigeria's independence took place in the year ____ (a) 1956 (b) 1953 (c) 1954 (d) 1955
+
+3. The Lagos constitutional conference was held in the year ____ (a) 1952 (b) 1953 (c) 1954 (d) 1955
+
+4. Which of the following premier political parties was Yoruba in leadership and followership? (a) NPC (b) AG (c) NCNC (d) ANPP
+
+5. Which of the following was not a premier political party in Nigeria? (a) NPC (b) AG (c) NCNC (d) ANPP
+
+6. In Ethnic Politics in Nigeria, ............ traced the politicisation of ethnicity to "petty bourgeois premier leaders who deployed ethnic sentiments in their crave for political portfolios". (a) Walter Miller (b) Ken Saro-Wiwa (c) Alexander Madiebo (d) Okwudiba Nnoli
+
+7. The Willink Commission of Inquiry was concerned with ......... (a) Corruption (b) Minority Agitations (c) Resource control (d) Regional domination
+
+8. Which of the following is not an earlier incarnation of the NDDC? (a) OMPADEC (b) NDDB (c) NDBDA (d) NDBDC
+
+9. Which of the following was not one of the first 12 States of Nigeria? (a) Kwara (b) Niger (c) Kano (d) Rivers
+
+10. How many States had the Igbo nation following the 1976 State creation exercise? (a) 1 (b) 2 (c) 3 (d) 4
+
+11. How many States belong to the old Eastern Region by the present structure of 36 States in Nigeria? (a) 7 (b) 8 (c) 9 (d) 10
+
+12. The term "state capture" describes a situation whereby: (a) a state is politically overrun by another (b) the people of a state control the government (c) the resources of a state are controlled by another (d) a state is controlled by the vested interest of a few people in power
+
+13. Which of the following was not one of the unresolved issues at Nigeria's independence? (a) Corruption (b) Minority Agitations (c) Resource control (d) Regional domination
+
+14. ............ emphasized the use of cultural oppression in colonial domination: (a) Amilcar Cabral (b) Julius Nyerere (c) Leopold Senghor (d) Desmond Tutu
+
+15. According to ............, national development continues to elude Nigeria because the intellectual giants produced in the sciences are but moral dwarfs (a) S. I. Udo... (b) J. Omoregie (c) A. N. Azikiwe (d) O. Awolowo
 
 ---
 
@@ -45088,23 +45172,47 @@ S 2
 <!-- 100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/2nd Test-IMG 20211109 WA0072 (1).md -->
 ## 2nd Test-IMG 20211109 WA0072 (1)
 
-> Source: `2nd Test-IMG 20211109 WA0072 (1).jpg` · 1 page · text 0 · OCR 1
+> Source: `2nd Test-IMG 20211109 WA0072 (1).jpg` · 1 pages · text 1 · OCR 0 · human-verified transcription
 
 
 ## Page 1
 
-Pt 9T BN\
+PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT
+FACULTY OF CLINICAL SCIENCES
+DEPARTMENT OF COMMUNITY MEDICINE
+SECOND SEMESTER CA 2: 2020/2021 SESSION
+COURSE TITLE: MEDICAL SOCIOLOGY COURSE CODE: MED 112
+DATE: 27/10/2021 TIME: 12Noon-12:45 pm (45 MIN)
 
-g A\ Y j B s BN N
+INSTRUCTIONS: ANSWER ALL QUESTIONS. CIRCLE THE MOST CORRECT ANSWER
 
-et / L,
+1. Social context of health and illness include all except
+a. Exploration of Biomedical factors
+b. Exploration of psychosocial factors
+c. Exploration of socio-cultural factors
+d. Exploration of socio-economic factors
+e. None of the above
 
-| Eééé ::n: * '- ,': .g -
+2. Social determinants of health does not include
+a. Socio-economic position
+b. Demographic factors
+c. Ecological factors
+d. Political factors
+e. None of the above
 
-\gé M o BB AN 8
-E‘."' .;”,r»‘uau.:‘ !\‘,h\; gﬁﬁ . " |
+3. The following is/are correct regarding adaptations in health and illness
+a. Internal adaptations are the constitutional and biomedical factors
+b. External adaptations are the institutional and structural factors
+c. Both internal and external adaptation factors influences diseases outcome
+d. All of the above are correct
+e. Only A & C are correct
 
-S0 B L8
+4. Gender factors influencing the use of health services include all except
+a. Sex preference
+b. Female empowerment
+c. Marriage status
+d. Female constitutional make-up
+e. None of the above
 
 ---
 
@@ -45150,20 +45258,49 @@ E = A “Ben o PS. &
 <!-- 100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/2nd Test-IMG 20211109 WA0083.md -->
 ## 2nd Test-IMG 20211109 WA0083
 
-> Source: `2nd Test-IMG 20211109 WA0083.jpg` · 1 page · text 0 · OCR 1
+> Source: `2nd Test-IMG 20211109 WA0083.jpg` · 1 pages · text 1 · OCR 0 · human-verified transcription
 
 
 ## Page 1
 
-LT N ,1)', Y A
-> £ N: 4% 9. {
-v%ééé "_.: > ,.: ‘g {/ )
-=58 4% g s R ¥
+(Rotated duplicate photo of the same page as `2nd Test-IMG 20211109 WA0072 (1).jpg`.)
 
-Rl T [
-.g ii 3, ig :;é § ‘5423.& H K
-g a"—x‘eu:‘ E»\,\*vﬂ gviﬁ »);mo‘ g
-SR CANY
+PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT
+FACULTY OF CLINICAL SCIENCES
+DEPARTMENT OF COMMUNITY MEDICINE
+SECOND SEMESTER CA 2: 2020/2021 SESSION
+COURSE TITLE: MEDICAL SOCIOLOGY COURSE CODE: MED 112
+DATE: 27/10/2021 TIME: 12Noon-12:45 pm (45 MIN)
+
+INSTRUCTIONS: ANSWER ALL QUESTIONS. CIRCLE THE MOST CORRECT ANSWER
+
+1. Social context of health and illness include all except
+a. Exploration of Biomedical factors
+b. Exploration of psychosocial factors
+c. Exploration of socio-cultural factors
+d. Exploration of socio-economic factors
+e. None of the above
+
+2. Social determinants of health does not include
+a. Socio-economic position
+b. Demographic factors
+c. Ecological factors
+d. Political factors
+e. None of the above
+
+3. The following is/are correct regarding adaptations in health and illness
+a. Internal adaptations are the constitutional and biomedical factors
+b. External adaptations are the institutional and structural factors
+c. Both internal and external adaptation factors influences diseases outcome
+d. All of the above are correct
+e. Only A & C are correct
+
+4. Gender factors influencing the use of health services include all except
+a. Sex preference
+b. Female empowerment
+c. Marriage status
+d. Female constitutional make-up
+e. None of the above
 
 ---
 
@@ -59939,36 +60076,56 @@ B 02 wies
 <!-- 100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Past Questions/Snapchat 1328630741.md -->
 ## Snapchat 1328630741
 
-> Source: `Snapchat 1328630741.jpg` · 1 page · text 0 · OCR 1
+> Source: `Snapchat 1328630741.jpg` · 1 pages · text 1 · OCR 0 · human-verified transcription
 
 
 ## Page 1
 
-. = 3 . - -
-Sy (N NS
+(Projected MTH 102 test paper, questions 9–14; photo of screen in lecture hall.)
 
-Vi
-A }\ e o il
+9. Find the first derivative of the function $y = x^3 \ln x^4$
+(a) $\frac{1}{x^3}$ (b) $2x \ln x^4 + 4x$ (c) $2x \ln x^4$ (d) $6 \ln x$ (e) $\ln x^4$
 
-\ LNl . ! \I ) \1‘],3
+10. Determine the value of $x$ at which the minimum point of the function $y = x^3 + 2x^2 - 3$ occurs. (a) 1/3 (b) 0 (c) -4/3 (d) -3/4 (e) 2/3
 
-» B Rl el ol
+11. Differentiate $y = x^{e^x}$ (options partially legible in the photo; one option reads $x^2(\ln x + 1)$)
 
-|
+12. Evaluate $\int 10^{3x}\,dx$ (a) $\frac{10^{3x}}{3\ln 10} + C$ (b) $\frac{3^{3x}}{3\ln 2} + C$ (c) $\frac{10^{3x}}{\ln 10} + C$ (d) $\frac{10^{3x}}{3\ln 10} + C$ (e) $\frac{10^{3x}}{\ln 13} + C$
 
-[\
+13. Evaluate $\int \left( \frac{3x^3 + 3x^2 - 3}{x^4 + \frac{4}{3}x^3 - 4x + 10} \right) dx$
+(a) $3\ln(x^4 + x^3 - 1) + c$ (b) $\frac{4}{3}\ln(x^4 + \frac{4}{3}x^3 - 4x + 10) + c$ (c) $\cot x$ (d) $\frac{3}{4}\ln(x^4 + \frac{4}{3}x^3 - 4x + 10) + c$ (e) $\frac{1}{3}\ln(x^4 + \frac{4}{3}x^3 + 4x - 10) + c$
+
+14. Find the equation of the normal to the curve $x^2y + y^2 + x + y = 0$ at point (1,1)
+(a) $4y - 3x - 1 = 0$ (b) $y = 2x + 4$ (c) $3y - 4x + 1 = 0$ (d) $y = 2x - 1$ (e) $y = 2x$
 
 ---
 
 <!-- 100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Past Questions/Snapchat 396835842.md -->
 ## Snapchat 396835842
 
-> Source: `Snapchat 396835842.jpg` · 1 page · text 0 · OCR 1
+> Source: `Snapchat 396835842.jpg` · 1 pages · text 1 · OCR 0 · human-verified transcription
 
 
 ## Page 1
 
-| Ao Fs
+(Projected test paper, questions 1–6; photo of screen in lecture hall. Instruction: Circle the correct option in each of the questions. Time Allowed: 45 Mins)
+
+1. Which of the following set of ordered pairs is not a function
+(a) {(1,2),(0,3),(-2,7)} (b) {(5,3),(0,3),(-2,9)} (c) {(6,7),(5,3),(4,7)} (d) {(-2,2),(0,3),(-1,7)} (e) {(-2,2),(1,3),(-2,7)}
+
+2. Determine the expression for $f \circ g$ given that $f(x) = 3x + 1$ and $g(x) = x^2 + 1$
+(a) $6x^2 + 3$ (b) $3x^2 - 4$ (c) $(3x+1)^2 + 1$ (d) $3x^2 + 2$ (e) $3x^2 + 4$
+
+3. If $y = \sin^{-1} x$, then $\frac{dy}{dx} = ?$
+(a) $\frac{-1}{\sqrt{1-x^2}}$ (b) $\frac{-1}{\sqrt{1+x^2}}$ (c) $\frac{1}{\sqrt{1+x^2}}$ (d) $\frac{-2}{\sqrt{1-x^2}}$ (e) $\frac{1}{\sqrt{1-x^2}}$
+
+4. Evaluate $\int e^{5x}\,dx$
+(a) $e^{5x} + C$ (b) $5e^{5x} + C$ (c) $\frac{e^{5x}}{5} + C$ (d) $\frac{e^{5x}}{5}$ (e) $-\frac{e^{5x}}{5} + C$
+
+5. Determine the 3rd derivative of the function $y = e^{-2x}$
+(a) $8e^{-2x}$ (b) $-8e^{x}$ (c) $-8$ (d) $-8e^{-2x}$ (e) $-6e^{-2x}$
+
+6. Determine the range of the function $f(x) = \sqrt{4 - x^2}$ (options below the photo frame)
 
 ---
 
@@ -62267,32 +62424,35 @@ INSTRUCTION: CIRCLE OR SHADE THE CORRECT ANSWER
 <!-- 100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0150.md -->
 ## PHY 102-IMG 20200602 WA0150
 
-> Source: `PHY 102-IMG 20200602 WA0150.jpg` · 1 page · text 0 · OCR 1
+> Source: `PHY 102-IMG 20200602 WA0150.jpg` · 1 pages · text 1 · OCR 0 · human-verified transcription
 
 
 ## Page 1
 
-EEE M BT G G o e @ove BT o o .
-€ C o cmmmgmpecm
+Google Classroom — 100 LEVEL GENERAL CLASS (photo of screen)
+
+8. Two point charges, 2.5 x 10^-6 C and -5.0 x 10^-6 C, are placed 3.0 m apart. What is the magnitude of the electric field at point P, midway between the two charges?
+
+(Options panel on the right side of the photo is not legible.)
 
 ---
 
 <!-- 100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0154.md -->
 ## PHY 102-IMG 20200602 WA0154
 
-> Source: `PHY 102-IMG 20200602 WA0154.jpg` · 1 page · text 0 · OCR 1
+> Source: `PHY 102-IMG 20200602 WA0154.jpg` · 1 pages · text 1 · OCR 0 · human-verified transcription
 
 
 ## Page 1
 
-'GENERAL CLASS . ..‘
+Google Classroom — 100 LEVEL GENERAL CLASS (photo of screen)
 
-y 9. Electric potential is defined as the amount of B © 9
+11. Electric potential is defined as the amount of:
 
-' o - . : |
-e
-
-|
+- force per charge
+- electric potential energy per charge
+- force acting on a charge
+- electric potential energy
 
 ---
 
@@ -62319,35 +62479,37 @@ b 14
 <!-- 100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0156.md -->
 ## PHY 102-IMG 20200602 WA0156
 
-> Source: `PHY 102-IMG 20200602 WA0156.jpg` · 1 page · text 0 · OCR 1
+> Source: `PHY 102-IMG 20200602 WA0156.jpg` · 1 pages · text 1 · OCR 0 · human-verified transcription
 
 
 ## Page 1
 
-9 i Dk @R DR el D AR A s -
-J00LEVEL GENERAL CLASS = @
-13 Electric field originate
-2
+Google Classroom — 100 LEVEL GENERAL CLASS (photo of screen)
+
+13. Electric field originates at ______
+
+- Positive charge
+- Negative charge
+- Neither positive nor negative
+- Both positive and negative
 
 ---
 
 <!-- 100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0158.md -->
 ## PHY 102-IMG 20200602 WA0158
 
-> Source: `PHY 102-IMG 20200602 WA0158.jpg` · 1 page · text 0 · OCR 1
+> Source: `PHY 102-IMG 20200602 WA0158.jpg` · 1 pages · text 1 · OCR 0 · human-verified transcription
 
 
 ## Page 1
 
-® @i @i @est @are B Twr @ pot ohy Tt @ mg 4+ -
-£ 100 LEVEL GENERAL CLASS = @
-i ‘ e 100 A
-1 Electric field terminatesat ke
-. " |
-1 [
-E |
-I |
-g |
+Google Classroom — 100 LEVEL GENERAL CLASS (photo of screen)
+
+1. Electric field terminates at ______
+
+- Positive charge
+- Negative charge
+- Neither positive nor negative
 
 ---
 
@@ -62377,146 +62539,149 @@ i ? o
 <!-- 100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0162.md -->
 ## PHY 102-IMG 20200602 WA0162
 
-> Source: `PHY 102-IMG 20200602 WA0162.jpg` · 1 page · text 0 · OCR 1
+> Source: `PHY 102-IMG 20200602 WA0162.jpg` · 1 pages · text 1 · OCR 0 · human-verified transcription
 
 
 ## Page 1
 
-e @av @pe Qs Oin BT @ WAw Tet @mz  + -
-= 00 LEVEL GENERAL CLASS e
-6.A 6.0x1
-a -3.0x10
-e
-.
-M
-!
-|
+Google Classroom — 100 LEVEL GENERAL CLASS (photo of screen)
+
+6. A 6.0 x 10^-6 C charge is located 4.0 m from a -3.0 x 10^-6 C charge. What is the electric potential at P, halfway between the charges?
+
+Options (as shown in the turned-in panel): -4.1 x 10^-2 V; 6.8 x 10^3 V; 1.35 x 10^4 V; 4.05 x 10^4 V.
 
 ---
 
 <!-- 100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0163.md -->
 ## PHY 102-IMG 20200602 WA0163
 
-> Source: `PHY 102-IMG 20200602 WA0163.jpg` · 1 page · text 0 · OCR 1
+> Source: `PHY 102-IMG 20200602 WA0163.jpg` · 1 pages · text 1 · OCR 0 · human-verified transcription
 
 
 ## Page 1
 
-LEVEL GENERAL CLASS s @
-28 What happens when one material is rubbed
-against another? i
-[r—— . ; r‘
-L
+Google Classroom — 100 LEVEL GENERAL CLASS (photo of screen)
+
+2. What happens when one material is rubbed against another?
+
+- The material becomes electrically neutral
+- The material becomes electrically charged
+- The material becomes negatively charged
+- The material becomes positively charged
 
 ---
 
 <!-- 100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0164.md -->
 ## PHY 102-IMG 20200602 WA0164
 
-> Source: `PHY 102-IMG 20200602 WA0164.jpg` · 1 page · text 0 · OCR 1
+> Source: `PHY 102-IMG 20200602 WA0164.jpg` · 1 pages · text 1 · OCR 0 · human-verified transcription
 
 
 ## Page 1
 
-| = 100 LEVEL GENERAL CLASS # @
-10-"A neutral electroscope is touched with a i
-positively charged rod. After t {isr
-the electroscoy rged |
-of: |
-g |
--
+Google Classroom — 100 LEVEL GENERAL CLASS (photo of screen)
+
+10. A neutral electroscope is touched with a positively charged rod. After the rod is removed the electroscope is charged positively because of:
+
+- Induction
+- Conduction
+- Thermoemission
+- Photoemission
 
 ---
 
 <!-- 100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0165.md -->
 ## PHY 102-IMG 20200602 WA0165
 
-> Source: `PHY 102-IMG 20200602 WA0165.jpg` · 1 page · text 0 · OCR 1
+> Source: `PHY 102-IMG 20200602 WA0165.jpg` · 1 pages · text 1 · OCR 0 · human-verified transcription
 
 
 ## Page 1
 
-@ @sv Orwe Qus Oim Bl Qe WP .- @y +
-= 100 LEVEL GENERAL CLA o
-uncharged t
-E
-:
-s
-i
+Google Classroom — 100 LEVEL GENERAL CLASS (photo of screen)
+
+4. Phenomena in which a charged body attract uncharged body is called
+
+- electrostatic induction
+- electric current
+- charge movement
+- magnetic induction
 
 ---
 
 <!-- 100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0166.md -->
 ## PHY 102-IMG 20200602 WA0166
 
-> Source: `PHY 102-IMG 20200602 WA0166.jpg` · 1 page · text 0 · OCR 1
+> Source: `PHY 102-IMG 20200602 WA0166.jpg` · 1 pages · text 1 · OCR 0 · human-verified transcription
 
 
 ## Page 1
 
-O Bus Ore @i Qo @iy Gpoo WM Ot Omy +
-M 100 LEVEL GENERAL CLAS <
-| : @ '
-&
-=
+Google Classroom — 100 LEVEL GENERAL CLASS (photo of screen)
+
+14. Two positive charges with magnitudes 4Q and Q are separated by a distance r. Which of the following statements is true?
+
+- The charge with a greater magnitude exerts a larger force on the small charge
+- The charge with a greater magnitude exerts a smaller force on the small charge
+- The forces on each charge are the same in magnitude and opposite in direction
+- The forces on each charge are the same in magnitude and pointing in the same direction
 
 ---
 
 <!-- 100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0167.md -->
 ## PHY 102-IMG 20200602 WA0167
 
-> Source: `PHY 102-IMG 20200602 WA0167.jpg` · 1 page · text 0 · OCR 1
+> Source: `PHY 102-IMG 20200602 WA0167.jpg` · 1 pages · text 1 · OCR 0 · human-verified transcription
 
 
 ## Page 1
 
-. - K@l @me @pe @t @ure Miwy @ Mo OTel @me
-= 100 LEVEL GENERAL CLASS i @
-s |
+Google Classroom — 100 LEVEL GENERAL CLASS (photo of screen)
+
+12. If 5 J of work is required to shift 10 C charge from one place to another then the potential difference is
+
+- 0.5 V
+- 2 V
+- 5 V
+- 10 V
 
 ---
 
 <!-- 100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0168.md -->
 ## PHY 102-IMG 20200602 WA0168
 
-> Source: `PHY 102-IMG 20200602 WA0168.jpg` · 1 page · text 0 · OCR 1
+> Source: `PHY 102-IMG 20200602 WA0168.jpg` · 1 pages · text 1 · OCR 0 · human-verified transcription
 
 
 ## Page 1
 
-GENERAL CLASS v i
-oeall A
-N o 1100
-25, Anuncharged object has pom | sy Turmed o
-@ Godwinbmiioshpo 1011 4 ot protons ® ‘
-i) oA sconce gl wlwctronn and
-‘ © rotone "
-e
-i,
-b
-: .
-B $
-4
-{
-i 4
-: (i
+Google Classroom — 100 LEVEL GENERAL CLASS (photo of screen)
+
+5. An uncharged object has
+
+- more protons
+- more electrons
+- equal electrons and protons
+- no protons and electrons
 
 ---
 
 <!-- 100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0169.md -->
 ## PHY 102-IMG 20200602 WA0169
 
-> Source: `PHY 102-IMG 20200602 WA0169.jpg` · 1 page · text 0 · OCR 1
+> Source: `PHY 102-IMG 20200602 WA0169.jpg` · 1 pages · text 1 · OCR 0 · human-verified transcription
 
 
 ## Page 1
 
-B @xi @pn @Qus @in BT @ ’ e @ +
-= 100 LEVEL GENERAL CLASS = @
-' g [T
-8 Which among the following statement -
-true with regard to electric fie ‘
-2
+Google Classroom — 100 LEVEL GENERAL CLASS (photo of screen)
+
+3. Which among the following statements is true with regard to electric field lines?
+
+- Electric field lines always intersect
+- Electric field lines may or may not intersect
+- Electric field lines can be seen
+- Electric field lines never intersect
 
 ---
 
@@ -62715,10 +62880,26 @@ h ’\" = ]
 <!-- 100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20230905 WA0050.md -->
 ## PHY 102-IMG 20230905 WA0050
 
-> Source: `PHY 102-IMG 20230905 WA0050.jpg` · 1 page · text 0 · OCR 1
+> Source: `PHY 102-IMG 20230905 WA0050.jpg` · 1 pages · text 1 · OCR 0 · human-verified transcription
 
 
 ## Page 1
+
+COURSE CODE AND COURSE TITLE: PHY102 (GENERAL PHYSICS II) TIME: 40 MINUTES
+INSTRUCTION: CIRCLE OR SHADE THE CORRECT ANSWER
+
+1. A boy stands 50 cm from a concave mirror of radius of curvature 10 cm. What is the magnification.
+A. 0.14 B. 0.12 C. 0.11 D. 0.13
+
+2. A converging lens formed an image which is erect and magnified four times. Calculate the object distance if the focal length is 20 cm. A. 20 cm B. 25 cm C. 18 cm D. 15 cm
+
+3. An object placed at the bottom of a pool of water 4 m deep appears to be 3 m deep when viewed directly from above. What is the refractive index of the water. A. 4/3 B. 3/4 C. 2/3 D. 3
+
+4. A man is standing in front of a vertical plane mirror 0.5 m away. He then walks away from the mirror in a direction normal to the mirror at a velocity of 0.8 m/s. What is the distance between the man and his image after 10s? A. 11 m B. 17 m C. 26 m D. 15 m
+
+5. A ray of light in air incident at an angle of 42° on the boundary with water, Calculate the angle of refraction if the relative refractive index of air to water is 0.55. A. 21.6° B. 32.3° C. 26.7° D. 50°
+
+6. Find the equivalent capacitance of the circuit shown below (circuit diagram below the photo frame)
 
 ---
 
@@ -62905,21 +63086,16 @@ k-
 <!-- 100-level/2-second-semester/PHY 108 - Physics Practical II/Past Questions/PHY 108-IMG 20230830 WA0020.md -->
 ## PHY 108-IMG 20230830 WA0020
 
-> Source: `PHY 108-IMG 20230830 WA0020.jpg` · 1 page · text 0 · OCR 1
+> Source: `PHY 108-IMG 20230830 WA0020.jpg` · 1 pages · text 1 · OCR 0 · human-verified transcription
 
 
 ## Page 1
 
-1 ]
-| [ ol '” ] R »
-; | ® ()15,
-(8) 6
-i (© aq
-(0) 24
-|
-|
-|
-3 J |
+(Projected circuit diagram slide, photo of screen; no question text visible in frame.)
+
+Circuit with resistors R and 4 Ω in series, a galvanometer/jockey contact on a 60 cm wire, and a 3 V battery.
+
+Options shown: (A) 15 Ω (B) 6 Ω (C) 4 Ω (D) 24 Ω
 
 ---
 
