@@ -27,6 +27,17 @@ from pathlib import Path
 from mcp.server.fastmcp import FastMCP
 from starlette.responses import JSONResponse
 
+try:
+    import spaces
+
+    @spaces.GPU
+    def _gpu_warmup():
+        """Never called. HF free-tier (ZeroGPU) Spaces must declare a
+        @spaces.GPU function at startup or the runtime kills the app."""
+        return None
+except Exception:
+    pass
+
 REPO_TARBALL = os.environ.get(
     "CORPUS_TARBALL_URL",
     "https://codeload.github.com/diamondBelema/"
@@ -208,5 +219,7 @@ def corpus_stats() -> dict:
     }
 
 
-if __name__ == "__main__":
+if __name__ == "__main__" or os.environ.get("HF_SPACE_HOST") or os.environ.get("SPACE_HOST"):
+    # HF Gradio Spaces may import the app file instead of executing it as
+    # __main__; the HF_SPACE_HOST/SPACE_HOST env vars are always set there.
     mcp.run(transport="streamable-http")
