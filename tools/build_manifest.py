@@ -11,13 +11,14 @@ import os, re, json, glob, subprocess, collections
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ANAT_SRC = os.path.expanduser('~/Documents/anatomy-needom-pdfs')
 PHS_SRC = os.path.expanduser('~/Documents/PHS-and-BCH')
+SLIDES_SRC = os.path.expanduser('~/Documents/Slidraa/100 Level')
 SCORES = os.path.join(ROOT, '.ocr-scores.jsonl')
 
 SKIP = {'all-notes.md', 'readme.md', 'manifest.md', 'notice.md', 'handwritten.md'}
 COURSES = {
     'anatomy': 'Anatomy', 'biochemistry': 'Biochemistry', 'physiology': 'Physiology',
     'community-medicine': 'Community Medicine', 'exam-questions': 'Exam Questions',
-    'misc': 'Misc',
+    '100-level': '100 Level', 'misc': 'Misc',
 }
 
 
@@ -39,12 +40,13 @@ def index_tree(root):
         for f in files:
             if f.startswith('~$'):
                 continue
-            if os.path.splitext(f)[1].lower() in ('.pdf', '.pptx', '.pptm', '.ppt', '.docx', '.jpg', '.jpeg', '.png', '.html'):
+            if os.path.splitext(f)[1].lower() in ('.pdf', '.pptx', '.pptm', '.ppt', '.docx', '.doc', '.csv', '.jpg', '.jpeg', '.png', '.html'):
                 idx.setdefault(norm_key(f), os.path.join(dirpath, f))
     return idx
 
 anat_idx = index_tree(ANAT_SRC)
 phs_idx = index_tree(PHS_SRC)
+slides_idx = index_tree(SLIDES_SRC)
 
 
 def classify_anatomy(src):
@@ -197,6 +199,9 @@ for path in sorted(glob.glob(os.path.join(ROOT, '**', '*.md'), recursive=True)):
         if not src:
             src = phs_idx.get(norm_key(name))
         source_root = ('anatomy-needom-pdfs' if src and src.startswith(ANAT_SRC) else 'PHS-and-BCH') if src else None
+    elif course == '100 Level':
+        src = slides_idx.get(norm_key(name))
+        source_root = 'Slidraa/100 Level' if src else None
     else:
         src = phs_idx.get(norm_key(name))
         source_root = 'PHS-and-BCH' if src else None
@@ -211,6 +216,10 @@ for path in sorted(glob.glob(os.path.join(ROOT, '**', '*.md'), recursive=True)):
     topic_dir = rel.split(os.sep)[1] if rel.count(os.sep) >= 2 else None
     if course != 'Anatomy' and topic_dir:
         region = norm_topic_dir(topic_dir) or region
+    if course == '100 Level':
+        lvl_parts = rel.split(os.sep)
+        region = 'First Semester' if lvl_parts[1].startswith('1-') else 'Second Semester'
+        level, semester = 100, (1 if lvl_parts[1].startswith('1-') else 2)
     if course == 'Anatomy' and not region:
         region = infer_region(title)
     if '/300-level' in rel or rel.split(os.sep)[:2] == ['anatomy'] and False:
@@ -229,6 +238,8 @@ for path in sorted(glob.glob(os.path.join(ROOT, '**', '*.md'), recursive=True)):
     split = re.search(r' - part(\d+)of(\d+)$', title)
     m = re.search(r'\b(?:ANA|BCH|PHS|COM|ENV|MLS)\s?-?\s?(\d{3})\b', title + ' ' + name, re.I)
     course_code = m.group(0).replace('-', ' ').replace('  ', ' ').strip().upper() if m else None
+    if course == '100 Level':
+        course_code = rel.split(os.sep)[2].split(' - ')[0].replace('-', ' ').upper()
 
     entries.append({
         'path': rel.replace(os.sep, '/'),
@@ -246,7 +257,7 @@ for path in sorted(glob.glob(os.path.join(ROOT, '**', '*.md'), recursive=True)):
         'chars': chars,
         'tokens_est': round(chars / 4),
         'topics': topics(title, area if course == 'Anatomy' else None, region, course),
-        'source_file': (os.path.relpath(src, ANAT_SRC if source_root == 'anatomy-needom-pdfs' else PHS_SRC) if src
+        'source_file': (os.path.relpath(src, {'anatomy-needom-pdfs': ANAT_SRC, 'Slidraa/100 Level': SLIDES_SRC}.get(source_root, PHS_SRC)) if src
                         else ('Anatomy lecturer note.pdf' if 'surface anatomy of the neck' in name.lower()
                               else 'Biochemistry_Notes_Batch3.docx' if 'nitrogen metabolism' in name.lower()
                               else 'Kidney and ureter note.pdf' if 'kidney' in name.lower()
@@ -421,6 +432,7 @@ open(os.path.join(ROOT, 'llms.txt'), 'w').write(f"""# University Slides — Mark
 - physiology/         blood, cardiovascular, respiratory, renal, GIT, neuro, endocrine
 - community-medicine/ epidemiology, demography, environmental health, research methods
 - exam-questions/     past papers and MCQ collections
+- 100-level/          100-level courses (BIO, CHM, PHY, MTH, COS, GST, MED)
 
 ## Files
 - One Markdown file per lecture; `## Page N` matches the source slides (`## Section N` for Word files).

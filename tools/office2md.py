@@ -19,6 +19,7 @@ import xml.etree.ElementTree as ET
 A = '{http://schemas.openxmlformats.org/drawingml/2006/main}'
 P = '{http://schemas.openxmlformats.org/presentationml/2006/main}'
 W = '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}'
+M = '{http://schemas.openxmlformats.org/officeDocument/2006/math}'
 
 DPI, MAXDIM, TEXT_MIN = 150, 2000, 40
 
@@ -29,6 +30,117 @@ def clean(s):
     return s.strip()
 
 
+_MATH_CHARS = {
+    'α': r'\alpha ', 'β': r'\beta ', 'γ': r'\gamma ', 'δ': r'\delta ',
+    'ε': r'\epsilon ', 'θ': r'\theta ', 'λ': r'\lambda ', 'μ': r'\mu ',
+    'π': r'\pi ', 'ρ': r'\rho ', 'σ': r'\sigma ', 'τ': r'\tau ',
+    'φ': r'\phi ', 'ω': r'\omega ', 'Δ': r'\Delta ', 'Σ': r'\sum ',
+    'Ω': r'\Omega ', '∞': r'\infty ', '∫': r'\int ', '∏': r'\prod ',
+    '≠': r'\ne ', '≤': r'\le ', '≥': r'\ge ', '≈': r'\approx ',
+    '·': r'\cdot ', '×': r'\times ', '÷': r'\div ', '−': '-', '–': '-',
+    '°': r'^\circ ', '√': r'\sqrt ',
+}
+
+
+def _local(tag):
+    return tag.rsplit('}', 1)[-1]
+
+
+def _child(el, name):
+    for c in el:
+        if _local(c.tag) == name:
+            return c
+    return None
+
+
+def _pr_val(el, owner, attr):
+    o = _child(el, owner)
+    if o is None:
+        return None
+    a = _child(o, attr)
+    return a.get(M + 'val') if a is not None else None
+
+
+def omml_latex(el):
+    """Convert an OMML (Office Math) element tree to a LaTeX string."""
+    ln = _local(el.tag)
+    if ln == 't':
+        return ''.join(_MATH_CHARS.get(c, c) for c in (el.text or ''))
+    if ln == 'f':
+        num, den = _child(el, 'num'), _child(el, 'den')
+        return r'\frac{%s}{%s}' % (omml_latex(num) if num is not None else '',
+                                   omml_latex(den) if den is not None else '')
+    if ln in ('sSup', 'sSub', 'sSubSup'):
+        b = _child(el, 'e')
+        out = '{%s}' % (omml_latex(b) if b is not None else '')
+        sb, sp = _child(el, 'sub'), _child(el, 'sup')
+        if sb is not None:
+            out += '_{%s}' % omml_latex(sb)
+        if ln == 'sSup' or (ln == 'sSubSup' and sp is not None):
+            out += '^{%s}' % (omml_latex(sp) if sp is not None else '')
+        if ln == 'sSup' and sb is not None:
+            pass
+        return out
+    if ln == 'sRad':
+        deg, core = _child(el, 'deg'), _child(el, 'e')
+        core_s = omml_latex(core) if core is not None else ''
+        if deg is not None and len(deg):
+            return r'\sqrt[%s]{%s}' % (omml_latex(deg), core_s)
+        return r'\sqrt{%s}' % core_s
+    if ln == 'nary':
+        sym = _MATH_CHARS.get(_pr_val(el, 'naryPr', 'chr') or '∫',
+                              _pr_val(el, 'naryPr', 'chr') or '∫')
+        out = sym
+        sb, sp, body = _child(el, 'sub'), _child(el, 'sup'), _child(el, 'e')
+        if sb is not None and len(sb):
+            out += '_{%s}' % omml_latex(sb)
+        if sp is not None and len(sp):
+            out += '^{%s}' % omml_latex(sp)
+        return out + (omml_latex(body) if body is not None else '')
+    if ln == 'd':
+        beg = _pr_val(el, 'dPr', 'begChr') or '('
+        end = _pr_val(el, 'dPr', 'endChr') or ')'
+        inner = ''.join(omml_latex(c) for c in el if _local(c.tag) == 'e')
+        esc = lambda s: r'\{' if s == '{' else (r'\}' if s == '}' else s)
+        return esc(beg) + inner + esc(end)
+    if ln == 'acc':
+        cmap = {'̂': r'\hat{%s}', '̄': r'\bar{%s}', '˙': r'\dot{%s}',
+                '̃': r'\tilde{%s}', '⃗': r'\vec{%s}'}
+        base = _child(el, 'e')
+        return cmap.get(_pr_val(el, 'accPr', 'chr') or '', '%s') % (
+            omml_latex(base) if base is not None else '')
+    if ln == 'bar':
+        base = _child(el, 'e')
+        return r'\bar{%s}' % (omml_latex(base) if base is not None else '')
+    if ln in ('limLow', 'limUpp'):
+        b, l = _child(el, 'e'), _child(el, 'lim')
+        joiner = '_{%s}' if ln == 'limLow' else '^{%s}'
+        return ('{%s}' % (omml_latex(b) if b is not None else '')
+                + joiner % (omml_latex(l) if l is not None else ''))
+    return ''.join(omml_latex(c) for c in el)
+
+
+def para_text(el, ttag):
+    """Paragraph text in document order; embedded OMML becomes $…$ LaTeX."""
+    parts = []
+
+    def rec(e):
+        if e.tag == M + 'oMath':
+            parts.append('$' + omml_latex(e).strip() + '$')
+            return
+        if e.tag == ttag:
+            parts.append(e.text or '')
+            return
+        if _local(e.tag) == 'br':
+            parts.append(' ')
+            return
+        for c in e:
+            rec(c)
+
+    rec(el)
+    return clean(''.join(parts))
+
+
 def paragraphs(xml_bytes, tag='p'):
     """All <a:p> paragraphs in document order (works for slides, notes, diagrams)."""
     try:
@@ -37,7 +149,7 @@ def paragraphs(xml_bytes, tag='p'):
         return []
     out = []
     for p in root.iter(A + 'p'):
-        txt = ''.join(t.text or '' for t in p.iter(A + 't'))
+        txt = para_text(p, A + 't')
         txt = clean(txt)
         if txt:
             out.append(txt)
@@ -107,7 +219,7 @@ def docx_sections(path, max_words=450):
     for el in list(body):
         tag = el.tag.replace(W, '')
         if tag == 'p':
-            txt = clean(''.join(t.text or '' for t in el.iter(W + 't')))
+            txt = para_text(el, W + 't')
             if not txt:
                 continue
             style = ''
@@ -121,7 +233,7 @@ def docx_sections(path, max_words=450):
         elif tag == 'tbl':
             rows = []
             for tr in el.iter(W + 'tr'):
-                cells = [clean(''.join(t.text or '' for t in tc.iter(W + 't')))
+                cells = [para_text(tc, W + 't')
                          for tc in tr.iter(W + 'tc')]
                 if any(cells):
                     rows.append(' | '.join(cells))

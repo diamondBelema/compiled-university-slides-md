@@ -1,0 +1,197 @@
+# 1. Medicine is derived recently from____(social and behavioural sciences) 2. What are the goals of modern medicine__(dis
+
+> Source: `H Med Practice Questions.pdf` · 5 pages · text 5 · OCR 0
+
+
+## Page 1
+
+1. Medicine is derived recently from____(social and behavioural sciences)
+2. What are the goals of modern medicine__(disease prevention, health promotion, improvement
+of the quality of life and treatment)
+3. An essential component of socio-economic development is ___(Medicine)
+4. Medicine is generally drawn from____(traditional cultures, biological and natural sciences and
+social and behavioural sciences)
+5. The major participants of traditional medicine were____(priest, herbalist and magician)
+6. Traditional medicine is dominated by ___(magical and religious beliefs)
+7. Healing in traditional medicine is by ___(sacrifices, rituals and use of charms)
+8. What theory is traditional medicine built on___(supernatural theory)
+9. Where is traditional medicine practised___( Asia, Africa, south America and Australia)
+10. The traditional system of Indian medicine is dominated by ____(ayurveda and siddha)
+11. Siddha is practiced where in India___(Tamil speaking areas in South India)
+12. The holistic healing is termed___(Ayurveda)
+13. Diseases in ayurveda is caused by____(Imbalance in the tridosha)
+14. The humors of health in ayurveda are ___(wind, gall and mucus)
+15. The three elemental humors/ tridoshas are ___(Kapha, vata and pitta)
+16. How many tissues are present___(7)
+17. Mention the 7 dhatus____(blood, bone, marrow, fat, muscle, plasma and semen)
+18. The first stage of ayurveda is ___(internal purification)
+19. When was Siddha developed (1920)
+20. Who is the founding father of Siddha___(agastyar)
+21. Who is the father of Indian medicine___(Charaka)
+22. Who is the father of Indian surgery___(susruta)
+23. The principle of like cures like is termed____(homeopathy)
+24. The use of treatment without drugs is termed____(Naturopathy)
+25. Who coined homeopathy___(Samuel Hahnemann, 1807)
+26. The book where Indian drugs and diseases were compiled by Charaka is ___(Charaka samhitta)
+27. Medicine that originated from Greece is termed ___(Unani medicine)
+28. Unani medicine is based on____(mental, emotional, spiritual and physical causes)
+29. Use of needles at dermatones is termed____(acupuncture)
+30. Chinese medicine is built on the principle of ___(Yin and Yang)
+31. The active masculine Principle is termed__(Yang)
+32. Yin is ____(a passive feminine principle)
+33. Tai-chi is used to improve balance and stability in patients with ___(parkison’s disease and knee
+osteoarthritis)
+34. The burning of herbs at designated points on the body is termed___(moxibustion)
+35. Heat is a characteristic of ___(yin)
+36. Cold is a characteristic of ___(Yang)
+37. Yang is assigned to which part of the body (upper part and back)
+38. Traditional Chinese doctors are called ___(barefoot doctors)
+39. Specialization in medicine started in (Egyptian medicine)
+
+## Page 2
+
+40. The use of diagnosis, prognosis and ethics were introduced by___(Indian medicine)
+41. A system of pharmocodynamics based on treatment of disease by using a small amount of a drug
+that elicits symptoms of the disease when given to a healthy person is called ___(Homeopathy)
+42. The restoration of balance to body, mind and spirit is a feature of (Siddha)
+43. Therapies in ayurveda includes (special diet, herbal remedies, massage, yoga and meditation)
+44. The principles of homeopathy are (Law of similar and infinite dilution)
+45. The pioneers of immunization were (Chinese)
+46. The mixture of medicine and religion can be seen in (Egyptian medicine)
+47. The schools for training physicians were situated in (temples)
+48. When did Egyptian medicine reach its peak (in the days of Imhotep 2800 B.C )
+49. Absorption of harmful substance from the intestines was a belief of (Egyptian medicine)
+50. The speech of the heart is (pulse)
+51. Disease treatment of patient in Egyptian medicine was by (cathartics, laxatives, enema, blood-
+letting and drugs)
+52. The best know manuscripts are (Edwin smith papyrus and Ebers papyrus)
+53. Who is the father of medicine (Hippocrates)
+54. When was he born (460 B.C )
+55. Rational reasoning in medicine was introduced by ( Hippocrates)
+56. Worms, diabetes, rheumatism, schistosomiasis where identified in (Egyptian medicine)
+57. How did the Egyptian excel in public health (building public baths, underground drainage)
+58. The cradle of necromancy and magic is (Mesopotamia )
+59. The liver as the seat of life is (hepatoscopy )
+60. Classification of demons was a characteristic of (Mesopotamian medicine )
+61. The first code of medical practice is ( Code of Hammurabi )
+62. Where was Hippocrates born (on a tiny island of Cos )
+63. How many humors are there in Greek medicine ( 4 )
+64. Mention the four humors of Greek medicine (phlegm, yellow bile, black bile, blood )
+65. The goddess of cure is ( Panacea )
+66. The goddess of prevention is ( Hygiea )
+67. The daughters of Aescalupius ( Hygiea and Panacea )
+68. The symbol of medicine is (the staff of Aesculapius )
+69. The Hippocratic oath is found in (Air, water and places)
+70. The first university in the world with a library of over 70,000 books is (Alexandria’s huge museum)
+71. Training of medical doctors started in (Italy, 1220 C.E )
+72. Where was public health born (Rome)
+73. An outstanding Roman teacher of medicine and comparative anatomist is ( Galen)
+74. Malaria was derived from ( mal agar )
+75. The disease triangle was proposed by ( Galen)
+76. What are the components of the disease triangle ( environment, host and agent )
+77. The likely outcome of an illness is called (Prognosis)
+78. The father of modern medicine is ( Andreas Vasalius )
+79. The foremost practitioners of preventive medicine are ( Chinese)
+
+## Page 3
+
+80. When was the Hippocratic oath written (5th century )
+81. When were public health measures developed (19th century )
+82. When was the cholera outbreak in England (1836)
+83. The spread of Christianity brought about the establishment of (hospitals)
+84. The period between 500 – 1500 A.D is called (dark ages of medicine)
+85. The father of epidemiology is (Fracastorious )
+86. The ancient surgeons in England are called ( Balmer surgeons )
+87. Discovery of sexual transmission of diseases was discovered by (Fracastorious)
+88. The period of the revival of medicine was (1453 -1600 A.D)
+89. The father of surgery is ( Ambroise Pare )
+90. Who discovered small pox vaccination ( Edward Jenner )
+91. Who discovered blood circulation ( William Harvey )
+92. The theory of disease caused by bad air is ( Miasma theory)
+93. The first body of organized medicine is (Chinese medicine)
+94. When was the last case of smallpox (Somalia, 1977)
+95. The dichotomy between preventive and curative medicine was from ( the daughters of
+Aesculapius)
+96. When was the period of sanitary awakening ( mid 19th century)
+97. When was the first outbreak of cholera (1831)
+98. When was the first outbreak of influenza (1837)
+99. When was the first outbreak of typhoid (1838)
+100. What theories did Edward Chadwick believe in ( Miasma theory and spontaneous theory)
+101. When was the industrial revolution (18th century)
+102. The worst enemy of man was (filth)
+103. The investigations of Chadwick led to ( improvement of housing and working conditions)
+104. Public health act was enacted by the UK parliament in (1848)
+105. Who studied the epidemiology of cholera ( John snow, 1848-1854)
+106. The transmission of typhoid is (feaco-oral)
+107. The incubation period of any disease is (40 days)
+108. Who concluded that typhoid outbreak was as a result of drinking water (William Budd, 1856)
+109. Edwin Chadwick’s work was published in (The sanitary condition of the laboring population,
+1842)
+110. The theory that states that collective behavior of a crowd cause hypnotic impact on individual to
+behave alike while in a group, but normal after ( theory of contagion)
+111. Who disproved the spontaneous theory of disease ( Louis Pasteur, 1860)
+112. Who showed that anthrax was caused by a bacteria (Robert Koch, 1877)
+113. Another name for tuberculosis is (Koch’s disease)
+114. Another name for leprosy is (Hanson’s disease)
+115. The germ theory of disease was advanced in (1873)
+116. When was gonococcus discovered (1847)
+117. When was TB discovered (1882)
+118. When was cholera Vibrio discovered (1883)
+
+## Page 4
+
+119. When did preventive begin (18th century)
+120. Who advocated for the intake of fresh fruit to prevent scurvy (James Lind, 1753)
+121. Who discovered malaria transmission (Ronald Ross, 1898)
+122. Who discovered yellow fever transmission ( Walter Reed, 1900)
+123. Prevention taken before development of risk factors for illness (Primordial prevention)
+124. Rehabilitation after the course of disease has occurred is (tertiary prevention)
+125. The measures taken to prevent the development of disease in a person with risk factors is
+(Primary prevention)
+126. In a state of developed disease where diagnosis and treatment is applied is (secondary
+prevention)
+127. What are the concept of preventions (primordial, primary, secondary and tertiary)
+128. Define health ( it is the complete state of physical, mental and social wellbeing not merely the
+absence of disease or infirmity)
+129. Removal of anthrax from milk is via (pasteurization)
+130. What is public health (it is the art and science of preventing disease , prolonging life and
+promoting health through organized efforts of society)
+131. What are the phases of public health (disease control phase, health promotion phase, social
+engineering phase and health for all)
+132. Which public health phase has mother and child health services (Health promotion phase)
+133. How is health for all achieved (Primary healthcare)
+134. When was health for all conceived (1978, Alma Ata world conference)
+135. When was the Alma Ata conference endorsed by the world health (1979)
+136. The WHO pledged health for all in (1981)
+137. When did the MDGs end (2015)
+138. How many MDGs goals are there (8)
+139. How many SDGs are there (17)
+140. When was it conceived (2015)
+141. Mention some SDGs (no poverty, zero hunger, good health & well being, quality education,
+gender equality, clean H2O & sanitation, affordable & clean energy, climate action, etc.)
+142. The medicine that talks about social class and how they lead to disease is called ( social
+medicine)
+143. A vocation or calling involving a degree of skill, leaning or science pursued to a proper standard
+is called (Profession)
+144. The loss of autonomy by a professional is called (deprofessionalization)
+145. Characteristics of modern public health (multidisciplinary, multisectoral, evidence-based, and
+equity-oriented)
+146. The aspect of medicine which seeks prevention of disease (preventive medicine)
+147. Who introduced western medicine formally in Nigeria (Rev. Father Kocker, 1860)
+148. Hospitals in Lagos and Calabar where established in (1870)
+149. When were hospitals established in Northern Nigeria (1893 &1914)
+150. When were hospitalized in Eastern Nigeria (1928)
+151. The biggest body that brought modern medicine in Nigeria was (Roman Catholic)
+
+## Page 5
+
+152. The first medical training institution was (Yaba medical training college, 1930)
+153. The ministry of health was established in (1946)
+154. The first general hospital in Nigeria was (Yaba medical training college)
+155. The first faculty of medicine was ( Ibadan university college hospital, 1948)
+156. The second was (Lagos University teaching hospital, 1957)
+157. The first assistant medical officer who later became medical officer was (Dr Isaac Oluwale)
+158. The father of public health in Nigeria is (Dr Isaac Oluwale)
+159. What are the four phases of general development planning (Colonial era, era of fixed term
+planning, era of rolling plan and new democratic dispensation)
+160.
