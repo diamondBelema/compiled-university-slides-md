@@ -224,7 +224,7 @@
   "low_confidence_pages": 0,
   "verified_transcription": false,
   "near_duplicate_of": "100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/1c Cell Str And Fxn 1.md",
-  "similarity": 0.52
+  "similarity": 0.5
  },
  {
   "path": "100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/BL 4 Cell Interations.md",
@@ -1526,7 +1526,7 @@
   "low_confidence_pages": 0,
   "verified_transcription": false,
   "near_duplicate_of": "100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides.10pptx..md",
-  "similarity": 0.54
+  "similarity": 0.49
  },
  {
   "path": "100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides.10pptx..md",
@@ -1828,7 +1828,7 @@
   "low_confidence_pages": 0,
   "verified_transcription": false,
   "near_duplicate_of": "100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 6 Thallophytes (1).md",
-  "similarity": 0.59
+  "similarity": 0.55
  },
  {
   "path": "100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 5 Plant Tissues.md",
@@ -1930,7 +1930,7 @@
   "low_confidence_pages": 0,
   "verified_transcription": false,
   "near_duplicate_of": "100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 6 Thallophytes (1).md",
-  "similarity": 0.59
+  "similarity": 0.55
  },
  {
   "path": "100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 6 Thallophytes (1).md",
@@ -2082,7 +2082,7 @@
   "low_confidence_pages": 0,
   "verified_transcription": false,
   "near_duplicate_of": "100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 9 Spermetophyte.md",
-  "similarity": 0.57
+  "similarity": 0.56
  },
  {
   "path": "100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 9 Spermetophyte.md",
@@ -2358,9 +2358,7 @@
   "split_part": null,
   "ocr_confidence": null,
   "low_confidence_pages": 0,
-  "verified_transcription": false,
-  "near_duplicate_of": "100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 6 Thallophytes (1).md",
-  "similarity": 0.59
+  "verified_transcription": false
  },
  {
   "path": "100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL9 Chordate Fish Amphibians.md",
@@ -2385,9 +2383,7 @@
   "split_part": null,
   "ocr_confidence": null,
   "low_confidence_pages": 0,
-  "verified_transcription": false,
-  "near_duplicate_of": "100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL10 Chordate Fish Amphibians.md",
-  "similarity": 0.46
+  "verified_transcription": false
  },
  {
   "path": "100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/Bacteria LN 2 (1).md",
@@ -2464,7 +2460,7 @@
   "low_confidence_pages": 0,
   "verified_transcription": false,
   "near_duplicate_of": "100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 7 Bryophytes.md",
-  "similarity": 0.52
+  "similarity": 0.49
  },
  {
   "path": "100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/LN 3 FUNGI.md",
@@ -3241,7 +3237,7 @@
   "low_confidence_pages": 0,
   "verified_transcription": false,
   "near_duplicate_of": "100-level/2-second-semester/GST 112 - Nigerian People and Culture/Lecture Slides/NPC 101 (25 26) Study Guide Updated.md",
-  "similarity": 0.6
+  "similarity": 0.59
  },
  {
   "path": "100-level/2-second-semester/GST 112 - Nigerian People and Culture/Lecture Slides/NPC EXAM PREP(2025 26).md",
@@ -3368,7 +3364,7 @@
   "low_confidence_pages": 0,
   "verified_transcription": false,
   "near_duplicate_of": "100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0028.md",
-  "similarity": 0.93
+  "similarity": 0.87
  },
  {
   "path": "100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0109.md",
@@ -3422,7 +3418,7 @@
   "low_confidence_pages": 0,
   "verified_transcription": false,
   "near_duplicate_of": "100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0028.md",
-  "similarity": 0.93
+  "similarity": 0.87
  },
  {
   "path": "100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0111.md",
@@ -3524,7 +3520,7 @@
   "low_confidence_pages": 0,
   "verified_transcription": false,
   "near_duplicate_of": "100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0015.md",
-  "similarity": 0.69
+  "similarity": 0.66
  },
  {
   "path": "100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0115.md",
@@ -3551,7 +3547,7 @@
   "low_confidence_pages": 0,
   "verified_transcription": false,
   "near_duplicate_of": "100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0096.md",
-  "similarity": 0.8
+  "similarity": 0.77
  },
  {
   "path": "100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0116.md",
@@ -3576,9 +3572,7 @@
   "split_part": null,
   "ocr_confidence": null,
   "low_confidence_pages": 0,
-  "verified_transcription": false,
-  "near_duplicate_of": "100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0025.md",
-  "similarity": 0.48
+  "verified_transcription": false
  },
  {
   "path": "100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0015.md",
@@ -3630,7 +3624,7 @@
   "low_confidence_pages": 0,
   "verified_transcription": false,
   "near_duplicate_of": "100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0098.md",
-  "similarity": 0.93
+  "similarity": 0.87
  },
  {
   "path": "100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0020.md",
@@ -3657,7 +3651,7 @@
   "low_confidence_pages": 0,
   "verified_transcription": false,
   "near_duplicate_of": "100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0096.md",
-  "similarity": 0.8
+  "similarity": 0.77
  },
  {
   "path": "100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0021.md",
@@ -3736,7 +3730,7 @@
   "low_confidence_pages": 0,
   "verified_transcription": false,
   "near_duplicate_of": "100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0096.md",
-  "similarity": 0.72
+  "similarity": 0.69
  },
  {
   "path": "100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0024.md",
@@ -3763,7 +3757,7 @@
   "low_confidence_pages": 0,
   "verified_transcription": false,
   "near_duplicate_of": "100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0111.md",
-  "similarity": 0.83
+  "similarity": 0.78
  },
  {
   "path": "100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0025.md",
@@ -3815,7 +3809,7 @@
   "low_confidence_pages": 0,
   "verified_transcription": false,
   "near_duplicate_of": "100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0112.md",
-  "similarity": 0.74
+  "similarity": 0.7
  },
  {
   "path": "100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0028.md",
@@ -3967,7 +3961,7 @@
   "low_confidence_pages": 0,
   "verified_transcription": true,
   "near_duplicate_of": "100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/Npc 2.md",
-  "similarity": 0.63
+  "similarity": 0.62
  },
  {
   "path": "100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/Sir F.md",
@@ -4421,7 +4415,7 @@
   "low_confidence_pages": 0,
   "verified_transcription": false,
   "near_duplicate_of": "100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/MEDICAL SOCIOLOGY 2020 E LEARNING.md",
-  "similarity": 0.72
+  "similarity": 0.7
  },
  {
   "path": "100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/MEDICAL SOCIOLOGY 2025-26.md",
@@ -4448,7 +4442,7 @@
   "low_confidence_pages": 0,
   "verified_transcription": false,
   "near_duplicate_of": "100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/MEDICAL SOCIOLOGY 2020 E LEARNING.md",
-  "similarity": 0.72
+  "similarity": 0.7
  },
  {
   "path": "100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/IMG 20200602 WA0354.md",
@@ -4475,7 +4469,7 @@
   "low_confidence_pages": 0,
   "verified_transcription": false,
   "near_duplicate_of": "100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/IMG 4470.md",
-  "similarity": 0.58
+  "similarity": 0.53
  },
  {
   "path": "100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/IMG 20200602 WA0355.md",
@@ -4527,7 +4521,7 @@
   "low_confidence_pages": 0,
   "verified_transcription": false,
   "near_duplicate_of": "100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/IMG 4469.md",
-  "similarity": 0.61
+  "similarity": 0.59
  },
  {
   "path": "100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/IMG 20211009 121147 5 (1).md",
@@ -4879,7 +4873,7 @@
   "low_confidence_pages": 0,
   "verified_transcription": false,
   "near_duplicate_of": "100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides 1.md",
-  "similarity": 0.54
+  "similarity": 0.51
  },
  {
   "path": "100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides 1.md",
@@ -5006,7 +5000,7 @@
   "low_confidence_pages": 0,
   "verified_transcription": false,
   "near_duplicate_of": "100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.9 APPLICATIONS.md",
-  "similarity": 0.51
+  "similarity": 0.47
  },
  {
   "path": "100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.2pptx (2).md",
@@ -5033,7 +5027,7 @@
   "low_confidence_pages": 0,
   "verified_transcription": false,
   "near_duplicate_of": "100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.2pptx 1.md",
-  "similarity": 0.48
+  "similarity": 0.45
  },
  {
   "path": "100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.2pptx 1.md",
@@ -5110,7 +5104,7 @@
   "low_confidence_pages": 0,
   "verified_transcription": false,
   "near_duplicate_of": "100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.3pptx Comprehensive.md",
-  "similarity": 0.54
+  "similarity": 0.5
  },
  {
   "path": "100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.3pptx Comprehensive.md",
@@ -5287,7 +5281,7 @@
   "low_confidence_pages": 0,
   "verified_transcription": false,
   "near_duplicate_of": "100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides 1.md",
-  "similarity": 0.54
+  "similarity": 0.51
  },
  {
   "path": "100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Tutorial Slides....X.md",
@@ -5862,9 +5856,7 @@
   "split_part": null,
   "ocr_confidence": null,
   "low_confidence_pages": 0,
-  "verified_transcription": true,
-  "near_duplicate_of": "100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0156.md",
-  "similarity": 0.5
+  "verified_transcription": true
  },
  {
   "path": "100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0159.md",
@@ -9779,7 +9771,7 @@
   "low_confidence_pages": 5,
   "verified_transcription": false,
   "near_duplicate_of": "anatomy/Urinary System.md",
-  "similarity": 0.55
+  "similarity": 0.5
  },
  {
   "path": "anatomy/Urinary System.md",
@@ -11993,9 +11985,7 @@
   "split_part": null,
   "ocr_confidence": null,
   "low_confidence_pages": 0,
-  "verified_transcription": false,
-  "near_duplicate_of": "exam-questions/mb-300/1000307820.md",
-  "similarity": 0.47
+  "verified_transcription": false
  },
  {
   "path": "exam-questions/mb-300/1000307802.md",
@@ -12022,7 +12012,7 @@
   "low_confidence_pages": 0,
   "verified_transcription": false,
   "near_duplicate_of": "exam-questions/mb-300/1000307823.md",
-  "similarity": 0.52
+  "similarity": 0.48
  },
  {
   "path": "exam-questions/mb-300/1000307805.md",
@@ -12049,7 +12039,7 @@
   "low_confidence_pages": 0,
   "verified_transcription": false,
   "near_duplicate_of": "exam-questions/mb-300/1000307820.md",
-  "similarity": 0.47
+  "similarity": 0.45
  },
  {
   "path": "exam-questions/mb-300/1000307808.md",
@@ -12551,7 +12541,7 @@
   "low_confidence_pages": 0,
   "verified_transcription": false,
   "near_duplicate_of": "exam-questions/mb-300/1000307820.md",
-  "similarity": 0.47
+  "similarity": 0.45
  },
  {
   "path": "exam-questions/mb-300/IMG-20251123-WA0008.md",
@@ -13668,6 +13658,32 @@
   "verified_transcription": false
  },
  {
+  "path": "physiology/blood-physiology/Essentials of Medical Physiology - Section 2 Blood and Body Fluids.md",
+  "file": "Essentials of Medical Physiology - Section 2 Blood and Body Fluids.md",
+  "title": "Essentials of Medical Physiology - Section 2 Blood and Body Fluids",
+  "course": "Physiology",
+  "area": "Physiology",
+  "region": "Blood Physiology",
+  "level": null,
+  "semester": null,
+  "course_code": null,
+  "pages": 112,
+  "text_pages": 112,
+  "ocr_pages": 0,
+  "tokens_est": 72193,
+  "topics": [
+   "blood physiology",
+   "homeostasis"
+  ],
+  "topic_path": "Physiology > Blood Physiology",
+  "source_file": "Essentials-of-Medical-Physiology.pdf",
+  "source_root": "Downloads",
+  "split_part": null,
+  "ocr_confidence": null,
+  "low_confidence_pages": 0,
+  "verified_transcription": false
+ },
+ {
   "path": "physiology/blood-physiology/HEMATOPOIESIS AND RED BLOOD CELLS.md",
   "file": "HEMATOPOIESIS AND RED BLOOD CELLS.md",
   "title": "HEMATOPOIESIS",
@@ -13769,6 +13785,31 @@
   "verified_transcription": false
  },
  {
+  "path": "physiology/cardiovascular-system/Essentials of Medical Physiology - Section 8 Cardiovascular System.md",
+  "file": "Essentials of Medical Physiology - Section 8 Cardiovascular System.md",
+  "title": "Essentials of Medical Physiology \u2014 Section 8: Cardiovascular System",
+  "course": "Physiology",
+  "area": "Physiology",
+  "region": "Cardiovascular System",
+  "level": null,
+  "semester": null,
+  "course_code": null,
+  "pages": 153,
+  "text_pages": 152,
+  "ocr_pages": 1,
+  "tokens_est": 99755,
+  "topics": [
+   "cardiovascular"
+  ],
+  "topic_path": "Physiology > Cardiovascular System",
+  "source_file": "Essentials-of-Medical-Physiology.pdf",
+  "source_root": "Downloads",
+  "split_part": null,
+  "ocr_confidence": null,
+  "low_confidence_pages": 0,
+  "verified_transcription": false
+ },
+ {
   "path": "physiology/cardiovascular-system/PHS 205 (MBBS) - CVS.md",
   "file": "PHS 205 (MBBS) - CVS.md",
   "title": "PHS 205 (MBBS) The Cardiovascular System Lecturers:",
@@ -13813,6 +13854,57 @@
   "topic_path": "Physiology > Cardiovascular System",
   "source_file": "physiology/CARDIOVASCULAR SYSTEM/PHS 212 and 216.pptx",
   "source_root": "PHS-and-BCH",
+  "split_part": null,
+  "ocr_confidence": null,
+  "low_confidence_pages": 0,
+  "verified_transcription": false
+ },
+ {
+  "path": "physiology/endocrine-system/Essentials of Medical Physiology - Section 6 Endocrinology.md",
+  "file": "Essentials of Medical Physiology - Section 6 Endocrinology.md",
+  "title": "Essentials of Medical Physiology \u2014 Section 6: Endocrinology",
+  "course": "Physiology",
+  "area": "Physiology",
+  "region": "Endocrine System",
+  "level": null,
+  "semester": null,
+  "course_code": null,
+  "pages": 91,
+  "text_pages": 89,
+  "ocr_pages": 2,
+  "tokens_est": 63521,
+  "topics": [
+   "endocrine"
+  ],
+  "topic_path": "Physiology > Endocrine System",
+  "source_file": "Essentials-of-Medical-Physiology.pdf",
+  "source_root": "Downloads",
+  "split_part": null,
+  "ocr_confidence": null,
+  "low_confidence_pages": 0,
+  "verified_transcription": false
+ },
+ {
+  "path": "physiology/gastrointestinal-system/Essentials of Medical Physiology - Section 4 Digestive System.md",
+  "file": "Essentials of Medical Physiology - Section 4 Digestive System.md",
+  "title": "Essentials of Medical Physiology \u2014 Section 4: Digestive System",
+  "course": "Physiology",
+  "area": "Physiology",
+  "region": "Gastrointestinal System",
+  "level": null,
+  "semester": null,
+  "course_code": null,
+  "pages": 85,
+  "text_pages": 83,
+  "ocr_pages": 2,
+  "tokens_est": 53874,
+  "topics": [
+   "digestive",
+   "gastrointestinal physiology"
+  ],
+  "topic_path": "Physiology > Gastrointestinal System",
+  "source_file": "Essentials-of-Medical-Physiology.pdf",
+  "source_root": "Downloads",
   "split_part": null,
   "ocr_confidence": null,
   "low_confidence_pages": 0,
@@ -13864,6 +13956,31 @@
   "topic_path": "Physiology > Intro To Physiology",
   "source_file": "physiology/INTRO TO PHYSIOLOGY/CARDIAC MUSCLE.pptx",
   "source_root": "PHS-and-BCH",
+  "split_part": null,
+  "ocr_confidence": null,
+  "low_confidence_pages": 0,
+  "verified_transcription": false
+ },
+ {
+  "path": "physiology/intro-to-physiology/Essentials of Medical Physiology - Section 1 General Physiology.md",
+  "file": "Essentials of Medical Physiology - Section 1 General Physiology.md",
+  "title": "Essentials of Medical Physiology \u2014 Section 1: General Physiology",
+  "course": "Physiology",
+  "area": "Physiology",
+  "region": "Intro To Physiology",
+  "level": null,
+  "semester": null,
+  "course_code": null,
+  "pages": 51,
+  "text_pages": 50,
+  "ocr_pages": 1,
+  "tokens_est": 36949,
+  "topics": [
+   "general"
+  ],
+  "topic_path": "Physiology > Intro To Physiology",
+  "source_file": "Essentials-of-Medical-Physiology.pdf",
+  "source_root": "Downloads",
   "split_part": null,
   "ocr_confidence": null,
   "low_confidence_pages": 0,
@@ -14124,6 +14241,57 @@
   "verified_transcription": false
  },
  {
+  "path": "physiology/muscle-physiology/Essentials of Medical Physiology - Section 3 Muscle Physiology.md",
+  "file": "Essentials of Medical Physiology - Section 3 Muscle Physiology.md",
+  "title": "Essentials of Medical Physiology \u2014 Section 3: Muscle Physiology",
+  "course": "Physiology",
+  "area": "Physiology",
+  "region": "Muscle Physiology",
+  "level": null,
+  "semester": null,
+  "course_code": null,
+  "pages": 52,
+  "text_pages": 51,
+  "ocr_pages": 1,
+  "tokens_est": 32560,
+  "topics": [
+   "muscle physiology",
+   "musculoskeletal"
+  ],
+  "topic_path": "Physiology > Muscle Physiology",
+  "source_file": "Essentials-of-Medical-Physiology.pdf",
+  "source_root": "Downloads",
+  "split_part": null,
+  "ocr_confidence": null,
+  "low_confidence_pages": 0,
+  "verified_transcription": false
+ },
+ {
+  "path": "physiology/neuro-physiology/Essentials of Medical Physiology - Section 10 Nervous System.md",
+  "file": "Essentials of Medical Physiology - Section 10 Nervous System.md",
+  "title": "Essentials of Medical Physiology \u2014 Section 10: Nervous System",
+  "course": "Physiology",
+  "area": "Physiology",
+  "region": "Neuro Physiology",
+  "level": null,
+  "semester": null,
+  "course_code": null,
+  "pages": 207,
+  "text_pages": 207,
+  "ocr_pages": 0,
+  "tokens_est": 133015,
+  "topics": [
+   "neuroanatomy"
+  ],
+  "topic_path": "Physiology > Neuro Physiology",
+  "source_file": "Essentials-of-Medical-Physiology.pdf",
+  "source_root": "Downloads",
+  "split_part": null,
+  "ocr_confidence": null,
+  "low_confidence_pages": 0,
+  "verified_transcription": false
+ },
+ {
   "path": "physiology/neuro-physiology/HYPOTHALAMUS_075537.md",
   "file": "HYPOTHALAMUS_075537.md",
   "title": "HYPOTHALAMUS",
@@ -14352,6 +14520,33 @@
   "verified_transcription": false
  },
  {
+  "path": "physiology/renal-physiology/Essentials of Medical Physiology - Section 5 Renal Physiology and Skin.md",
+  "file": "Essentials of Medical Physiology - Section 5 Renal Physiology and Skin.md",
+  "title": "Essentials of Medical Physiology - Section 5 Renal Physiology and Skin",
+  "course": "Physiology",
+  "area": "Physiology",
+  "region": "Renal Physiology",
+  "level": null,
+  "semester": null,
+  "course_code": null,
+  "pages": 63,
+  "text_pages": 63,
+  "ocr_pages": 0,
+  "tokens_est": 39468,
+  "topics": [
+   "integumentary",
+   "renal physiology",
+   "renal/urinary"
+  ],
+  "topic_path": "Physiology > Renal Physiology",
+  "source_file": "Essentials-of-Medical-Physiology.pdf",
+  "source_root": "Downloads",
+  "split_part": null,
+  "ocr_confidence": null,
+  "low_confidence_pages": 0,
+  "verified_transcription": false
+ },
+ {
   "path": "physiology/renal-physiology/RENAL PHYSIOLOGY_084631.md",
   "file": "RENAL PHYSIOLOGY_084631.md",
   "title": "RENAL PHYSIOLOGY",
@@ -14372,6 +14567,57 @@
   "topic_path": "Physiology > Renal Physiology",
   "source_file": "physiology/RENAL PHYSIOLOGY/RENAL PHYSIOLOGY_084631.pptx",
   "source_root": "PHS-and-BCH",
+  "split_part": null,
+  "ocr_confidence": null,
+  "low_confidence_pages": 0,
+  "verified_transcription": false
+ },
+ {
+  "path": "physiology/reproductive-system/Essentials of Medical Physiology - Section 7 Reproductive System.md",
+  "file": "Essentials of Medical Physiology - Section 7 Reproductive System.md",
+  "title": "Essentials of Medical Physiology \u2014 Section 7: Reproductive System",
+  "course": "Physiology",
+  "area": "Physiology",
+  "region": "Reproductive System",
+  "level": null,
+  "semester": null,
+  "course_code": null,
+  "pages": 64,
+  "text_pages": 64,
+  "ocr_pages": 0,
+  "tokens_est": 42733,
+  "topics": [
+   "reproductive"
+  ],
+  "topic_path": "Physiology > Reproductive System",
+  "source_file": "Essentials-of-Medical-Physiology.pdf",
+  "source_root": "Downloads",
+  "split_part": null,
+  "ocr_confidence": null,
+  "low_confidence_pages": 0,
+  "verified_transcription": false
+ },
+ {
+  "path": "physiology/respiratory-physiology/Essentials of Medical Physiology - Section 9 Respiratory System and Environmental Physiology.md",
+  "file": "Essentials of Medical Physiology - Section 9 Respiratory System and Environmental Physiology.md",
+  "title": "Essentials of Medical Physiology - Section 9 Respiratory System and Environmental Physiology",
+  "course": "Physiology",
+  "area": "Physiology",
+  "region": "Respiratory Physiology",
+  "level": null,
+  "semester": null,
+  "course_code": null,
+  "pages": 80,
+  "text_pages": 80,
+  "ocr_pages": 0,
+  "tokens_est": 52385,
+  "topics": [
+   "respiratory",
+   "respiratory physiology"
+  ],
+  "topic_path": "Physiology > Respiratory Physiology",
+  "source_file": "Essentials-of-Medical-Physiology.pdf",
+  "source_root": "Downloads",
   "split_part": null,
   "ocr_confidence": null,
   "low_confidence_pages": 0,
@@ -14580,6 +14826,31 @@
   "topic_path": "Physiology > Respiratory Physiology",
   "source_file": "physiology/RESPIRATORY PHYSIOLOGY/Ventilation - Perfussion Ratio.pptx",
   "source_root": "PHS-and-BCH",
+  "split_part": null,
+  "ocr_confidence": null,
+  "low_confidence_pages": 0,
+  "verified_transcription": false
+ },
+ {
+  "path": "physiology/special-senses/Essentials of Medical Physiology - Section 11 Special Senses.md",
+  "file": "Essentials of Medical Physiology - Section 11 Special Senses.md",
+  "title": "Essentials of Medical Physiology \u2014 Section 11: Special Senses",
+  "course": "Physiology",
+  "area": "Physiology",
+  "region": "Special Senses",
+  "level": null,
+  "semester": null,
+  "course_code": null,
+  "pages": 131,
+  "text_pages": 128,
+  "ocr_pages": 3,
+  "tokens_est": 91080,
+  "topics": [
+   "general"
+  ],
+  "topic_path": "Physiology > Special Senses",
+  "source_file": "Essentials-of-Medical-Physiology.pdf",
+  "source_root": "Downloads",
   "split_part": null,
   "ocr_confidence": null,
   "low_confidence_pages": 0,

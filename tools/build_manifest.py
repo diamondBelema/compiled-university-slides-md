@@ -12,6 +12,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ANAT_SRC = os.path.expanduser('~/Documents/anatomy-needom-pdfs')
 PHS_SRC = os.path.expanduser('~/Documents/PHS-and-BCH')
 SLIDES_SRC = os.path.expanduser('~/Documents/Slidraa/100 Level')
+DL_SRC = os.path.expanduser('~/Documents/Downloads')
 SCORES = os.path.join(ROOT, '.ocr-scores.jsonl')
 
 SKIP = {'all-notes.md', 'readme.md', 'manifest.md', 'notice.md', 'handwritten.md'}
@@ -235,6 +236,9 @@ for path in sorted(glob.glob(os.path.join(ROOT, '**', '*.md'), recursive=True)):
     else:
         src = phs_idx.get(norm_key(name))
         source_root = 'PHS-and-BCH' if src else None
+        if not src and 'essentials of medical physiology' in name.lower():
+            src = os.path.join(DL_SRC, 'Essentials-of-Medical-Physiology.pdf')
+            source_root = 'Downloads'
 
     if course == 'Anatomy':
         area, region, level, semester = classify_anatomy(src) if src and src.startswith(ANAT_SRC) else (None, None, None, None)
@@ -296,7 +300,7 @@ for path in sorted(glob.glob(os.path.join(ROOT, '**', '*.md'), recursive=True)):
         'tokens_est': round(chars / 4),
         'topics': topics(title, area if course == 'Anatomy' else None, region, course),
         'topic_path': topic_path,
-        'source_file': (os.path.relpath(src, {'anatomy-needom-pdfs': ANAT_SRC, 'Slidraa/100 Level': SLIDES_SRC}.get(source_root, PHS_SRC)) if src
+        'source_file': (os.path.relpath(src, {'anatomy-needom-pdfs': ANAT_SRC, 'Slidraa/100 Level': SLIDES_SRC, 'Downloads': DL_SRC}.get(source_root, PHS_SRC)) if src
                         else ('Anatomy lecturer note.pdf' if 'surface anatomy of the neck' in name.lower()
                               else 'Biochemistry_Notes_Batch3.docx' if 'nitrogen metabolism' in name.lower()
                               else 'Kidney and ureter note.pdf' if 'kidney' in name.lower()

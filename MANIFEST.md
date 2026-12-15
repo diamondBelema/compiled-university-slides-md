@@ -1,6 +1,6 @@
 # Manifest
 
-572 lecture documents across 7 courses: text-only, page-aligned to the sources.
+583 lecture documents across 7 courses: text-only, page-aligned to the sources.
 
 ## How an agent should use this
 
@@ -42,8 +42,8 @@
 | Community Medicine | 19 | 677 | 81,723 |
 | Exam Questions | 43 | 321 | 95,616 |
 | Misc | 2 | 67 | 5,896 |
-| Physiology | 65 | 2,186 | 288,542 |
-| **All** | **572** | **17,414** | **2,021,602** |
+| Physiology | 76 | 3,275 | 1,006,075 |
+| **All** | **583** | **18,503** | **2,739,135** |
 
 ## 100 Level (261 files)
 
@@ -155,8 +155,8 @@
 | `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL15 Respiratory System.md` |  | Second Semester | 100 | 2 | 21 | 1,401 | — | respiratory, respiratory physiology |
 | `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL16 Circulatory System.md` |  | Second Semester | 100 | 2 | 29 | 1,504 | — | general |
 | `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL2 Ani Diver 1.md` |  | Second Semester | 100 | 2 | 26 | 1,998 | — | general |
-| `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL3 Diversity In Plants 1.md` |  | Second Semester | 100 | 2 | 36 | 2,390 | — | general ⧉ `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 6 Thallophytes (1).md` |
-| `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL9 Chordate Fish Amphibians.md` |  | Second Semester | 100 | 2 | 21 | 1,808 | — | general ⧉ `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL10 Chordate Fish Amphibians.md` |
+| `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL3 Diversity In Plants 1.md` |  | Second Semester | 100 | 2 | 36 | 2,390 | — | general |
+| `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL9 Chordate Fish Amphibians.md` |  | Second Semester | 100 | 2 | 21 | 1,808 | — | general |
 | `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/Bryophytes.md` |  | Second Semester | 100 | 2 | 24 | 1,617 | — | general ⧉ `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 7 Bryophytes.md` |
 | `100-level/2-second-semester/CHM 102 - General Chemistry II/Lecture Slides/CHEM 102 MADE EASY.md` |  | Second Semester | 100 | 2 | 5 | 854 | — | general |
 | `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/Chisegum Owhoeli MTH 102 Slides.md` |  | Second Semester | 100 | 2 | 21 | 1,400 | — | general |
@@ -177,7 +177,7 @@
 | `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0113.md` |  | Second Semester | 100 | 2 | 1 | 87 | — | general |
 | `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0114.md` |  | Second Semester | 100 | 2 | 1 | 74 | — | general ⧉ `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0015.md` |
 | `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0115.md` |  | Second Semester | 100 | 2 | 1 | 102 | — | general ⧉ `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0096.md` |
-| `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0116.md` |  | Second Semester | 100 | 2 | 1 | 87 | — | general ⧉ `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0025.md` |
+| `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0116.md` |  | Second Semester | 100 | 2 | 1 | 87 | — | general |
 | `100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/IMG 20200602 WA0354.md` |  | Second Semester | 100 | 2 | 1 | 334 | — | general ⧉ `100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/IMG 4470.md` |
 | `100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/IMG 20200602 WA0355.md` |  | Second Semester | 100 | 2 | 1 | 260 | — | general |
 | `100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/IMG 20200602 WA0356.md` |  | Second Semester | 100 | 2 | 1 | 294 | — | general ⧉ `100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/IMG 4469.md` |
@@ -261,7 +261,7 @@
 | `100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0154.md` |  | Second Semester | 100 | 2 | 1 | 57 | human | general |
 | `100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0155.md` |  | Second Semester | 100 | 2 | 1 | 62 | — | general |
 | `100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0156.md` |  | Second Semester | 100 | 2 | 1 | 50 | human | general |
-| `100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0158.md` |  | Second Semester | 100 | 2 | 1 | 42 | human | general ⧉ `100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0156.md` |
+| `100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0158.md` |  | Second Semester | 100 | 2 | 1 | 42 | human | general |
 | `100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0159.md` |  | Second Semester | 100 | 2 | 1 | 75 | — | general |
 | `100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0162.md` |  | Second Semester | 100 | 2 | 1 | 76 | human | general |
 | `100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0163.md` |  | Second Semester | 100 | 2 | 1 | 74 | human | general |
@@ -539,7 +539,7 @@
 | `exam-questions/mb-300/1000306953.md` |  | MB past papers (300L) | 300 |  | 1 | 418 | — | past questions |
 | `exam-questions/mb-300/1000307095.md` |  | MB past papers (300L) | 300 |  | 1 | 248 | — | past questions |
 | `exam-questions/mb-300/1000307307.md` |  | MB past papers (300L) | 300 |  | 1 | 268 | — | past questions |
-| `exam-questions/mb-300/1000307799.md` |  | MB past papers (300L) | 300 |  | 1 | 378 | — | past questions ⧉ `exam-questions/mb-300/1000307820.md` |
+| `exam-questions/mb-300/1000307799.md` |  | MB past papers (300L) | 300 |  | 1 | 378 | — | past questions |
 | `exam-questions/mb-300/1000307802.md` |  | MB past papers (300L) | 300 |  | 1 | 504 | — | past questions ⧉ `exam-questions/mb-300/1000307823.md` |
 | `exam-questions/mb-300/1000307805.md` |  | MB past papers (300L) | 300 |  | 1 | 404 | — | past questions ⧉ `exam-questions/mb-300/1000307820.md` |
 | `exam-questions/mb-300/1000307808.md` |  | MB past papers (300L) | 300 |  | 1 | 645 | — | past questions |
@@ -582,7 +582,7 @@
 | `misc/300-level/DISORDERS.md` |  | 300 Level | 300 |  | 4 | 211 | — | general |
 | `misc/300-level/INTRODUCTION TO MLS 212 NEW.md` |  | 300 Level | 300 |  | 63 | 5,685 | — | general |
 
-## Physiology (65 files)
+## Physiology (76 files)
 
 | Path | Area | Region / Topic | Level | Sem | Pages | ~Tokens | OCR conf | Topics |
 |---|---|---|---:|---:|---:|---:|---:|---|
@@ -615,14 +615,19 @@
 | `physiology/300-level/endocrinology/THE THYROID GLAND.md` |  | 300 Level | 300 |  | 18 | 2,056 | — | endocrine, reproductive |
 | `physiology/300-level/git-physiology/GIT GROUP 13.md` |  | 300 Level | 300 |  | 53 | 6,900 | — | general |
 | `physiology/blood-physiology/AIDS Note.md` |  | Blood Physiology | 200 |  | 36 | 4,037 | — | blood physiology |
+| `physiology/blood-physiology/Essentials of Medical Physiology - Section 2 Blood and Body Fluids.md` |  | Blood Physiology |  |  | 112 | 72,193 | — | blood physiology, homeostasis |
 | `physiology/blood-physiology/HEMATOPOIESIS AND RED BLOOD CELLS.md` |  | Blood Physiology | 200 |  | 34 | 7,625 | — | blood physiology |
 | `physiology/blood-physiology/HEMOGLOBIN.md` |  | Blood Physiology | 200 |  | 7 | 964 | — | amino acids & proteins, blood physiology |
 | `physiology/blood-physiology/Lecture note on Platelets.md` |  | Blood Physiology | 200 |  | 128 | 9,009 | — | blood physiology |
 | `physiology/blood-physiology/reticuloendothelialsystem.md` |  | Blood Physiology | 200 |  | 34 | 1,728 | — | blood physiology |
+| `physiology/cardiovascular-system/Essentials of Medical Physiology - Section 8 Cardiovascular System.md` |  | Cardiovascular System |  |  | 153 | 99,755 | — | cardiovascular |
 | `physiology/cardiovascular-system/PHS 205 (MBBS) - CVS.md` |  | Cardiovascular System | 200 |  | 69 | 9,313 | — | cardiovascular |
 | `physiology/cardiovascular-system/PHS 212 and 216.md` |  | Cardiovascular System | 200 |  | 34 | 4,079 | — | cardiovascular |
+| `physiology/endocrine-system/Essentials of Medical Physiology - Section 6 Endocrinology.md` |  | Endocrine System |  |  | 91 | 63,521 | — | endocrine |
+| `physiology/gastrointestinal-system/Essentials of Medical Physiology - Section 4 Digestive System.md` |  | Gastrointestinal System |  |  | 85 | 53,874 | — | digestive, gastrointestinal physiology |
 | `physiology/intro-to-physiology/AUTONOMIC DYSFUNCTION.md` |  | Intro To Physiology | 200 |  | 12 | 1,708 | — | neuroanatomy |
 | `physiology/intro-to-physiology/CARDIAC MUSCLE.md` |  | Intro To Physiology | 200 |  | 23 | 3,492 | — | cardiovascular, musculoskeletal |
+| `physiology/intro-to-physiology/Essentials of Medical Physiology - Section 1 General Physiology.md` |  | Intro To Physiology |  |  | 51 | 36,949 | — | general |
 | `physiology/intro-to-physiology/HOMEOSTASIS.md` |  | Intro To Physiology | 200 |  | 11 | 1,990 | — | homeostasis |
 | `physiology/intro-to-physiology/Mechanism of Skeletal.md` |  | Intro To Physiology | 200 |  | 34 | 5,960 | — | muscle physiology, musculoskeletal |
 | `physiology/intro-to-physiology/NEURON.md` |  | Intro To Physiology | 200 |  | 32 | 6,066 | — | neuroanatomy |
@@ -633,7 +638,9 @@
 | `physiology/intro-to-physiology/Synaptic Transmission.md` |  | Intro To Physiology | 200 |  | 26 | 4,255 | — | neuroanatomy, neurophysiology |
 | `physiology/intro-to-physiology/The Cell and its function 2.md` |  | Intro To Physiology | 200 |  | 56 | 8,337 | — | general |
 | `physiology/intro-to-physiology/TRANSPORT OF SUBSTANCE THROUGH THE CELL MEMBRANE [Autosaved].md` |  | Intro To Physiology | 200 |  | 52 | 8,976 | — | general |
+| `physiology/muscle-physiology/Essentials of Medical Physiology - Section 3 Muscle Physiology.md` |  | Muscle Physiology |  |  | 52 | 32,560 | — | muscle physiology, musculoskeletal |
 | `physiology/neuro-physiology/NEUROPHYSIOLOGY.md` |  | Neuro Physiology | 200 |  | 22 | 3,902 | — | neuroanatomy |
+| `physiology/neuro-physiology/Essentials of Medical Physiology - Section 10 Nervous System.md` |  | Neuro Physiology |  |  | 207 | 133,015 | — | neuroanatomy |
 | `physiology/neuro-physiology/HYPOTHALAMUS_075537.md` |  | Neuro Physiology | 200 |  | 14 | 3,399 | — | endocrine, neuroanatomy |
 | `physiology/neuro-physiology/INTRODUCTION to neurophysiology.md` |  | Neuro Physiology | 200 |  | 21 | 2,552 | — | neuroanatomy, neurophysiology |
 | `physiology/neuro-physiology/Sensory System and Physiology of Receptors_075618.md` |  | Neuro Physiology | 200 |  | 23 | 4,277 | — | neuroanatomy |
@@ -641,9 +648,12 @@
 | `physiology/neuro-physiology/REFELEX ACTIVITY_075612.md` |  | Neuro Physiology | 200 |  | 17 | 3,599 | — | neuroanatomy |
 | `physiology/neuro-physiology/sensory system_075645.md` |  | Neuro Physiology | 200 |  | 40 | 6,688 | — | neuroanatomy |
 | `physiology/neuro-physiology/VESTIBULAR APPARATUS_075822.md` |  | Neuro Physiology | 200 |  | 25 | 6,267 | — | neuroanatomy |
+| `physiology/renal-physiology/Essentials of Medical Physiology - Section 5 Renal Physiology and Skin.md` |  | Renal Physiology |  |  | 63 | 39,468 | — | integumentary, renal physiology, renal/urinary |
 | `physiology/renal-physiology/BODY FLUID_084128.md` |  | Renal Physiology | 200 |  | 17 | 3,001 | — | renal physiology, renal/urinary |
 | `physiology/renal-physiology/RENAL PHYSIOLOGY_084631.md` |  | Renal Physiology | 200 |  | 64 | 11,687 | — | renal physiology, renal/urinary |
+| `physiology/reproductive-system/Essentials of Medical Physiology - Section 7 Reproductive System.md` |  | Reproductive System |  |  | 64 | 42,733 | — | reproductive |
 | `physiology/respiratory-physiology/Resp IV (Pics)_072357.md` |  | Respiratory Physiology | 200 |  | 9 | 716 | — | respiratory, respiratory physiology |
+| `physiology/respiratory-physiology/Essentials of Medical Physiology - Section 9 Respiratory System and Environmental Physiology.md` |  | Respiratory Physiology |  |  | 80 | 52,385 | — | respiratory, respiratory physiology |
 | `physiology/respiratory-physiology/RESP III (Gas Ex).md` |  | Respiratory Physiology | 200 |  | 10 | 854 | — | respiratory, respiratory physiology |
 | `physiology/respiratory-physiology/RESP Vb (Control; MBBS.)_070021.md` |  | Respiratory Physiology | 200 |  | 30 | 2,562 | — | respiratory, respiratory physiology |
 | `physiology/respiratory-physiology/RESP VI (Appl Physiol)_070036.md` |  | Respiratory Physiology | 200 |  | 8 | 695 | — | respiratory, respiratory physiology |
@@ -651,81 +661,74 @@
 | `physiology/respiratory-physiology/RESP VIb (EXERCISE AND RESPIRATION)_070043.md` |  | Respiratory Physiology | 200 |  | 8 | 517 | — | respiratory, respiratory physiology |
 | `physiology/respiratory-physiology/RESP IV (Transp)_072425.md` |  | Respiratory Physiology | 200 |  | 24 | 2,092 | — | respiratory, respiratory physiology |
 | `physiology/respiratory-physiology/Ventilation - Perfussion Ratio.md` |  | Respiratory Physiology | 200 |  | 16 | 1,405 | — | respiratory, respiratory physiology |
+| `physiology/special-senses/Essentials of Medical Physiology - Section 11 Special Senses.md` |  | Special Senses |  |  | 131 | 91,080 | — | general |
 
 ## Duplicate groups
 
 Canonical file first (most complete by page count).
 
 - **`100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/1c Cell Str And Fxn 1.md`**
-  - `100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/BL 3c Cell Str And Fxn 1.md` (52% vocabulary overlap)
+  - `100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/BL 3c Cell Str And Fxn 1.md` (50% vocabulary overlap)
 - **`100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides.10pptx..md`**
-  - `100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides 7.md` (54% vocabulary overlap)
+  - `100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides 7.md` (49% vocabulary overlap)
 - **`100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 6 Thallophytes (1).md`**
-  - `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 4 Thallophytes (1).md` (59% vocabulary overlap)
-  - `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 6 Thallophytes (1) 1749228695960.md` (59% vocabulary overlap)
-  - `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL3 Diversity In Plants 1.md` (59% vocabulary overlap)
+  - `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 4 Thallophytes (1).md` (55% vocabulary overlap)
+  - `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 6 Thallophytes (1) 1749228695960.md` (55% vocabulary overlap)
 - **`100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 7 Bryophytes.md`**
-  - `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/Bryophytes.md` (52% vocabulary overlap)
+  - `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/Bryophytes.md` (49% vocabulary overlap)
 - **`100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 9 Spermetophyte.md`**
-  - `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 9 Spermetophyte 2.md` (57% vocabulary overlap)
-- **`100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL10 Chordate Fish Amphibians.md`**
-  - `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL9 Chordate Fish Amphibians.md` (46% vocabulary overlap)
+  - `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 9 Spermetophyte 2.md` (56% vocabulary overlap)
 - **`100-level/2-second-semester/GST 112 - Nigerian People and Culture/Lecture Slides/NPC 101 (25 26) Study Guide Updated.md`**
-  - `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Lecture Slides/NPC 26 STUDY NOTE.md` (60% vocabulary overlap)
+  - `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Lecture Slides/NPC 26 STUDY NOTE.md` (59% vocabulary overlap)
 - **`100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0096.md`**
-  - `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0115.md` (80% vocabulary overlap)
-  - `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0020.md` (80% vocabulary overlap)
-  - `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0023.md` (72% vocabulary overlap)
+  - `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0115.md` (77% vocabulary overlap)
+  - `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0020.md` (77% vocabulary overlap)
+  - `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0023.md` (69% vocabulary overlap)
 - **`100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0096.md`**
-  - `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0023.md` (72% vocabulary overlap)
+  - `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0023.md` (69% vocabulary overlap)
 - **`100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0098.md`**
-  - `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0019.md` (93% vocabulary overlap)
+  - `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0019.md` (87% vocabulary overlap)
 - **`100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0111.md`**
-  - `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0024.md` (83% vocabulary overlap)
+  - `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0024.md` (78% vocabulary overlap)
 - **`100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0112.md`**
-  - `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0026.md` (74% vocabulary overlap)
+  - `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0026.md` (70% vocabulary overlap)
 - **`100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0113.md`**
   - `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0021.md` (83% vocabulary overlap)
 - **`100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0015.md`**
-  - `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0114.md` (69% vocabulary overlap)
+  - `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0114.md` (66% vocabulary overlap)
 - **`100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0022.md`**
   - `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0109.md` (67% vocabulary overlap)
-- **`100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0025.md`**
-  - `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0116.md` (48% vocabulary overlap)
 - **`100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0028.md`**
-  - `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0098.md` (93% vocabulary overlap)
-  - `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0110.md` (93% vocabulary overlap)
-  - `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0019.md` (93% vocabulary overlap)
+  - `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0098.md` (87% vocabulary overlap)
+  - `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0110.md` (87% vocabulary overlap)
+  - `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0019.md` (87% vocabulary overlap)
 - **`100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/Npc 2.md`**
-  - `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/Npc Past Question.md` (63% vocabulary overlap)
+  - `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/Npc Past Question.md` (62% vocabulary overlap)
 - **`100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/2nd Test-IMG 20211109 WA0083.md`**
   - `100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/2nd Test-IMG 20211109 WA0072 (1).md` (45% vocabulary overlap)
 - **`100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/MEDICAL SOCIOLOGY 2020 E LEARNING.md`**
-  - `100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/MEDICAL SOCIOLOGY 2021 YEAR 2.md` (72% vocabulary overlap)
-  - `100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/MEDICAL SOCIOLOGY 2025-26.md` (72% vocabulary overlap)
+  - `100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/MEDICAL SOCIOLOGY 2021 YEAR 2.md` (70% vocabulary overlap)
+  - `100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/MEDICAL SOCIOLOGY 2025-26.md` (70% vocabulary overlap)
 - **`100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/IMG 4469.md`**
-  - `100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/IMG 20200602 WA0356.md` (61% vocabulary overlap)
+  - `100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/IMG 20200602 WA0356.md` (59% vocabulary overlap)
 - **`100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/IMG 4470.md`**
-  - `100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/IMG 20200602 WA0354.md` (58% vocabulary overlap)
+  - `100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/IMG 20200602 WA0354.md` (53% vocabulary overlap)
 - **`100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides 1.md`**
-  - `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides 1 (1).md` (54% vocabulary overlap)
-  - `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.md` (54% vocabulary overlap)
+  - `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides 1 (1).md` (51% vocabulary overlap)
+  - `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.md` (51% vocabulary overlap)
 - **`100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.2pptx 1.md`**
-  - `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.2pptx (2).md` (48% vocabulary overlap)
+  - `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.2pptx (2).md` (45% vocabulary overlap)
 - **`100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.3pptx Comprehensive.md`**
-  - `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.3pptx (1).md` (54% vocabulary overlap)
+  - `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.3pptx (1).md` (50% vocabulary overlap)
 - **`100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.9 APPLICATIONS.md`**
-  - `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides. INT APPLICATIONS.md` (51% vocabulary overlap)
-- **`100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0156.md`**
-  - `100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0158.md` (50% vocabulary overlap)
+  - `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides. INT APPLICATIONS.md` (47% vocabulary overlap)
 - **`anatomy/Urinary System.md`**
-  - `anatomy/URINARY SYSTEM '25.md` (55% vocabulary overlap)
+  - `anatomy/URINARY SYSTEM '25.md` (50% vocabulary overlap)
 - **`exam-questions/mb-300/1000307820.md`**
-  - `exam-questions/mb-300/1000307799.md` (47% vocabulary overlap)
-  - `exam-questions/mb-300/1000307805.md` (47% vocabulary overlap)
-  - `exam-questions/mb-300/IMG-20251123-WA0007.md` (47% vocabulary overlap)
+  - `exam-questions/mb-300/1000307805.md` (45% vocabulary overlap)
+  - `exam-questions/mb-300/IMG-20251123-WA0007.md` (45% vocabulary overlap)
 - **`exam-questions/mb-300/1000307823.md`**
-  - `exam-questions/mb-300/1000307802.md` (52% vocabulary overlap)
+  - `exam-questions/mb-300/1000307802.md` (48% vocabulary overlap)
 
 ## OCR quality
 
