@@ -47,13 +47,18 @@ Sources in `~/Downloads/course-outlines/`:
   BSc 200/300/400 + MBBS 200/300 with lecturers + content bullets)
 
 Ideas:
-- [ ] Ingest both as corpus docs under `course-outlines/` (attribution
-      headers; CCMAS is CC-BY-SA)
-- [ ] MCP `get_course_outline(course_code)`: official content bullets +
-      corpus coverage (docs/pages found) and gaps
-- [ ] Gap analysis: syllabus topics with no corpus coverage → targeted
-      acquisition list (Slidraa/library requests)
-- [ ] Align `topic_path` taxonomy with official course codes/content
+- [x] Ingest both as corpus docs under `course-outlines/` (attribution
+      headers; CCMAS is CC-BY-SA) — done 2026-12-15
+- [x] MCP `get_course_outline(course_code)`: CCMAS entry (260 courses
+      parsed into `mcp-server/outlines.json`), code-matched coverage,
+      keyword-related fallback, textbook sections for physiology,
+      allocation bullets with zero hits returned as gaps — live
+- [ ] Gap analysis report: syllabus topics with no corpus coverage →
+      targeted acquisition list (Slidraa/library requests) — tool
+      support exists (`gaps` field); full sweep report pending
+- [~] Align `topic_path` taxonomy with official course codes/content —
+      CCMAS levels now override manifest `level` by code; full topic
+      alignment pending
 - [ ] Auto-generated study paths: outline bullet → best corpus pages
 
 ## Project additions
