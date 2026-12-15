@@ -136,7 +136,10 @@ def _ncode(s):
 
 
 CC_BY = {}
-for _k, _v in OUTLINES.get("ccmas", {}).items():
+for _k, _v in OUTLINES.get("ccmas", {}).items():  # pass 1: exact base codes (ANA 201 over ANA 201a)
+    if re.sub(r"[^A-Z0-9]", "", _k.upper()) == _ncode(_k):
+        CC_BY.setdefault(_ncode(_k), (_k, _v))
+for _k, _v in OUTLINES.get("ccmas", {}).items():  # pass 2: suffixed variants
     CC_BY.setdefault(_ncode(_k), (_k, _v))
 AL_BY = {}
 for _k, _v in OUTLINES.get("allocation", {}).items():
@@ -286,7 +289,15 @@ def search_courses(query: str, limit: int = 10) -> list[dict]:
                    if p.lower() in q or p in _ncode(query)), "")
     merged = {}
     for code, v in OUTLINES.get("ccmas", {}).items():
-        merged[_ncode(code)] = {**v, "code": code, "source": "CCMAS"}
+        b = _ncode(code)
+        exact = re.sub(r"[^A-Z0-9]", "", code.upper()) == b
+        if b not in merged:
+            merged[b] = {**v, "code": code, "source": "CCMAS", "variants": [code]}
+        else:
+            merged[b]["variants"].append(code)
+            if exact and re.sub(r"[^A-Z0-9]", "", merged[b]["code"].upper()) != b:
+                keep = merged[b]["variants"]
+                merged[b] = {**v, "code": code, "source": "CCMAS", "variants": keep}
     for code, v in OUTLINES.get("allocation", {}).items():
         b = _ncode(code)
         if b in merged:
@@ -330,6 +341,7 @@ def search_courses(query: str, limit: int = 10) -> list[dict]:
             "course_code": v["code"], "title": v["title"],
             "level": v.get("level"), "semester": v.get("semester"),
             "units": v.get("units"), "source": v["source"],
+            "variants": v.get("variants", [v["code"]]),
             "corpus_documents": len(docs),
             "corpus_pages": sum(e["pages"] for e in docs)}))
     scored.sort(key=lambda x: -x[0])
@@ -368,18 +380,39 @@ def get_course_outline(course_code: str) -> dict:
             if hits == 0:
                 gaps.append(bullet)
     related = []
-    if not docs and cc:
-        words = [w for w in re.findall(r"[a-z]{5,}", cc[1]["title"].lower())][:6]
+    keyword_coverage = []
+    if cc:
+        _stop = {"general", "human", "introduction", "practical", "work",
+                 "basic", "system", "systems", "clinical", "medical",
+                 "science", "sciences", "course", "studies", "study"}
+        _seed = []
+        for w in re.findall(r"[a-z]{5,}", cc[1]["title"].lower()):
+            if w not in _stop and w not in _seed:
+                _seed.append(w)
+        if not _seed:
+            for w in re.findall(r"[a-z]{5,}", " ".join(cc[1].get("content", [])[:5]).lower()):
+                if w not in _stop and w not in _seed:
+                    _seed.append(w)
+        words = _seed[:6]
         if words:
             q = " OR ".join(f'"{w}"' for w in words)
             try:
                 rows = db.execute(
-                    "SELECT path, COUNT(*) c FROM pages WHERE pages MATCH ? "
-                    "GROUP BY path ORDER BY c DESC LIMIT 8", (q,)).fetchall()
+                    "SELECT path FROM pages WHERE pages MATCH ? "
+                    "ORDER BY rank LIMIT 40", (q,)).fetchall()
+                seen_paths = []
+                doc_paths = {e["path"] for e in docs}
+                for (pth,) in rows:
+                    if pth in ENTRY and pth not in seen_paths and pth not in doc_paths \
+                            and not pth.startswith("course-outlines/"):
+                        seen_paths.append(pth)
+                    if len(seen_paths) >= 8:
+                        break
                 related = [{"title": ENTRY[p]["title"], "path": p,
                             "pages": ENTRY[p]["pages"],
-                            "topic_path": ENTRY[p].get("topic_path"),
-                            "hits": c} for p, c in rows if p in ENTRY]
+                            "topic_path": ENTRY[p].get("topic_path")}
+                           for p in seen_paths]
+                keyword_coverage = related
             except Exception:
                 related = []
     closest = []
@@ -411,11 +444,16 @@ def get_course_outline(course_code: str) -> dict:
         "corpus_documents": [
             {"title": e["title"], "path": e["path"], "pages": e["pages"],
              "topic_path": e.get("topic_path")} for e in docs],
+        "coverage_documents": (
+            [{"title": e["title"], "path": e["path"], "pages": e["pages"],
+              "topic_path": e.get("topic_path"), "match_type": "course_code"}
+             for e in docs]
+            + [{**d, "match_type": "keyword"} for d in keyword_coverage]),
         "corpus_pages": sum(e["pages"] for e in docs),
         "textbook_sections": [
             {"title": e["title"], "path": e["path"], "pages": e["pages"]} for e in textbook],
         "gaps": gaps,
-        "has_coverage": bool(docs or textbook),
+        "has_coverage": bool(docs or textbook or keyword_coverage),
     }
 
 
