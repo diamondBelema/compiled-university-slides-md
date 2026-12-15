@@ -309,8 +309,10 @@ for path in sorted(glob.glob(os.path.join(ROOT, '**', '*.md'), recursive=True)):
     if course == '100 Level':
         course_code = rel.split(os.sep)[2].split(' - ')[0].replace('-', ' ').upper()
     _rel_fwd = rel.replace(os.sep, '/')
-    if _rel_fwd in OVERRIDES:  # human-reviewed assignments (tools/course_code_overrides.json)
+    _force_none = False
+    if _rel_fwd in OVERRIDES:  # human-reviewed assignments; null = leave unassigned
         course_code = OVERRIDES[_rel_fwd]
+        _force_none = course_code is None
     if course_code:
         _k = re.sub(r'[^A-Z0-9]', '', course_code.upper()).rstrip('ABCDEFGHIJKLMNOPQRSTUVWXYZ')
         if _k in CCMAS_META:
@@ -328,8 +330,8 @@ for path in sorted(glob.glob(os.path.join(ROOT, '**', '*.md'), recursive=True)):
         _bits.append(course_code)
     topic_path = ' > '.join(_bits)
 
-    inferred = _rel_fwd in OVERRIDES
-    if not course_code and course in _TAG_PREFIXES and CCMAS_LIST:
+    inferred = _rel_fwd in OVERRIDES and OVERRIDES[_rel_fwd] is not None
+    if not course_code and not _force_none and course in _TAG_PREFIXES and CCMAS_LIST:
         _doc_words = _tag_words(' '.join(x for x in (title, topic_path, region or '', area or '') if x))
         _scored = []
         for _code, _v in CCMAS_LIST:

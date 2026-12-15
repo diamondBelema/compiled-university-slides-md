@@ -404,7 +404,9 @@ def get_course_outline(course_code: str) -> dict:
                 doc_paths = {e["path"] for e in docs}
                 for (pth,) in rows:
                     if pth in ENTRY and pth not in seen_paths and pth not in doc_paths \
-                            and not pth.startswith("course-outlines/"):
+                            and not pth.startswith("course-outlines/") \
+                            and not (ENTRY[pth].get("course_code")
+                                     and _ncode(ENTRY[pth]["course_code"]) != base):
                         seen_paths.append(pth)
                     if len(seen_paths) >= 8:
                         break
