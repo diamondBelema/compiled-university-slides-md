@@ -17,7 +17,7 @@ formulas as LaTeX `$…$`. Then rebuild the manifest.
 | MTH 101 Slides.9pptx | 46 | 43 | pages 4–10 done (2026-12-15); 11–46 remain |
 | MTH 101 Slides 5 | 75 | 72 | done — OCR-agent return applied (all 75 pages; p40 vision-filled) |
 | MTH 101 Slides 3(1) | 42 | 39 | done — OCR-agent return applied (all 42 pages) |
-| MTH 101 Slides.6 | 42 | 39 | queued |
+| MTH 101 Slides.6 | 42 | 39 | done — OCR-agent return applied (pages 4–42) |
 | MTH 101 Slides 4 | 41 | 38 | done — OCR-agent return applied (pages 4–41; 1–3 front matter as extracted) |
 | MTH 101 Slides.10pptx. | 30 | 27 | queued |
 | MTH 101 Slides 7 | 29 | 26 | queued |
