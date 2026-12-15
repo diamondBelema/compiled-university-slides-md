@@ -4963,7 +4963,7 @@
   "pages": 27,
   "text_pages": 27,
   "ocr_pages": 0,
-  "tokens_est": 428,
+  "tokens_est": 1610,
   "topics": [
    "general"
   ],
@@ -4988,7 +4988,7 @@
   "pages": 34,
   "text_pages": 34,
   "ocr_pages": 0,
-  "tokens_est": 651,
+  "tokens_est": 689,
   "topics": [
    "general"
   ],
@@ -4998,9 +4998,7 @@
   "split_part": null,
   "ocr_confidence": null,
   "low_confidence_pages": 0,
-  "verified_transcription": false,
-  "near_duplicate_of": "100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.9 APPLICATIONS.md",
-  "similarity": 0.47
+  "verified_transcription": false
  },
  {
   "path": "100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.2pptx (2).md",
@@ -5204,7 +5202,9 @@
   "split_part": null,
   "ocr_confidence": null,
   "low_confidence_pages": 0,
-  "verified_transcription": false
+  "verified_transcription": false,
+  "near_duplicate_of": "100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides. INT APPLICATIONS.md",
+  "similarity": 0.46
  },
  {
   "path": "100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.Integration 1ptx.md",
@@ -5219,7 +5219,7 @@
   "pages": 35,
   "text_pages": 35,
   "ocr_pages": 0,
-  "tokens_est": 616,
+  "tokens_est": 1648,
   "topics": [
    "general"
   ],

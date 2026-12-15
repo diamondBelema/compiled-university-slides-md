@@ -27,10 +27,10 @@ formulas as LaTeX `$…$`. Then rebuild the manifest.
 | Deck | Pages | Candidates | Status |
 |---|---:|---:|---|
 | MTH 102 Slides.3pptx (1) | 133 | 110 | queued — duplicate of Comprehensive/PDFpptx twins; fix one canonical only |
-| MTH 102 Slides.Integration 1ptx | 35 | 31 | queued |
+| MTH 102 Slides.Integration 1ptx | 35 | 31 | partial — agent batches 5 done pp21–35; rest queued |
 | MTH 102 Slides.2pptx (2) | 35 | 30 | queued |
 | MTH 102 Slides 1 (1) | 49 | 28 | queued |
-| MTH 102 Slides Integration 2 | 27 | 24 | queued |
+| MTH 102 Slides Integration 2 | 27 | 24 | partial — agent batches 5–6 done pp4–7, 9–27 (p8 missing in return) |
 | Chisegum Owhoeli MTH 102 Slides | 21 | 8 | queued |
 | MTH 102 Slides | 48 | 6 | queued |
 | MTH 102 Slides.Integration | 130 | 4 | queued |

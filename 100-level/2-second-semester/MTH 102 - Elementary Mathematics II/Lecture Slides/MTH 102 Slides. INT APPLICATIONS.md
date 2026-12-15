@@ -34,10 +34,14 @@ Relevant online materials
 
 ## Page 4
 
-y=f(x)
-APPLICATIONS OF INTEGRATION
-(A) Area Under a Curve.
-Consider the figure below:
+**APPLICATIONS OF INTEGRATION**
+
+**(A) Area Under a Curve.** Consider the figure below:
+
+Diagram: curve labelled \(y=f(x)\), axes \(x\) and \(y\), and shaded region under the curve from \(x=a\) to \(x=b\), labelled
+\[
+\int_a^b f(x)\,dx.
+\]
 
 ## Page 5
 

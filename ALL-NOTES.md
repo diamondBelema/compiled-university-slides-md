@@ -54967,21 +54967,60 @@ Relevant online materials
 
 ## Page 4
 
-Example 42: (E) Integration by Parts
+Integrate the following:
+
+(i) \(\displaystyle\int xe^x dx\)
+
+(ii) \(\displaystyle\int x^2e^x dx\)
+
+(iii) \(\displaystyle\int x^2\cos x\,dx\)
+
+(iv) \(\displaystyle\int x^2\sin x\,dx\)
+
+**Solution (i) setup:** For \(\displaystyle\int xe^x dx\), identify \(u=x\) and \(dv=e^x dx\). Use \(\displaystyle\int u\,dv=uv-\int v\,du\).
 
 ## Page 5
 
-Integrate the following:
-Solution:
-u dv
+Since \(u=x\), \(dv=e^x dx\), then \(v=e^x\) and \(du=dx\).
+
+\[
+\int xe^x dx=xe^x-\int e^x dx
+=xe^x-e^x+c
+=e^x(x-1)+c.
+\]
 
 ## Page 6
 
-Now since
+(ii) \(\displaystyle\int x^2e^x dx\); let \(u=x^2\), \(dv=e^x dx\).
+
+\[
+du=2x\,dx,\qquad v=e^x.
+\]
+
+\[
+\int x^2e^x dx=x^2e^x-\int2xe^x dx
+=x^2e^x-2\int xe^x dx
+=x^2e^x-2(xe^x-e^x)+c.
+\]
+
+Therefore,
+\[
+\int x^2e^x dx=x^2e^x-2(xe^x-e^x)+c.
+\]
 
 ## Page 7
 
-.
+(iii) \(\displaystyle\int x^2\cos x\,dx\); let \(u=x^2\), \(dv=\cos x\,dx\).
+
+\[
+du=2x\,dx,\qquad v=\sin x.
+\]
+
+Therefore,
+\[
+\int x^2\cos x\,dx=x^2\sin x-\int2x\sin x\,dx
+=x^2\sin x-2\int x\sin x\,dx.
+\]
 
 ## Page 8
 
@@ -54989,82 +55028,283 @@ Now since
 
 ## Page 9
 
-.
+Now for \(\displaystyle\int x\sin x\,dx\), let \(u=x\), \(dv=\sin x\,dx\). Then \(du=dx\), \(v=-\cos x\).
+
+\[
+\int x\sin x\,dx=-x\cos x-\int(-\cos x)dx
+=-x\cos x+\sin x+c.
+\]
+
+Therefore,
+\[
+\int x^2\cos x\,dx=x^2\sin x-2(-x\cos x+\sin x)+c
+=x^2\sin x+2x\cos x-2\sin x+c.
+\]
 
 ## Page 10
 
-[image-only slide — 1 image(s), no extractable text]
+(iv) \(\displaystyle\int x^2\sin x\,dx\); let \(u=x^2\), \(dv=\sin x\,dx\).
+
+\[
+du=2x\,dx,\qquad v=-\cos x.
+\]
+
+\[
+\int x^2\sin x\,dx=-x^2\cos x-\int(-2x\cos x)dx
+=-x^2\cos x+2\int x\cos x\,dx.
+\]
 
 ## Page 11
 
-[image-only slide — 1 image(s), no extractable text]
+Now for \(\displaystyle\int x\cos x\,dx\), let \(u=x\), \(dv=\cos x\,dx\). Then \(du=dx\), \(v=\sin x\).
+
+\[
+\int x\cos x\,dx=x\sin x-\int\sin x\,dx
+=x\sin x-(-\cos x)+c
+=x\sin x+\cos x+c.
+\]
+
+Therefore,
+\[
+\int x^2\sin x\,dx=-x^2\cos x+2(x\sin x+\cos x)+c
+=-x^2\cos x+2x\sin x+2\cos x+c.
+\]
 
 ## Page 12
 
-Example 43: (F) Powers of Trigonometric
-Functions. Integrate the following:
+**Example 43: (F) Powers of Trigonometric Functions. Integrate the following:**
+
+(i) \(\displaystyle\int\sin^2x\,dx\)
+
+(ii) \(\displaystyle\int\cos^2x\,dx\)
+
+(iii) \(\displaystyle\int\tan^2x\,dx\)
+
+(iv) \(\displaystyle\int\sin^2x\cos x\,dx\)
+
+(v) \(\displaystyle\int\cos^2x\sin x\,dx\)
+
+(vi) \(\displaystyle\int\sin^3x\,dx\)
+
+(vii) \(\displaystyle\int\cos^3x\,dx\)
+
+(viii) \(\displaystyle\int\tan^3x\,dx\)
 
 ## Page 13
 
-Solution:
+Recall \(\cos2x=\cos^2x-\sin^2x\), and \(\cos^2x=1-\sin^2x\). Thus,
+\[
+\cos2x=(1-\sin^2x)-\sin^2x=1-2\sin^2x,
+\]
+so
+\[
+\sin^2x=\frac{1-\cos2x}{2}.
+\]
+
+Therefore,
+\[
+\int\sin^2x\,dx
+=\frac12\int(1-\cos2x)dx
+=\frac12\left(x-\frac{\sin2x}{2}\right)+c
+=\frac x2-\frac{\sin2x}{4}+c.
+\]
 
 ## Page 14
 
-[image-only slide — 1 image(s), no extractable text]
+Verify that \(\displaystyle\cos^2x=\frac{1+\cos2x}{2}\).
+
+\[
+\int\cos^2x\,dx
+=\int\left(\frac{1+\cos2x}{2}\right)dx
+=\frac12\int(1+\cos2x)dx
+\]
+\[
+=\frac12\left(x+\frac{\sin2x}{2}\right)+c
+=\frac x2+\frac{\sin2x}{4}+c.
+\]
 
 ## Page 15
 
-[image-only slide — 1 image(s), no extractable text]
+Recall \(1+\tan^2x=\sec^2x\), so \(\tan^2x=\sec^2x-1\).
+
+\[
+\int\tan^2x\,dx
+=\int(\sec^2x-1)dx
+=\tan x-x+c.
+\]
 
 ## Page 16
 
-[image-only slide — 1 image(s), no extractable text]
+(iv) \(\displaystyle\int\sin^2x\cos x\,dx\). Let \(u=\sin x\), \(du=\cos x\,dx\).
+
+\[
+\int\sin^2x\cos x\,dx=\int u^2du=\frac{u^3}{3}+c.
+\]
+
+Therefore,
+\[
+\int\sin^2x\cos x\,dx=\frac{\sin^3x}{3}+c.
+\]
 
 ## Page 17
 
-.
+(v) \(\displaystyle\int\cos^2x\sin x\,dx\). Let \(u=\cos x\), \(du=-\sin x\,dx\).
+
+\[
+\int\cos^2x\sin x\,dx=-\int u^2du=-\frac{u^3}{3}+c.
+\]
+
+Therefore,
+\[
+\int\cos^2x\sin x\,dx=-\frac{\cos^3x}{3}+c.
+\]
 
 ## Page 18
 
-.
+\[
+\int\sin^3x\,dx=\int\sin^2x\sin x\,dx
+=\int(1-\cos^2x)\sin x\,dx
+\]
+\[
+=\int\sin x\,dx-\int\cos^2x\sin x\,dx
+=-\cos x-\left(-\frac{\cos^3x}{3}+c\right).
+\]
+
+Therefore,
+\[
+\int\sin^3x\,dx=-\cos x+\frac{\cos^3x}{3}+c.
+\]
 
 ## Page 19
 
-[image-only slide — 1 image(s), no extractable text]
+\[
+\int\cos^3x\,dx=\int\cos^2x\cos x\,dx
+=\int(1-\sin^2x)\cos x\,dx
+\]
+\[
+=\int\cos x\,dx-\int\sin^2x\cos x\,dx
+=\sin x-\left(\frac{\sin^3x}{3}+c\right).
+\]
+
+Therefore,
+\[
+\int\cos^3x\,dx=\sin x-\frac{\sin^3x}{3}+c.
+\]
 
 ## Page 20
 
-.
+\[
+\int\tan^3x\,dx=\int\tan^2x\tan x\,dx
+=\int(\sec^2x-1)\tan x\,dx
+\]
+\[
+=\int\sec^2x\tan x\,dx-\int\tan x\,dx
+=\int\tan x\sec^2x\,dx-\int\tan x\,dx.
+\]
 
 ## Page 21
 
-[image-only slide — 1 image(s), no extractable text]
+For \(\displaystyle\int\tan x\sec^2x\,dx\), let \(u=\tan x\), so \(du=\sec^2x\,dx\).
+
+\[
+\int\tan x\sec^2x\,dx=\int u\,du=\frac{u^2}{2}+c=\frac{\tan^2x}{2}+c.
+\]
+
+Hence,
+\[
+\int\tan^3x\,dx=\frac{\tan^2x}{2}-\int\tan x\,dx.
+\]
+The slide gives the final result as
+\[
+\int\tan^3x\,dx=\frac{\tan^2x}{2}+\ln\cos x+c.
+\]
 
 ## Page 22
 
-Example 44: (G) Product of
-Trigonometric Functions of Different
-Angles. Integrate the following:
+**Example 44: (G) Product of Trigonometric Functions of Different Angles. Integrate the following:**
+
+(i) \(\displaystyle\int\cos2x\sin5x\,dx\)
+
+(ii) \(\displaystyle\int\sin4x\cos\left(\frac12x\right)dx\)
 
 ## Page 23
 
-Solution:
+(i) \(\displaystyle\int\cos2x\sin5x\,dx\).
+
+Recall:
+\[
+\sin(A+B)=\sin A\cos B+\cos A\sin B\tag{1}
+\]
+\[
+\sin(A-B)=\sin A\cos B-\cos A\sin B\tag{2}
+\]
+
+Equation (1) minus equation (2):
+\[
+\sin(A+B)-\sin(A-B)=2\cos A\sin B,
+\]
+so
+\[
+\cos A\sin B=\frac12[\sin(A+B)-\sin(A-B)].
+\]
 
 ## Page 24
 
-[image-only slide — 1 image(s), no extractable text]
+For \(\displaystyle\int\cos2x\sin5x\,dx\), let \(A=2x\) and \(B=5x\).
+
+\[
+\int\cos2x\sin5x\,dx
+=\frac12\int[\sin7x-\sin(-3x)]dx
+=\frac12\int(\sin7x+\sin3x)dx
+\]
+\[
+=\frac12\left(-\frac{\cos7x}{7}-\frac{\cos3x}{3}\right)+c
+=-\frac{\cos7x}{14}-\frac{\cos3x}{6}+c.
+\]
 
 ## Page 25
 
-.
+(ii) \(\displaystyle\int\sin4x\cos\left(\frac12x\right)dx\).
+
+Again,
+\[
+\sin(A+B)=\sin A\cos B+\cos A\sin B\tag{1}
+\]
+\[
+\sin(A-B)=\sin A\cos B-\cos A\sin B\tag{2}
+\]
+
+Equation (1) plus equation (2):
+\[
+\sin(A+B)+\sin(A-B)=2\sin A\cos B,
+\]
+so
+\[
+\sin A\cos B=\frac12[\sin(A+B)+\sin(A-B)].
+\]
 
 ## Page 26
 
-.
+For \(\displaystyle\int\sin4x\cos\left(\frac12x\right)dx\), let \(A=4x\), \(B=\frac12x\).
+
+\[
+\int\sin4x\cos\left(\frac12x\right)dx
+=\frac12\int\left(\sin\frac92x+\sin\frac72x\right)dx
+\]
+\[
+=\frac12\left(-\frac29\cos\frac92x-\frac27\cos\frac72x\right)+c
+=-\frac19\cos\frac92x-\frac17\cos\frac72x+c.
+\]
 
 ## Page 27
 
-Class Work
+(i) \(\displaystyle\int\tan^2 3x\,dx\)
+
+(ii) \(\displaystyle\int x\cosh x\,dx\)
+
+(iii) \(\displaystyle\int\sin5x\sin3x\,dx\)
+
+## MTH 102 — Applications of Integration
 
 ---
 
@@ -55105,10 +55345,14 @@ Relevant online materials
 
 ## Page 4
 
-y=f(x)
-APPLICATIONS OF INTEGRATION
-(A) Area Under a Curve.
-Consider the figure below:
+**APPLICATIONS OF INTEGRATION**
+
+**(A) Area Under a Curve.** Consider the figure below:
+
+Diagram: curve labelled \(y=f(x)\), axes \(x\) and \(y\), and shaded region under the curve from \(x=a\) to \(x=b\), labelled
+\[
+\int_a^b f(x)\,dx.
+\]
 
 ## Page 5
 
@@ -60595,68 +60839,257 @@ Integrate the following:
 
 ## Page 21
 
-Example 39: (D) Integration by Partial
-Fraction
+**Example 39: (D) Integration by Partial Fraction**
+
 Integrate the following:
+
+(i) \(\displaystyle\int\frac{2}{x^2-4}\,dx\)
+
+(ii) \(\displaystyle\int\frac{x-7}{x^2-x-2}\,dx\)
+
+(iii) \(\displaystyle\int\frac{2x-4}{(x-5)^2}\,dx\)
 
 ## Page 22
 
-Solution:
+\[
+\int\frac{2}{x^2-4}\,dx,\quad\text{but}\quad
+\frac2{x^2-4}=\frac2{(x-2)(x+2)}
+=\frac A{x-2}+\frac B{x+2}.
+\]
+
+\[
+\frac{A(x+2)+B(x-2)}{(x-2)(x+2)}=\frac2{x^2-4}
+\quad\Rightarrow\quad A(x+2)+B(x-2)=2.
+\]
+
+Therefore, \(A=\frac12\), \(B=-\frac12\).
 
 ## Page 23
 
-.
+\[
+\int\frac2{x^2-4}\,dx
+=\int\left(\frac{1/2}{x-2}-\frac{1/2}{x+2}\right)dx
+=\frac12\int\left(\frac1{x-2}-\frac1{x+2}\right)dx
+\]
+\[
+=\frac12\{\ln(x-2)-\ln(x+2)\}+c
+=\frac12\ln\frac{x-2}{x+2}+c.
+\]
+
+(ii)
+\[
+\int\frac{x-7}{x^2-x-2}\,dx
+=\int\frac{x-7}{(x+1)(x-2)}\,dx
+=\int\left(\frac{8/3}{x+1}-\frac{5/3}{x-2}\right)dx
+\]
+\[
+=\frac83\int\frac1{x+1}\,dx-\frac53\int\frac1{x-2}\,dx
+=\frac83\ln(x+1)-\frac53\ln(x-2)+c.
+\]
 
 ## Page 24
 
-.
+(iii)
+\[
+\int\frac{2x-4}{(x-5)^2}\,dx,
+\quad\text{but}\quad
+\frac A{x-5}+\frac B{(x-5)^2}
+=\frac2{x-5}+\frac6{(x-5)^2}.
+\]
+
+Therefore,
+\[
+\int\frac{2x-4}{(x-5)^2}\,dx
+=\int\left(\frac2{x-5}+\frac6{(x-5)^2}\right)dx
+=\int\frac2{x-5}\,dx+\int\frac6{(x-5)^2}\,dx.
+\]
 
 ## Page 25
 
-[image-only slide — 1 image(s), no extractable text]
+For \(\displaystyle\int\frac6{(x-5)^2}dx\), let \(u=x-5\), \(du=dx\).
+
+\[
+\int\frac6{(x-5)^2}dx
+=6\int\frac1{u^2}du
+=6\int u^{-2}du
+=6\left(\frac{u^{-1}}{-1}\right)+c
+=-\frac6u+c
+=-\frac6{x-5}+c.
+\]
+
+Therefore,
+\[
+\int\frac2{x-5}dx+\int\frac6{(x-5)^2}dx
+=2\ln(x-5)-\frac6{x-5}+c.
+\]
 
 ## Page 26
 
-.
+(13) \(\displaystyle\int e^{5x}dx\)
+
+(a) \(e^{5x}+c\) (b) \(5e^{5x}+c\) (c) \(\dfrac{e^{5x}}5+c\) (d) \(-\dfrac{e^{5x}}5+c\)
+
+(14) \(\displaystyle\int\sec^2 35x\,dx\)
+
+(a) \(\tan35x+c\) (b) \(\cos35x+c\) (c) \(\dfrac1{35}\sec35x+c\) (d) \(\dfrac1{35}\tan35x+c\)
+
+(15) \(\displaystyle\int\frac6{(x-2)(x+1)}dx\)
+
+(a) \(\ln\dfrac{x-2}{x+1}+c\)
+
+(b) \(2\ln\dfrac{x+1}{x-2}+c\)
+
+(c) \(2\ln\dfrac{x-2}{x+1}+c\)
+
+(d) \(\dfrac16\ln\dfrac{x-2}{x+1}+c\)
 
 ## Page 27
 
-Class Work: Past Examination Questions
+**Example 40: (E) Integration by appropriate algebraic substitution**
+
+Integrate the following:
+
+(i) \(\displaystyle\int xe^{x^2}dx\)
+
+(ii) \(\displaystyle\int x^2\sin x^3\,dx\)
+
+(iii) \(\displaystyle\int x^2\sqrt{4+x^3}\,dx\)
 
 ## Page 28
 
-Example 40: (E) Integration by
-appropriate algebraic substitution
-Integrate the following:
+(i) \(\displaystyle\int xe^{x^2}dx\); let \(u=x^2\); \(\dfrac{du}{dx}=2x\), so \(\dfrac{du}{2}=x\,dx\).
+
+\[
+\int xe^{x^2}dx=\int e^u\frac{du}{2}
+=\frac12\int e^u du=\frac{e^u}{2}+c.
+\]
+
+Therefore,
+\[
+\int xe^{x^2}dx=\frac{e^{x^2}}2+c.
+\]
 
 ## Page 29
 
-Solution:
+(ii) \(\displaystyle\int x^2\sin x^3dx\); let \(u=x^3\); \(\dfrac{du}{dx}=3x^2\), so \(\dfrac{du}{3}=x^2dx\).
+
+\[
+\int x^2\sin x^3dx=\int\sin u\frac{du}{3}
+=\frac13\int\sin u\,du=-\frac{\cos u}{3}+c.
+\]
+
+Therefore,
+\[
+\int x^2\sin x^3dx=-\frac{\cos x^3}{3}+c.
+\]
 
 ## Page 30
 
-.
+(iii) \(\displaystyle\int x^2\sqrt{4+x^3}dx\); let \(u=4+x^3\); \(\dfrac{du}{dx}=3x^2\), so \(\dfrac{du}{3}=x^2dx\).
+
+\[
+\int x^2\sqrt{4+x^3}dx
+=\int\sqrt{u}\frac{du}{3}
+=\frac13\int\sqrt{u}\,du
+=\frac13\left(\frac{2u^{3/2}}3\right)+c
+=\frac{2u^{3/2}}9+c.
+\]
+
+Therefore,
+\[
+\int x^2\sqrt{4+x^3}dx=\frac{2(4+x^3)^{3/2}}9+c.
+\]
 
 ## Page 31
 
-[image-only slide — 2 image(s), no extractable text]
+**Example 41: (F) Integral of the form**
+\[
+\int a^x dx=\frac{a^x}{\ln a}+c.
+\]
+
+Recall if \(y=a^x\), then \(\dfrac{dy}{dx}=a^x\ln a\).
+
+If \(y=\dfrac{a^x}{\ln a}\),
+\[
+\frac{dy}{dx}=\frac{d}{dx}\left(\frac{a^x}{\ln a}\right)
+=\frac1{\ln a}\frac{d}{dx}a^x
+=\frac{a^x\ln a}{\ln a}=a^x.
+\]
+
+Therefore,
+\[
+\int a^x dx=\frac{a^x}{\ln a}+c.
+\]
 
 ## Page 32
 
-Example 41: (F) Integral of the form
+Integrate the following:
+
+(i) \(\displaystyle\int5^x dx\)
+
+(ii) \(\displaystyle\int25^x dx\)
+
+(iii) \(\displaystyle\int9^{5x}dx\)
+
+**Solution:**
+
+(i) \(\displaystyle\int5^x dx=\frac{5^x}{\ln5}+c\)
+
+(ii) \(\displaystyle\int25^x dx=\frac{25^x}{\ln25}+c\)
 
 ## Page 33
 
-Integrate the following:
-Solution:
+(iii) \(\displaystyle\int9^{5x}dx\); let \(u=5x\), \(\dfrac{du}{dx}=5\), so \(dx=\dfrac{du}{5}\).
+
+\[
+\int9^{5x}dx=\int9^u\frac{du}{5}
+=\frac15\int9^u du
+=\frac15\left(\frac{9^u}{\ln9}\right)+c.
+\]
+
+Therefore,
+\[
+\int9^{5x}dx=\frac{9^{5x}}{5\ln9}+c.
+\]
 
 ## Page 34
 
-[image-only slide — 1 image(s), no extractable text]
+(16) Integrate \(\displaystyle\int10^{3x}dx\).
+
+(a) \(\dfrac{3^{10x}}{10\ln3}+c\) (b) \(\dfrac{10^{3x}}{\ln10}+c\) (c) \(\dfrac{10^{3x}}{3\ln10}+c\) (d) \(\dfrac{3^{10x}}{10\ln10}+c\)
+
+(17) Find the anti-derivative of \(\cos3x\).
+
+(a) \(-3\sin3x\) (b) \(\dfrac{\sin3x}{3}+c\) (c) \(\dfrac{\sin3x}{2}\) (d) \(-\dfrac{\sin3x}{3}+c\)
+
+(18) Evaluate \(\displaystyle\int2xe^{x^2}dx\).
+
+(a) \(\dfrac{e^{x^2}}4+c\) (b) \(\dfrac{xe^{x^2}}4+c\) (c) \(\dfrac{e^{x^3}}3+c\) (d) \(e^{x^2}+c\)
 
 ## Page 35
 
-Class Work: Past Examination Questions
+**Example 42: (E) Integration by Parts**
+
+Recall: if \(y=uv\),
+\[
+\frac{dy}{dx}=u\frac{dv}{dx}+v\frac{du}{dx}.
+\]
+
+\[
+\Rightarrow\int\frac{dy}{dx}dx
+=\int u\frac{dv}{dx}dx+\int v\frac{du}{dx}dx
+\Rightarrow\int dy=\int u\,dv+\int v\,du
+\Rightarrow uv=\int u\,dv+\int v\,du.
+\]
+
+Therefore,
+\[
+\int u\,dv=uv-\int v\,du
+\quad\text{or}\quad
+\int v\,du=uv-\int u\,dv.
+\]
+
+## MTH 102 — Integration (part 2)
 
 ---
 
