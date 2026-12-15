@@ -36,14 +36,14 @@
 
 | Course | Files | Pages | ~Tokens |
 |---|---:|---:|---:|
-| 100 Level | 261 | 4,955 | 633,391 |
+| 100 Level | 261 | 4,955 | 637,920 |
 | Anatomy | 124 | 6,774 | 612,319 |
 | Biochemistry | 58 | 2,434 | 290,303 |
 | Community Medicine | 19 | 677 | 81,723 |
 | Exam Questions | 43 | 321 | 95,616 |
 | Misc | 2 | 67 | 5,896 |
 | Physiology | 65 | 2,186 | 288,542 |
-| **All** | **572** | **17,414** | **2,007,790** |
+| **All** | **572** | **17,414** | **2,012,319** |
 
 ## 100 Level (261 files)
 
@@ -102,8 +102,8 @@
 | `100-level/1-first-semester/LSI 109 - Use of Library/Past Questions/LSI Practice Questions.md` |  | First Semester | 100 | 1 | 3 | 1,656 | — | general |
 | `100-level/1-first-semester/MED 111 - History of Medicine/Handouts/MED111 Historical Dates Samuel Sunny.md` |  | First Semester | 100 | 1 | 12 | 6,626 | — | general |
 | `100-level/1-first-semester/BIO 107 - Biology Practical/Lecture Slides/MICROSCOPY.md` |  | First Semester | 100 | 1 | 27 | 2,758 | — | general |
-| `100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides 3(1).md` |  | First Semester | 100 | 1 | 42 | 702 | — | general ⧉ `100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides 5.md` |
-| `100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides 4.md` |  | First Semester | 100 | 1 | 41 | 670 | — | general ⧉ `100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides 5.md` |
+| `100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides 3(1).md` |  | First Semester | 100 | 1 | 42 | 3,191 | — | general |
+| `100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides 4.md` |  | First Semester | 100 | 1 | 41 | 2,710 | — | general |
 | `100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides 5.md` |  | First Semester | 100 | 1 | 75 | 1,062 | — | general |
 | `100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides 7.md` |  | First Semester | 100 | 1 | 29 | 554 | — | general ⧉ `100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides 5.md` |
 | `100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides.10pptx..md` |  | First Semester | 100 | 1 | 30 | 559 | — | general ⧉ `100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides 5.md` |
@@ -659,8 +659,6 @@ Canonical file first (most complete by page count).
 - **`100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/1c Cell Str And Fxn 1.md`**
   - `100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/BL 3c Cell Str And Fxn 1.md` (53% vocabulary overlap)
 - **`100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides 5.md`**
-  - `100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides 3(1).md` (59% vocabulary overlap)
-  - `100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides 4.md` (59% vocabulary overlap)
   - `100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides 7.md` (59% vocabulary overlap)
   - `100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides.10pptx..md` (59% vocabulary overlap)
   - `100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides.6.md` (59% vocabulary overlap)
@@ -701,7 +699,7 @@ Canonical file first (most complete by page count).
   - `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0110.md` (93% vocabulary overlap)
   - `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0019.md` (93% vocabulary overlap)
 - **`100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/Npc 2.md`**
-  - `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/Npc Past Question.md` (64% vocabulary overlap)
+  - `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/Npc Past Question.md` (63% vocabulary overlap)
 - **`100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/2nd Test-IMG 20211109 WA0083.md`**
   - `100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/2nd Test-IMG 20211109 WA0072 (1).md` (45% vocabulary overlap)
 - **`100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/MEDICAL SOCIOLOGY 2020 E LEARNING.md`**
@@ -715,11 +713,11 @@ Canonical file first (most complete by page count).
   - `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides 1 (1).md` (54% vocabulary overlap)
   - `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.md` (54% vocabulary overlap)
 - **`100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.2pptx 1.md`**
-  - `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.2pptx (2).md` (49% vocabulary overlap)
+  - `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.2pptx (2).md` (48% vocabulary overlap)
 - **`100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.3pptx Comprehensive.md`**
   - `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.3pptx (1).md` (54% vocabulary overlap)
 - **`100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.9 APPLICATIONS.md`**
-  - `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides. INT APPLICATIONS.md` (52% vocabulary overlap)
+  - `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides. INT APPLICATIONS.md` (51% vocabulary overlap)
 - **`100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0156.md`**
   - `100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0158.md` (50% vocabulary overlap)
 - **`anatomy/Urinary System.md`**

@@ -18454,191 +18454,702 @@ In Nigeria, vision of becoming one of the leading 20 economies of the world is c
 ## Page 1
 
 PAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT
-Course Code: MTH 101
-Course Title: Elementary Mathematics l
-Units: 3
-SEMESTER: First Semester
-SESSION: 2024/2025 Academic Session
-LECTURE PERIODS: MON. 3-5 PM; TUES. 9-12 NOON; LECTURER: Dr. Zuonaki Ongodiebi
-Contacts: 08032555521, ozuonaki@pums.edu.ng; zuonaki@ndu.edu.ng; zuonaki2bribai@gmail.com
+
+**Course Code:** MTH 101  
+**Course Title:** Elementary Mathematics I  
+**Units:** 3  
+**SEMESTER:** First Semester  
+**SESSION:** 2024/2025 Academic Session
+
+**LECTURE PERIODS:** MON. 3-5 PM; TUES. 9-12 NOON;  
+**LECTURER:** Dr. Zuonaki Ongodiebi  
+**Contacts:** 08032555521, ozuonaki@pums.edu.ng;  
+zuonaki@ndu.edu.ng; zuonaki2bribai@gmail.com
 
 ## Page 2
 
-COURSE OUTLINE
-Elementary Set Theory and Number System
-Indices and Logarithm
-Simple Inequalities
-Theory of Quadratic Equations
-Sequences and Series
-Permutation and Combination
-Binomial Theorem
-Polynomials and their factorization
-Partial Fraction
-Trigonometry
-Complex Number and Surd
+**COURSE OUTLINE**
+
+❖ Elementary Set Theory and Number System  
+❖ Indices and Logarithm  
+❖ Simple Inequalities  
+❖ Theory of Quadratic Equations  
+❖ Sequences and Series  
+❖ Permutation and Combination  
+❖ Binomial Theorem  
+❖ Polynomials and their factorization  
+❖ Partial Fraction  
+❖ Trigonometry  
+❖ Complex Number and Surd
 
 ## Page 3
 
-Text Books
-Introductory University Mathematics l: Algebra and Trigonometry. Edited by J. C. Amazigo.
-Engineering Mathematics by K. A. Stroud
-Relevant online materials
+**Text Books**
+
+❖ Introductory University Mathematics 1: Algebra and Trigonometry. Edited by J. C. Amazigo.  
+❖ Engineering Mathematics by K. A. Stroud  
+❖ Relevant online materials
 
 ## Page 4
 
 INDICES AND LOGARITHM
 
+**Introduction**
+
+Recall from our number system, we are confident to say that 2 is a natural number. We know also that 2 is an element of all of the number systems except the irrational number system. We can confidently present $2=2_{10}^{1}$ where the superscript 1 indicates that 2 appears once and the subscript 10 is a pointer to the base we are working on (ie base 10).
+
+In general, any number $N$ can be represented as
+
+$$N=N_a^x \qquad (2.1)$$
+
 ## Page 5
 
-[image-only slide — 1 image(s), no extractable text]
+The letter $x$ is called the index of the number $N$, while the letter $a$ is referred to as the base of the number $N$. For now, let us ignore the letter $a$ and concentrate on the letter $x$ by considering numbers of the form
+
+$$N=N^x \qquad (2.2)$$
+
+From the representation in (2.2), the letter $x$ has three names: index, power and exponent.
 
 ## Page 6
 
-[image-only slide — 1 image(s), no extractable text]
+By implication, the letter $x$, tells us how many times the number $N$ is multiplying itself.
+
+For example, $N^3$ tells us the number $N$ is multiplying itself three times. That is:
+
+$$N^3=N\times N\times N$$
+
+$$N^6=N\times N\times N\times N\times N\times N$$
+
+similarly;
+
+$$5^3=5\times5\times5$$
+
+$$10^7=10\times10\times10\times10\times10\times10\times10\ \text{etc}$$
 
 ## Page 7
 
-[image-only slide — 1 image(s), no extractable text]
+The above illustrations show that index notation is a more convenient way of representing a number multiplied by itself several times.
+
+Before we proceed any further, we would state the laws governing indices (plural form of an index)
 
 ## Page 8
 
-Law of Indices
+**Law of Indices**
+
+1. $N^x\times N^y=N^{x+y}$
+
+i.e
+
+$$5^5\times5^2=2^{5+2}=5^7$$
+
+$$4^6\times4^1\times4^3=4^{6+1+3}=4^{10}$$
+
+2. $N^x\div N^y=\frac{N^x}{N^y}=N^{x-y}$
+
+i.e $3^6\div3^2=3^{6-2}=3^4$
 
 ## Page 9
 
-[image-only slide — 1 image(s), no extractable text]
+or
+
+$$\frac{3^6}{3^2}=\frac{\cancel{3}\times\cancel{3}\times3\times3\times3\times3}{\cancel{3}\times\cancel{3}}=3\times3\times3\times3=3^4$$
+
+$$10^5\div10^5=10^{5-5}=10^0$$
+
+$$\frac{10^5}{10^5}=\frac{10\times10\times10\times10\times10}{10\times10\times10\times10\times10}=\frac{1}{1}=1$$
+
+This last result implies that $10^0=1$; this informs the next law
+
+3. $N^0=1$
+
+This law states that any number to power zero $=1$
 
 ## Page 10
 
-[image-only slide — 1 image(s), no extractable text]
+That is $15^0=1,\quad 100000000^0=1,\quad 1^0=1$
+
+$\alpha^0=1,\quad \left(\frac{1}{9}\right)^0=1$ etc
+
+4. $(N^x)^y=N^{xy}$
+
+$$(9^5)^3=9^{5\times3}=9^{15}$$
+
+5. $(NM)^x=N^xM^x$
+
+$$(3\times5)^2=3^2\times5^2=9\times25=225$$
+
+In reverse order, $2^3\times3^3=(2\times3)^3=6^3=216$
 
 ## Page 11
 
-[image-only slide — 1 image(s), no extractable text]
+6. $\left(\frac{N}{M}\right)^x=\frac{N^x}{M^x}$
+
+i.e $\left(\frac{3}{5}\right)^3=\frac{3^3}{5^3}=\frac{27}{125}$
+
+7. $N^{-1}=\frac{1}{N},\quad N^{-2}=\frac{1}{N^2},\quad N^{-3}=\frac{1}{N^3},\quad N^{-x}=\frac{1}{N^x}$
+
+ie $8^{-2}=\frac{1}{8^2}=\frac{1}{64},\quad 2^{-5}=\frac{1}{2^5}=\frac{1}{32}$
+
+8. $N^{\frac{1}{2}}=\sqrt{N},\quad N^{\frac{1}{3}}=\sqrt[3]{N},\quad N^{\frac{1}{n}}=\sqrt[n]{N}$
+
+i.e $2^{\frac{1}{2}}=\sqrt{2},\quad 8^{\frac{1}{3}}=\sqrt[3]{8}=\sqrt[3]{2\times2\times2}=2$ or $(8)^{\frac{1}{3}}=(2^3)^{\frac{1}{3}}=2^{(3\times\frac{1}{3})}=2^1=2$
+
+In general, $N^{\frac{x}{y}}=(N^x)^{\frac{1}{y}}=\left(N^{\frac{1}{y}}\right)^x$
 
 ## Page 12
 
-[image-only slide — 1 image(s), no extractable text]
+1. Simplify the following:
+
+(i) $\frac{27^{\frac{1}{6}}\times9^{\frac{1}{3}}}{243^{\frac{1}{6}}\times81^{\frac{1}{3}}}$
+
+(ii) $\frac{a^{m+\frac{n}{3}}\times b^{2m-n}}{(ab^3)^m\times\sqrt[3]{a^n}}$
+
+(iii) $5\times4^{3x+1}-20\times8^{2x}$
+
+**Solution**
+
+(i) $\frac{27^{\frac{1}{6}}\times9^{\frac{1}{3}}}{243^{\frac{1}{6}}\times81^{\frac{1}{3}}}
+=\frac{(3^3)^{\frac{1}{6}}\times(3^2)^{\frac{1}{3}}}{(3^5)^{\frac{1}{6}}\times(3^4)^{\frac{1}{3}}}
+=\frac{3^{\frac{1}{2}}\times3^{\frac{2}{3}}}{3^{\frac{5}{6}}\times3^{\frac{4}{3}}}
+=\frac{3^{\frac{1}{2}+\frac{2}{3}}}{3^{\frac{5}{6}+\frac{4}{3}}}
+=\frac{3^{\frac{7}{6}}}{3^{\frac{13}{6}}}
+=3^{\frac{7}{6}-\frac{13}{6}}
+=3^{-\frac{6}{6}}
+=3^{-1}
+=\frac{1}{3}$
 
 ## Page 13
 
-[image-only slide — 1 image(s), no extractable text]
+(ii) $\frac{a^{m+\frac{n}{3}}\times b^{2m-n}}{(ab^3)^m\times\sqrt[3]{a^n}}
+=\frac{a^{m+\frac{n}{3}}\times b^{2m-n}}{a^m b^{3m}\times a^{\frac{n}{3}}}
+=\frac{a^{m+\frac{n}{3}}\times b^{2m-n}}{a^{m+\frac{n}{3}}\times b^{3m}}
+=\frac{b^{2m-n}}{b^{3m}}
+=b^{2m-n-3m}
+=b^{-m-n}
+=b^{-(m+n)}
+=\frac{1}{b^{(m+n)}}$
+
+(iii) $5\times4^{3x+1}-20\times8^{2x}
+=5\times2^{2(3x+1)}-20\times2^{3(2x)}$
+
+$=5\times2^{(6x+2)}-20\times2^{6x}
+=5\times2^{6x}\times2^2-20\times2^{6x}$
+
+$=5\times2^{6x}\times4-20\times2^{6x}
+=20\times2^{6x}-20\times2^{6x}=0$
 
 ## Page 14
 
-[image-only slide — 1 image(s), no extractable text]
+2. Solve for $x$ in the following:
+
+(i) $\frac{2^{10-2x}}{64^{3x}}=\frac{4^{3+x}}{8^{10x}}$
+
+(ii) $8^x\times5^{3x}=1000$
+
+(iii) $2^{x^2}=16^{x-1}$
+
+**Solution**
+
+(i) $\frac{2^{10-2x}}{64^{3x}}=\frac{4^{3+x}}{8^{10x}}
+=\frac{2^{10-2x}}{(2^6)^{3x}}
+=\frac{(2^2)^{3+x}}{(2^3)^{10x}}$
+
+$=\frac{2^{10-2x}}{2^{18x}}
+=\frac{2^{6+2x}}{2^{30x}}
+=2^{10-2x-18x}
+=2^{6+2x-30x}$
 
 ## Page 15
 
-[image-only slide — 1 image(s), no extractable text]
+$=2^{10-20x}=2^{6-28x}$
+
+$\Rightarrow 10-20x=6-28x$
+
+$-20x+28x=6-10$
+
+$8x=-4\quad\therefore x=-\frac{4}{8}=-\frac{1}{2}$
 
 ## Page 16
 
-[image-only slide — 2 image(s), no extractable text]
+(ii) $8^x\times5^{3x}=1000$
+
+$2^{3x}\times5^{3x}=10^3$
+
+$(2\times5)^{3x}=10^3$
+
+$10^{3x}=10^3$
+
+$\Rightarrow 3x=3$
+
+$\therefore x=\frac{3}{3}=1$
+
+(iii) $2^{x^2}=16^{x-1}$
+
+$2^{x^2}=2^{4(x-1)}$
+
+$\Rightarrow x^2=4x-4$
+
+$x^2-4x+4=0$
+
+$x^2-2x-2x+4=0$
+
+$x(x-2)-2(x-2)=0$
+
+$(x-2)(x-2)=0$
+
+$\therefore x=2$
 
 ## Page 17
 
-[image-only slide — 1 image(s), no extractable text]
+3. Determine the value(s) of $x$ in the following equations
+
+(i) $2^{2x+3}=9(2^x)-1$
+
+(ii) $9^x+7=4(3^x)+4$
+
+**Solution**
+
+(i) (i) $2^{2x+3}=9(2^x)-1=2^{2x}\times2^3-9(2^x)+1=0$
+
+$2^{2x}\times8-9(2^x)+1=0$
+
+$8(2^x)^2-9(2^x)+1=0$
+
+let $p=2^x$
+
+$\Rightarrow 8p^2-9p+1=0$
 
 ## Page 18
 
-[image-only slide — 1 image(s), no extractable text]
+$8p^2-8p-p+1=0$
+
+$8p(p-1)-(p-1)=0$
+
+$(8p-1)(p-1)=0$
+
+$\Rightarrow 8p-1=0\quad\text{or}\quad p-1=0$
+
+$\therefore p=\frac{1}{8}\quad\text{or}\quad p=1$
+
+but $p=2^x$
+
+Thus $2^x=\frac{1}{8}$ or $2^x=1$
+
+$2^x=2^{-3}$ or $2^x=2^0$
+
+$\therefore x=-3$ or $x=0$
 
 ## Page 19
 
-[image-only slide — 1 image(s), no extractable text]
+(ii) $9^x+7=4(3^x)+4$
+
+$9^x+7-4(3^x)-4=0$
+
+$9^x-4(3^x)+3=0$
+
+$3^{2x}-4(3^x)+3=0$
+
+$(3^x)^2-4(3^x)+3=0$
+
+Let $3^x=p$
+
+$\Rightarrow p^2-4p+3=0$
+
+$p^2-3p-p+3=0$
+
+$p(p-3)-1(p-3)=0$
+
+$(p-1)(p-3)=0$
 
 ## Page 20
 
-[image-only slide — 1 image(s), no extractable text]
+$p-1=0$ or $p-3=0$
+
+$\Rightarrow p=1$ or $p=3$
+
+since $p=3^x$;
+
+then $3^x=1$ or $3^x=3$
+
+$\Rightarrow 3^x=3^0$ or $3^x=3^1$
+
+$\therefore x=0$ or $x=1$
 
 ## Page 21
 
-[image-only slide — 1 image(s), no extractable text]
+4. Solve the simultaneous indicial equations
+
+(i) Given that $3^x\times9^{2y}=27$ and $2^x\times4^{-y}=\frac{1}{8}$; determine the value of $5x+y$
+
+(ii) If $5^{(x+2y)}=5$ and $4^{(x+3y)}=16$; find the value of $3^{(x+y)}$
+
+**Solution**
+
+(i) $3^x\times9^{2y}=27$
+
+$\Rightarrow 3^x\times3^{4y}=3^3 \qquad (1)$
+
+$3^{(x+4y)}=3^3$
+
+$\therefore x+4y=3$
 
 ## Page 22
 
-[image-only slide — 1 image(s), no extractable text]
+also, $2^x\times4^{-y}=\frac{1}{8}$
+
+$\Rightarrow 2^x\times2^{-2y}=\frac{1}{2^3} \qquad (2)$
+
+$2^{(x-2y)}=2^{-3}$
+
+$\therefore x-2y=-3$
+
+solving (1) and (2) simultaneously,
+
+$x+4y=3 \qquad (1)$
+
+$x-2y=-3 \qquad (2)$
 
 ## Page 23
 
-[image-only slide — 1 image(s), no extractable text]
+equation (1) - equation (2)
+
+$6y=6\quad\therefore y=1 \qquad (3)$
+
+substituting $y=1$ in equation (2), we have
+
+$x-2(1)=-3$
+
+$x-2=-3$
+
+$\therefore x=-3+2=-1$
+
+hence $5x+y=5(-1)+1=-5+1=4$
 
 ## Page 24
 
-[image-only slide — 1 image(s), no extractable text]
+(ii) $5^{x+2y}=5$
+
+$5^{x+2y}=5^1 \qquad (1)$
+
+$\therefore x+2y=1$
+
+$4^{x+3y}=16$
+
+$4^{x+3y}=4^2 \qquad (2)$
+
+$\therefore x+3y=2$
 
 ## Page 25
 
-[image-only slide — 1 image(s), no extractable text]
+solving equations (1) and (2) simultaneously,
+
+$x+2y=1 \qquad (1)$
+
+$x+3y=2 \qquad (2)$
+
+equation (2) - equation (1) results to
+
+$y=1 \qquad (3)$
+
+Now, using equation (3) in (2)
+
+$x+3(1)=2$
+
+$x+3=2$
+
+$\therefore x=2-3=-1$
+
+Hence, $3^{(x+y)}=3^{(-1+1)}=3^0=1$
 
 ## Page 26
 
-Logarithm
+**Logarithm**
+
+**Definition:** The logarithm of a number to a given base, is the power to which that base is raised to give the number. For example, If $100=10^2$, then $\log_{10}100=2$ also, If $y=a^x$, then $\log_a y=x$
+
+Before we proceed any further, we would state the laws governing indices
 
 ## Page 27
 
-Laws of Indices
+**Laws of Indices**
+
+(i) $\log_a(MN)=\log_a(M)+\log_a(N)$
+
+For example: $\log_2(3\times4)=\log_2 3+\log_2 4$
+
+$\log_2(3\times4\times5)=\log_2 3+\log_2 4+\log_2 5$
+
+(ii) $\log_a\left(\frac{M}{N}\right)=\log_a(M)-\log_a(N)$
+
+For example: $\log_2\left(\frac{3}{4}\right)=\log_2 3-\log_2 4$
+
+(iii) $\log_a(M^p)=p\log_a(M)$
+
+For example: $\log_2(3^4)=4\log_2 3$
 
 ## Page 28
 
-[image-only slide — 1 image(s), no extractable text]
+(iv) $\log_a(a)=1$ This also implies that $\log_a 1=0$. For example: $\log_2(2)=1$
+
+(v) $\log_{a^k}(M)=\frac{1}{k}\log_a(M)$
+
+For example: $\log_{2^4}(3)=\frac{1}{4}\log_2 3$
+
+(vi) $\log_U(M)=\frac{\log_a(M)}{\log_a(U)}$; (Change of base)
+
+For example: $\log_4 16=\frac{\log_2 16}{\log_2 4}$
 
 ## Page 29
 
-Problems and Solutions
+**Problems and Solutions**
+
+1. Simplify the following:
+
+(i) $2\log_{10}5+\log_{10}36-\log_{10}9$
+
+**Solution:**
+
+(i) $2\log_{10}5+\log_{10}36-\log_{10}9$
+
+$=\log_{10}5^2+\log_{10}36-\log_{10}9$
+
+$=\log_{10}\left(\frac{25\times36}{9}\right)$
+
+$=\log_{10}(25\times4)=\log_{10}100$
+
+$=\log_{10}10^2=2\log_{10}10$
+
+$=2(1)=2$
 
 ## Page 30
 
-[image-only slide — 1 image(s), no extractable text]
+**Solution:**
+
+(ii) $\log_2\left(\frac{48}{25}\right)+\log_2\left(\frac{50}{81}\right)-\log_2\left(\frac{72}{243}\right)$
+
+$=\log_2\left(\frac{48}{25}\times\frac{50}{81}\div\frac{72}{243}\right)
+=\log_2\left(\frac{48}{25}\times\frac{50}{81}\times\frac{243}{72}\right)$
+
+$=\log_2\left(\frac{16\times2}{27}\times\frac{72}{243}\right)
+=\log_2\left(\frac{32\times9}{72}\right)$
+
+$=\log_2\left(\frac{32}{8}\right)=\log_2 4=\log_2 2^2$
+
+$=2\log_2 2=2(1)=2$
 
 ## Page 31
 
-[image-only slide — 1 image(s), no extractable text]
+**Solution:**
+
+(iii) $\log_{2\sqrt{2}}\sqrt{32}$
+
+$=\log_{\sqrt{8}}\sqrt{32}$
+
+$=\log_{(2)^{3/2}}(2)^{5/2}$
+
+$=\frac{5}{2}\log_{(2)^{3/2}}(2)$
+
+$=\frac{5}{2}\times\frac{2}{3}\log_2 2$
+
+$=\frac{5}{3}\log_2 2=\frac{5}{3}(1)=\frac{5}{3}$
 
 ## Page 32
 
-[image-only slide — 1 image(s), no extractable text]
+**Solution:**
+
+(iv) $\log_2 8+\log_4 2-\log_{25}5$
+
+$=\log_2 2^3+\log_{2^2}2-\log_{5^2}5$
+
+$=3\log_2 2+\frac{1}{2}\log_2 2-\frac{1}{2}\log_5 5$
+
+$=3(1)+\frac{1}{2}(1)-\frac{1}{2}(1)$
+
+$=3+\frac{1}{2}-\frac{1}{2}$
+
+$=3$
 
 ## Page 33
 
-[image-only slide — 1 image(s), no extractable text]
+2. Given that $\log_{10}2=0.3010,\quad \log_{10}3=0.4771,$ and $\log_{10}5=0.6990$.
+
+Determine the values of the following:
+
+(i) $\log_{10}30$  (ii) $\log_{10}0.02$  (iii) $\log_5 3$
+
+**Solution:**
+
+(i) $\log_{10}30=\log_{10}(2\times3\times5)$
+
+$=\log_{10}2+\log_{10}3+\log_{10}5$
+
+$=0.3010+0.4771+0.6990$
+
+$=1.4771$
 
 ## Page 34
 
-[image-only slide — 1 image(s), no extractable text]
+(ii) $\log_{10}0.02=\log_{10}\left(\frac{2}{100}\right)$
+
+$=\log_{10}2-\log_{10}100$
+
+$=\log_{10}2-\log_{10}10^2$
+
+$=\log_{10}2-2\times\log_{10}10$
+
+$=\log_{10}2-2(1)$
+
+$=0.3010-2$
+
+$=-1.6990$
+
+(iii) $\log_5 3=\frac{\log_{10}3}{\log_{10}5}=\frac{0.4771}{0.6990}=0.6825$
 
 ## Page 35
 
-[image-only slide — 1 image(s), no extractable text]
+3. Solve for $x$ in the following:
+
+(i) $\log_9 x=1.5$
+
+**Solution:**
+
+$\log_9 x=1.5\Rightarrow x=9^{1.5}=9^{15/10}$
+
+$=3^{2(15/10)}=3^{30/10}=3^3$
+
+$\therefore x=27$
 
 ## Page 36
 
-[image-only slide — 1 image(s), no extractable text]
+(ii) $\log_4(7x-4)=\log_4(5x-2)$
+
+**Solution:**
+
+$\log_4(7x-4)=\log_4(5x-2)$
+
+$\Rightarrow 7x-4=5x-2$
+
+$7x-5x=-2+4$
+
+$2x=2$
+
+$\therefore x=\frac{2}{2}=1$
 
 ## Page 37
 
-[image-only slide — 1 image(s), no extractable text]
+(iii) $\log_{10}(4x^2+1)-2\log_{10}x-\log_{10}2=1$
+
+**Solution:**
+
+$\log_{10}(4x^2+1)-2\log_{10}x-\log_{10}2=1$
+
+$\log_{10}(4x^2+1)-\log_{10}x^2-\log_{10}2=1$
+
+$\log_{10}(4x^2+1)-(\log_{10}x^2+\log_{10}2)=1$
+
+$\log_{10}(4x^2+1)-(\log_{10}2x^2)=1$
+
+$\log_{10}\left(\frac{4x^2+1}{2x^2}\right)=1$
+
+$\Rightarrow \frac{4x^2+1}{2x^2}=10^1$ (by the definition of logarithm)
 
 ## Page 38
 
-[image-only slide — 1 image(s), no extractable text]
+$\Rightarrow 4x^2+1=20x^2$
+
+$1=20x^2-4x^2$
+
+$1=16x^2$
+
+$x^2=\frac{1}{16}$
+
+$\therefore x=\pm\sqrt{\frac{1}{16}}=\pm\frac{\sqrt{1}}{\sqrt{16}}=\pm\frac{1}{4}$
 
 ## Page 39
 
-[image-only slide — 1 image(s), no extractable text]
+(iv) $3\log_8 x=\log_4(x+6)$
+
+**Solution:**
+
+$3\log_8 x=\log_4(x+6)$
+
+$3\left(\frac{\log_2 x}{\log_2 8}\right)=\left(\frac{\log_2(x+6)}{\log_2 4}\right)$
+
+$3\left(\frac{\log_2 x}{\log_2 2^3}\right)=\left(\frac{\log_2(x+6)}{\log_2 2^2}\right)$
+
+$3\left(\frac{\log_2 x}{3\log_2 2}\right)=\left(\frac{\log_2(x+6)}{2\log_2 2}\right)$
+
+$3\left(\frac{\log_2 x}{3}\right)=\left(\frac{\log_2(x+6)}{2}\right)$
 
 ## Page 40
 
-[image-only slide — 1 image(s), no extractable text]
+$\log_2 x=\frac{\log_2(x+6)}{2}$
+
+$2\log_2 x=\log_2(x+6)$
+
+$\log_2 x^2=\log_2(x+6)$
+
+$\Rightarrow x^2=x+6$
+
+$x^2-x-6=0$
+
+$x^2-3x+2x-6=0$
+
+$x(x-3)+2(x-3)=0$
+
+$(x-3)(x+2)=0$
+
+$\therefore x=3$ or $x=-2$
 
 ## Page 41
 
-[image-only slide — 1 image(s), no extractable text]
+4. Solve the simultaneous logarithmic equations:
+
+$\log(x-1)+2\log y=2\log3$
+
+$\log x+\log y=\log6$
+
+**Solution:**
+
+$\log(x-1)+2\log y=2\log3 \qquad (1)$
+
+$\log x+\log y=\log6 \qquad (2)$
+
+from (1)
+
+$\log y^2(x-1)=\log3^2$
+
+or $y^2(x-1)=9 \qquad (3)$
+
+from (2)
+
+$\log xy=\log6$
+
+or $xy=6 \qquad (4)$
 
 ## Page 42
 
-[image-only slide — 1 image(s), no extractable text]
+from (4), $y=6/x$
+
+equation (3) becomes
+
+$\left(\frac{6}{x}\right)^2(x-1)=9$
+
+$\left(\frac{36}{x^2}\right)(x-1)=9$
+
+$36x-36=9x^2$
+
+$9x^2-36x+36=0$
+
+$x^2-4x+4=0$
+
+$(x-2)^2=0$
+
+$\therefore x=2$
+
+but $y=6/x=6/2=3$
+
+hence $x=2$ and $y=3$
 
 ---
 
@@ -18684,155 +19195,578 @@ Relevant online materials
 
 ## Page 4
 
-Simple Inequalities
+**Simple Inequalities**
+
+**Introduction**
+
+An inequality is an expression which involves less than ($<$); less than or equal ($\leq$); greater than ($>$) and greater than or equal to ($\geq$) signs.
+
+The following are some examples of inequalities we often encounter in mathematics:
+
+$x+3<4,\quad 7x-3\leq-x+15,\quad \frac{x}{2}>\frac{3x}{4}-10\ \text{etc}$
+
+Note: For any two real numbers, $x,\ y$, one and only one of the following must hold: $x<y$ or $x=y$ or $x>y$
+
+This is referred to as the **Law of Trichotomy**.
 
 ## Page 5
 
-[image-only slide — 1 image(s), no extractable text]
+When solving problems involving inequalities, the following points must be noted.
+
+(1) When an inequality is multiplied by a negative number, the inequality sign changes. That is: $-\frac{x}{5}>4$
+
+multiply through by $-5$ gives: $x<-20$
+
+(2) When an inequality is divided by a negative number, the inequality sign changes. That is: $-3x<6$
+
+divide through by $-3$ gives: $x>-2$
 
 ## Page 6
 
-[image-only slide — 1 image(s), no extractable text]
+Inequalities signs and brackets exhibit the following relationships
+
+| Inequality sign | Bracket |
+|---|---|
+| $<$ | $($ |
+| $>$ | $)$ |
+| $\leq$ | $[$ |
+| $\geq$ | $]$ |
 
 ## Page 7
 
-[image-only slide — 1 image(s), no extractable text]
+**Solution of an inequality**
+
+The solution of an inequality can be represented on a number line where
+
+○ or $(\ )$ implies $<\ >$
+
+● or $[\ ]$ implies $\leq\ \geq$
+
+**Example 1**
+
+Represent the following inequalities on a number line
+
+(i) $n>-1$  (ii) $n\leq3$  (iii) $-1<n<3$
 
 ## Page 8
 
-[image-only slide — 1 image(s), no extractable text]
+$n>-1$
+
+[Diagram: Number line with an open circle at $-1$ and a ray extending right; tick labels $-2,-1,0,1,2,3,4$ and $n$.]
+
+$n\leq3$
+
+[Diagram: Number line with a filled circle at $3$ and a ray extending left; tick labels $-2,-1,0,1,2,3,4$ and $n$.]
+
+$-1<n<3$
+
+[Diagram: Number line with open circles at $-1$ and $3$ and a segment between them; tick labels $-2,-1,0,1,2,3,4$ and $n$.]
 
 ## Page 9
 
-[image-only slide — 1 image(s), no extractable text]
+There are different kinds of inequalities
+
+(i) **Linear inequality:** This is of the form
+
+$ax+b<0,\quad ax+b\leq0,\quad ax+b>0,\quad ax+b\geq0$
+
+where $a$ and $b$ are constants and $a\neq0$
+
+The following inequalities are linear
+
+$2x+3<0,\quad -9x+4>25x+7,\quad x+3\leq5x+7,\quad \frac{1}{3}x-8\geq\frac{2}{7}x-5$
 
 ## Page 10
 
-[image-only slide — 1 image(s), no extractable text]
+(ii) **Quadratic inequality:** This is of the form
+
+$p(x)<0,\quad p(x)\leq0,\quad p(x)>0,\quad p(x)\geq0$ with
+
+$p(x)=ax^2+bx+c$, where $a,\ b,\ c$ are arbitrary constants and $a\neq0$
+
+Example: $2x^2-6x+7\geq0,\quad x^2+2<18,\quad (x-1)(x+3)>0$
+
+are quadratic inequalities
 
 ## Page 11
 
-[image-only slide — 1 image(s), no extractable text]
+(iii) **Polynomial inequality:** Polynomial inequality is of the form:
+
+$p(x)<0,\quad p(x)\leq0,\quad p(x)>0,\quad p(x)\geq0$ with
+
+$p(x)=a_nx^n+a_{n-1}x^{n-1}+a_{n-2}x^{n-2}+\ldots+a_2x^2+a_1x^1+a_0$,
+
+where $a_n,\ a_{n-1},\ a_{n-2},\ldots a_0$ are arbitrary constants.
+
+i.e. $5x^6-3x^2+9<0,\quad (2x+1)(x-3)(5x+1)\geq0$
 
 ## Page 12
 
-[image-only slide — 1 image(s), no extractable text]
+(iv) **Rational inequality:** Rational inequality is of the form:
+
+$\frac{p(x)}{q(x)}<0,\quad\frac{p(x)}{q(x)}\leq0,\quad\frac{p(x)}{q(x)}>0,\quad\frac{p(x)}{q(x)}\geq0$
+
+$p(x)=a_nx^n+a_{n-1}x^{n-1}+a_{n-2}x^{n-2}+\ldots+a_2x^2+a_1x^1+a_0,$
+
+$q(x)=b_nx^n+b_{n-1}x^{n-1}+b_{n-2}x^{n-2}+\ldots+b_2x^2+b_1x^1+b_0$
+
+are polynomial functions with $q(x)\neq0$
+
+for example: $\frac{3x^4-5x}{(4x-1)(x+7)(10x+2)}>0$ etc
 
 ## Page 13
 
-Problems and Solutions
+**Problems and Solutions**
+
+**Example 1:**
+
+(i) Determine the range of values of $x$ which satisfies the inequality: $-3(x-2)<4(x+3)$
+
+(ii) Solve the inequality: $\frac{15-2x}{4}\geq6$
+
+(iii) Find the solution set of the inequality:
+
+$\frac{2}{3}x+\frac{8}{5}>\frac{3}{5}x+\frac{1}{3}$
 
 ## Page 14
 
-[image-only slide — 1 image(s), no extractable text]
+**Solution**
+
+(i) $-3(x-2)<4(x+3)$
+
+$-3x+6<4x+12$
+
+$-3x-4x<12-6$
+
+$-7x<6$
+
+$\therefore x>-\frac{6}{7}$ (recall, when an inequality is divided by a negative value, the sign of the inequality changes)
+
+Thus the solution set is $x\in\left(-\frac{6}{7},\infty\right)$
 
 ## Page 15
 
-[image-only slide — 1 image(s), no extractable text]
+**Solution**
+
+(ii) $\frac{15-2x}{4}\geq6$
+
+$15-2x\geq24$
+
+$-2x\geq24-15$
+
+$-2x\geq9$
+
+$\therefore x\leq-\frac{9}{2}$
+
+Thus the solution set is $\left(-\infty,-\frac{9}{2}\right]$
+
+Note: infinity does not go with the bracket $(\ )$ since it is indeterminate
 
 ## Page 16
 
-[image-only slide — 1 image(s), no extractable text]
+**Solution:**
+
+(iii) $\frac{2}{3}x+\frac{8}{5}>\frac{3}{5}x+\frac{1}{3}$
+
+$\frac{2}{3}x-\frac{3}{5}x>\frac{1}{3}-\frac{8}{5}$
+
+$\frac{10x-9x}{15}>\frac{5-24}{15}$
+
+$10x-9x>5-24$
+
+$x>-19$
+
+Thus the solution set is $x\in(-19,\infty)$
 
 ## Page 17
 
-[image-only slide — 1 image(s), no extractable text]
+**Example 3**
+
+Find the range of solution to the following inequalities:
+
+(i) $\frac{x}{x-3}\geq5,\quad x\neq3$
+
+(ii) $\frac{2x+5}{x+7}<5,\quad x\neq-7$
+
+**Solution**
+
+(i) $\frac{x}{x-3}\geq5,\quad x\neq3$
+
+$x\geq5(x-3)$
+
+$x-5(x-3)\geq0$
+
+$x-5x+15\geq0$
 
 ## Page 18
 
-[image-only slide — 1 image(s), no extractable text]
+$-4x\geq-15$
+
+$x\leq\frac{15}{4}$
+
+Therefore, the solution set is $x\in(-\infty,3)\cup\left(3,\frac{15}{4}\right]$
 
 ## Page 19
 
-[image-only slide — 1 image(s), no extractable text]
+**Solution:**
+
+(ii) $\frac{2x+5}{x+7}<5,\quad x\neq-7$
+
+$\frac{2x+5}{x+7}-5<0$
+
+$\frac{2x+5-5(x+7)}{x+7}<0$
+
+$\frac{2x+5-5x-35}{x+7}<0$
+
+$\frac{-3x-30}{x+7}<0$
 
 ## Page 20
 
-[image-only slide — 1 image(s), no extractable text]
+$\frac{-3x-30}{x+7}<0$
+
+$\Rightarrow$ if $-3x-30<0,\quad x+7>0$
+
+$\Rightarrow x>-10,\quad x>-7$
+
+or
+
+if $-3x-30>0,\quad x+7<0$
+
+$\Rightarrow x<-10,\quad x<-7$
+
+Therefore, the solution set is
+
+$x\in(-\infty,-10)\cup(-7,\infty)$
 
 ## Page 21
 
-CLASS WORK
+**CLASS WORK**
+
+Solve the inequality:
+
+$3y+3\geq-4y+12$
 
 ## Page 22
 
-CLASS WORK
+**CLASS WORK**
+
+Determine the solution set of $x$:
+
+$\frac{2x+5}{x+7}>5,\quad x\neq-7$
 
 ## Page 23
 
-[image-only slide — 1 image(s), no extractable text]
+**Example 4:** Determine the solution set of the following quadratic inequalities:
+
+(i) $x^2<-x+6$
+
+(ii) $(x-2)(x+3)\geq0$
+
+(iii) $9y(3-y)<-13y-25$
 
 ## Page 24
 
-[image-only slide — 1 image(s), no extractable text]
+Solution (i)
+
+$x^2<-x+6$
+
+$x^2+x-6<0$
+
+$(x-2)(x+3)<0$
+
+The inequality above, satisfies two scenarios.
+
+Case 1. $(x-2)>0$ and $(x+3)<0$
+
+Case 2. $(x-2)<0$ and $(x+3)>0$
+
+We now have four linear inequalities to solve and analyze
 
 ## Page 25
 
-[image-only slide — 1 image(s), no extractable text]
+solving Case 1:
+
+$(x-2)>0\Rightarrow x>2$ and
+
+$(x+3)<0\Rightarrow x<-3$
+
+This is **unrealistic!**, since there exists not any $x$, greater than 2 and at the same time, less than -3
+
+Now, for Case 2:
+
+$(x-2)<0\Rightarrow x<2$ and
+
+$(x+3)>0\Rightarrow x>-3$ or $-3<x$
+
+This is realistic. Thus we can combine the two inequalities:
+
+$-3<x<2.\quad\therefore$ The solution set is $x\in(-3,2)$
 
 ## Page 26
 
-[image-only slide — 1 image(s), no extractable text]
+Solution (ii)
+
+$(x-2)(x+3)\geq0$
+
+Again, we shall consider two scenarios:
+
+Case 1: $(x-2)\geq0$ and $(x+3)\geq0$
+
+Case 2: $(x-2)\leq0$ and $(x+3)\leq0$
+
+Now, solving cases 1 and 2, we have
+
+$(x-2)\geq0\Rightarrow x\geq2$ and
+
+$(x+3)\geq0\Rightarrow x\geq-3$
 
 ## Page 27
 
-[image-only slide — 1 image(s), no extractable text]
+Also, by similar argument, we choose $x\leq-3$
+
+Now $x\geq2\Rightarrow x\in[2,\infty)$ and $x\leq-3\Rightarrow x\in(-\infty,-3]$
+
+Therefore, the solution set is given as
+
+$x\in(-\infty,-3]\cup[2,\infty)$
 
 ## Page 28
 
-[image-only slide — 1 image(s), no extractable text]
+Solution (iii)
+
+$9y(3-y)<-13y-25$
+
+$27y-9y^2<-13y-25$
+
+$-9y^2+27y+13y+25<0$
+
+$-9y^2+40y+25<0\qquad (*)$
+
+Multiply (*) by -1
+
+$9y^2-40y-25>0$
+
+$9y^2-45y+5y-25>0$
+
+$9y(y-5)+5(y-5)>0$
+
+$(9y+5)(y-5)>0$
 
 ## Page 29
 
-[image-only slide — 1 image(s), no extractable text]
+As in problems (i) and (ii), we consider two cases
+
+Case 1: $9y+5>0\Rightarrow y>-\frac{5}{9}$
+
+and $y-5>0\Rightarrow y>5$
+
+Choose $y>5$
+
+Case 2: $9y+5<0\Rightarrow y<-\frac{5}{9}$
+
+and $y-5<0\Rightarrow y<5$
+
+choose $y<-\frac{5}{9}$
+
+Thus the solution set is $x\in\left(-\infty,-\frac{5}{9}\right)\cup(5,\infty)$
 
 ## Page 30
 
-Modulus of a number
+**Modulus of a number**
+
+The modulus of a number $x$ is the numerical value of the number regardless of the sign. The modulus of $x$, abbreviated as mod $x$ or $|x|$ is defined by
+
+$|x|=\begin{cases}
+x & \text{if }x>0\\
+0 & \text{if }x=0\\
+-x & \text{if }x<0
+\end{cases}$
+
+**Example 1**
+
+Find the modulus of the following:
+
+(i) 5  (ii) -12  (iii) 0
+
+**Solution:**
+
+(i) $|5|=5$ (ii) $|-12|=-(-12)=12$ (iii) $|0|=0$
 
 ## Page 31
 
-Theorems
+**Theorems**
+
+1. $|x|=a\Rightarrow x=a$ or $x=-a$
+
+For example
+
+$|x-4|=3$
+
+$\Rightarrow x-4=3$ or $x-4=-3$
+
+$\therefore x=7$ or $x=1$
+
+2. $|x|<a$ iff $-a<x<a$
+
+For example
+
+Find the range of values of $x$, for which
+
+(i) $|x-6|<3$ (ii) $|x+4|\leq8$
 
 ## Page 32
 
-[image-only slide — 1 image(s), no extractable text]
+**Solution (i)**
+
+$|x-6|<3$
+
+$-3<(x-6)<3$
+
+$-3+6<x-6+6<3+6$
+
+$3<x<9$ or $x\in(3,9)$
+
+**Solution (ii)**
+
+$|x+4|\leq8$
+
+$-8\leq x+4\leq8$
+
+$-8-4\leq x+4-4\leq8-4$
+
+$-12\leq x\leq4$ or $x\in[-12,4]$
 
 ## Page 33
 
-[image-only slide — 1 image(s), no extractable text]
+3. $|x|>a$ iff $x<-a$ or $x>a$
+
+For example
+
+Find the range of values of $x$ for which $|x-7|>5$
+
+**Solution:**
+
+The given problem $|x-7|>5$ is equivalent to
+
+$(x-7)<-5$ or $(x-7)>5$
+
+$x<-5+7$ or $x>5+7$
+
+$x<2$ or $x>12$
+
+$x\in(-\infty,2)$ or $x\in(12,\infty)$
+
+$\therefore x\in(-\infty,2)\cup(12,\infty)$
 
 ## Page 34
 
-Problems and Solutions
+**Problems and Solutions**
+
+1. Solve the following inequalities:
+
+(i) $|2x-1|\leq\frac{1}{4}$ (ii) $|3x+2|<\frac{3}{4}$ (iii) $|3x-2|>\frac{3}{4}$
+
+**Solution(i)**
+
+$|2x-1|\leq\frac{1}{4}$
+
+$-\frac{1}{4}\leq2x-1\leq\frac{1}{4}$
+
+$1-\frac{1}{4}\leq2x-1+1\leq1+\frac{1}{4}$
+
+$\frac{3}{4}\leq2x\leq\frac{5}{4}$
+
+$\frac{3}{8}\leq x\leq\frac{5}{8}$ or $x\in\left[\frac{3}{8},\frac{5}{8}\right]$
 
 ## Page 35
 
-[image-only slide — 1 image(s), no extractable text]
+**Solution (ii)**
+
+$|3x+2|<\frac{3}{4}$
+
+$-\frac{3}{4}<3x+2<\frac{3}{4}$
+
+$-2-\frac{3}{4}<3x+2-2<\frac{3}{4}-2$
+
+$-\frac{11}{4}<3x<-\frac{5}{4}$
+
+$-\frac{11}{12}<x<-\frac{5}{12}$ or $x\in\left(-\frac{11}{12},-\frac{5}{12}\right)$
 
 ## Page 36
 
-[image-only slide — 1 image(s), no extractable text]
+**Solution (iii)**
+
+$|3x-2|>\frac{3}{4}$
+
+$3x-2<-\frac{3}{4}$ or $3x-2>\frac{3}{4}$
+
+$3x<2-\frac{3}{4}$ or $3x>2+\frac{3}{4}$
+
+$3x<\frac{5}{4}$ or $3x>\frac{11}{4}$
 
 ## Page 37
 
-[image-only slide — 1 image(s), no extractable text]
+$x<\frac{5}{12}$ or $x>\frac{11}{12}$
+
+$x\in\left(-\infty,\frac{5}{12}\right)$ or $x\in\left(\frac{11}{12},\infty\right)$
+
+$\therefore x\in\left(-\infty,\frac{5}{12}\right)\cup\left(\frac{11}{12},\infty\right)$
 
 ## Page 38
 
-[image-only slide — 1 image(s), no extractable text]
+2. Determine the range of solutions of the following inequalities:
+
+(i) $2x\leq5-7x<7+8x$
+
+(ii) $|3x-1|>5x-2$
 
 ## Page 39
 
-[image-only slide — 1 image(s), no extractable text]
+**Solution (i)**
+
+$2x\leq5-7x<7+8x$
+
+$\Rightarrow 2x\leq5-7x$ and $5-7x<7+8x$
+
+$9x\leq5$ and $-7x-8x<7-5$
+
+$9x\leq5$ and $-15x<2$
+
+$x\leq\frac{5}{5}$ and $x>-\frac{2}{15}\Rightarrow-\frac{2}{15}<x$
+
+Thus, $-\frac{2}{15}<x\leq\frac{5}{9}$
+
+$\Rightarrow x\in\left(-\frac{2}{15},\frac{5}{9}\right]$
 
 ## Page 40
 
-[image-only slide — 1 image(s), no extractable text]
+**Solution (ii)**
+
+$|3x-1|>5x-2$
+
+$3x-1<-5x+2$ or $3x-1>5x-2$
+
+$8x<3$ or $-2x>-1$
+
+$x<\frac{3}{8}$ or $x<\frac{1}{2}$
+
+$\Rightarrow x\in\left(-\infty,\frac{3}{8}\right)\cup\left(-\infty,\frac{1}{2}\right)$
+
+$\therefore$ the range of solution is
+
+$x\in\left(-\infty,\frac{1}{2}\right)$ since $\left(-\infty,\frac{3}{8}\right)\subset\left(-\infty,\frac{1}{2}\right)$
 
 ## Page 41
 
-Exercises
+**Exercises**
+
+Determine the range of solution of the following inequalities:
+
+(i) $\left|\frac{2}{3}x+5\right|\leq\frac{2}{7}$
+
+(ii) $\left|x-\frac{4}{5}\right|<\frac{1}{3}$
+
+(iii) $\left|\frac{2}{3}x+5\right|>9$
 
 ---
 

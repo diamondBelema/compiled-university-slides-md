@@ -1439,7 +1439,7 @@
   "pages": 42,
   "text_pages": 42,
   "ocr_pages": 0,
-  "tokens_est": 702,
+  "tokens_est": 3191,
   "topics": [
    "general"
   ],
@@ -1449,9 +1449,7 @@
   "split_part": null,
   "ocr_confidence": null,
   "low_confidence_pages": 0,
-  "verified_transcription": false,
-  "near_duplicate_of": "100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides 5.md",
-  "similarity": 0.59
+  "verified_transcription": false
  },
  {
   "path": "100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides 4.md",
@@ -1466,7 +1464,7 @@
   "pages": 41,
   "text_pages": 41,
   "ocr_pages": 0,
-  "tokens_est": 670,
+  "tokens_est": 2710,
   "topics": [
    "general"
   ],
@@ -1476,9 +1474,7 @@
   "split_part": null,
   "ocr_confidence": null,
   "low_confidence_pages": 0,
-  "verified_transcription": false,
-  "near_duplicate_of": "100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides 5.md",
-  "similarity": 0.59
+  "verified_transcription": false
  },
  {
   "path": "100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides 5.md",
@@ -3975,7 +3971,7 @@
   "low_confidence_pages": 0,
   "verified_transcription": true,
   "near_duplicate_of": "100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/Npc 2.md",
-  "similarity": 0.64
+  "similarity": 0.63
  },
  {
   "path": "100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/Sir F.md",
@@ -5014,7 +5010,7 @@
   "low_confidence_pages": 0,
   "verified_transcription": false,
   "near_duplicate_of": "100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.9 APPLICATIONS.md",
-  "similarity": 0.52
+  "similarity": 0.51
  },
  {
   "path": "100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.2pptx (2).md",
@@ -5041,7 +5037,7 @@
   "low_confidence_pages": 0,
   "verified_transcription": false,
   "near_duplicate_of": "100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.2pptx 1.md",
-  "similarity": 0.49
+  "similarity": 0.48
  },
  {
   "path": "100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.2pptx 1.md",
