@@ -53322,7 +53322,9 @@ f(-2)=-2, f(0)=0, f(1)=1
 
 ## Page 10
 
-...Prepared by Dr. Zuonaki Ongodiebi...
+**Identity Function**
+
+Graph of \(y=x\), passing through \((0,0)\) and \((1,1)\). The plotted point in the third quadrant is labelled \((-2,2)\) in the source image, though its plotted position appears to correspond to \((-2,-2)\). The axes are labelled \(X, X', Y, Y'\).
 
 ## Page 11
 
@@ -53339,10 +53341,18 @@ Graph of H(x)
 
 ## Page 13
 
-(v) Modulus or Absolute Value Function
-The modulus or absolute value function on R is denoted by mod(x) and is defined by:
-Graph of Mod(x)
-...Prepared by Dr. Zuonaki Ongodiebi...
+**(v) Modulus or Absolute Value Function**
+
+The modulus or absolute value function on \(\mathbb R\) is denoted by \(\operatorname{mod}(x)\) and is defined by:
+\[
+\operatorname{mod}(x)\text{ or }|x|=
+\begin{cases}
+x,&x>0,\\
+0,&x=0,\\
+-x,&x<0.
+\end{cases}
+\]
+Caption: “Graph of Mod(x)”. The graph is V-shaped with vertex at the origin and label \(y=|x|\).
 
 ## Page 14
 
@@ -53360,27 +53370,45 @@ Graphs of polynomial functions of degree 3 and 6 respectively
 
 ## Page 16
 
-(viii) Rational Function. A rational function is a function of the form
-where p(x) and q(x) are polynomial functions. For
-example is a rational function
-...Prepared by Dr. Zuonaki Ongodiebi...
+**(viii) Rational Function.** A rational function is a function of the form
+\[
+r(x)=\frac{p(x)}{q(x)},\qquad q(x)\ne0,
+\]
+where \(p(x)\) and \(q(x)\) are polynomial functions. For example,
+\[
+r(x)=\frac{4x+1}{2x+1}
+\]
+is a rational function. The graph marks the vertical asymptote \(x=-0.5\).
 
 ## Page 17
 
-(ix) Trigonometric Functions: These are functions of sinx, cosx, tanx as well as their derived functions such as cosecx, secx, cotx etc. See graph below:
-...Prepared by Dr. Zuonaki Ongodiebi...
+**(ix) Trigonometric Functions:** These are functions of sin x, cos x, tan x as well as their derived functions such as cosec x, sec x, cot x etc. See graph below:
+
+The figure titled **“Trig Function Graphs”** shows the graphs sin x, cos x, tan x, csc x, sec x and cot x.
 
 ## Page 18
 
-(x) Hyperbolic Functions: These are functions which include: sinhx, coshx, tanhx, cothx, sechx and cschx
-See graphs
-...Prepared by Dr. Zuonaki Ongodiebi...
+**(x) Hyperbolic Functions:** These are functions which include: sinh x, cosh x, tanh x, coth x, sech x and csch x. See graph.
+
+The six graphs are labelled:
+(a) \(y=\sinh x\), (b) \(y=\cosh x\), (c) \(y=\tanh x\), (d) \(y=\coth x\), (e) \(y=\sech x\), (f) \(y=\csch x\).
 
 ## Page 19
 
-(11)Exponential Function: This is of the form
-(12) Logarithmic Function: This is of the form
-...Prepared by Dr. Zuonaki Ongodiebi...
+(11) **Exponential Function:** This is of the form
+\[
+f(x)=e^x,
+\]
+for example \(y=e^x\), \(x=e^y\).
+
+(12) **Logarithmic Function:** This is of the form
+\[
+f(x)=\log_a x,
+\]
+for example \(y=\log_3x\), \(x=\log_{10}y\), and
+\[
+y=\log_e x=\ln x.
+\]
 
 ## Page 20
 
@@ -53412,28 +53440,56 @@ Solution:
 
 ## Page 22
 
-Example 2: Given that
-Evaluate
-Solution:
+**Example 2:** Given that \(f(x)=2x-11\), \(g(x)=4x+6\). Evaluate:
+
+(i) \((f-g)x\) and (ii) \((f-g)(-1)\).
+
+**Solution:**
+
 (i)
+\[
+(f-g)(x)=f(x)-g(x)=(2x-11)-(4x+6)=-2x-17.
+\]
+
 (ii)
-...Prepared by Dr. Zuonaki Ongodiebi...
+\[
+(f-g)(-1)=-2(-1)-17=2-17=-15.
+\]
 
 ## Page 23
 
-Example 3: Given that
-Evaluate
-Soln:
+**Example 3:** Given that \(f(x)=x^3+4x-5\), \(g(x)=x^2\). Evaluate (i) \(fg\), (ii) \(f/g\).
+
+**Solution:**
+
 (i)
+\[
+(f\cdot g)(x)=f(x)\cdot g(x)=(x^3+4x-5)x^2=x^5+4x^3-5x^2.
+\]
+
 (ii)
-...Prepared by Dr. Zuonaki Ongodiebi...
+\[
+\frac fg=\frac{f(x)}{g(x)}=\frac{x^3+4x-5}{x^2}
+=x+\frac4x-\frac5{x^2}.
+\]
 
 ## Page 24
 
-Example 4: Given that
-Determine the function
-Soln:
-...Prepared by Dr. Zuonaki Ongodiebi...
+**Example 4:** Given that \(f(x)=3x^2+4x-2\), determine the function
+\[
+\frac{f(x+h)-f(x)}h.
+\]
+
+**Solution:**
+\[
+\frac{f(x+h)-f(x)}h
+=\frac{\{3(x+h)^2+4(x+h)-2\}-\{3x^2+4x-2\}}h
+\]
+\[
+=\frac{\{3(x^2+2xh+h^2)+4x+4h-2\}-\{3x^2+4x-2\}}h
+=\frac{6xh+3h^2+4h}{h}
+=6x+3h+4.
+\]
 
 ## Page 25
 
@@ -53444,49 +53500,111 @@ Note: The notation should not be confused with the product
 
 ## Page 26
 
-Example 5:
-Given that
-Determine the following:
-...Prepared by Dr. Zuonaki Ongodiebi...
+**Example 5:** Given that \(f(x)=2x+1\), \(g(x)=x^2\) and \(h(x)=\tan x\), determine the following:
+
+(i) \(f\circ g\) (ii) \(g\circ f\) (iii) \(h\circ g\) (iv) \((f\circ g)\circ h\) (v) \(f\circ gh\) (vi) \(h\circ\{f/g\}\)
 
 ## Page 27
 
-Solution:
 (i)
+\[
+(f\circ g)(x)=f(g(x))=f(x^2)=2x^2+1.
+\]
+
 (ii)
+\[
+(g\circ f)(x)=g(f(x))=g(2x+1)=(2x+1)^2=4x^2+4x+1.
+\]
+
 (iii)
-(iv)
-...Prepared by Dr. Zuonaki Ongodiebi...
+\[
+(h\circ g)(x)=h(g(x))=h(x^2)=\tan(x^2).
+\]
+
+(iv) Let \(z=f\circ g\). Then \((f\circ g)\circ h=z\circ h=z(h(x))\), where \(z=2x^2+1\). Hence
+\[
+z(h(x))=z(\tan x)=2\tan^2x+1.
+\]
+
+## Additional function slides
 
 ## Page 28
 
-(v)
-Remember;
-(vi)
-...Prepared by Dr. Zuonaki Ongodiebi...
+**(v)** \(f\circ gh\)
+
+Remember: \(gh=x^2\tan x\).
+
+\[
+\therefore f\circ gh=f(gh(x))=f(x^2\tan x)=2x^2\tan x+1.
+\]
+
+**(vi)**
+
+\[
+h\circ\left\{\frac fg\right\}
+=h\left(\frac fg x\right)
+=h\left(\frac{f(x)}{g(x)}\right)
+=h\left(\frac{2x+1}{x^2}\right)
+=h\left(\frac2x+\frac1{x^2}\right)
+\]
+
+Using \(h(x)=\tan x\):
+
+\[
+=\tan\left(\frac2x+\frac1{x^2}\right)
+=\frac{\tan(2/x)+\tan(1/x^2)}{1-\tan(2/x)\tan(1/x^2)}.
+\]
 
 ## Page 29
 
-Class Work
 Given that
-Solve (i)
-(ii)
-(iii)
-(iv)
-...Prepared by Dr. Zuonaki Ongodiebi...
+
+\[
+f(x)=4x^2-3x+5,\qquad g(x)=\sin x,\qquad h(x)=x^3,
+\]
+
+solve:
+
+1. \(3f+x^{-1}h\)
+2. \(g\circ g\)
+3. \((f\circ h)\circ g\)
+4. \(g\circ(f\circ h)\)
 
 ## Page 30
 
-Solution
-(i)
-(ii)
-(iii) Let
-...Prepared by Dr. Zuonaki Ongodiebi...
+**(i)**
+
+\[
+3f+x^{-1}h=3(4x^2-3x+5)+x^{-1}(x^3)
+=12x^2-9x+15+x^2
+=13x^2-9x+15.
+\]
+
+**(ii)**
+
+\[
+g\circ g=g(g(x))=g(\sin x)=\sin(\sin x).
+\]
+
+**(iii)** Let \(z=f\circ h\):
+
+\[
+z=f(h(x))=f(x^3)=4(x^3)^2-3x^3+5=4x^6-3x^3+5.
+\]
+
+Therefore,
+
+\[
+(f\circ h)\circ g=z\circ g=z(g(x))=z(\sin x)
+=4\sin^6x-3\sin^3x+5.
+\]
 
 ## Page 31
 
-(iv)
-...Prepared by Dr. Zuonaki Ongodiebi...
+\[
+g\circ(f\circ h)=g(z(x))=g(4x^6-3x^3+5)
+=\sin(4x^6-3x^3+5).
+\]
 
 ## Page 32
 
@@ -53512,47 +53630,124 @@ Now given a linear function ; how do we determine
 
 ## Page 34
 
-Step 1: convert the function to an equation by replacing
-by
-Step 2: make the subject
-...Prepared by Dr. Zuonaki Ongodiebi...
+**Step 1:** Convert the function to an equation by replacing \(f(x)\) by \(y\):
+
+\[
+y=4x+7.
+\]
+
+**Step 2:** Make \(x\) the subject:
+
+\[
+y=4x+7,\qquad 4x=y-7,
+\]
+
+\[
+\therefore x=\frac y4-\frac74.
+\]
 
 ## Page 35
 
-Step 3: interchange and
-...Prepared by Dr. Zuonaki Ongodiebi...
+**Step 3:** Interchange \(x\) and \(y\):
+
+\[
+y=\frac x4-\frac74.
+\]
+
+\[
+\therefore f^{-1}(x)=\frac x4-\frac74.
+\]
 
 ## Page 36
 
-Example 6
-Given that ,
-Evaluate the following:
-(i) (ii) (iii)
-(iv) (v)
-...Prepared by Dr. Zuonaki Ongodiebi...
+Given that
+
+\[
+f(x)=\frac{3x}{5}+9,\qquad g(x)=3x-5,
+\]
+
+evaluate:
+
+1. \(f^{-1}\)
+2. \(g^{-1}\)
+3. \(3f^{-1}-5g^{-1}\)
+4. \(f\circ g^{-1}\)
+5. \(g\circ g^{-1}\)
 
 ## Page 37
 
-(i)
-...Prepared by Dr. Zuonaki Ongodiebi...
+For \(f(x)=\frac{3x}{5}+9\):
+
+\[
+y=\frac{3x}{5}+9,\quad \frac{3x}{5}=y-9,\quad 3x=5y-45,
+\]
+
+\[
+x=\frac{5y}{3}-15.
+\]
+
+Interchanging \(x\) and \(y\):
+
+\[
+f^{-1}(x)=\frac{5x}{3}-15.
+\]
+
+For \(g(x)=3x-5\):
+
+\[
+y=3x-5,\quad 3x=y+5,\quad x=\frac y3+\frac53.
+\]
+
+Interchanging \(x\) and \(y\):
+
+\[
+g^{-1}(x)=\frac x3+\frac53.
+\]
 
 ## Page 38
 
-(iii)
-...Prepared by Dr. Zuonaki Ongodiebi...
+\[
+3f^{-1}-5g^{-1}
+=3\left[\frac{5x}{3}-15\right]-5\left[\frac{x}{3}+\frac53\right]
+\]
+
+\[
+=5x-45-\frac{5x}{3}-\frac{25}{3}
+=\frac{10x}{3}-\frac{160}{3}.
+\]
 
 ## Page 39
 
-(iv)
-(v)
-...Prepared by Dr. Zuonaki Ongodiebi...
+\[
+f\circ g^{-1}=f(g^{-1}(x))=f\left(\frac x3+\frac53\right)
+\]
+
+\[
+=\frac{3\left(\frac x3+\frac53\right)}5+9
+=\frac{x+5}{5}+9=\frac x5+1+9
+=\frac x5+10.
+\]
+
+\[
+g\circ g^{-1}=g(g^{-1}(x))=g\left(\frac x3+\frac53\right)
+=3\left(\frac x3+\frac53\right)-5=x+5-5=x.
+\]
 
 ## Page 40
 
-Exercises
 Given that
-Evaluate the following:
-...Prepared by Dr. Zuonaki Ongodiebi...
+
+\[
+p(x)=x^2+\cos x,\qquad q(x)=10x-11,\qquad r(x)=x^3-1,
+\]
+
+evaluate:
+
+1. \(p+xq\)
+2. \(p\circ r^2\)
+3. \(q^{-1}\cdot r\)
+4. \(q^{-1}\circ r\)
+5. \(q\circ pr\)
 
 ## Page 41
 
@@ -53565,10 +53760,29 @@ Solution:
 
 ## Page 42
 
-Example 8: Determine the domain and range of the
-function
-Solution:
-...Prepared by Dr. Zuonaki Ongodiebi...
+Determine the domain and range of
+
+\[
+f(x)=\frac{3x}{x-1},\qquad x\in[-2,2],\quad x\in\mathbb Z.
+\]
+
+Evaluate at the allowed integer inputs:
+
+\[
+f(-2)=\frac{3(-2)}{-2-1}=2,\qquad
+f(-1)=\frac{3(-1)}{-1-1}=\frac32,
+\]
+
+\[
+f(0)=\frac{3(0)}{0-1}=0,\qquad
+f(1)=\frac{3}{0}\text{ is undefined},\qquad
+f(2)=\frac{6}{1}=6.
+\]
+
+\[
+\therefore \operatorname{Dom}f=\{-2,-1,0,2\},\qquad
+\operatorname{Range}f=\left\{2,\frac32,0,6\right\}.
+\]
 
 ## Page 43
 
@@ -53596,44 +53810,74 @@ Observe that all problems we had considered so far, (i,e. Examples 7, 8 and 9), 
 
 ## Page 45
 
-Example 10: Determine the understood domain of the following
-(i) (ii) (iii)
-(iv)
-Solution
-(i)
-Clearly the expression is defined for all values of
-...Prepared by Dr. Zuonaki Ongodiebi...
+Determine the understood domain of:
+
+1. \(2x^2-4x-5\)
+2. \(\frac{x-4}{x+1}\)
+3. \(\sqrt{(x-1)(x+2)}\)
+4. \(\sqrt[3]{\frac{x-4}{x-2}}\)
 
 ## Page 46
 
-(ii)
-The expression will be defined for all
-except . Hence,
-(iii)
-The above expression is defined iff
-...Prepared by Dr. Zuonaki Ongodiebi...
+**(i)** \(2x^2-4x-5\) is defined for all real \(x\).
+
+\[
+\therefore \text{Domain}=\mathbb R.
+\]
+
+**(ii)** \(\frac{x-4}{x+1}\) is defined for all real \(x\), except \(x=-1\).
+
+\[
+\therefore \operatorname{Dom}=\mathbb R\setminus\{-1\}
+=(-\infty,-1)\cup(-1,\infty).
+\]
+
+For **(iii)**, the slide begins with \(\sqrt{(x-1)(x+2)}\) and states it is defined iff
+
+\[
+(x-1)(x+2)\ge 0.
+\]
 
 ## Page 47
 
-Refer to MTH 101 (Inequalities)
-The solution of the above inequality is
-...Prepared by Dr. Zuonaki Ongodiebi...
+The solution of
+
+\[
+(x-1)(x+2)\ge 0
+\]
+
+is
+
+\[
+x\in(-\infty,-2]\cup[1,\infty).
+\]
+
+\[
+\therefore \operatorname{Dom}=(-\infty,-2]\cup[1,\infty).
+\]
 
 ## Page 48
 
-(iv)
-Again, for the expression to be
-defined.
-...Prepared by Dr. Zuonaki Ongodiebi...
+For
+
+\[
+\sqrt[3]{\frac{x-4}{x-2}},
+\]
+
+the denominator requires \(x\ne2\). Thus
+
+\[
+\operatorname{Dom}=\mathbb R\setminus\{2\}
+=(-\infty,2)\cup(2,\infty).
+\]
 
 ## Page 49
 
-Exercises
-Determine the domain of the following functions:
-(i)
-(ii)
-(iii)
-...Prepared by Dr. Zuonaki Ongodiebi...
+Determine the domain of each function:
+
+1. \(f(x)=4-x^2\)
+2. \(g(x)=-4\sqrt{x}\)
+3. \(p(x)=\sqrt{4-x^2}\)
 
 ---
 
@@ -53737,8 +53981,9 @@ f(-2)=-2, f(0)=0, f(1)=1
 
 ## Page 10
 
-5/15/2023
-...Prepared by Dr. Zuonaki Ongodiebi...
+**Identity Function**
+
+Graph of \(y=x\), passing through \((0,0)\) and \((1,1)\); the negative-side plotted point is labelled \((-2,2)\) in the source. Axes are marked \(X, X', Y, Y'\).
 
 ## Page 11
 
@@ -53757,11 +54002,18 @@ Graph of H(x)
 
 ## Page 13
 
-(v) Modulus or Absolute Value Function
-The modulus or absolute value function on R is denoted by mod(x) and is defined by:
-Graph of Mod(x)
-5/15/2023
-...Prepared by Dr. Zuonaki Ongodiebi...
+**(v) Modulus or Absolute Value Function**
+
+The modulus or absolute value function on \(\mathbb R\) is denoted by \(\operatorname{mod}(x)\) and is defined by:
+\[
+\operatorname{mod}(x)\text{ or }|x|=
+\begin{cases}
+x,&x>0,\\
+0,&x=0,\\
+-x,&x<0.
+\end{cases}
+\]
+Caption: “Graph of Mod(x)”. The graph is V-shaped with vertex at the origin.
 
 ## Page 14
 
@@ -53795,10 +54047,9 @@ example is a rational function
 
 ## Page 18
 
-(x) Hyperbolic Functions: These are functions which include: sinhx, coshx, tanhx, cothx, sechx and cschx
-See graphs
-5/15/2023
-...Prepared by Dr. Zuonaki Ongodiebi...
+**(x) Hyperbolic Functions:** These are functions which include: sinh x, cosh x, tanh x, coth x, sech x and csch x. See graphs.
+
+The six graph labels are \(y=\sinh x\), \(y=\cosh x\), \(y=\tanh x\), \(y=\coth x\), \(y=\sech x\), and \(y=\csch x\).
 
 ## Page 19
 
@@ -55024,7 +55275,15 @@ Therefore,
 
 ## Page 8
 
-[image-only slide — 1 image(s), no extractable text]
+(iii) $\int x^2\cos x\,dx$  let $u =x^2$; $dv =\cos x\,dx$
+
+$\Rightarrow du =2x\,dx$; $v =\sin x$
+
+$\therefore \int u\,dv =uv - \int v\,du$ becomes
+
+$\int x^2\cos x\,dx =x^2\sin x - \int 2x\sin x\,dx$
+
+$=x^2\sin x - 2\int x\sin x\,dx$
 
 ## Page 9
 
@@ -55419,7 +55678,9 @@ and is given by
 
 ## Page 18
 
-See diagram below:
+“See diagram below:”
+
+Diagram labels: \(x\)- and \(y\)-axes; endpoints \(a\) and \(b\); curve/solid shown rotated around the \(x\)-axis. A representative disk has thickness \(dx\), point \((x,y)\), and volume \(dV\). The curved arrow is labelled “Rotate”.
 
 ## Page 19
 
@@ -55430,7 +55691,9 @@ through is given by
 
 ## Page 20
 
-See diagram
+“See diagram”
+
+Diagram: upward-opening parabola with vertex at the origin, vertical axis \(y\), horizontal axis \(x\), and a shaded region between horizontal cross-sections labelled \(c\) and \(d\).
 
 ## Page 21
 
@@ -55549,24 +55812,35 @@ Relevant online materials
 
 ## Page 4
 
-Limits and Continuity
-The concept of limits describe what happens to a function as its variable x approaches a particular number a. This is denoted by
-The notation is
-interpreted as
+The concept of limits describes what happens to a function \(f(x)\) as its variable \(x\) approaches a particular number \(a\). This is denoted by
+
+\[
+\lim_{x\to a}f(x).
+\]
+
+The notation \(\lim_{x\to3}f(x)=9\) is interpreted as: the function \(f(x)\) gets closer and closer to 9 as the variable \(x\) approaches 3.
 
 ## Page 5
 
-the function gets closer and closer to 9 as the variable x approaches 3.
-THEOREMS ON LIMITS
-(1) For any constant c and any real number a,
+For any constant \(c\) and any real number \(a\),
+
+\[
+\lim_{x\to a}c=c.
+\]
+
+Examples:
+
+\[
+\lim_{x\to3}5=5,\qquad \lim_{x\to-7}5=5.
+\]
 
 ## Page 6
 
-For example
-(2)
-(3) Suppose that and
-both exist and let c be any constant, then
-the following apply
+\[
+\lim_{x\to a}x=a.
+\]
+
+Suppose that \(\lim_{x\to a}f(x)\) and \(\lim_{x\to a}g(x)\) both exist, and let \(c\) be any constant; then the following apply. (The list of limit laws continues beyond this slide.)
 
 ## Page 7
 
@@ -61388,10 +61662,14 @@ Class Work
 
 ## Page 61
 
-y=f(x)
-APPLICATIONS OF INTEGRATION
-(A) Area Under a Curve.
-Consider the figure below:
+**APPLICATIONS OF INTEGRATION**
+
+**(A) Area Under a Curve.** Consider the figure below:
+
+Diagram labels: \(y=f(x)\), axes \(x\) and \(y\), and shaded area beneath the curve from \(x=a\) to \(x=b\), labelled
+\[
+\int_a^b f(x)\,dx.
+\]
 
 ## Page 62
 
@@ -61559,7 +61837,9 @@ is (a) 3 (b) 5 (c) undefined (d) 0
 
 ## Page 96
 
-Application 1: Exrema (minima and maxima) of a function. Consider the graph below:
+**Application 1: Extrema (minima and maxima) of a function. Consider the graph below:**
+
+Diagram of \(y=f(x)\) with a local maximum at \(A\) and a local minimum at \(B\). The curve rises through region \(C\), descends through region \(D\), descends through region \(E\), and rises through region \(F\). Vertical markers from the extrema meet the horizontal axis at \(a\) and \(b\); horizontal tangent lines are drawn at the extrema.
 
 ## Page 97
 
@@ -61582,7 +61862,11 @@ is referred to as point of inflexion.
 
 ## Page 99
 
-See sketches below:
+**See sketches below:**
+
+- **Maximum Points:** a curve rises (+ve), levels off at zero gradient, then falls (−ve).
+- **Minimum Points:** a curve falls (−ve), levels off at zero gradient, then rises (+ve).
+- **Points of inflexion:** two sketches show a gradient that is positive on both sides of a zero-gradient point, and a gradient that is negative on both sides of a zero-gradient point.
 
 ## Page 100
 
@@ -61645,7 +61929,11 @@ Occurs. (a) -4/3 (b)3/4 (c) 4/3 (d) -3/4
 
 ## Page 108
 
-Application 2: Coordinate Geometry (Tangent and Normal)
+**Application 2: Coordinate Geometry (Tangent and Normal)**
+
+Diagram labels a tangent and a normal at the same point on a curve; the tangent and normal are shown perpendicular.
+
+## MTH 102 — Functions
 
 ## Page 109
 

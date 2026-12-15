@@ -292,10 +292,14 @@ Class Work
 
 ## Page 61
 
-y=f(x)
-APPLICATIONS OF INTEGRATION
-(A) Area Under a Curve.
-Consider the figure below:
+**APPLICATIONS OF INTEGRATION**
+
+**(A) Area Under a Curve.** Consider the figure below:
+
+Diagram labels: \(y=f(x)\), axes \(x\) and \(y\), and shaded area beneath the curve from \(x=a\) to \(x=b\), labelled
+\[
+\int_a^b f(x)\,dx.
+\]
 
 ## Page 62
 
@@ -463,7 +467,9 @@ is (a) 3 (b) 5 (c) undefined (d) 0
 
 ## Page 96
 
-Application 1: Exrema (minima and maxima) of a function. Consider the graph below:
+**Application 1: Extrema (minima and maxima) of a function. Consider the graph below:**
+
+Diagram of \(y=f(x)\) with a local maximum at \(A\) and a local minimum at \(B\). The curve rises through region \(C\), descends through region \(D\), descends through region \(E\), and rises through region \(F\). Vertical markers from the extrema meet the horizontal axis at \(a\) and \(b\); horizontal tangent lines are drawn at the extrema.
 
 ## Page 97
 
@@ -486,7 +492,11 @@ is referred to as point of inflexion.
 
 ## Page 99
 
-See sketches below:
+**See sketches below:**
+
+- **Maximum Points:** a curve rises (+ve), levels off at zero gradient, then falls (−ve).
+- **Minimum Points:** a curve falls (−ve), levels off at zero gradient, then rises (+ve).
+- **Points of inflexion:** two sketches show a gradient that is positive on both sides of a zero-gradient point, and a gradient that is negative on both sides of a zero-gradient point.
 
 ## Page 100
 
@@ -549,7 +559,11 @@ Occurs. (a) -4/3 (b)3/4 (c) 4/3 (d) -3/4
 
 ## Page 108
 
-Application 2: Coordinate Geometry (Tangent and Normal)
+**Application 2: Coordinate Geometry (Tangent and Normal)**
+
+Diagram labels a tangent and a normal at the same point on a curve; the tangent and normal are shown perpendicular.
+
+## MTH 102 — Functions
 
 ## Page 109
 

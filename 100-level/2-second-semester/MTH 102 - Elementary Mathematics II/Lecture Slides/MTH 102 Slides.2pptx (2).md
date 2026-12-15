@@ -35,24 +35,35 @@ Relevant online materials
 
 ## Page 4
 
-Limits and Continuity
-The concept of limits describe what happens to a function as its variable x approaches a particular number a. This is denoted by
-The notation is
-interpreted as
+The concept of limits describes what happens to a function \(f(x)\) as its variable \(x\) approaches a particular number \(a\). This is denoted by
+
+\[
+\lim_{x\to a}f(x).
+\]
+
+The notation \(\lim_{x\to3}f(x)=9\) is interpreted as: the function \(f(x)\) gets closer and closer to 9 as the variable \(x\) approaches 3.
 
 ## Page 5
 
-the function gets closer and closer to 9 as the variable x approaches 3.
-THEOREMS ON LIMITS
-(1) For any constant c and any real number a,
+For any constant \(c\) and any real number \(a\),
+
+\[
+\lim_{x\to a}c=c.
+\]
+
+Examples:
+
+\[
+\lim_{x\to3}5=5,\qquad \lim_{x\to-7}5=5.
+\]
 
 ## Page 6
 
-For example
-(2)
-(3) Suppose that and
-both exist and let c be any constant, then
-the following apply
+\[
+\lim_{x\to a}x=a.
+\]
+
+Suppose that \(\lim_{x\to a}f(x)\) and \(\lim_{x\to a}g(x)\) both exist, and let \(c\) be any constant; then the following apply. (The list of limit laws continues beyond this slide.)
 
 ## Page 7
 

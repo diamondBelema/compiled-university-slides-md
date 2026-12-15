@@ -108,7 +108,9 @@ and is given by
 
 ## Page 18
 
-See diagram below:
+“See diagram below:”
+
+Diagram labels: \(x\)- and \(y\)-axes; endpoints \(a\) and \(b\); curve/solid shown rotated around the \(x\)-axis. A representative disk has thickness \(dx\), point \((x,y)\), and volume \(dV\). The curved arrow is labelled “Rotate”.
 
 ## Page 19
 
@@ -119,7 +121,9 @@ through is given by
 
 ## Page 20
 
-See diagram
+“See diagram”
+
+Diagram: upward-opening parabola with vertex at the origin, vertical axis \(y\), horizontal axis \(x\), and a shaded region between horizontal cross-sections labelled \(c\) and \(d\).
 
 ## Page 21
 

@@ -4861,7 +4861,7 @@
   "pages": 49,
   "text_pages": 49,
   "ocr_pages": 0,
-  "tokens_est": 2624,
+  "tokens_est": 3580,
   "topics": [
    "general"
   ],
@@ -4871,9 +4871,7 @@
   "split_part": null,
   "ocr_confidence": null,
   "low_confidence_pages": 0,
-  "verified_transcription": false,
-  "near_duplicate_of": "100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides 1.md",
-  "similarity": 0.51
+  "verified_transcription": false
  },
  {
   "path": "100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides 1.md",
@@ -4888,7 +4886,7 @@
   "pages": 49,
   "text_pages": 49,
   "ocr_pages": 0,
-  "tokens_est": 2746,
+  "tokens_est": 2836,
   "topics": [
    "general"
   ],
@@ -4963,7 +4961,7 @@
   "pages": 27,
   "text_pages": 27,
   "ocr_pages": 0,
-  "tokens_est": 1610,
+  "tokens_est": 1656,
   "topics": [
    "general"
   ],
@@ -4988,7 +4986,7 @@
   "pages": 34,
   "text_pages": 34,
   "ocr_pages": 0,
-  "tokens_est": 689,
+  "tokens_est": 795,
   "topics": [
    "general"
   ],
@@ -5013,7 +5011,7 @@
   "pages": 35,
   "text_pages": 35,
   "ocr_pages": 0,
-  "tokens_est": 1054,
+  "tokens_est": 1113,
   "topics": [
    "general"
   ],
@@ -5023,9 +5021,7 @@
   "split_part": null,
   "ocr_confidence": null,
   "low_confidence_pages": 0,
-  "verified_transcription": false,
-  "near_duplicate_of": "100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.2pptx 1.md",
-  "similarity": 0.45
+  "verified_transcription": false
  },
  {
   "path": "100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.2pptx 1.md",
@@ -5202,9 +5198,7 @@
   "split_part": null,
   "ocr_confidence": null,
   "low_confidence_pages": 0,
-  "verified_transcription": false,
-  "near_duplicate_of": "100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides. INT APPLICATIONS.md",
-  "similarity": 0.46
+  "verified_transcription": false
  },
  {
   "path": "100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.Integration 1ptx.md",
@@ -5244,7 +5238,7 @@
   "pages": 130,
   "text_pages": 130,
   "ocr_pages": 0,
-  "tokens_est": 2498,
+  "tokens_est": 2746,
   "topics": [
    "general"
   ],
@@ -5279,9 +5273,7 @@
   "split_part": null,
   "ocr_confidence": null,
   "low_confidence_pages": 0,
-  "verified_transcription": false,
-  "near_duplicate_of": "100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides 1.md",
-  "similarity": 0.51
+  "verified_transcription": false
  },
  {
   "path": "100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Tutorial Slides....X.md",

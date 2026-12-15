@@ -92,7 +92,15 @@ Therefore,
 
 ## Page 8
 
-[image-only slide — 1 image(s), no extractable text]
+(iii) $\int x^2\cos x\,dx$  let $u =x^2$; $dv =\cos x\,dx$
+
+$\Rightarrow du =2x\,dx$; $v =\sin x$
+
+$\therefore \int u\,dv =uv - \int v\,du$ becomes
+
+$\int x^2\cos x\,dx =x^2\sin x - \int 2x\sin x\,dx$
+
+$=x^2\sin x - 2\int x\sin x\,dx$
 
 ## Page 9
 

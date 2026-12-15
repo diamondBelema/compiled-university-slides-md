@@ -97,8 +97,9 @@ f(-2)=-2, f(0)=0, f(1)=1
 
 ## Page 10
 
-5/15/2023
-...Prepared by Dr. Zuonaki Ongodiebi...
+**Identity Function**
+
+Graph of \(y=x\), passing through \((0,0)\) and \((1,1)\); the negative-side plotted point is labelled \((-2,2)\) in the source. Axes are marked \(X, X', Y, Y'\).
 
 ## Page 11
 
@@ -117,11 +118,18 @@ Graph of H(x)
 
 ## Page 13
 
-(v) Modulus or Absolute Value Function
-The modulus or absolute value function on R is denoted by mod(x) and is defined by:
-Graph of Mod(x)
-5/15/2023
-...Prepared by Dr. Zuonaki Ongodiebi...
+**(v) Modulus or Absolute Value Function**
+
+The modulus or absolute value function on \(\mathbb R\) is denoted by \(\operatorname{mod}(x)\) and is defined by:
+\[
+\operatorname{mod}(x)\text{ or }|x|=
+\begin{cases}
+x,&x>0,\\
+0,&x=0,\\
+-x,&x<0.
+\end{cases}
+\]
+Caption: “Graph of Mod(x)”. The graph is V-shaped with vertex at the origin.
 
 ## Page 14
 
@@ -155,10 +163,9 @@ example is a rational function
 
 ## Page 18
 
-(x) Hyperbolic Functions: These are functions which include: sinhx, coshx, tanhx, cothx, sechx and cschx
-See graphs
-5/15/2023
-...Prepared by Dr. Zuonaki Ongodiebi...
+**(x) Hyperbolic Functions:** These are functions which include: sinh x, cosh x, tanh x, coth x, sech x and csch x. See graphs.
+
+The six graph labels are \(y=\sinh x\), \(y=\cosh x\), \(y=\tanh x\), \(y=\coth x\), \(y=\sech x\), and \(y=\csch x\).
 
 ## Page 19
 

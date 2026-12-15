@@ -36,14 +36,14 @@
 
 | Course | Files | Pages | ~Tokens |
 |---|---:|---:|---:|
-| 100 Level | 261 | 4,955 | 649,455 |
+| 100 Level | 261 | 4,955 | 650,960 |
 | Anatomy | 124 | 6,774 | 612,319 |
 | Biochemistry | 58 | 2,434 | 290,303 |
 | Community Medicine | 19 | 677 | 81,723 |
 | Exam Questions | 43 | 321 | 95,616 |
 | Misc | 2 | 67 | 5,896 |
 | Physiology | 76 | 3,275 | 1,006,075 |
-| **All** | **583** | **18,503** | **2,741,387** |
+| **All** | **583** | **18,503** | **2,742,892** |
 
 ## 100 Level (261 files)
 
@@ -227,22 +227,22 @@
 | `100-level/2-second-semester/MED 112 - Medical Sociology/Handouts/Medical Sociology QA SamuelSunny.md` |  | Second Semester | 100 | 2 | 19 | 6,107 | — | general |
 | `100-level/2-second-semester/MED 112 - Medical Sociology/Handouts/MedSociology QA Guide.md` |  | Second Semester | 100 | 2 | 42 | 4,792 | — | general |
 | `100-level/2-second-semester/BIO 102 - General Biology II/Handouts/Microbiology Masterclass(bacteria,virus,protista,fungi).md` |  | Second Semester | 100 | 2 | 45 | 8,740 | — | general |
-| `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.md` |  | Second Semester | 100 | 2 | 48 | 2,108 | — | general ⧉ `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides 1.md` |
-| `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides 1 (1).md` |  | Second Semester | 100 | 2 | 49 | 2,624 | — | general ⧉ `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides 1.md` |
-| `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides 1.md` |  | Second Semester | 100 | 2 | 49 | 2,746 | — | general |
+| `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.md` |  | Second Semester | 100 | 2 | 48 | 2,108 | — | general |
+| `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides 1 (1).md` |  | Second Semester | 100 | 2 | 49 | 3,580 | — | general |
+| `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides 1.md` |  | Second Semester | 100 | 2 | 49 | 2,836 | — | general |
 | `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides 4.md` |  | Second Semester | 100 | 2 | 63 | 1,588 | — | general |
 | `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides 5.md` |  | Second Semester | 100 | 2 | 52 | 2,140 | — | general |
-| `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides Integration 2.md` |  | Second Semester | 100 | 2 | 27 | 1,610 | — | general |
-| `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides. INT APPLICATIONS.md` |  | Second Semester | 100 | 2 | 34 | 689 | — | general |
-| `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.2pptx (2).md` |  | Second Semester | 100 | 2 | 35 | 1,054 | — | general ⧉ `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.2pptx 1.md` |
+| `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides Integration 2.md` |  | Second Semester | 100 | 2 | 27 | 1,656 | — | general |
+| `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides. INT APPLICATIONS.md` |  | Second Semester | 100 | 2 | 34 | 795 | — | general |
+| `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.2pptx (2).md` |  | Second Semester | 100 | 2 | 35 | 1,113 | — | general |
 | `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.2pptx 1.md` |  | Second Semester | 100 | 2 | 40 | 1,658 | — | general |
 | `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.3 PDFpptx.md` |  | Second Semester | 100 | 2 | 133 | 7,065 | — | general |
 | `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.3pptx (1).md` |  | Second Semester | 100 | 2 | 133 | 2,968 | — | general ⧉ `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.3pptx Comprehensive.md` |
 | `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.3pptx Comprehensive.md` |  | Second Semester | 100 | 2 | 133 | 4,360 | — | general |
 | `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.6 Pptx Int 1.md` |  | Second Semester | 100 | 2 | 35 | 604 | — | general |
 | `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.7 Ppt Int 2.md` |  | Second Semester | 100 | 2 | 27 | 418 | — | general |
-| `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.9 APPLICATIONS.md` |  | Second Semester | 100 | 2 | 34 | 652 | — | general ⧉ `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides. INT APPLICATIONS.md` |
-| `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.Integration.md` |  | Second Semester | 100 | 2 | 130 | 2,498 | — | general |
+| `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.9 APPLICATIONS.md` |  | Second Semester | 100 | 2 | 34 | 652 | — | general |
+| `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.Integration.md` |  | Second Semester | 100 | 2 | 130 | 2,746 | — | general |
 | `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.Integration 1ptx.md` |  | Second Semester | 100 | 2 | 35 | 1,648 | — | general |
 | `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Tutorial Slides....X.md` |  | Second Semester | 100 | 2 | 58 | 849 | — | general |
 | `100-level/2-second-semester/CHM 102 - General Chemistry II/Lecture Slides/Nomenclature 1.md` |  | Second Semester | 100 | 2 | 35 | 2,846 | — | general |
@@ -713,13 +713,6 @@ Canonical file first (most complete by page count).
   - `100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/IMG 20200602 WA0356.md` (59% vocabulary overlap)
 - **`100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/IMG 4470.md`**
   - `100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/IMG 20200602 WA0354.md` (53% vocabulary overlap)
-- **`100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides 1.md`**
-  - `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides 1 (1).md` (51% vocabulary overlap)
-  - `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.md` (51% vocabulary overlap)
-- **`100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides. INT APPLICATIONS.md`**
-  - `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.9 APPLICATIONS.md` (46% vocabulary overlap)
-- **`100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.2pptx 1.md`**
-  - `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.2pptx (2).md` (45% vocabulary overlap)
 - **`100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.3pptx Comprehensive.md`**
   - `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.3pptx (1).md` (50% vocabulary overlap)
 - **`anatomy/Urinary System.md`**
