@@ -55508,7 +55508,8 @@ is (a) 3 (b) 5 (c) undefined (d) 0
 ## Page 18
 
 Application 1: Exrema (minima and maxima) of a function. Consider the graph below:
-... prepared by Dr. Zuonaki O....
+
+[Graph of $y=f(x)$ with a horizontal tangent at the maximum point A ($x=a$) and at the minimum point B ($x=b$); slanted tangents labelled C, D at A and E, F at B.]
 
 ## Page 19
 
@@ -55534,7 +55535,14 @@ is referred to as point of inflexion.
 ## Page 21
 
 See sketches below:
-... prepared by Dr. Zuonaki O....
+
+Maximum Points: derivative +ve, then zero at the peak, then -ve.
+
+Minimum Points: derivative -ve, then zero at the trough, then +ve.
+
+Points of inflection: derivative zero at the inflection point with sign unchanged (+ve to +ve, or -ve to -ve).
+
+[Sign-sketch diagrams for maximum points, minimum points and points of inflection.]
 
 ## Page 22
 
@@ -55606,7 +55614,8 @@ Occurs. (a) -4/3 (b)3/4 (c) 4/3 (d) -3/4
 ## Page 30
 
 Application 2: Coordinate Geometry (Tangent and Normal)
-... prepared by Dr. Zuonaki O....
+
+[Diagram: a curve with its tangent line at a point and the normal perpendicular to the tangent at that point.]
 
 ## Page 31
 
@@ -55647,11 +55656,17 @@ then m=18
 
 ## Page 35
 
-Now at the point x=-1, y=-3+2+3+10=8.
-Hence the equation of the tangent at the
-point x=-1 is
-Since 18 is the gradient of the tangent, it follows that the gradient of the normal
-... prepared by Dr. Zuonaki O....
+Now at the point $x=-1$, $y=-3+2+3+10=8$.
+
+Hence the equation of the tangent at the point $x=-1$ is $y-y_1=m(x-x_1)$
+
+$y-8=18(x+1)$
+
+$y-8=18x+18$
+
+$\therefore y=18x+26$
+
+Since 18 is the gradient of the tangent, it follows that the gradient of the normal... (continues on next slide)
 
 ## Page 36
 
@@ -56460,115 +56475,253 @@ Suppose that \(\lim_{x\to a}f(x)\) and \(\lim_{x\to a}g(x)\) both exist, and let
 
 ## Page 7
 
-(i)
-(ii)
-(iii)
-(iv)
+Suppose the limits involved exist. For a constant \(c\):
+
+1. Constant multiple law:
+   \[
+   \lim_{x\to a}[cf(x)]=c\lim_{x\to a}f(x).
+   \]
+2. Sum/difference law:
+   \[
+   \lim_{x\to a}[f(x)\pm g(x)]=\lim_{x\to a}f(x)\pm\lim_{x\to a}g(x).
+   \]
+3. Product law:
+   \[
+   \lim_{x\to a}[f(x)g(x)]=\left[\lim_{x\to a}f(x)\right]\left[\lim_{x\to a}g(x)\right].
+   \]
+4. Quotient law:
+   \[
+   \lim_{x\to a}\frac{f(x)}{g(x)}=\frac{\lim_{x\to a}f(x)}{\lim_{x\to a}g(x)}.
+   \]
 
 ## Page 8
 
-Example 11: Evaluate the following limits
-(i)
-(iv)
-(ii)
-(iii)
+1. \(\displaystyle\lim_{x\to2}(4x^3-2x^2+1)\)
+2. \(\displaystyle\lim_{x\to-1}\left(\frac{2x^2+1}{x+2}\right)\)
+3. \(\displaystyle\lim_{x\to4}\left(\frac{x^2-x-12}{x-4}\right)\)
+4. \(\displaystyle\lim_{x\to0}\left(\frac{\sqrt{x+3}-\sqrt3}{x}\right)\)
 
 ## Page 9
 
-Solution:
-(i)
-(ii)
+**(i)**
+
+\[
+\lim_{x\to2}(4x^3-2x^2+1)=4(2)^3-2(2)^2+1
+=4(8)-2(4)+1=32-8+1=25.
+\]
+
+**(ii)**
+
+\[
+\lim_{x\to-1}\frac{2x^2+1}{x+2}
+=\frac{2(-1)^2+1}{-1+2}=\frac31=3.
+\]
 
 ## Page 10
 
-(iii) By direct substitution we have
-(undefined)
-Since both the numerator and the denominator are 0, you factorize where necessary.
+Direct substitution gives \(0/0\), so factor the numerator:
+
+\[
+\lim_{x\to4}\frac{x^2-x-12}{x-4}
+=\lim_{x\to4}\frac{(x+3)(x-4)}{x-4}
+=\lim_{x\to4}(x+3)=4+3=7.
+\]
 
 ## Page 11
 
-(iv)
-Observe that by direct substitution, both the
-numerator and the denominator is 0.
-Therefore, we have to rationalize the
-numerator. But
+For
+
+\[
+\lim_{x\to0}\frac{\sqrt{x+3}-\sqrt3}{x},
+\]
+
+direct substitution gives zero in both numerator and denominator. Rationalize the numerator by multiplying by the conjugate:
+
+\[
+\frac{\sqrt{x+3}-\sqrt3}{x}
+\cdot\frac{\sqrt{x+3}+\sqrt3}{\sqrt{x+3}+\sqrt3}.
+\]
 
 ## Page 12
 
-.
+\[
+\frac{\sqrt{x+3}-\sqrt3}{x}
+=\frac{(x+3)-3}{x(\sqrt{x+3}+\sqrt3)}
+=\frac{x}{x(\sqrt{x+3}+\sqrt3)}
+=\frac1{\sqrt{x+3}+\sqrt3}.
+\]
+
+Therefore,
+
+\[
+\lim_{x\to0}\frac{\sqrt{x+3}-\sqrt3}{x}
+=\frac1{\sqrt{0+3}+\sqrt3}
+=\frac1{2\sqrt3}.
+\]
 
 ## Page 13
 
-Limits at Infinity
-Note, infinity ( ) is a symbol used to
-represent a very very large number.
-Note also that
+Infinity \((\infty)\) is a symbol used to represent a very, very large number.
+
+\[
+\frac1{10}=0.1,\qquad \frac1{1000}=0.001,\qquad
+\frac1{100000}=0.00001\approx0.
+\]
+
 This implies that
+
+\[
+\frac1\infty=0,\qquad \frac1{-\infty}=0,\qquad
+\frac{10000000}{\infty}=0,\quad\text{etc.}
+\]
 
 ## Page 14
 
-Example 12
-Evaluate the following:
-(i)
-(ii)
-(iii)
-(iv)
+1. \(\displaystyle\lim_{x\to+\infty}(2x^{11}-5x^6+3x^2+1)\)
+2. \(\displaystyle\lim_{x\to-\infty}(3x^4-x^2+x-7)\)
+3. \(\displaystyle\lim_{x\to-\infty}(2x^3-12x^2+x+1)\)
+4. \(\displaystyle\lim_{x\to+\infty}\left(\frac{2x+5}{x^2-7x+3}\right)\)
 
 ## Page 15
 
-Solution:
-(i) now
-But all approach 0 as
-Thus:
+\[
+2x^{11}-5x^6+3x^2+1
+=x^{11}\left(2-\frac5{x^5}+\frac3{x^9}+\frac1{x^{11}}\right).
+\]
+
+As \(x\to+\infty\), the fractions \(5/x^5\), \(3/x^9\), and \(1/x^{11}\) all approach zero. Thus the factor in parentheses approaches 2.
 
 ## Page 16
 
-Note that
-(ii)
+Since \(x^{11}\to\infty\) as \(x\to\infty\),
+
+\[
+\lim_{x\to+\infty}(2x^{11}-5x^6+3x^2+1)
+=\lim_{x\to+\infty}(2x^{11})=+\infty.
+\]
+
+For (ii):
+
+\[
+\lim_{x\to-\infty}(3x^4-x^2+x-7)
+=\lim_{x\to-\infty}x^4\left(3-\frac1{x^2}+\frac1{x^3}-\frac7{x^4}\right)
+=\lim_{x\to-\infty}3x^4=+\infty.
+\]
 
 ## Page 17
 
-(iii)
-(iv)
+**(iii)**
+
+\[
+\lim_{x\to-\infty}(2x^3-12x^2+x+1)
+=\lim_{x\to-\infty}x^3\left(2-\frac{12}{x}+\frac1{x^2}+\frac1{x^3}\right)
+=\lim_{x\to-\infty}2x^3=-\infty.
+\]
+
+**(iv)**
+
+\[
+\lim_{x\to+\infty}\frac{2x+5}{x^2-7x+3}
+=\lim_{x\to+\infty}\frac{2/x+5/x^2}{1-7/x+3/x^2}
+=\frac{0+0}{1-0+0}=0.
+\]
 
 ## Page 18
 
-Example 13
 Show that
-Solution:
-Divide both the numerator and the
-denominator by
+
+\[
+\lim_{x\to+\infty}\frac{4x-1}{\sqrt{x^2+2}}=4.
+\]
+
+Divide numerator and denominator by \(x\):
+
+\[
+\lim_{x\to+\infty}\frac{4-1/x}{\sqrt{(x^2+2)/x^2}}
+=\lim_{x\to+\infty}\frac{4-1/x}{\sqrt{1+2/x^2}}
+=\frac{4-0}{\sqrt{1+0}}=4.
+\]
+
+\[
+\therefore\lim_{x\to+\infty}\frac{4x-1}{\sqrt{x^2+2}}=4.
+\]
 
 ## Page 19
 
-.
+1. Evaluate \(\displaystyle\lim_{x\to+\infty}\frac{7x-4}{\sqrt{x^3+5}}\).
+2. Show that \(\displaystyle\lim_{x\to2}\frac{x^3-8}{x-2}=12\).
 
 ## Page 20
 
-Class Work
-1 Evaluate
-2 Show that
+Divide through by \(x^{3/2}\):
+
+\[
+\lim_{x\to+\infty}\frac{7x-4}{\sqrt{x^3+5}}
+=\lim_{x\to+\infty}
+\frac{7/\sqrt{x}-4/x^{3/2}}{\sqrt{1+5/x^3}}
+=\frac{0-0}{\sqrt{1+0}}=0.
+\]
+
+\[
+\therefore\lim_{x\to+\infty}\frac{7x-4}{\sqrt{x^3+5}}=0.
+\]
 
 ## Page 21
 
-Solution: (1)
-Divide through by
+Direct substitution gives \(0/0\), so factor the difference of cubes:
+
+\[
+\lim_{x\to2}\frac{x^3-8}{x-2}
+=\lim_{x\to2}\frac{(x-2)(x^2+2x+4)}{x-2}
+=\lim_{x\to2}(x^2+2x+4)
+=4+4+4=12.
+\]
+
+\[
+\therefore\lim_{x\to2}\frac{x^3-8}{x-2}=12.
+\]
 
 ## Page 22
 
-(2)
-Observe that by direct
-substitution we have hence we factorize where
-necessary
+Let \(c\) be a real number and let \(x>c\). This shows that \(x\) lies to the right side of \(c\).
+
+The right-hand limit of a function \(f(x)\) as \(x\) approaches \(c\) is denoted by
+
+\[
+\lim_{x\to c^+}f(x)
+\quad\text{or}\quad
+\lim_{x\downarrow c}f(x).
+\]
+
+The notations on the next slide indicate that \(x\) approaches \(c\) from the left.
 
 ## Page 23
 
-ONE-SIDED LIMIT
-Def. Let be a real number and
-let . This clearly shows that lies to the right side of
-LHS RHS
-Then the right hand limit of a function
-as approaches , denoted by
+The left-hand limit is denoted by
+
+\[
+\lim_{x\to c^-}f(x)
+\quad\text{or}\quad
+\lim_{x\uparrow c}f(x),
+\]
+
+indicating that \(x\) approaches \(c\) from the left.
+
+**Example 14:** Find the one-sided limits
+
+\[
+\text{(i) }\lim_{x\to2^+}f(x),\qquad
+\text{(ii) }\lim_{x\to2^-}f(x),
+\]
+
+if
+
+\[
+f(x)=\begin{cases}
+7x-2,&x>2,\\
+3x+5,&x<2.
+\end{cases}
+\]
 
 ## Page 24
 
@@ -56581,25 +56734,49 @@ that approaches from the right hand side. Similarly, the left hand limit
 
 ## Page 25
 
-denoted by
-indicate that approaches from the
-left.
-Example 14: Find the one-sided limits
-if
+\[
+\text{(i)}\quad\lim_{x\to2^+}f(x)=7(2)-2=14-2=12.
+\]
+
+\[
+\text{(ii)}\quad\lim_{x\to2^-}f(x)=3(2)+5=6+5=11.
+\]
+
+Since
+
+\[
+\lim_{x\to2^+}f(x)\ne\lim_{x\to2^-}f(x),
+\]
+
+the two-sided limit \(\lim_{x\to2}f(x)\) does not exist.
 
 ## Page 26
 
-Solution:
-Notice that since
-then does not exist. In fact,
-the limit of a function f exists if and
+The limit of a function \(f\) exists if and only if the left-hand limit and right-hand limit both exist and are equal. Their common value is the limit of the function:
+
+\[
+\lim_{x\to c}f(x)=\lim_{x\to c^+}f(x)=\lim_{x\to c^-}f(x),
+\]
+
+or, using the alternate arrows,
+
+\[
+\lim_{x\to c}f(x)=\lim_{x\downarrow c}f(x)=\lim_{x\uparrow c}f(x).
+\]
+
+---
+
+*Note: The visible slide set skips source page numbers 024 and 028; this file follows the uploaded slides and retains the provided filenames.*
 
 ## Page 27
 
-only if the left hand limit and right
-hand limit both exist and are equal.
-Their common value is the limit of the
-function f, that is
+only if the left hand limit and right hand limit both exist and are equal. Their common value is the limit of the function f, that is
+
+$\lim_{x\to c} f(x) =\lim_{x\to c^+} f(x) =\lim_{x\to c^-} f(x)$
+
+or
+
+$\lim_{x\to c} f(x) =\lim_{x\downarrow c} f(x) =\lim_{x\uparrow c} f(x)$
 
 ## Page 28
 
@@ -56613,64 +56790,102 @@ PROBLEMS AFTER WE HAD STUDIED DIFFERENTIATION
 
 ## Page 29
 
-CONTINUITY
-Definition: A function f(x) is said to be
-continuous at a point if the
-following conditions are satisfied:
-(i) is defined
-(ii) exists and
-(iii)
+A function \(f(x)\) is said to be continuous at a point \(x=a\) if the following conditions are satisfied:
+
+1. \(f(a)\) is defined.
+2. \(\displaystyle\lim_{x\to a}f(x)\) exists.
+3. \(\displaystyle\lim_{x\to a}f(x)=f(a)\).
+
+Otherwise, \(f(x)\) is said to be discontinuous at \(x=a\).
 
 ## Page 30
 
-otherwise f(x) is said to be discontinuous
-at
-Example 14: Determine whether the
-function is
-continuous at
+Determine whether
+
+\[
+f(x)=\frac{x^2+2x-3}{x-1}
+\]
+
+is continuous at \(x=1\).
 
 ## Page 31
 
-Solution:
-Since
-is undefined at , it implies that
-the given function is not continuous at
+\[
+f(1)=\frac{1^2+2(1)-3}{1-1}=\frac00,
+\]
+
+so \(f(1)\) is undefined. Hence, the function is not continuous at \(x=1\).
 
 ## Page 32
 
-Example 15: Show that the polynomial
-is continuous at
-Solution:
-We have to verify that the three criteria for
-continuity are satisfied. Clearly
-(i)
-(ii)
-(iii) Since
+Show that the polynomial
+
+\[
+p(x)=3x^3-x+5
+\]
+
+is continuous at \(x=2\).
+
+The three criteria are verified:
+
+1. \(p(2)=3(2)^3-2+5=24-2+5=27\).
+2. \(\displaystyle\lim_{x\to2}p(x)=\lim_{x\to2}(3x^3-x+5)=27\).
+3. \(\displaystyle\lim_{x\to2}p(x)=p(2)=27\).
+
+Therefore \(p(x)\) is continuous at \(x=2\).
 
 ## Page 33
 
-Example 16: Show that the rational
-function is continuous at
-Solution:
-(i)
-(ii)
-(iii) Since , we conclude
+Show that
+
+\[
+f(x)=\frac{x+1}{x-2}
+\]
+
+is continuous at \(x=3\).
+
+\[
+f(3)=\frac{3+1}{3-2}=4,
+\]
+
+and
+
+\[
+\lim_{x\to3}f(x)
+=\frac{\lim_{x\to3}(x+1)}{\lim_{x\to3}(x-2)}
+=\frac{3+1}{3-2}=4.
+\]
+
+Since \(\lim_{x\to3}f(x)=f(3)=4\), the function is continuous at \(x=3\).
 
 ## Page 34
 
-that the function is continuous at
-Example 17: Find the points of discontinuity
-of the function
-Solution:
-The function is discontinuous if and only if
-are the points of discontinuities
+Find the points of discontinuity of
+
+\[
+f(x)=\frac{3x+5}{x^2-3x-4}.
+\]
+
+The function is discontinuous when its denominator is zero:
+
+\[
+x^2-3x-4=0\implies(x+1)(x-4)=0.
+\]
+
+Therefore, \(x=-1\) and \(x=4\) are points of discontinuity.
 
 ## Page 35
 
-EXERCISES
-1. Determine the limits of the following:
+1. Determine the limits:
+   - (i) \(\displaystyle\lim_{x\to1}\frac{x^2-1}{x-1}\)
+   - (ii) \(\displaystyle\lim_{x\to1}\frac{(x-2)^3}{x^3-4x^2+4x}\)
+   - (iii) \(\displaystyle\lim_{x\to1}\frac{x-1}{\sqrt{x}-1}\)
+   - (iv) \(\displaystyle\lim_{x\to-\infty}\frac{x+7}{3x+5}\)
 2. Is the function
-continuous at
+   \[
+   f(x)=\frac{5x^3+7x-11}{2x-1}
+   \]
+   continuous at \(x=\frac12\)?
 
 ---
 
@@ -60753,9 +60968,9 @@ is (a) 3 (b) 5 (c) undefined (d) 0
 
 ## Page 99
 
-Application 1: Exrema (minima and maxima) of a function. Consider the graph below:
-... prepared by Dr. Zuonaki O....
-6/6/2023
+**Application 1: Extrema (minima and maxima) of a function. Consider the graph below.**
+
+The graph of \(y=f(x)\) shows a local maximum at point \(A\), above the x-coordinate marked \(a\), and a local minimum at point \(B\), above the x-coordinate marked \(b\). The curve rises through region \(C\), falls through \(D\) and \(E\), then rises through \(F\). Horizontal tangent lines are drawn at the local maximum and minimum; sloping tangent lines are also sketched near the extrema.
 
 ## Page 100
 
@@ -60782,9 +60997,11 @@ is referred to as point of inflexion.
 
 ## Page 102
 
-See sketches below:
-... prepared by Dr. Zuonaki O....
-6/6/2023
+The slide shows schematic sign/shape sketches:
+
+- **Maximum points:** the function rises (positive slope), is level (zero slope) at the top, then falls (negative slope).
+- **Minimum points:** the function falls (negative slope), is level (zero slope) at the bottom, then rises (positive slope).
+- **Points of inflexion:** examples where the slope is zero at a point of inflection while the function continues increasing on both sides, or continues decreasing on both sides.
 
 ## Page 103
 
@@ -60863,9 +61080,9 @@ Occurs. (a) -4/3 (b)3/4 (c) 4/3 (d) -3/4
 
 ## Page 111
 
-Application 2: Coordinate Geometry (Tangent and Normal)
-... prepared by Dr. Zuonaki O....
-6/6/2023
+**Application 2: Coordinate Geometry (Tangent and Normal).**
+
+Diagram labels a tangent to a curve and a normal at the point of contact; the normal is perpendicular to the tangent.
 
 ## Page 112
 
@@ -62993,7 +63210,9 @@ f(-2)=-2, f(0)=0, f(1)=1
 
 ## Page 10
 
-[image-only slide — 1 image(s), no extractable text]
+## Identity Function
+
+[Graph of $y=x$ through $(0,0)$, $(1,1)$ and $(-2,-2)$.]
 
 ## Page 11
 
@@ -63009,8 +63228,12 @@ Graph of H(x)
 ## Page 13
 
 (v) Modulus or Absolute Value Function
+
 The modulus or absolute value function on R is denoted by mod(x) and is defined by:
-Graph of Mod(x)
+
+$\text{mod}(x)\text{ or }|x| = \begin{cases} x & \text{if } x>0 \\ 0 & \text{if } x=0 \\ -x & \text{if } x<0 \end{cases}$
+
+[Graph of Mod(x): V-shaped graph of $y=|x|$ with vertex at the origin.]
 
 ## Page 14
 
@@ -63021,23 +63244,36 @@ Graph of the functions (1) and (2)
 ## Page 15
 
 (vii) Polynomial Function: A polynomial function p(x) of degree n is defined as:
-where are constants
-Graphs of polynomial functions of degree 3 and 6 respectively
+
+$p(x)=a_nx^n+a_{n-1}x^{n-1}+\ldots+a_2x^2+a_1x+a_0$
+
+where $a_n, a_{n-1}, \ldots, a_0$ are constants
+
+[Graphs of polynomial functions $f(x)=-x^3+3x^2-2$ (degree 3) and $f(x)=2x^6-13x^5+26x^4-7x^3-28x^2+20x$ (degree 6) respectively.]
 
 ## Page 16
 
 (viii) Rational Function. A rational function is a function of the form
-where p(x) and q(x) are polynomial functions. For
-example is a rational function
+
+$r(x)=\frac{p(x)}{q(x)}$, $q(x)\ne0$
+
+where p(x) and q(x) are polynomial functions. For example $r(x)=\frac{4x+1}{2x+1}$ is a rational function
+
+[Graph of $y=\frac{4x+1}{2x+1}$ with vertical asymptote $x=-0.5$.]
 
 ## Page 17
 
 (ix) Trigonometric Functions: These are functions of sinx, cosx, tanx as well as their derived functions such as cosecx, secx, cotx etc. See graph below:
 
+[Trig Function Graphs panel: graphs of sin x, cos x, tan x, csc x, sec x and cot x.]
+
 ## Page 18
 
 (x) Hyperbolic Functions: These are functions which include: sinhx, coshx, tanhx, cothx, sechx and cschx
+
 See graphs
+
+[Graphs: (a) $y=\sinh x$, (b) $y=\cosh x$, (c) $y=\tanh x$, (d) $y=\coth x$, (e) $y=\mathrm{sech}\,x$, (f) $y=\mathrm{csch}\,x$.]
 
 ## Page 19
 

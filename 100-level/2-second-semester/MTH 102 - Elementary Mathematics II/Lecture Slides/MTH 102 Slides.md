@@ -79,7 +79,9 @@ f(-2)=-2, f(0)=0, f(1)=1
 
 ## Page 10
 
-[image-only slide — 1 image(s), no extractable text]
+## Identity Function
+
+[Graph of $y=x$ through $(0,0)$, $(1,1)$ and $(-2,-2)$.]
 
 ## Page 11
 
@@ -95,8 +97,12 @@ Graph of H(x)
 ## Page 13
 
 (v) Modulus or Absolute Value Function
+
 The modulus or absolute value function on R is denoted by mod(x) and is defined by:
-Graph of Mod(x)
+
+$\text{mod}(x)\text{ or }|x| = \begin{cases} x & \text{if } x>0 \\ 0 & \text{if } x=0 \\ -x & \text{if } x<0 \end{cases}$
+
+[Graph of Mod(x): V-shaped graph of $y=|x|$ with vertex at the origin.]
 
 ## Page 14
 
@@ -107,23 +113,36 @@ Graph of the functions (1) and (2)
 ## Page 15
 
 (vii) Polynomial Function: A polynomial function p(x) of degree n is defined as:
-where are constants
-Graphs of polynomial functions of degree 3 and 6 respectively
+
+$p(x)=a_nx^n+a_{n-1}x^{n-1}+\ldots+a_2x^2+a_1x+a_0$
+
+where $a_n, a_{n-1}, \ldots, a_0$ are constants
+
+[Graphs of polynomial functions $f(x)=-x^3+3x^2-2$ (degree 3) and $f(x)=2x^6-13x^5+26x^4-7x^3-28x^2+20x$ (degree 6) respectively.]
 
 ## Page 16
 
 (viii) Rational Function. A rational function is a function of the form
-where p(x) and q(x) are polynomial functions. For
-example is a rational function
+
+$r(x)=\frac{p(x)}{q(x)}$, $q(x)\ne0$
+
+where p(x) and q(x) are polynomial functions. For example $r(x)=\frac{4x+1}{2x+1}$ is a rational function
+
+[Graph of $y=\frac{4x+1}{2x+1}$ with vertical asymptote $x=-0.5$.]
 
 ## Page 17
 
 (ix) Trigonometric Functions: These are functions of sinx, cosx, tanx as well as their derived functions such as cosecx, secx, cotx etc. See graph below:
 
+[Trig Function Graphs panel: graphs of sin x, cos x, tan x, csc x, sec x and cot x.]
+
 ## Page 18
 
 (x) Hyperbolic Functions: These are functions which include: sinhx, coshx, tanhx, cothx, sechx and cschx
+
 See graphs
+
+[Graphs: (a) $y=\sinh x$, (b) $y=\cosh x$, (c) $y=\tanh x$, (d) $y=\coth x$, (e) $y=\mathrm{sech}\,x$, (f) $y=\mathrm{csch}\,x$.]
 
 ## Page 19
 

@@ -128,7 +128,8 @@ is (a) 3 (b) 5 (c) undefined (d) 0
 ## Page 18
 
 Application 1: Exrema (minima and maxima) of a function. Consider the graph below:
-... prepared by Dr. Zuonaki O....
+
+[Graph of $y=f(x)$ with a horizontal tangent at the maximum point A ($x=a$) and at the minimum point B ($x=b$); slanted tangents labelled C, D at A and E, F at B.]
 
 ## Page 19
 
@@ -154,7 +155,14 @@ is referred to as point of inflexion.
 ## Page 21
 
 See sketches below:
-... prepared by Dr. Zuonaki O....
+
+Maximum Points: derivative +ve, then zero at the peak, then -ve.
+
+Minimum Points: derivative -ve, then zero at the trough, then +ve.
+
+Points of inflection: derivative zero at the inflection point with sign unchanged (+ve to +ve, or -ve to -ve).
+
+[Sign-sketch diagrams for maximum points, minimum points and points of inflection.]
 
 ## Page 22
 
@@ -226,7 +234,8 @@ Occurs. (a) -4/3 (b)3/4 (c) 4/3 (d) -3/4
 ## Page 30
 
 Application 2: Coordinate Geometry (Tangent and Normal)
-... prepared by Dr. Zuonaki O....
+
+[Diagram: a curve with its tangent line at a point and the normal perpendicular to the tangent at that point.]
 
 ## Page 31
 
@@ -267,11 +276,17 @@ then m=18
 
 ## Page 35
 
-Now at the point x=-1, y=-3+2+3+10=8.
-Hence the equation of the tangent at the
-point x=-1 is
-Since 18 is the gradient of the tangent, it follows that the gradient of the normal
-... prepared by Dr. Zuonaki O....
+Now at the point $x=-1$, $y=-3+2+3+10=8$.
+
+Hence the equation of the tangent at the point $x=-1$ is $y-y_1=m(x-x_1)$
+
+$y-8=18(x+1)$
+
+$y-8=18x+18$
+
+$\therefore y=18x+26$
+
+Since 18 is the gradient of the tangent, it follows that the gradient of the normal... (continues on next slide)
 
 ## Page 36
 

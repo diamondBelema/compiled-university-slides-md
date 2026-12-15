@@ -28,13 +28,13 @@ formulas as LaTeX `$…$`. Then rebuild the manifest.
 |---|---:|---:|---|
 | MTH 102 Slides.3pptx (1) | 133 | 110 | queued — duplicate of Comprehensive/PDFpptx twins; fix one canonical only |
 | MTH 102 Slides.Integration 1ptx | 35 | 31 | partial — agent batches 5 done pp21–35; rest queued |
-| MTH 102 Slides.2pptx (2) | 35 | 30 | queued |
+| MTH 102 Slides.2pptx (2) | 35 | 30 | done — agent batches 8–10 + p27 vision fill |
 | MTH 102 Slides 1 (1) | 49 | 28 | done — agent batches 7–8 (all candidates) |
 | MTH 102 Slides Integration 2 | 27 | 24 | done — agent batches 5–6 + p8 vision fill |
 | Chisegum Owhoeli MTH 102 Slides | 21 | 8 | done — agent batches 3–4 |
-| MTH 102 Slides | 48 | 6 | queued |
+| MTH 102 Slides | 48 | 6 | done — vision-verified (agent batch-10 headings were shifted; corrected manually) |
 | MTH 102 Slides.Integration | 130 | 4 | done — agent batch 7 (all 4 candidates; deck remains sparse-typed overall) |
-| MTH 102 Slides 1 / Slides 5 / INT APPLICATIONS / Slides.3pptx Comprehensive / Slides.9 APPLICATIONS | 35–133 | 3 each | Slides 1 + INT APPLICATIONS done (batches 5–7); Slides 5, Comprehensive, Slides.9 APPLICATIONS queued |
+| MTH 102 Slides 1 / Slides 5 / INT APPLICATIONS / Slides.3pptx Comprehensive / Slides.9 APPLICATIONS | 35–133 | 3 each | Slides 1, Slides 5, INT APPLICATIONS, Comprehensive done (batches 5–10, s5/slides verified manually after agent heading shift); Slides.9 APPLICATIONS p20 remains |
 
 MTH 102 `Slides.3 PDFpptx` extracts well already (avg ~208 chars/page,
 0 candidates) and needs no vision pass.

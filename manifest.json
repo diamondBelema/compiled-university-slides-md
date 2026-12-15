@@ -4934,7 +4934,7 @@
   "pages": 52,
   "text_pages": 52,
   "ocr_pages": 0,
-  "tokens_est": 2140,
+  "tokens_est": 2285,
   "topics": [
    "general"
   ],
@@ -5009,7 +5009,7 @@
   "pages": 35,
   "text_pages": 35,
   "ocr_pages": 0,
-  "tokens_est": 1113,
+  "tokens_est": 2327,
   "topics": [
    "general"
   ],
@@ -5096,7 +5096,7 @@
   "low_confidence_pages": 0,
   "verified_transcription": false,
   "near_duplicate_of": "100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.3pptx Comprehensive.md",
-  "similarity": 0.5
+  "similarity": 0.47
  },
  {
   "path": "100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.3pptx Comprehensive.md",
@@ -5111,7 +5111,7 @@
   "pages": 133,
   "text_pages": 133,
   "ocr_pages": 0,
-  "tokens_est": 4360,
+  "tokens_est": 4572,
   "topics": [
    "general"
   ],
@@ -5263,7 +5263,7 @@
   "pages": 48,
   "text_pages": 48,
   "ocr_pages": 0,
-  "tokens_est": 2108,
+  "tokens_est": 2281,
   "topics": [
    "general"
   ],

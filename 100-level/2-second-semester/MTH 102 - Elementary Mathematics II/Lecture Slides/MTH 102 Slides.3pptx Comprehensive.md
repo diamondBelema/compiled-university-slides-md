@@ -746,9 +746,9 @@ is (a) 3 (b) 5 (c) undefined (d) 0
 
 ## Page 99
 
-Application 1: Exrema (minima and maxima) of a function. Consider the graph below:
-... prepared by Dr. Zuonaki O....
-6/6/2023
+**Application 1: Extrema (minima and maxima) of a function. Consider the graph below.**
+
+The graph of \(y=f(x)\) shows a local maximum at point \(A\), above the x-coordinate marked \(a\), and a local minimum at point \(B\), above the x-coordinate marked \(b\). The curve rises through region \(C\), falls through \(D\) and \(E\), then rises through \(F\). Horizontal tangent lines are drawn at the local maximum and minimum; sloping tangent lines are also sketched near the extrema.
 
 ## Page 100
 
@@ -775,9 +775,11 @@ is referred to as point of inflexion.
 
 ## Page 102
 
-See sketches below:
-... prepared by Dr. Zuonaki O....
-6/6/2023
+The slide shows schematic sign/shape sketches:
+
+- **Maximum points:** the function rises (positive slope), is level (zero slope) at the top, then falls (negative slope).
+- **Minimum points:** the function falls (negative slope), is level (zero slope) at the bottom, then rises (positive slope).
+- **Points of inflexion:** examples where the slope is zero at a point of inflection while the function continues increasing on both sides, or continues decreasing on both sides.
 
 ## Page 103
 
@@ -856,9 +858,9 @@ Occurs. (a) -4/3 (b)3/4 (c) 4/3 (d) -3/4
 
 ## Page 111
 
-Application 2: Coordinate Geometry (Tangent and Normal)
-... prepared by Dr. Zuonaki O....
-6/6/2023
+**Application 2: Coordinate Geometry (Tangent and Normal).**
+
+Diagram labels a tangent to a curve and a normal at the point of contact; the normal is perpendicular to the tangent.
 
 ## Page 112
 
