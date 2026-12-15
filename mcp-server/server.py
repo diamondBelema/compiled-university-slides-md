@@ -124,6 +124,24 @@ print(f"Indexed {INDEXED} pages from {len(DOCS)} documents", flush=True)
 
 ENTRY = {e["path"]: e for e in DOCS}
 
+OUTLINES = {}
+try:
+    OUTLINES = json.loads(Path(__file__).with_name("outlines.json").read_text(encoding="utf-8"))
+except Exception:
+    pass
+
+
+def _ncode(s):
+    return re.sub(r"[^A-Z0-9]", "", (s or "").upper()).rstrip("ABCDEFGHIJKLMNOPQRSTUVWXYZ")
+
+
+CC_BY = {}
+for _k, _v in OUTLINES.get("ccmas", {}).items():
+    CC_BY.setdefault(_ncode(_k), (_k, _v))
+AL_BY = {}
+for _k, _v in OUTLINES.get("allocation", {}).items():
+    AL_BY.setdefault(_ncode(_k), (_k, _v))
+
 mcp = FastMCP(
     "compiled-university-slides-md",
     instructions=(
@@ -250,6 +268,67 @@ def browse_topics(
         a["documents"] += 1
         a["pages"] += e.get("pages", 0)
     return [agg[k] for k in sorted(agg)][:limit]
+
+
+@mcp.tool()
+def get_course_outline(course_code: str) -> dict:
+    """Official CCMAS/allocation outline for a course code, plus corpus
+    coverage (documents/pages found, textbook sections for physiology)
+    and syllabus bullets with no corpus hits (gaps)."""
+    base = _ncode(course_code)
+    cc = CC_BY.get(base)
+    if cc is None and base.startswith("PIO"):  # allocation PIO = CCMAS PHS
+        cc = CC_BY.get("PHS" + base[3:])
+    al = AL_BY.get(base)
+    docs = [e for e in DOCS if _ncode(e.get("course_code") or "") == base]
+    is_phys = base.startswith(("PIO", "PHS", "PHY")) or bool(
+        cc and "PHYSIOLOGY" in cc[1]["title"].upper())
+    textbook = ([e for e in DOCS if "Essentials of Medical Physiology" in e["file"]]
+                if is_phys else [])
+    gaps = []
+    if al:
+        for bullet in al[1].get("content", []):
+            words = [w for w in re.findall(r"[a-z]{5,}", bullet.lower())][:5]
+            if not words:
+                continue
+            q = " OR ".join(f'"{w}"' for w in words)
+            try:
+                hits = db.execute(
+                    "SELECT COUNT(*) FROM pages WHERE pages MATCH ?", (q,)).fetchone()[0]
+            except Exception:
+                hits = -1
+            if hits == 0:
+                gaps.append(bullet)
+    related = []
+    if not docs and cc:
+        words = [w for w in re.findall(r"[a-z]{5,}", cc[1]["title"].lower())][:6]
+        if words:
+            q = " OR ".join(f'"{w}"' for w in words)
+            try:
+                rows = db.execute(
+                    "SELECT path, COUNT(*) c FROM pages WHERE pages MATCH ? "
+                    "GROUP BY path ORDER BY c DESC LIMIT 8", (q,)).fetchall()
+                related = [{"title": ENTRY[p]["title"], "path": p,
+                            "pages": ENTRY[p]["pages"],
+                            "topic_path": ENTRY[p].get("topic_path"),
+                            "hits": c} for p, c in rows if p in ENTRY]
+            except Exception:
+                related = []
+    return {
+        "course_code": cc[0] if cc else course_code.upper(),
+        "related_documents": related,
+        "ccmas": ({"title": cc[1]["title"], "level": cc[1]["level"],
+                   "units": cc[1]["units"], "status": cc[1]["status"]} if cc else None),
+        "allocation": ({"title": al[1]["title"], "content": al[1]["content"]} if al else None),
+        "corpus_documents": [
+            {"title": e["title"], "path": e["path"], "pages": e["pages"],
+             "topic_path": e.get("topic_path")} for e in docs],
+        "corpus_pages": sum(e["pages"] for e in docs),
+        "textbook_sections": [
+            {"title": e["title"], "path": e["path"], "pages": e["pages"]} for e in textbook],
+        "gaps": gaps,
+        "has_coverage": bool(docs or textbook),
+    }
 
 
 @mcp.tool()

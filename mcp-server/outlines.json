@@ -1,0 +1,1700 @@
+{
+ "ccmas": {
+  "GST 111": {
+   "title": "Communication in English",
+   "level": 100,
+   "units": 2,
+   "status": "C"
+  },
+  "GST 112": {
+   "title": "Nigerian Peoples and Culture",
+   "level": 100,
+   "units": 2,
+   "status": "C"
+  },
+  "MTH 101": {
+   "title": "Elementary Mathematics I",
+   "level": 100,
+   "units": 2,
+   "status": "C"
+  },
+  "MTH 102": {
+   "title": "Elementary Mathematics II",
+   "level": 100,
+   "units": 2,
+   "status": "C"
+  },
+  "BIO 101": {
+   "title": "General Biology I",
+   "level": 100,
+   "units": 2,
+   "status": "C"
+  },
+  "BIO 102": {
+   "title": "General Biology II",
+   "level": 100,
+   "units": 2,
+   "status": "C"
+  },
+  "BIO 107": {
+   "title": "General Biology Practical I",
+   "level": 100,
+   "units": 1,
+   "status": "C"
+  },
+  "BIO 108": {
+   "title": "General Biology Practical II",
+   "level": 100,
+   "units": 1,
+   "status": "C"
+  },
+  "CHM 101": {
+   "title": "General Chemistry I",
+   "level": 100,
+   "units": 2,
+   "status": "C"
+  },
+  "CHM 102": {
+   "title": "General Chemistry II",
+   "level": 100,
+   "units": 2,
+   "status": "C"
+  },
+  "CHM 107": {
+   "title": "General Practical Chemistry I",
+   "level": 100,
+   "units": 1,
+   "status": "C"
+  },
+  "CHM 108": {
+   "title": "General Practical Chemistry II",
+   "level": 100,
+   "units": 1,
+   "status": "C"
+  },
+  "PHY 101": {
+   "title": "General Physics I",
+   "level": 100,
+   "units": 2,
+   "status": "C"
+  },
+  "PHY 102": {
+   "title": "General Physics II",
+   "level": 100,
+   "units": 2,
+   "status": "C"
+  },
+  "PHY 107": {
+   "title": "General Physics Practical I",
+   "level": 100,
+   "units": 1,
+   "status": "C"
+  },
+  "PHY 108": {
+   "title": "General Physics Practical II Courses leading to First Professional BDS/BChD Examination",
+   "level": 100,
+   "units": 1,
+   "status": "C"
+  },
+  "ENT 211": {
+   "title": "Entrepreneurship and Innovation",
+   "level": 200,
+   "units": 2,
+   "status": "C"
+  },
+  "ANA 201a": {
+   "title": "Intro. H Anatomy and Gross Anatomy of Upper Limbs",
+   "level": 200,
+   "units": 4,
+   "status": "C"
+  },
+  "ANA 201b": {
+   "title": "Intro. H Anatomy and Gross Anatomy of Lower Limbs",
+   "level": 200,
+   "units": 4,
+   "status": "C"
+  },
+  "ANA 203": {
+   "title": "Histology of Basic Tissues",
+   "level": 200,
+   "units": 1,
+   "status": "C"
+  },
+  "ANA 205": {
+   "title": "General Embryology",
+   "level": 200,
+   "units": 2,
+   "status": "C"
+  },
+  "ANA 207": {
+   "title": "Practical Work",
+   "level": 200,
+   "units": 4,
+   "status": "C"
+  },
+  "PHS 201": {
+   "title": "Introductory Physiology and the Autonomic Nervous System",
+   "level": 200,
+   "units": 2,
+   "status": "C"
+  },
+  "PHS 203": {
+   "title": "Blood physiology",
+   "level": 200,
+   "units": 2,
+   "status": "C"
+  },
+  "PHS 205": {
+   "title": "The Cardiovascular system",
+   "level": 200,
+   "units": 2,
+   "status": "C"
+  },
+  "PHS 207": {
+   "title": "Physiology Practical I",
+   "level": 200,
+   "units": 2,
+   "status": "C"
+  },
+  "BCH 201": {
+   "title": "Cell Biology, PH and Buffer",
+   "level": 200,
+   "units": 1,
+   "status": "C"
+  },
+  "BCH 203": {
+   "title": "Carbohydrate Chemistry",
+   "level": 200,
+   "units": 2,
+   "status": "C"
+  },
+  "BCH 205": {
+   "title": "Amino Acids Chemistry",
+   "level": 200,
+   "units": 1,
+   "status": "C"
+  },
+  "BCH 207": {
+   "title": "Biochemistry Practical l",
+   "level": 200,
+   "units": 2,
+   "status": "C"
+  },
+  "BCH 209": {
+   "title": "Lipid Metabolism",
+   "level": 200,
+   "units": 1,
+   "status": "C"
+  },
+  "CSS 201": {
+   "title": "Clinical Skills I Courses leading to Second Professional BDS/BChD Examination",
+   "level": 200,
+   "units": 2,
+   "status": "C"
+  },
+  "COM 203": {
+   "title": "Man and His Environment COM 205 Introduction to Medical 1 C 15 - Psychology",
+   "level": 200,
+   "units": 1,
+   "status": "C"
+  },
+  "MDH 201": {
+   "title": "History of Medicine MDH 203 Evolution of Medical Education in 1 C 15 - Nigeria",
+   "level": 200,
+   "units": 1,
+   "status": "C"
+  },
+  "GST 212": {
+   "title": "Philosophy, Logic and Human Existence",
+   "level": 200,
+   "units": 2,
+   "status": "C"
+  },
+  "ANA 202a": {
+   "title": "Gross Anatomy of Thorax, Abdomen",
+   "level": 200,
+   "units": 4,
+   "status": "C"
+  },
+  "ANA 202b": {
+   "title": "Gross Anatomy of Pelvis and Perineum",
+   "level": 200,
+   "units": 2,
+   "status": "C"
+  },
+  "ANA 204": {
+   "title": "Systemic Histology (Organology)",
+   "level": 200,
+   "units": 3,
+   "status": "C"
+  },
+  "ANA 206": {
+   "title": "Systemic Embryology (Organogenesis)",
+   "level": 200,
+   "units": 1,
+   "status": "C"
+  },
+  "ANA 208": {
+   "title": "Practical Work PHS 202 Renal Physiology, Body Fluids 3 C 45 - and Temperature Regulation",
+   "level": 200,
+   "units": 2,
+   "status": "C"
+  },
+  "PHS 202": {
+   "title": "Renal Physiology, Body Fluids and Temperature Regulation",
+   "level": 200,
+   "units": 4,
+   "status": "C"
+  },
+  "PHS 204": {
+   "title": "Respiratory system",
+   "level": 200,
+   "units": 2,
+   "status": "C"
+  },
+  "PHS 206": {
+   "title": "Neuroscience I",
+   "level": 200,
+   "units": 2,
+   "status": "C"
+  },
+  "PHS 208": {
+   "title": "Physiology Practical II",
+   "level": 200,
+   "units": 2,
+   "status": "C"
+  },
+  "BCH 202": {
+   "title": "Nucleic Acids Chemistry BCH 204 Enzymes, Coenzymes and 1 C 15 - Bioenergetics",
+   "level": 200,
+   "units": 2,
+   "status": "C"
+  },
+  "BCH 204": {
+   "title": "Enzymes, Coenzymes and Bioenergetics",
+   "level": 200,
+   "units": 2,
+   "status": "C"
+  },
+  "BCH 206": {
+   "title": "Amino Acids Metabolism",
+   "level": 200,
+   "units": 1,
+   "status": "C"
+  },
+  "BCH 208": {
+   "title": "Carbohydrate Metabolism",
+   "level": 200,
+   "units": 2,
+   "status": "C"
+  },
+  "BCH 210": {
+   "title": "Biochemistry Practical II MDH 202 Multidisciplinary Healthcare 2 C 90",
+   "level": 200,
+   "units": 1,
+   "status": "C"
+  },
+  "MDH 202": {
+   "title": "Multidisciplinary Healthcare I",
+   "level": 200,
+   "units": 2,
+   "status": "C"
+  },
+  "MDH 204": {
+   "title": "Computers in Medicine",
+   "level": 200,
+   "units": 1,
+   "status": "C"
+  },
+  "CSS 202": {
+   "title": "Clinical Skills II Courses leading to Third Professional BDS/BChD Examination",
+   "level": 200,
+   "units": 2,
+   "status": "C"
+  },
+  "ANA 301": {
+   "title": "Gross Anatomy of Head and Neck and Neuroanatomy",
+   "level": 300,
+   "units": 4,
+   "status": "C"
+  },
+  "ANA 303": {
+   "title": "Histology of Special Senses and Neuro-histology/Histo- chemistry",
+   "level": 300,
+   "units": 2,
+   "status": "C"
+  },
+  "ANA 305": {
+   "title": "Neuro-embryology and Development of Pharyngeal Apparatus",
+   "level": 300,
+   "units": 1,
+   "status": "C"
+  },
+  "ANA 307": {
+   "title": "Human Genetics",
+   "level": 300,
+   "units": 2,
+   "status": "C"
+  },
+  "ANA 309": {
+   "title": "Laboratory Techniques for Light Microscopy/Gross Radiologic Techniques ANA 311 Practical Work 3 C 135",
+   "level": 300,
+   "units": 3,
+   "status": "C"
+  },
+  "ANA 311": {
+   "title": "Practical Work",
+   "level": 300,
+   "units": 3,
+   "status": "C"
+  },
+  "PHS 301": {
+   "title": "Gastrointestinal Physiology",
+   "level": 300,
+   "units": 2,
+   "status": "C"
+  },
+  "PHS 303": {
+   "title": "Endocrinology and Reproduction",
+   "level": 300,
+   "units": 2,
+   "status": "C"
+  },
+  "PHS 305": {
+   "title": "Pathophysiology I",
+   "level": 300,
+   "units": 2,
+   "status": "C"
+  },
+  "PHS 307": {
+   "title": "Laboratory Teaching and Instrumentation",
+   "level": 300,
+   "units": 2,
+   "status": "C"
+  },
+  "PHS 309": {
+   "title": "Neuroendocrinology",
+   "level": 300,
+   "units": 2,
+   "status": "C"
+  },
+  "PHS 311": {
+   "title": "Pathophysiology II",
+   "level": 300,
+   "units": 2,
+   "status": "C"
+  },
+  "BCH 301": {
+   "title": "Metabolism of nucleic acid and protein synthesis",
+   "level": 300,
+   "units": 2,
+   "status": "C"
+  },
+  "BCH 303": {
+   "title": "Integration of Metabolism",
+   "level": 300,
+   "units": 1,
+   "status": "C"
+  },
+  "BCH 305": {
+   "title": "Nutrition",
+   "level": 300,
+   "units": 2,
+   "status": "C"
+  },
+  "BCH 307": {
+   "title": "Biochemical Genetics and Molecular Biology",
+   "level": 300,
+   "units": 2,
+   "status": "C"
+  },
+  "BCH 309": {
+   "title": "Special Topics",
+   "level": 300,
+   "units": 2,
+   "status": "C"
+  },
+  "MDH 301": {
+   "title": "Multidisciplinary Healthcare II",
+   "level": 300,
+   "units": 2,
+   "status": "C"
+  },
+  "CSS 301": {
+   "title": "Clinical Skills III Courses leading to Second Professional MBBS/MBChB Examination",
+   "level": 300,
+   "units": 2,
+   "status": "C"
+  },
+  "GST 312": {
+   "title": "Peace and Conflict Resolution",
+   "level": 300,
+   "units": 2,
+   "status": "C"
+  },
+  "ENT 312": {
+   "title": "Venture Creation",
+   "level": 300,
+   "units": 2,
+   "status": "C"
+  },
+  "PAT 302": {
+   "title": "General Pathology I",
+   "level": 300,
+   "units": 4,
+   "status": "C"
+  },
+  "PAT 304": {
+   "title": "General Pathology II PAT 306 Pathology Practical I 1 C 45",
+   "level": 300,
+   "units": 4,
+   "status": "C"
+  },
+  "PCL 302": {
+   "title": "Introductory Pharmacology",
+   "level": 300,
+   "units": 3,
+   "status": "C"
+  },
+  "PCL 304": {
+   "title": "Autonomic Pharmacology",
+   "level": 300,
+   "units": 3,
+   "status": "C"
+  },
+  "PCL 306": {
+   "title": "Cardiovascular Pharmacology",
+   "level": 300,
+   "units": 3,
+   "status": "C"
+  },
+  "MIC 302": {
+   "title": "Introductory Microbiology and General Bacteriology",
+   "level": 300,
+   "units": 2,
+   "status": "C"
+  },
+  "MIC 304": {
+   "title": "General Parasitology",
+   "level": 300,
+   "units": 2,
+   "status": "C"
+  },
+  "MIC 306": {
+   "title": "General Virology",
+   "level": 300,
+   "units": 2,
+   "status": "C"
+  },
+  "MIC 308": {
+   "title": "General Mycology",
+   "level": 300,
+   "units": 2,
+   "status": "C"
+  },
+  "CPY 302": {
+   "title": "Introduction to Chemical Pathology",
+   "level": 300,
+   "units": 3,
+   "status": "C"
+  },
+  "CPY 304": {
+   "title": "Immunology",
+   "level": 300,
+   "units": 1,
+   "status": "C"
+  },
+  "CPY 306": {
+   "title": "Clinical Chemistry of Disease I",
+   "level": 300,
+   "units": 2,
+   "status": "C"
+  },
+  "HEM 302": {
+   "title": "General Haematology I: Introductory Haematology",
+   "level": 300,
+   "units": 4,
+   "status": "C"
+  },
+  "COM 302": {
+   "title": "Introduction to Demography and Vital",
+   "level": 300,
+   "units": 2,
+   "status": "C"
+  },
+  "COM 304": {
+   "title": "Introduction to Environmental Health",
+   "level": 300,
+   "units": 2,
+   "status": "C"
+  },
+  "COM 306": {
+   "title": "Introduction to Occupational Health",
+   "level": 300,
+   "units": 1,
+   "status": "C"
+  },
+  "COM 308": {
+   "title": "Introduction to General Epidemiology",
+   "level": 300,
+   "units": 2,
+   "status": "C"
+  },
+  "COM 310": {
+   "title": "Community Diagnosis and Research Methods",
+   "level": 300,
+   "units": 2,
+   "status": "C"
+  },
+  "COM 312": {
+   "title": "Field Posting (Community Diagnosis)",
+   "level": 300,
+   "units": 2,
+   "status": "C"
+  },
+  "PAT 401": {
+   "title": "Systemic Pathology I PAT 403 Pathology Practical II 2 C 90",
+   "level": 400,
+   "units": 3,
+   "status": "C"
+  },
+  "PCL 401": {
+   "title": "GIT Pharmacology - PCL 403 Respiratory Pharmacology 1 C 15 Clinical Pharmacology and - PCL 405 2 C 30 Therapeutics",
+   "level": 400,
+   "units": 1,
+   "status": "C"
+  },
+  "PCL 403": {
+   "title": "Respiratory Pharmacology",
+   "level": 400,
+   "units": 1,
+   "status": "C"
+  },
+  "PCL 405": {
+   "title": "Clinical Pharmacology and Therapeutics",
+   "level": 400,
+   "units": 2,
+   "status": "C"
+  },
+  "HEM 401": {
+   "title": "General Haematology II: Anaemias",
+   "level": 400,
+   "units": 2,
+   "status": "C"
+  },
+  "HEM 403": {
+   "title": "Haemato-Oncology and Bleeding Disorders Medicine Courses leading to in-course but not Professional Examinations",
+   "level": 400,
+   "units": 2,
+   "status": "C"
+  },
+  "MIC 401": {
+   "title": "Medical Bacteriology",
+   "level": 400,
+   "units": 1,
+   "status": "C"
+  },
+  "MIC 403": {
+   "title": "Medical Mycology",
+   "level": 400,
+   "units": 1,
+   "status": "C"
+  },
+  "MIC 405": {
+   "title": "Medical Parasitology - MIC 407 Applied Medical Microbiology 1 C 15 Clinical Chemistry of Disease",
+   "level": 400,
+   "units": 1,
+   "status": "C"
+  },
+  "MIC 407": {
+   "title": "Applied Medical Microbiology",
+   "level": 400,
+   "units": 1,
+   "status": "C"
+  },
+  "CPY 401": {
+   "title": "II Analytical Procedures and",
+   "level": 400,
+   "units": 3,
+   "status": "C"
+  },
+  "COM 401": {
+   "title": "Introduction to Primary Health Care",
+   "level": 400,
+   "units": 1,
+   "status": "C"
+  },
+  "COM 403": {
+   "title": "Health Education and Health Advocacy",
+   "level": 400,
+   "units": 1,
+   "status": "C"
+  },
+  "COM 405": {
+   "title": "Public Health Nutrition and Rehabilitation",
+   "level": 400,
+   "units": 1,
+   "status": "C"
+  },
+  "COM 407": {
+   "title": "Maternal/Child Health and Reproductive Health",
+   "level": 400,
+   "units": 1,
+   "status": "C"
+  },
+  "COM 409": {
+   "title": "Immunity and Immunization Programme",
+   "level": 400,
+   "units": 1,
+   "status": "C"
+  },
+  "COM 411": {
+   "title": "PHC Posting/Rural Health Posting Medicine Courses leading to Fourth Professional MBBS/MBChB Examination Community Medicine and Primary Health Care Posting",
+   "level": 400,
+   "units": 2,
+   "status": "C"
+  },
+  "MED 403": {
+   "title": "Introduction to Clinical Medicine II",
+   "level": 400,
+   "units": 2,
+   "status": "C"
+  },
+  "MED 405": {
+   "title": "Cardiology I",
+   "level": 400,
+   "units": 2,
+   "status": "C"
+  },
+  "MED 407": {
+   "title": "Nephrology I Clinics, Call Duty and Bed",
+   "level": 400,
+   "units": 2,
+   "status": "C"
+  },
+  "MED 409": {
+   "title": "Side Teaching I Surgery Courses leading to in-course but not Professional Examination",
+   "level": 400,
+   "units": 13,
+   "status": "C"
+  },
+  "SUG 401": {
+   "title": "General Surgery I",
+   "level": 400,
+   "units": 5,
+   "status": "C"
+  },
+  "SUG 403": {
+   "title": "Paediatric Surgery SUG 405 Clinics, Theatre and Call Duty 13 C - 585 Bed Side Teaching I",
+   "level": 400,
+   "units": 2,
+   "status": "C"
+  },
+  "PAT 402": {
+   "title": "Systemic Pathology II",
+   "level": 400,
+   "units": 3,
+   "status": "C"
+  },
+  "PAT 404": {
+   "title": "Forensic Pathology",
+   "level": 400,
+   "units": 1,
+   "status": "C"
+  },
+  "PCL 402": {
+   "title": "Clinical Toxicology PCL 404 Central Nervous System 1 C 15 - Pharmacology",
+   "level": 400,
+   "units": 1,
+   "status": "C"
+  },
+  "PCL 406": {
+   "title": "Endocrine Pharmacology",
+   "level": 400,
+   "units": 1,
+   "status": "C"
+  },
+  "PCL 408": {
+   "title": "Chemotherapy",
+   "level": 400,
+   "units": 1,
+   "status": "C"
+  },
+  "MIC 402": {
+   "title": "Medical Virology",
+   "level": 400,
+   "units": 1,
+   "status": "C"
+  },
+  "MIC 404": {
+   "title": "Medical Entomology",
+   "level": 400,
+   "units": 1,
+   "status": "C"
+  },
+  "MIC 406": {
+   "title": "Medical Protozoology",
+   "level": 400,
+   "units": 1,
+   "status": "C"
+  },
+  "MIC 408": {
+   "title": "Medical Helminthology",
+   "level": 400,
+   "units": 1,
+   "status": "C"
+  },
+  "MIC 410": {
+   "title": "Microbial Genetics CPY 402 Clinical Nutrition and 3 C 30 45 Nutritional Support",
+   "level": 400,
+   "units": 1,
+   "status": "C"
+  },
+  "CPY 404": {
+   "title": "Clinical Enzymology HEM 402 Blood Transfusion and 2 C 15 45 Transplantation HEM 404 Practical and Interpretative 2 C - 90 Haematology Courses leading to Fifth Professional BDS/BChD Examination",
+   "level": 400,
+   "units": 2,
+   "status": "C"
+  },
+  "HEM 402": {
+   "title": "Blood Transfusion and Transplantation HEM 404 Practical and Interpretative 2 C - 90 Haematology Medicine Courses leading to Fourth Professional MBBS/MBChB Examination",
+   "level": 400,
+   "units": 2,
+   "status": "C"
+  },
+  "MED 402": {
+   "title": "Respiratory Medicine I",
+   "level": 400,
+   "units": 2,
+   "status": "C"
+  },
+  "MED 404": {
+   "title": "Gastroenterology",
+   "level": 400,
+   "units": 2,
+   "status": "C"
+  },
+  "MED 406": {
+   "title": "Infectious Diseases",
+   "level": 400,
+   "units": 2,
+   "status": "C"
+  },
+  "MED 408": {
+   "title": "Neurology 1",
+   "level": 400,
+   "units": 2,
+   "status": "C"
+  },
+  "MED 410": {
+   "title": "Clinics, Call Duty and Bed Side Teaching II Surgery Courses leading to Fourth Professional MBBS/MBChB Examination",
+   "level": 400,
+   "units": 12,
+   "status": "C"
+  },
+  "SUG 402": {
+   "title": "General Surgery II",
+   "level": 400,
+   "units": 5,
+   "status": "C"
+  },
+  "SUG 404": {
+   "title": "Urology SUG 406 Clinics, Theatre and Call Duty 13 C - 585 Bed Side Teaching II Courses leading to Third Professional MBBS/MBChB Examination",
+   "level": 400,
+   "units": 2,
+   "status": "C"
+  },
+  "OBG 501": {
+   "title": "General Gynaecology",
+   "level": 500,
+   "units": 3,
+   "status": "C"
+  },
+  "OBG 503": {
+   "title": "Antenatal Care/Foetal Medicine",
+   "level": 500,
+   "units": 2,
+   "status": "C"
+  },
+  "OBG 505": {
+   "title": "Gynaecological and Obstetric Emergencies",
+   "level": 500,
+   "units": 2,
+   "status": "C"
+  },
+  "OBG 507": {
+   "title": "Gynaecological Clinic/Simulation Training",
+   "level": 500,
+   "units": 2,
+   "status": "C"
+  },
+  "OBG 509": {
+   "title": "Labour and its Complications, Operative Obstetrics, Newborn Baby Puerperium and its Abnormalities, Safe Motherhood",
+   "level": 500,
+   "units": 3,
+   "status": "C"
+  },
+  "OBG 511": {
+   "title": "Clinics, Theatre and Call Duty Bed Side Teaching I",
+   "level": 500,
+   "units": 6,
+   "status": "C"
+  },
+  "PAE 501": {
+   "title": "Introduction to Paediatrics and Child Health",
+   "level": 500,
+   "units": 2,
+   "status": "C"
+  },
+  "PAE 503": {
+   "title": "Cardiovascular and Respiratory Disorders PAE 505 Gastrointestinal and 2 C 30 - genitourinary system",
+   "level": 500,
+   "units": 2,
+   "status": "C"
+  },
+  "PAE 507": {
+   "title": "Endocrine and Metabolic PAE 509 Disorders Neonatology and Genetics 2 C 15 45",
+   "level": 500,
+   "units": 2,
+   "status": "C"
+  },
+  "PAE 511": {
+   "title": "Specific Infectious Diseases",
+   "level": 500,
+   "units": 2,
+   "status": "C"
+  },
+  "PAE 513": {
+   "title": "Clinics, Call Duty and Bed Side Teaching I Community Medicine and Primary Health Care Posting",
+   "level": 500,
+   "units": 5,
+   "status": "C"
+  },
+  "COM 501": {
+   "title": "Epidemiology/Principles of Control of Communicable Diseases/Epidemic Diseases of Global Importance",
+   "level": 500,
+   "units": 2,
+   "status": "C"
+  },
+  "COM 503": {
+   "title": "Epidemiology/Principles of Control of Non-Communicable Diseases. Chronic Diseases and Cancers of Global Importance COM 505 Global Health and Role of Non- 1 C 15 - Governmental Health Organisations (NGOs)",
+   "level": 500,
+   "units": 2,
+   "status": "C"
+  },
+  "COM 507": {
+   "title": "Health Research Ethics and Ethics of Good Medical Practices: Role of Medical and Dental Council of Nigeria (MDCN)",
+   "level": 500,
+   "units": 1,
+   "status": "C"
+  },
+  "COM 509": {
+   "title": "Environmental and Occupational Health Practices and Role of Medical Officer of Health",
+   "level": 500,
+   "units": 2,
+   "status": "C"
+  },
+  "COM 511": {
+   "title": "Descriptive and Inferential Statistics",
+   "level": 500,
+   "units": 1,
+   "status": "C"
+  },
+  "COM 513": {
+   "title": "Public Health Administration and Management, National Health Policy, Healthcare Financing and Health System",
+   "level": 500,
+   "units": 2,
+   "status": "C"
+  },
+  "COM 515": {
+   "title": "Community Health Project and the Role of Laboratory in Community Health Field Practice and Urban Community Health Field Posting Family Medicine Courses leading to Fourth Professional MBBS/MBChB Examination",
+   "level": 500,
+   "units": 4,
+   "status": "C"
+  },
+  "FAM 505": {
+   "title": "Private Practice Organisation/Ethics of Medical Practice",
+   "level": 500,
+   "units": 1,
+   "status": "C"
+  },
+  "OBG 506": {
+   "title": "Gynaecological Oncology",
+   "level": 500,
+   "units": 1,
+   "status": "C"
+  },
+  "OBG 508": {
+   "title": "Medical Disorders in Pregnancy",
+   "level": 500,
+   "units": 2,
+   "status": "C"
+  },
+  "OBG 510": {
+   "title": "Urogynaecology",
+   "level": 500,
+   "units": 1,
+   "status": "C"
+  },
+  "OBG 512": {
+   "title": "Complications in Pregnancy",
+   "level": 500,
+   "units": 2,
+   "status": "C"
+  },
+  "OBG 514": {
+   "title": "Reproductive Endocrinology and Fertility",
+   "level": 500,
+   "units": 2,
+   "status": "C"
+  },
+  "OBG 516": {
+   "title": "Clinics, Theatre and Call Duty Bed Side Teaching II",
+   "level": 500,
+   "units": 6,
+   "status": "C"
+  },
+  "OBG 518": {
+   "title": "Gynaecological Endoscopy",
+   "level": 500,
+   "units": 2,
+   "status": "C"
+  },
+  "PAE 502": {
+   "title": "Nutrition, Growth and Development",
+   "level": 500,
+   "units": 3,
+   "status": "C"
+  },
+  "PAE 504": {
+   "title": "Child Health and Primary Care",
+   "level": 500,
+   "units": 3,
+   "status": "C"
+  },
+  "PAE 506": {
+   "title": "Paediatric Oncology PAE 508 Diseases of the CNS, Muscles 2 C 30 - and Bones",
+   "level": 500,
+   "units": 2,
+   "status": "C"
+  },
+  "PAE 510": {
+   "title": "Diseases of the Blood PAE 512 Clinics, Call Duty and Bed Side 5 C 15 180 Teaching II Courses leading to Fourth Professional MBBS/MBChB Examination",
+   "level": 500,
+   "units": 2,
+   "status": "C"
+  },
+  "DER 601": {
+   "title": "Dermatology Lectures",
+   "level": 600,
+   "units": 3,
+   "status": "C"
+  },
+  "DER 603": {
+   "title": "Dermatology Clinic",
+   "level": 600,
+   "units": 1,
+   "status": "C"
+  },
+  "ORL 601": {
+   "title": "ORL lectures",
+   "level": 600,
+   "units": 3,
+   "status": "C"
+  },
+  "ORL 603": {
+   "title": "ORL Clinic, Theatre, and Ward Round Teaching",
+   "level": 600,
+   "units": 1,
+   "status": "C"
+  },
+  "RAD 601": {
+   "title": "Radiology Lectures",
+   "level": 600,
+   "units": 3,
+   "status": "C"
+  },
+  "RAD 603": {
+   "title": "Radiology Procedures and Result Interpretation Short Postings (Orthopaedics, Anaesthesia, Psychiatry and Ophthalmology)",
+   "level": 600,
+   "units": 1,
+   "status": "C"
+  },
+  "ORT 603": {
+   "title": "Clinics, Theatre and Bed Side Teaching in Orthopaedics",
+   "level": 600,
+   "units": 3,
+   "status": "C"
+  },
+  "ORT 605": {
+   "title": "Tutorials in Orthopaedics",
+   "level": 600,
+   "units": 2,
+   "status": "C"
+  },
+  "OPT 601": {
+   "title": "Introductory Ophthalmology OPT 603 Cornea, External Eye Diseases, 1 C 15 - Lacrimal System, Orbit",
+   "level": 600,
+   "units": 2,
+   "status": "C"
+  },
+  "OPT 605": {
+   "title": "Lens and Cataract OPT 607 Neuro-Ophthalmology Glaucoma 2 C 30 -",
+   "level": 600,
+   "units": 1,
+   "status": "C"
+  },
+  "OPT 609": {
+   "title": "Paediatric Ophthalmology OPT611 Ocular Manifestations of 1 C 15 - Systemic Diseases",
+   "level": 600,
+   "units": 1,
+   "status": "C"
+  },
+  "OPT 613": {
+   "title": "Refractive Errors",
+   "level": 600,
+   "units": 1,
+   "status": "C"
+  },
+  "OPT 615": {
+   "title": "Community Ophthalmology",
+   "level": 600,
+   "units": 1,
+   "status": "C"
+  },
+  "ANE 601": {
+   "title": "Anaesthesia lectures ANE 603 Clinical Skills Simulation, ICU 3 C - 135 and Theatre Teaching",
+   "level": 600,
+   "units": 3,
+   "status": "C"
+  },
+  "PSY 601": {
+   "title": "General Psychiatry",
+   "level": 600,
+   "units": 3,
+   "status": "C"
+  },
+  "PSY 603": {
+   "title": "Subspecialty Psychiatry PSY 605 Tutorial and Seminar in 1 C 15 - Psychiatry",
+   "level": 600,
+   "units": 2,
+   "status": "C"
+  },
+  "PSY 607": {
+   "title": "Psychiatry Clinic Surgery Courses leading to Fourth Professional MBBS/MBChB Examination",
+   "level": 600,
+   "units": 2,
+   "status": "C"
+  },
+  "SUG 601": {
+   "title": "Plastic Surgery and Burns",
+   "level": 600,
+   "units": 2,
+   "status": "C"
+  },
+  "SUG 603": {
+   "title": "Cardiothoracic Including Vascular",
+   "level": 600,
+   "units": 2,
+   "status": "C"
+  },
+  "SUG 605": {
+   "title": "Neurosurgery",
+   "level": 600,
+   "units": 2,
+   "status": "C"
+  },
+  "SUG 607": {
+   "title": "Special Topics in Surgery",
+   "level": 600,
+   "units": 2,
+   "status": "C"
+  },
+  "SUG 609": {
+   "title": "Clinics, Theatre and Call Duty Bed Side teaching Medicine Courses leading to Fourth Professional MBBS/MBChB Examination",
+   "level": 600,
+   "units": 15,
+   "status": "C"
+  },
+  "MED 602": {
+   "title": "Metabolic and Endocrine Medicine",
+   "level": 600,
+   "units": 2,
+   "status": "C"
+  },
+  "MED 604": {
+   "title": "Neurology II",
+   "level": 600,
+   "units": 2,
+   "status": "C"
+  },
+  "MED 606": {
+   "title": "Cardiology II",
+   "level": 600,
+   "units": 2,
+   "status": "C"
+  },
+  "MED 608": {
+   "title": "Gastroenterology II",
+   "level": 600,
+   "units": 2,
+   "status": "C"
+  },
+  "MED 610": {
+   "title": "Rheumatology /Care of the Elderly",
+   "level": 600,
+   "units": 2,
+   "status": "C"
+  },
+  "MED 612": {
+   "title": "Haematology II",
+   "level": 600,
+   "units": 2,
+   "status": "C"
+  },
+  "MED 614": {
+   "title": "Infectious diseases II",
+   "level": 600,
+   "units": 2,
+   "status": "C"
+  },
+  "MED 616": {
+   "title": "Nephrology II",
+   "level": 600,
+   "units": 2,
+   "status": "C"
+  },
+  "MED 618": {
+   "title": "Pulmonology II",
+   "level": 600,
+   "units": 2,
+   "status": "C"
+  },
+  "MED 620": {
+   "title": "Clinics, Call Duty and Bed Side Teaching Course Contents and Learning Outcomes",
+   "level": 600,
+   "units": 13,
+   "status": "C"
+  },
+  "ANA 201": {
+   "title": "Intro. H Anatomy and Gross Anatomy of Upper and Lower Limbs",
+   "level": 200,
+   "units": 3,
+   "status": "C"
+  },
+  "ORB 301": {
+   "title": "Oral Biology",
+   "level": 300,
+   "units": 3,
+   "status": "C"
+  },
+  "DAT 301": {
+   "title": "Dental Anatomy",
+   "level": 300,
+   "units": 4,
+   "status": "C"
+  },
+  "DAT 303": {
+   "title": "Dental Anatomy Practicals",
+   "level": 300,
+   "units": 4,
+   "status": "C"
+  },
+  "CPY 403": {
+   "title": "Practicals",
+   "level": 400,
+   "units": 2,
+   "status": "C"
+  },
+  "MED 401": {
+   "title": "Medicine I",
+   "level": 400,
+   "units": 2,
+   "status": "C"
+  },
+  "SDM 401": {
+   "title": "Science of Dental Materials SDM 403 Science of Dental Materials 3 C - 135 Practicals",
+   "level": 400,
+   "units": 2,
+   "status": "C"
+  },
+  "CON 401": {
+   "title": "Cariology",
+   "level": 400,
+   "units": 2,
+   "status": "C"
+  },
+  "CON 403": {
+   "title": "Operative Techniques",
+   "level": 400,
+   "units": 2,
+   "status": "C"
+  },
+  "CON 405": {
+   "title": "Operative Technique practicals",
+   "level": 400,
+   "units": 2,
+   "status": "C"
+  },
+  "PRO 401": {
+   "title": "Prosthetic Techniques",
+   "level": 400,
+   "units": 2,
+   "status": "C"
+  },
+  "PRO 403": {
+   "title": "Prosthetic Techniques practicals",
+   "level": 400,
+   "units": 2,
+   "status": "C"
+  },
+  "GDS 501": {
+   "title": "Local Anaesthesia in Dentistry",
+   "level": 500,
+   "units": 3,
+   "status": "C"
+  },
+  "GDS 503": {
+   "title": "Introduction to Clerkship in Dentistry",
+   "level": 500,
+   "units": 3,
+   "status": "C"
+  },
+  "ORP 501": {
+   "title": "Introductory Oral and Maxillofacial Pathology and Pathological aspects of Oral Disease",
+   "level": 500,
+   "units": 3,
+   "status": "C"
+  },
+  "ORP 503": {
+   "title": "Syndromes and Diseases of Specific Systems, Forensic Oral Pathology, Practical and Surgical Oral Pathology",
+   "level": 500,
+   "units": 3,
+   "status": "C"
+  },
+  "ORP 502": {
+   "title": "Infections of the Oral Cavity",
+   "level": 500,
+   "units": 3,
+   "status": "C"
+  },
+  "ORM 501": {
+   "title": "Introduction to Oral Medicine and Pharmacotherapy in Oral Medicine Practice",
+   "level": 500,
+   "units": 3,
+   "status": "C"
+  },
+  "ORM 503": {
+   "title": "Dental Management Considerations in Patients with Systemic Disorders and Clinical Oral Medicine",
+   "level": 500,
+   "units": 3,
+   "status": "C"
+  },
+  "ORM 502": {
+   "title": "Oral Diseases and Orofacial Pain and Temporomandibular Disorders",
+   "level": 500,
+   "units": 3,
+   "status": "C"
+  },
+  "ORY 502": {
+   "title": "Foundations of Radiology",
+   "level": 500,
+   "units": 3,
+   "status": "C"
+  },
+  "ORY 504": {
+   "title": "Intraoral and Extra-oral and Specialised Radiographic Techniques",
+   "level": 500,
+   "units": 3,
+   "status": "C"
+  },
+  "ORY 506": {
+   "title": "Radiographic Interpretations and Practical Oral Radiology",
+   "level": 500,
+   "units": 3,
+   "status": "C"
+  },
+  "PED 501": {
+   "title": "Introduction to Paediatric Dentistry Behavioural Management",
+   "level": 500,
+   "units": 3,
+   "status": "C"
+  },
+  "PED 503": {
+   "title": "Clinical and Practical Paediatric Dentistry",
+   "level": 500,
+   "units": 3,
+   "status": "C"
+  },
+  "PED 502": {
+   "title": "PulP Therapy and Prevention in Paediatric Dentistry. Trauma in Paediatric Dentistry",
+   "level": 500,
+   "units": 3,
+   "status": "C"
+  },
+  "PED 504": {
+   "title": "Management of Children with Special Needs",
+   "level": 500,
+   "units": 3,
+   "status": "C"
+  },
+  "PED 506": {
+   "title": "Hard Tissue Disorders and Craniofacial Anomalies",
+   "level": 500,
+   "units": 3,
+   "status": "C"
+  },
+  "ORT 501": {
+   "title": "Introductory Orthodontics",
+   "level": 500,
+   "units": 3,
+   "status": "C"
+  },
+  "ORT 503": {
+   "title": "Applied Orthodontics",
+   "level": 500,
+   "units": 3,
+   "status": "C"
+  },
+  "ORT 502": {
+   "title": "Investigations, Diagnosis and Treatment Planning in Orthodontics",
+   "level": 500,
+   "units": 3,
+   "status": "C"
+  },
+  "ORT 504": {
+   "title": "Orthodontic Treatment Options",
+   "level": 500,
+   "units": 3,
+   "status": "C"
+  },
+  "ORT 506": {
+   "title": "Clinical and Practical Orthodontics Courses leading to Sixth Professional BDS/BChD Examination Courses at 600 Level Course Code Course Title Units Status LH PH",
+   "level": 500,
+   "units": 3,
+   "status": "C"
+  },
+  "CON 601": {
+   "title": "Theoretical Basis of Endodontics",
+   "level": 500,
+   "units": 2,
+   "status": "C"
+  },
+  "CON 603": {
+   "title": "Endodontics",
+   "level": 500,
+   "units": 3,
+   "status": "C"
+  },
+  "CON 605": {
+   "title": "Theoretical Basis of Advanced Conservation",
+   "level": 500,
+   "units": 3,
+   "status": "C"
+  },
+  "CON 607": {
+   "title": "Advanced Conservation",
+   "level": 500,
+   "units": 3,
+   "status": "C"
+  },
+  "CON 602": {
+   "title": "Clinical Conservative Dentistry",
+   "level": 500,
+   "units": 3,
+   "status": "C"
+  },
+  "CON 604": {
+   "title": "Conservative Practicals",
+   "level": 500,
+   "units": 4,
+   "status": "C"
+  },
+  "PRO 601": {
+   "title": "Complete Dentures",
+   "level": 500,
+   "units": 3,
+   "status": "C"
+  },
+  "PRO 603": {
+   "title": "Partial Dentures",
+   "level": 500,
+   "units": 3,
+   "status": "C"
+  },
+  "PRO 605": {
+   "title": "Specialised Prostheses and Implants",
+   "level": 500,
+   "units": 3,
+   "status": "C"
+  },
+  "PRO 602": {
+   "title": "Clinical prosthodontics",
+   "level": 500,
+   "units": 2,
+   "status": "C"
+  },
+  "PRO 604": {
+   "title": "Prosthodontics Practicals",
+   "level": 500,
+   "units": 2,
+   "status": "C"
+  },
+  "GDS 601": {
+   "title": "Practice Management",
+   "level": 500,
+   "units": 2,
+   "status": "C"
+  },
+  "GDS 602": {
+   "title": "Gerodontology",
+   "level": 500,
+   "units": 2,
+   "status": "C"
+  },
+  "GDS 603": {
+   "title": "Ethics and Jurisprudence",
+   "level": 500,
+   "units": 2,
+   "status": "C"
+  },
+  "OMS 601": {
+   "title": "Introduction to Oral and Maxillofacial Surgery and Exodontia in Mature Permanent Teeth",
+   "level": 500,
+   "units": 3,
+   "status": "C"
+  },
+  "OMS 603": {
+   "title": "Maxillofacial Traumatology",
+   "level": 500,
+   "units": 2,
+   "status": "C"
+  },
+  "OMS 605": {
+   "title": "Infections of the Mouth and Jaws",
+   "level": 500,
+   "units": 2,
+   "status": "C"
+  },
+  "OMS 607": {
+   "title": "Oral Oncology",
+   "level": 500,
+   "units": 2,
+   "status": "C"
+  },
+  "OMS 609": {
+   "title": "Surgical Management of Congenital and Cranio-Facial Pathologies",
+   "level": 500,
+   "units": 2,
+   "status": "C"
+  },
+  "OMS 611": {
+   "title": "Diagnosis and Management of TMJ and Neurological Disorders",
+   "level": 500,
+   "units": 2,
+   "status": "C"
+  },
+  "OMS 602": {
+   "title": "Oral and Maxillofacial Surgery Practicals, Clinicals and Theatre",
+   "level": 500,
+   "units": 4,
+   "status": "C"
+  },
+  "PDL 602": {
+   "title": "Introductory Periodontology",
+   "level": 500,
+   "units": 3,
+   "status": "C"
+  },
+  "PDL 604": {
+   "title": "Periodontal Pathophysiology",
+   "level": 500,
+   "units": 3,
+   "status": "C"
+  },
+  "PDL 606": {
+   "title": "Management of the Periodontal Patient",
+   "level": 500,
+   "units": 3,
+   "status": "C"
+  },
+  "PDL 608": {
+   "title": "Operative/Clinical Periodontology",
+   "level": 500,
+   "units": 3,
+   "status": "C"
+  },
+  "DPH 601": {
+   "title": "Introduction to Dental Public Health, Epidemiology and Biostatistics",
+   "level": 500,
+   "units": 3,
+   "status": "C"
+  },
+  "DPH 602": {
+   "title": "Prevention in Dentistry",
+   "level": 500,
+   "units": 3,
+   "status": "C"
+  },
+  "DPH 604": {
+   "title": "Health Promotion and Education in Dentistry",
+   "level": 500,
+   "units": 3,
+   "status": "C"
+  },
+  "DPH 606": {
+   "title": "Oral Health Policy and Management",
+   "level": 500,
+   "units": 3,
+   "status": "C"
+  },
+  "DPH 608": {
+   "title": "Research Project",
+   "level": 500,
+   "units": 4,
+   "status": "C"
+  },
+  "DPH 610": {
+   "title": "Clinical Primary Care Provision and Practical Oral Health Promotion Course Contents and Learning Outcomes",
+   "level": 500,
+   "units": 3,
+   "status": "C"
+  }
+ },
+ "allocation": {
+  "PIO 201": {
+   "title": "Introductory Physiology",
+   "content": [
+    "Structure and functions of cell membranes. Transport process.   2026.",
+    "Homeostasis and control systems including temperature",
+    "Composition and functions of blood. Haemopoiesis. WBC",
+    "Blood transfusion – indication for collection and storage of",
+    "Reticulo- endothelial system. Immunity and"
+   ]
+  },
+  "PIO 203": {
+   "title": "Physiology of",
+   "content": [
+    "Muscles: structure, excitation, theories of excitation-",
+    "Membrane potentials. Nerve generation and conduction of",
+    "Synapses and synaptic transmission",
+    "Anatomy of the autonomic nervous system. Divisions of the       2nd Nov. – 18th Dec.",
+    "Sympathetic system. Parasympathetic system. Function of the 11 Jan. – 12 Feb,",
+    "Common causes of autonomic disorders; Diabetes, Peripheral",
+    "Autonomic neuropathies. Multiple system atrophy. Pure",
+    "Spinal cord disorders. Certain drugs. Disorders of the"
+   ]
+  },
+  "PIO 207": {
+   "title": "Introduction to",
+   "content": []
+  },
+  "PIO 301": {
+   "title": "2   Dr. I.A. Ante*      • Fertilization. Structures of ectodermal, mesodermal and          2nd Nov. – 18th Dec.",
+   "content": [
+    "Physiologic anatomy of male reproductive system.",
+    "Spermatogenesis. Male sexual act-nervous co-ordination.",
+    "Male sexual hormones. Cryptochidism.",
+    "Physiological anatomy of the female reproductive system.",
+    "The female sex hormones. Oestrous and menstrual cycles.",
+    "Physiology of pregnancy, parturition and lactation. Pregnancy",
+    "physiological basis of infertility."
+   ]
+  },
+  "PIO 303": {
+   "title": "2   Dr. I.A. Ante       • Structure & Nature of hypothamo-hypophyseal relationship.        2nd Nov. – 18th Dec.",
+   "content": [
+    "Synthesis, storage and release of the neurohypophyseal and       2026.",
+    "Functions of the hypothalamus to include regulation of body      11th Jan. – 12th Feb,",
+    "Regulation of adenophypophyseal function and higher",
+    "Abnormalities of endocrine functions. Normal integration in"
+   ]
+  },
+  "PIO 305": {
+   "title": "2   Dr. KB. Gbaranor     • Functional organization of CNS. Autonomic neurotransmitters         2nd Nov. – 18th Dec.",
+   "content": [
+    "The reflex arc and general properties of reflexes.",
+    "Receptors and receptor potentials.                                  2027",
+    "Cerebrospinal fluid and the blood-brain barrier.",
+    "The human brain — cerebrum, brain stem, basal ganglia,",
+    "The limbic system.",
+    "Electrophysiology        of    the    cerebral    cortex,   the",
+    "Alertness and sleep.",
+    "Postural regulation and postural reflexes.",
+    "Speech, learning and memory.",
+    "Conditioned reflexes and spinal cord transection."
+   ]
+  },
+  "PHS 312": {
+   "title": "Dr. N Batubor        • Structure and function of synapses; synaptic transmission in        2nd Nov. – 18th Dec.",
+   "content": [
+    "structure and function of the neuronal pathways of the",
+    "drugs which interfere with acetylcholine, norepinephrine and",
+    "synthesis, release and breakdown of neurotransmitters."
+   ]
+  },
+  "PIO 309": {
+   "title": "1   Mrs. N.G. Amadi*     Laboratory sessions on physiology experiments related to              2nd Nov. – 18th Dec.",
+   "content": [
+    "Concepts of entrepreneurship, entrepreneurial knowledge,               2nd Nov. – 18th Dec.",
+    "Definition of small business, strengths and weaknesses of small",
+    "Ethics and social responsibility - the role that values play in",
+    "The business plan in Physiology; the need for a business plan,",
+    "Location of a business in Physiology; importance of site",
+    "Financing a business in Physiology; estimating the money",
+    "Organizational planning for a business in Physiology; staffing."
+   ]
+  },
+  "PIO 401": {
+   "title": "1   Mrs. N.G. Amadi*     A seminar on current concepts or advances on a specific topic in 2nd Nov. – 18th Dec.",
+   "content": []
+  },
+  "PIO 403": {
+   "title": "2   Dr. E.S Udo*         • Introduction to biomedical research. Types of research designs.        2nd Nov. – 18th Dec.",
+   "content": [
+    "Literature review.                                                     2026.",
+    "Identification of research gaps and referencing styles.",
+    "Sampling and sampling techniques.                               2027",
+    "Questionnaire design and validation.",
+    "Data analysis and presentation.",
+    "Ethics in biomedical research.",
+    "Use of computer packages in research and presentations."
+   ]
+  },
+  "PIO 405": {
+   "title": "2   Prof. SI Jaja     • Developmental milestones in cardiovascular and respiratory          2nd Nov. – 18th Dec.",
+   "content": [
+    "Cardiopulmonary function in the fetus and in old age.",
+    "Cardiopulmonary responses at rest and in moderate to severe         2027",
+    "Pathophysiology of hypertension, obstructive and restrictive",
+    "Principles of servomechanism as applied to cardiopulmonary",
+    "Aviation, space and deep-sea physiology."
+   ]
+  },
+  "PIO 407": {
+   "title": "3   Dr. I.A. Ante     Students will be posted to recognized and relevant placement          2nd Nov. – 18th Dec.",
+   "content": [
+    "Use of common equipment for physiology teaching/ research           2nd Nov. – 18th Dec.",
+    "Recording devices for physiological responses. Spectroscopy.",
+    "Handling of laboratory animals. In vivo and in vitro",
+    "Introduction to laboratory methods and design in physiological",
+    "Introduction to AI and Machine Learning.                            2nd Nov. – 18th Dec.",
+    "Overview of AI and Machine Learning.                                2026.",
+    "Definitions and history of AI. Types of AI: Narrow vs. General    11th Jan. – 12th Feb,",
+    "AI in Healthcare: AI applications in healthcare and physiology.",
+    "Physiological Data Sources: Types of physiological data (e.g.,",
+    "Applications in Physiology: Image-based diagnosis (e.g., MRI,",
+    "Ethical Considerations and Futdeure Trends",
+    "Types of Sleep – REM & NREM Sleep. Characteristics of REM         2nd Nov. – 18th Dec.",
+    "Measurement of Brain waves - the Electroencephalogram",
+    "Sleep and wakefulness. Mechanism of Sleep. Cause of sleep –",
+    "Common sleep disorders and treatment – Insomnia, Apnea,",
+    "Sleep and disease states – Cardiovascular disease, Alzheimer’s",
+    "Definition of collapse. Signs of cardiac arrest. Causes of        2nd Nov. – 18th Dec.",
+    "Meaning of CPR. Components of CPR. The chain of survival.",
+    "Aspects of hygiene in CPR. Use of AED in resuscitation.",
+    "Ethical considerations."
+   ]
+  }
+ }
+}

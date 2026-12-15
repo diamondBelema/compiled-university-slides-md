@@ -19,7 +19,7 @@ SKIP = {'all-notes.md', 'readme.md', 'manifest.md', 'notice.md', 'handwritten.md
 COURSES = {
     'anatomy': 'Anatomy', 'biochemistry': 'Biochemistry', 'physiology': 'Physiology',
     'community-medicine': 'Community Medicine', 'exam-questions': 'Exam Questions',
-    '100-level': '100 Level', 'misc': 'Misc',
+    '100-level': '100 Level', 'course-outlines': 'Course Outlines', 'misc': 'Misc',
 }
 
 
@@ -211,6 +211,17 @@ if os.path.exists(SCORES):
         except Exception:
             pass
 
+CCMAS_LEVEL = {}
+try:
+    _ol = json.load(open(os.path.join(ROOT, 'mcp-server/outlines.json')))
+    for _code, _v in _ol.get('ccmas', {}).items():
+        _k = re.sub(r'[^A-Z0-9]', '', _code.upper())
+        if _v.get('level'):
+            CCMAS_LEVEL[_k] = _v['level']
+            CCMAS_LEVEL[_k.rstrip('ABCDEFGHIJKLMNOPQRSTUVWXYZ')] = _v['level']
+except Exception:
+    pass
+
 entries = []
 for path in sorted(glob.glob(os.path.join(ROOT, '**', '*.md'), recursive=True)):
     rel = os.path.relpath(path, ROOT)
@@ -238,6 +249,12 @@ for path in sorted(glob.glob(os.path.join(ROOT, '**', '*.md'), recursive=True)):
         source_root = 'PHS-and-BCH' if src else None
         if not src and 'essentials of medical physiology' in name.lower():
             src = os.path.join(DL_SRC, 'Essentials-of-Medical-Physiology.pdf')
+            source_root = 'Downloads'
+        if not src and 'ccmas' in name.lower():
+            src = os.path.join(DL_SRC, 'course-outlines/Medicine and Dentistry-CCMAS 2023-FINAL.pdf')
+            source_root = 'Downloads'
+        if not src and 'course allocation' in name.lower():
+            src = os.path.join(DL_SRC, 'course-outlines/course allocation 2026-2027 1st semester_261215_130458.pdf')
             source_root = 'Downloads'
 
     if course == 'Anatomy':
@@ -274,6 +291,10 @@ for path in sorted(glob.glob(os.path.join(ROOT, '**', '*.md'), recursive=True)):
     course_code = m.group(0).replace('-', ' ').replace('  ', ' ').strip().upper() if m else None
     if course == '100 Level':
         course_code = rel.split(os.sep)[2].split(' - ')[0].replace('-', ' ').upper()
+    if course_code:
+        _k = re.sub(r'[^A-Z0-9]', '', course_code.upper()).rstrip('ABCDEFGHIJKLMNOPQRSTUVWXYZ')
+        if _k in CCMAS_LEVEL:
+            level = CCMAS_LEVEL[_k]
 
     _bits = [course]
     for _b in (area, region):

@@ -2080,7 +2080,7 @@
   "low_confidence_pages": 0,
   "verified_transcription": false,
   "near_duplicate_of": "100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 9 Spermetophyte.md",
-  "similarity": 0.56
+  "similarity": 0.55
  },
  {
   "path": "100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 9 Spermetophyte.md",
@@ -4234,9 +4234,7 @@
   "split_part": null,
   "ocr_confidence": null,
   "low_confidence_pages": 0,
-  "verified_transcription": true,
-  "near_duplicate_of": "100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/2nd Test-IMG 20211109 WA0083.md",
-  "similarity": 0.45
+  "verified_transcription": true
  },
  {
   "path": "100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/2nd Test-IMG 20211109 WA0073 (1).md",
@@ -5096,7 +5094,7 @@
   "low_confidence_pages": 0,
   "verified_transcription": false,
   "near_duplicate_of": "100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.3pptx Comprehensive.md",
-  "similarity": 0.47
+  "similarity": 0.46
  },
  {
   "path": "100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.3pptx Comprehensive.md",
@@ -5198,7 +5196,7 @@
   "low_confidence_pages": 0,
   "verified_transcription": false,
   "near_duplicate_of": "100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides. INT APPLICATIONS.md",
-  "similarity": 0.48
+  "similarity": 0.47
  },
  {
   "path": "100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.Integration 1ptx.md",
@@ -11771,6 +11769,56 @@
   "topic_path": "Community Medicine > 300 Level",
   "source_file": "300 LVL/MDH/pdf_Comm_diag_Research_PAMO_Mariere.pdf",
   "source_root": "PHS-and-BCH",
+  "split_part": null,
+  "ocr_confidence": null,
+  "low_confidence_pages": 0,
+  "verified_transcription": false
+ },
+ {
+  "path": "course-outlines/Medicine and Dentistry-CCMAS 2023-FINAL.md",
+  "file": "Medicine and Dentistry-CCMAS 2023-FINAL.md",
+  "title": "CCMAS 2023 \u2014 Medicine and Dentistry (NUC Core Curriculum)",
+  "course": "Course Outlines",
+  "area": "Course Outlines",
+  "region": null,
+  "level": null,
+  "semester": null,
+  "course_code": null,
+  "pages": 275,
+  "text_pages": 274,
+  "ocr_pages": 1,
+  "tokens_est": 183772,
+  "topics": [
+   "general"
+  ],
+  "topic_path": "Course Outlines",
+  "source_file": "course-outlines/Medicine and Dentistry-CCMAS 2023-FINAL.pdf",
+  "source_root": "Downloads",
+  "split_part": null,
+  "ocr_confidence": null,
+  "low_confidence_pages": 0,
+  "verified_transcription": false
+ },
+ {
+  "path": "course-outlines/course allocation 2026-2027 1st semester_261215_130458.md",
+  "file": "course allocation 2026-2027 1st semester_261215_130458.md",
+  "title": "course allocation 2026-2027 1st semester 261215",
+  "course": "Course Outlines",
+  "area": "Course Outlines",
+  "region": null,
+  "level": null,
+  "semester": null,
+  "course_code": null,
+  "pages": 10,
+  "text_pages": 10,
+  "ocr_pages": 0,
+  "tokens_est": 4840,
+  "topics": [
+   "general"
+  ],
+  "topic_path": "Course Outlines",
+  "source_file": "course-outlines/course allocation 2026-2027 1st semester_261215_130458.pdf",
+  "source_root": "Downloads",
   "split_part": null,
   "ocr_confidence": null,
   "low_confidence_pages": 0,

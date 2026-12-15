@@ -1,6 +1,6 @@
 # Manifest
 
-583 lecture documents across 7 courses: text-only, page-aligned to the sources.
+585 lecture documents across 8 courses: text-only, page-aligned to the sources.
 
 ## How an agent should use this
 
@@ -40,10 +40,11 @@
 | Anatomy | 124 | 6,774 | 612,319 |
 | Biochemistry | 58 | 2,434 | 290,303 |
 | Community Medicine | 19 | 677 | 81,723 |
+| Course Outlines | 2 | 285 | 188,612 |
 | Exam Questions | 43 | 321 | 95,616 |
 | Misc | 2 | 67 | 5,896 |
 | Physiology | 76 | 3,275 | 1,006,075 |
-| **All** | **583** | **18,503** | **2,750,318** |
+| **All** | **585** | **18,788** | **2,938,930** |
 
 ## 100 Level (261 files)
 
@@ -122,7 +123,7 @@
 | `100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/2nd Test-IMG 20211009 121232 3 (1).md` |  | Second Semester | 100 | 2 | 1 | 328 | — | general |
 | `100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/2nd Test-IMG 20211109 WA0070 (1).md` |  | Second Semester | 100 | 2 | 1 | 419 | — | general |
 | `100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/2nd Test-IMG 20211109 WA0071 (1).md` |  | Second Semester | 100 | 2 | 1 | 248 | — | general |
-| `100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/2nd Test-IMG 20211109 WA0072 (1).md` |  | Second Semester | 100 | 2 | 1 | 316 | human | general ⧉ `100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/2nd Test-IMG 20211109 WA0083.md` |
+| `100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/2nd Test-IMG 20211109 WA0072 (1).md` |  | Second Semester | 100 | 2 | 1 | 316 | human | general |
 | `100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/2nd Test-IMG 20211109 WA0073 (1).md` |  | Second Semester | 100 | 2 | 1 | 175 | — | general |
 | `100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/2nd Test-IMG 20211109 WA0083.md` |  | Second Semester | 100 | 2 | 1 | 338 | human | general |
 | `100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/2nd Test-IMG 20211109 WA0084.md` |  | Second Semester | 100 | 2 | 1 | 162 | — | general |
@@ -527,6 +528,13 @@
 | `community-medicine/Group 13.md` |  | 300 Level | 300 |  | 28 | 2,995 | — | research methods |
 | `community-medicine/Group 6.md` |  | 300 Level | 300 |  | 24 | 2,897 | — | general |
 
+## Course Outlines (2 files)
+
+| Path | Area | Region / Topic | Level | Sem | Pages | ~Tokens | OCR conf | Topics |
+|---|---|---|---:|---:|---:|---:|---:|---|
+| `course-outlines/Medicine and Dentistry-CCMAS 2023-FINAL.md` |  |  |  |  | 275 | 183,772 | — | general |
+| `course-outlines/course allocation 2026-2027 1st semester_261215_130458.md` |  |  |  |  | 10 | 4,840 | — | general |
+
 ## Exam Questions (43 files)
 
 | Path | Area | Region / Topic | Level | Sem | Pages | ~Tokens | OCR conf | Topics |
@@ -675,7 +683,7 @@ Canonical file first (most complete by page count).
 - **`100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 7 Bryophytes.md`**
   - `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/Bryophytes.md` (49% vocabulary overlap)
 - **`100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 9 Spermetophyte.md`**
-  - `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 9 Spermetophyte 2.md` (56% vocabulary overlap)
+  - `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 9 Spermetophyte 2.md` (55% vocabulary overlap)
 - **`100-level/2-second-semester/GST 112 - Nigerian People and Culture/Lecture Slides/NPC 101 (25 26) Study Guide Updated.md`**
   - `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Lecture Slides/NPC 26 STUDY NOTE.md` (59% vocabulary overlap)
 - **`100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0096.md`**
@@ -702,8 +710,6 @@ Canonical file first (most complete by page count).
   - `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0019.md` (87% vocabulary overlap)
 - **`100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/Npc 2.md`**
   - `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/Npc Past Question.md` (62% vocabulary overlap)
-- **`100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/2nd Test-IMG 20211109 WA0083.md`**
-  - `100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/2nd Test-IMG 20211109 WA0072 (1).md` (45% vocabulary overlap)
 - **`100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/MEDICAL SOCIOLOGY 2020 E LEARNING.md`**
   - `100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/MEDICAL SOCIOLOGY 2021 YEAR 2.md` (70% vocabulary overlap)
   - `100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/MEDICAL SOCIOLOGY 2025-26.md` (70% vocabulary overlap)
@@ -712,9 +718,9 @@ Canonical file first (most complete by page count).
 - **`100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/IMG 4470.md`**
   - `100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/IMG 20200602 WA0354.md` (53% vocabulary overlap)
 - **`100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides. INT APPLICATIONS.md`**
-  - `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.9 APPLICATIONS.md` (48% vocabulary overlap)
+  - `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.9 APPLICATIONS.md` (47% vocabulary overlap)
 - **`100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.3pptx Comprehensive.md`**
-  - `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.3pptx (1).md` (47% vocabulary overlap)
+  - `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.3pptx (1).md` (46% vocabulary overlap)
 - **`anatomy/Urinary System.md`**
   - `anatomy/URINARY SYSTEM '25.md` (50% vocabulary overlap)
 - **`exam-questions/mb-300/1000307820.md`**
