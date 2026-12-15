@@ -44,81 +44,272 @@ known as the integral symbol.
 
 ## Page 5
 
-Having said that integration reverses the
-process of differentiation, it implies that
-since
+Having said that integration reverses the process of differentiation, it implies that since
+\[
+\frac{d}{dx}(\sin x)=\cos x\quad\Rightarrow\quad\int\cos x\,dx=\sin x,
+\]
+\[
+\frac{d}{dx}(x^3)=3x^2\quad\Rightarrow\quad\int3x^2\,dx=x^3.
+\]
 
 ## Page 6
 
-.
+\[
+\frac{d}{dx}(x^3+5)=3x^2\quad\Rightarrow\quad\int3x^2\,dx=x^3+5,
+\]
+\[
+\frac{d}{dx}(x^3-5)=3x^2\quad\Rightarrow\quad\int3x^2\,dx=x^3-5.
+\]
+
 Now suppose we are unaware of +5 in the 1st integral and -5 in the 2nd integral; it would have been impossible to know the exact results of the integral. As a result,
 
 ## Page 7
 
-we are required to add an arbitrary
-constant ‘c’ whenever we integrate any
-function. That is,
-where c is an arbitrary constant of
-integration.
+We are required to add an arbitrary constant ‘c’ whenever we integrate any function. That is,
+\[
+\int\cos x\,dx=\sin x+c,
+\qquad
+\int3x^2\,dx=x^3+c,
+\]
+where c is an arbitrary constant of integration.
 
 ## Page 8
 
 Now if
-Lets enumerate some standard integral
-results
+\[
+y=\frac{x^{n+1}}{n+1},\qquad \frac{dy}{dx}=x^n,
+\]
+then
+\[
+\int x^n\,dx=\frac{x^{n+1}}{n+1}+c
+\quad\text{(This is a fundamental result).}
+\]
+
+Lets enumerate some standard integral results.
 
 ## Page 9
 
-Standard Integral Results:
+**Standard Integral Results:**
+
+(i) \(\displaystyle\int x^n\,dx=\frac{x^{n+1}}{n+1}+c\)
+
+(ii) \(\displaystyle\int\cos x\,dx=\sin x+c\)
+
+(iii) \(\displaystyle\int\sin x\,dx=-\cos x+c\)
+
+(iv) \(\displaystyle\int\sec^2x\,dx=\tan x+c\)
+
+(v) \(\displaystyle\int\sec x\tan x\,dx=\sec x+c\)
+
+(vi) \(\displaystyle\int e^x\,dx=e^x+c\)
 
 ## Page 10
 
-.
+(vii) \(\displaystyle\int\frac1x\,dx=\ln x+c\)
+
+(viii) \(\displaystyle\int\frac1{1+x^2}\,dx=\tan^{-1}x+c\)
+
+(ix) \(\displaystyle\int\frac1{\sqrt{1-x^2}}\,dx=\sin^{-1}x+c\)
+
+(x) \(\displaystyle\int\frac{-1}{\sqrt{1-x^2}}\,dx=\cos^{-1}x+c\)
+
+(xi) \(\displaystyle\int\frac1{\sqrt{1+x^2}}\,dx=\sinh^{-1}x+c\)
+
+(xii) \(\displaystyle\int\frac1{\sqrt{x^2-1}}\,dx=\cosh^{-1}x+c\)
+
+(xiii) \(\displaystyle\int\frac1{1-x^2}\,dx=\tanh^{-1}x+c\)
 
 ## Page 11
 
-Example 36: (A) Standard Integral Form
+**Example 36: (A) Standard Integral Form**
+
 Integrate the following:
+
+(i) \(\displaystyle\int(x^3+2x+4)\,dx\)
+
+(ii) \(\displaystyle\int\left(\frac{10}{x}+\sin x+e^x\right)\,dx\)
+
+(iii) \(\displaystyle\int(x-1)(x+4)\,dx\)
+
+(iv) \(\displaystyle\int\sqrt{x}\,dx\)
+
+(v) \(\displaystyle\int\sqrt[3]{x^4}\,dx\)
 
 ## Page 12
 
-Solution:
+**Solution:**
+
+(i)
+\[
+\int(x^3+2x+4)\,dx=\frac{x^4}{4}+\frac{2x^2}{2}+4x+c
+=\frac{x^4}{4}+x^2+4x+c.
+\]
+
+(ii)
+\[
+\int\left(\frac{10}{x}+\sin x+e^x\right)dx
+=10\ln x-\cos x+e^x+c.
+\]
+
+(iii)
+\[
+\int(x-1)(x+4)\,dx=\int(x^2+3x-4)\,dx
+=\frac{x^3}{3}+\frac{3x^2}{2}-4x+c.
+\]
 
 ## Page 13
 
-.
+(iv)
+\[
+\int\sqrt{x}\,dx=\int x^{1/2}dx
+=\frac{x^{1/2+1}}{1/2+1}+c
+=\frac{x^{3/2}}{3/2}+c
+=\frac{2x^{3/2}}3+c.
+\]
+
+(v)
+\[
+\int\sqrt[3]{x^4}\,dx=\int x^{4/3}dx
+=\frac{x^{4/3+1}}{4/3+1}+c
+=\frac{x^{7/3}}{7/3}+c
+=\frac{3x^{7/3}}7+c.
+\]
 
 ## Page 14
 
-Example 37: (B) Integral of the form
-; let
+**Example 37: (B) Integral of the form**
+\[
+\int f(ax+b)\,dx;\quad\text{let }u=ax+b.
+\]
+
 Integrate the following:
+
+(i) \(\displaystyle\int(3x+7)^6\,dx\)
+
+(ii) \(\displaystyle\int\cos7x\,dx\)
+
+(iii) \(\displaystyle\int\sin10x\,dx\)
+
+(iv) \(\displaystyle\int\cosh26x\,dx\)
+
+(v) \(\displaystyle\int\sinh\left(\frac13x\right)dx\)
+
+(vi) \(\displaystyle\int e^{2x+1}\,dx\)
 
 ## Page 15
 
-Solution:
+(i) \(\displaystyle\int(3x+7)^6dx\); let \(u=3x+7\), \(\dfrac{du}{dx}=3\).
+
+\[
+\Rightarrow du=3dx\quad\therefore dx=\frac{du}{3}.
+\]
+
+Now
+\[
+\int(3x+7)^6dx=\int u^6\frac{du}{3}
+=\frac13\int u^6du=\frac13\cdot\frac{u^7}{7}+c
+=\frac{u^7}{21}+c.
+\]
+
+Therefore,
+\[
+\int(3x+7)^6dx=\frac{(3x+7)^7}{21}+c.
+\]
 
 ## Page 16
 
-[image-only slide — 3 image(s), no extractable text]
+(ii) \(\displaystyle\int\cos7x\,dx\); let \(u=7x\), \(\dfrac{du}{dx}=7\).
+
+\[
+\Rightarrow du=7dx\quad\therefore dx=\frac{du}{7}.
+\]
+
+Now
+\[
+\int\cos7x\,dx=\int\cos u\frac{du}{7}
+=\frac17\int\cos u\,du
+=\frac17\sin u+c
+=\frac17\sin7x+c.
+\]
+
+Therefore, \(\displaystyle\int\cos7x\,dx=\frac17\sin7x+c\).
 
 ## Page 17
 
-similarly,
+Similarly,
+
+(iii) \(\displaystyle\int\sin10x\,dx=-\frac1{10}\cos10x+c\)
+
+(iv) \(\displaystyle\int\cosh26x\,dx=\frac1{26}\sinh26x+c\)
+
+(v) \(\displaystyle\int\sinh\left(\frac13x\right)dx=3\cosh\left(\frac13x\right)+c\)
 
 ## Page 18
 
-.
+(iv) [label as printed] \(\displaystyle\int e^{2x+1}dx\); let \(u=2x+1\), \(\dfrac{du}{dx}=2\).
+
+\[
+\Rightarrow du=2dx\quad\therefore dx=\frac{du}{2}.
+\]
+
+Now
+\[
+\int e^{2x+1}dx=\int e^u\frac{du}{2}
+=\frac12\int e^u du=\frac12e^u+c
+=\frac12e^{2x+1}+c.
+\]
+
+Therefore, \(\displaystyle\int e^{2x+1}dx=\frac12e^{2x+1}+c\).
 
 ## Page 19
 
-Example 38: (C) Integral of the form
-Recall:
+**Example 38: (C) Integral of the form**
+\[
+\int\frac{f'(x)}{f(x)}dx=\ln f(x)+c.
+\]
+
+**Recall:** \(\displaystyle\int\frac1x dx=\ln x+c\).
+
 Integrate the following:
+
+(i) \(\displaystyle\int\frac{2x}{x^2+5}\,dx\)
+
+(ii) \(\displaystyle\int\frac{3x^2+4x}{x^3+2x^2-10}\,dx\)
+
+(iii) \(\displaystyle\int\frac5x\,dx\)
+
+(iv) \(\displaystyle\int\tan x\,dx\)
+
+(v) \(\displaystyle\int\cot x\,dx\)
 
 ## Page 20
 
-.
+(i)
+\[
+\int\frac{2x}{x^2+5}\,dx=\ln(x^2+5)+c.
+\]
+
+(ii)
+\[
+\int\frac{3x^2+4x}{x^3+2x^2-10}\,dx
+=\ln(x^3+2x^2-10)+c.
+\]
+
+(iii)
+\[
+\int\frac5x\,dx=5\int\frac1x\,dx=5\ln x+c.
+\]
+
+(iv)
+\[
+\int\tan x\,dx=\int\frac{\sin x}{\cos x}dx
+=-\int\frac{-\sin x}{\cos x}dx=-\ln\cos x+c.
+\]
+
+(v)
+\[
+\int\cot x\,dx=\int\frac{\cos x}{\sin x}dx=\ln\sin x+c.
+\]
 
 ## Page 21
 

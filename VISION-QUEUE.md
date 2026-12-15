@@ -19,8 +19,8 @@ formulas as LaTeX `$…$`. Then rebuild the manifest.
 | MTH 101 Slides 3(1) | 42 | 39 | done — OCR-agent return applied (all 42 pages) |
 | MTH 101 Slides.6 | 42 | 39 | done — OCR-agent return applied (pages 4–42) |
 | MTH 101 Slides 4 | 41 | 38 | done — OCR-agent return applied (pages 4–41; 1–3 front matter as extracted) |
-| MTH 101 Slides.10pptx. | 30 | 27 | queued |
-| MTH 101 Slides 7 | 29 | 26 | queued |
+| MTH 101 Slides.10pptx. | 30 | 27 | done — agent batches 1–2 |
+| MTH 101 Slides 7 | 29 | 26 | done — agent batches 2–3 |
 
 ## MTH 102 (256 candidate pages, incl. one duplicate deck)
 
@@ -31,7 +31,7 @@ formulas as LaTeX `$…$`. Then rebuild the manifest.
 | MTH 102 Slides.2pptx (2) | 35 | 30 | queued |
 | MTH 102 Slides 1 (1) | 49 | 28 | done — agent batches 7–8 (all candidates) |
 | MTH 102 Slides Integration 2 | 27 | 24 | done — agent batches 5–6 + p8 vision fill |
-| Chisegum Owhoeli MTH 102 Slides | 21 | 8 | queued |
+| Chisegum Owhoeli MTH 102 Slides | 21 | 8 | done — agent batches 3–4 |
 | MTH 102 Slides | 48 | 6 | queued |
 | MTH 102 Slides.Integration | 130 | 4 | done — agent batch 7 (all 4 candidates; deck remains sparse-typed overall) |
 | MTH 102 Slides 1 / Slides 5 / INT APPLICATIONS / Slides.3pptx Comprehensive / Slides.9 APPLICATIONS | 35–133 | 3 each | Slides 1 + INT APPLICATIONS done (batches 5–7); Slides 5, Comprehensive, Slides.9 APPLICATIONS queued |

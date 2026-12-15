@@ -36,14 +36,14 @@
 
 | Course | Files | Pages | ~Tokens |
 |---|---:|---:|---:|
-| 100 Level | 261 | 4,955 | 650,960 |
+| 100 Level | 261 | 4,955 | 656,642 |
 | Anatomy | 124 | 6,774 | 612,319 |
 | Biochemistry | 58 | 2,434 | 290,303 |
 | Community Medicine | 19 | 677 | 81,723 |
 | Exam Questions | 43 | 321 | 95,616 |
 | Misc | 2 | 67 | 5,896 |
 | Physiology | 76 | 3,275 | 1,006,075 |
-| **All** | **583** | **18,503** | **2,742,892** |
+| **All** | **583** | **18,503** | **2,748,574** |
 
 ## 100 Level (261 files)
 
@@ -105,8 +105,8 @@
 | `100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides 3(1).md` |  | First Semester | 100 | 1 | 42 | 3,191 | — | general |
 | `100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides 4.md` |  | First Semester | 100 | 1 | 41 | 2,710 | — | general |
 | `100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides 5.md` |  | First Semester | 100 | 1 | 75 | 5,295 | — | general |
-| `100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides 7.md` |  | First Semester | 100 | 1 | 29 | 554 | — | general ⧉ `100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides.10pptx..md` |
-| `100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides.10pptx..md` |  | First Semester | 100 | 1 | 30 | 559 | — | general |
+| `100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides 7.md` |  | First Semester | 100 | 1 | 29 | 2,470 | — | general |
+| `100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides.10pptx..md` |  | First Semester | 100 | 1 | 30 | 2,810 | — | general |
 | `100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides.6.md` |  | First Semester | 100 | 1 | 42 | 3,075 | — | general |
 | `100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides.9pptx.md` |  | First Semester | 100 | 1 | 46 | 3,686 | — | general |
 | `100-level/1-first-semester/PHY 101 - General Physics/Lecture Slides/PAMO PHY101.md` |  | First Semester | 100 | 1 | 397 | 21,318 | — | general |
@@ -159,7 +159,7 @@
 | `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL9 Chordate Fish Amphibians.md` |  | Second Semester | 100 | 2 | 21 | 1,808 | — | general |
 | `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/Bryophytes.md` |  | Second Semester | 100 | 2 | 24 | 1,617 | — | general ⧉ `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 7 Bryophytes.md` |
 | `100-level/2-second-semester/CHM 102 - General Chemistry II/Lecture Slides/CHEM 102 MADE EASY.md` |  | Second Semester | 100 | 2 | 5 | 854 | — | general |
-| `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/Chisegum Owhoeli MTH 102 Slides.md` |  | Second Semester | 100 | 2 | 21 | 1,400 | — | general |
+| `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/Chisegum Owhoeli MTH 102 Slides.md` |  | Second Semester | 100 | 2 | 21 | 1,824 | — | general |
 | `100-level/2-second-semester/CHM 102 - General Chemistry II/Handouts/CHM Answers.md` |  | Second Semester | 100 | 2 | 8 | 2,896 | — | general |
 | `100-level/2-second-semester/CHM 102 - General Chemistry II/Handouts/CHM102 General Chemistry II.md` |  | Second Semester | 100 | 2 | 30 | 3,697 | — | general |
 | `100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/PAMO ONLINE MEDICAL SOCIOLOGY 1ST CA YEAR 1 2ND SEMESTER.md` |  | Second Semester | 100 | 2 | 2 | 881 | — | general |
@@ -241,9 +241,9 @@
 | `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.3pptx Comprehensive.md` |  | Second Semester | 100 | 2 | 133 | 4,360 | — | general |
 | `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.6 Pptx Int 1.md` |  | Second Semester | 100 | 2 | 35 | 604 | — | general |
 | `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.7 Ppt Int 2.md` |  | Second Semester | 100 | 2 | 27 | 418 | — | general |
-| `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.9 APPLICATIONS.md` |  | Second Semester | 100 | 2 | 34 | 652 | — | general |
+| `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.9 APPLICATIONS.md` |  | Second Semester | 100 | 2 | 34 | 751 | — | general ⧉ `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides. INT APPLICATIONS.md` |
 | `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.Integration.md` |  | Second Semester | 100 | 2 | 130 | 2,746 | — | general |
-| `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.Integration 1ptx.md` |  | Second Semester | 100 | 2 | 35 | 1,648 | — | general |
+| `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.Integration 1ptx.md` |  | Second Semester | 100 | 2 | 35 | 2,640 | — | general |
 | `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Tutorial Slides....X.md` |  | Second Semester | 100 | 2 | 58 | 849 | — | general |
 | `100-level/2-second-semester/CHM 102 - General Chemistry II/Lecture Slides/Nomenclature 1.md` |  | Second Semester | 100 | 2 | 35 | 2,846 | — | general |
 | `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Lecture Slides/NPC.md` |  | Second Semester | 100 | 2 | 7 | 2,620 | — | general |
@@ -669,8 +669,6 @@ Canonical file first (most complete by page count).
 
 - **`100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/1c Cell Str And Fxn 1.md`**
   - `100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/BL 3c Cell Str And Fxn 1.md` (50% vocabulary overlap)
-- **`100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides.10pptx..md`**
-  - `100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides 7.md` (49% vocabulary overlap)
 - **`100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 6 Thallophytes (1).md`**
   - `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 4 Thallophytes (1).md` (55% vocabulary overlap)
   - `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 6 Thallophytes (1) 1749228695960.md` (55% vocabulary overlap)
@@ -713,6 +711,8 @@ Canonical file first (most complete by page count).
   - `100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/IMG 20200602 WA0356.md` (59% vocabulary overlap)
 - **`100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/IMG 4470.md`**
   - `100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/IMG 20200602 WA0354.md` (53% vocabulary overlap)
+- **`100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides. INT APPLICATIONS.md`**
+  - `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.9 APPLICATIONS.md` (48% vocabulary overlap)
 - **`100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.3pptx Comprehensive.md`**
   - `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.3pptx (1).md` (50% vocabulary overlap)
 - **`anatomy/Urinary System.md`**

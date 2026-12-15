@@ -34,10 +34,9 @@ Relevant online materials
 
 ## Page 4
 
-y=f(x)
-APPLICATIONS OF INTEGRATION
-(A) Area Under a Curve.
-Consider the figure below:
+“See diagram below:”
+
+Diagram labels: axes \(x\) and \(y\); interval endpoints \(a\) and \(b\); curve/solid formed by rotation; a representative disk has thickness \(dx\), point \((x,y)\), and volume \(dV\). Rotation is indicated by an arrow labelled “Rotate.”
 
 ## Page 5
 
@@ -104,7 +103,11 @@ and is given by
 
 ## Page 18
 
-See diagram below:
+“See diagram”
+
+Diagram: upward-opening parabola with vertical axis \(y\) and horizontal axis \(x\), vertex at the origin. Two horizontal cross-sections are drawn at heights labelled \(c\) and \(d\), with the region between them shaded.
+
+## MTH 102 — Functions
 
 ## Page 19
 

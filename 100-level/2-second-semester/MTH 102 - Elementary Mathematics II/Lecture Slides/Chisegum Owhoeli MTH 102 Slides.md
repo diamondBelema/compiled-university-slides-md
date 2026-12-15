@@ -78,7 +78,9 @@ f(-2)=-2, f(0)=0, f(1)=1
 
 ## Page 10
 
-[image-only slide — 1 image(s), no extractable text]
+**Identity Function**
+
+Graph of \(y=x\), a straight line passing through \((0,0)\) and \((1,1)\), with the negative-side point shown as \((-2,-2)\) [the image label appears to read “(-2, 2)”, although its plotted location is in the third quadrant]. Axes are labelled \(X, X', Y, Y'\).
 
 ## Page 11
 
@@ -93,9 +95,18 @@ Graph of H(x)
 
 ## Page 13
 
-(v) Modulus or Absolute Value Function
-The modulus or absolute value function on R is denoted by mod(x) and is defined by:
-Graph of Mod(x)
+**(v) Modulus or Absolute Value Function**
+
+The modulus or absolute value function on \(\mathbb R\) is denoted by \(\operatorname{mod}(x)\) and is defined by:
+\[
+\operatorname{mod}(x)\text{ or }|x|=
+\begin{cases}
+x,&x>0,\\
+0,&x=0,\\
+-x,&x<0.
+\end{cases}
+\]
+Caption: “Graph of Mod(x)”. The graph is V-shaped with vertex at the origin and label \(y=|x|\).
 
 ## Page 14
 
@@ -105,24 +116,50 @@ Graph of the functions (1) and (2)
 
 ## Page 15
 
-(vii) Polynomial Function: A polynomial function p(x) of degree n is defined as:
-where are constants
-Graphs of polynomial functions of degree 3 and 6 respectively
+**(vii) Polynomial Function:** A polynomial function \(p(x)\) of degree \(n\) is defined as:
+\[
+p(x)=a_nx^n+a_{n-1}x^{n-1}+\cdots+a_2x^2+a_1x+a_0,
+\]
+where \(a_n,a_{n-1},\ldots,a_0\) are constants.
+
+Examples shown in graphs:
+\[
+f(x)=-x^3+3x^2-2
+\]
+and
+\[
+f(x)=2x^6-13x^5+26x^4-7x^3-28x^2+20x.
+\]
+Caption: “Graphs of polynomial functions of degree 3 and 6 respectively”.
 
 ## Page 16
 
-(viii) Rational Function. A rational function is a function of the form
-where p(x) and q(x) are polynomial functions. For
-example is a rational function
+**(viii) Rational Function.** A rational function is a function of the form
+\[
+r(x)=\frac{p(x)}{q(x)},\qquad q(x)\ne0,
+\]
+where \(p(x)\) and \(q(x)\) are polynomial functions. For example,
+\[
+r(x)=\frac{4x+1}{2x+1}
+\]
+is a rational function. The graph marks the vertical asymptote \(x=-0.5\).
+
+---
+
+**Source-image note:** This batch also included `mth101-s7--p024.jpg` through `mth101-s7--p029.jpg`, which overlap pages from the preceding batch. They are transcribed here as received for this new batch.
 
 ## Page 17
 
-(ix) Trigonometric Functions: These are functions of sinx, cosx, tanx as well as their derived functions such as cosecx, secx, cotx etc. See graph below:
+**(ix) Trigonometric Functions:** These are functions of sin x, cos x, tan x as well as their derived functions such as cosec x, sec x, cot x etc. See graph below:
+
+The figure titled **“Trig Function Graphs”** shows the six graphs: sin x, cos x, tan x, csc x, sec x and cot x.
 
 ## Page 18
 
-(x) Hyperbolic Functions: These are functions which include: sinhx, coshx, tanhx, cothx, sechx and cschx
-See graph
+**(x) Hyperbolic Functions:** These are functions which include: sinh x, cosh x, tanh x, coth x, sech x and csch x. See graph.
+
+The six graphs are labelled:
+(a) \(y=\sinh x\), (b) \(y=\cosh x\), (c) \(y=\tanh x\), (d) \(y=\coth x\), (e) \(y=\sech x\), (f) \(y=\csch x\).
 
 ## Page 19
 
@@ -140,18 +177,45 @@ Summary: We have studied the following functions:
 
 ## Page 20
 
-ALGEBRA OF FUNCTIONS
-Functions may be combined by addition, subtraction, multiplication or division
-Example 1: Given that find
-(i) (ii)
-Solution:
+**ALGEBRA OF FUNCTIONS**
+
+Functions may be combined by addition, subtraction, multiplication or division.
+
+**Example 1:** Given that \(f(x)=2x+1\), \(g(x)=x^2+2x-1\), find:
+
+(i) \((f+g)x\) [function sum, written in standard notation as \((f+g)(x)\)]
+
+(ii) \((f+g)(3)\)
+
+**Solution:**
+
 (i)
-(ii) Since
+\[
+(f+g)(x)=f(x)+g(x)=(2x+1)+(x^2+2x-1)=x^2+4x.
+\]
+
+(ii) Since \((f+g)(x)=x^2+4x\),
+\[
+(f+g)(3)=3^2+4(3)=9+12=21.
+\]
 
 ## Page 21
 
-Example 2: Given that
-Evaluate
-Solution:
+**Example 2:** Given that \(f(x)=2x-11\), \(g(x)=4x+6\). Evaluate:
+
+(i) \((f-g)x\) and (ii) \((f-g)(-1)\).
+
+**Solution:**
+
 (i)
+\[
+(f-g)(x)=f(x)-g(x)=(2x-11)-(4x+6)=-2x-17.
+\]
+
 (ii)
+\[
+(f-g)(-1)=-2(-1)-17=2-17=-15.
+\]
+
+## MTH 102 — Integration
+

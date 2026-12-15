@@ -20874,112 +20874,367 @@ Lecture Slides by Dr. Zuonaki Ongodiebi
 
 ## Page 4
 
-Binomial Theorem
-Lecture Slides by Dr. Zuonaki Ongodiebi
+# Binomial Theorem
+
+**Definition:** Binomial theorem is a rule for expanding $(x+y)^n$ credited to the French Mathematician and Physicist Blaise Pascal (1623-1662). As the name implies, it is an expansion of two terms (binomial expression).
 
 ## Page 5
 
-Lecture Slides by Dr. Zuonaki Ongodiebi
+$(x+y)^0=1$
+
+$(x+y)^1=x+y$
+
+$(x+y)^2=(x+y)(x+y)$
+
+$=x^2+xy+yx+y^2$
+
+$=x^2+2xy+y^2$
+
+$(x+y)^3=(x+y)^2(x+y)$
+
+$=(x^2+2xy+y^2)(x+y)$
+
+$=x^3+x^2y+2x^2y+2xy^2+xy^2+y^3$
+
+$=x^3+3x^2y+3xy^2+y^3$
 
 ## Page 6
 
-Lecture Slides by Dr. Zuonaki Ongodiebi
+$(x+y)^4=(x+y)^3(x+y)$
+
+$=(x^3+3x^2y+3xy^2+y^3)(x+y)$
+
+$=x^4+x^3y+3x^3y+3x^2y^2+3x^2y^2+3xy^3+xy^3+y^4$
+
+$=x^4+4x^3y+6x^2y^2+4xy^3+y^4$
 
 ## Page 7
 
-Lecture Slides by Dr. Zuonaki Ongodiebi
+$(x+y)^5=(x+y)^4(x+y)$
+
+$=(x^4+4x^3y+6x^2y^2+4xy^3+y^4)(x+y)$
+
+$=x^5+x^4y+4x^4y+4x^3y^2+6x^3y^2+6x^2y^3+4x^2y^3+4xy^4+xy^4+y^5$
+
+$=x^5+5x^4y+10x^3y^2+10x^2y^3+5xy^4+y^5$
 
 ## Page 8
 
-Lecture Slides by Dr. Zuonaki Ongodiebi
+**Remarks:**
+
+1. The sum of the powers of $x$ and $y$ is a constant and is equal to $n$ (i.e. the degree of the expansion)
+2. When the power of $x$ is in decreasing order, that of $y$ is in increasing order.
+3. The coefficients of the expansion is symmetric about the center.
+
+Observe that as $n$ increases, the expansion becomes more tedious. Suppose we are to expand $(x+y)^{20}$ then we know we are in for a very tedious work, which necessitates the application of binomial theorem. But before then, let us investigate the coefficients of each term in our earlier expansions.
 
 ## Page 9
 
-Lecture Slides by Dr. Zuonaki Ongodiebi
+$n=0\quad 1$
+
+$n=1\quad 1\quad 1$
+
+$n=2\quad 1\quad 2\quad 1$
+
+$n=3\quad 1\quad 3\quad 3\quad 1$
+
+$n=4\quad 1\quad 4\quad 6\quad 4\quad 1$
+
+$n=5\quad 1\quad 5\quad 10\quad 10\quad 5\quad 1$
+
+The presentation above is known as Pascal’s triangle which by the principle of combination is written as:
 
 ## Page 10
 
-Lecture Slides by Dr. Zuonaki Ongodiebi
+$n=0\quad \binom00$
+
+$n=1\quad \binom10\quad \binom11$
+
+$n=2\quad \binom20\quad \binom21\quad \binom22$
+
+$n=3\quad \binom30\quad \binom31\quad \binom32\quad \binom33$
+
+$n=4\quad \binom40\quad \binom41\quad \binom42\quad \binom43\quad \binom44$
+
+$n=5\quad \binom50\quad \binom51\quad \binom52\quad \binom53\quad \binom54\quad \binom55$
 
 ## Page 11
 
-Lecture Slides by Dr. Zuonaki Ongodiebi
+**Example:** Expand $(x+y)^6$
+
+**Solution:** First construct the Pascal’s triangle given as:
+
+$1$
+
+$1\quad 1$
+
+$1\quad 2\quad 1$
+
+$1\quad 3\quad 3\quad 1$
+
+$1\quad 4\quad 6\quad 4\quad 1$
+
+$1\quad 5\quad 10\quad 10\quad 5\quad 1$
+
+$1\quad 6\quad 15\quad 20\quad 15\quad 6\quad 1$
+
+The coefficients of the expansion are the bold numbers.
+
+Therefore,
+
+$(x+y)^6=x^6+6x^5y+15x^4y^2+20x^3y^3+15x^2y^4+6xy^5+y^6$ **Easy?**
 
 ## Page 12
 
-General Binomial Theorem
-Lecture Slides by Dr. Zuonaki Ongodiebi
+# General Binomial Theorem
+
+The general binomial theorem in the expansion of $(x+y)^n$ is given as:
+
+$(x+y)^n=x^n+{}^nC_1x^{n-1}y+{}^nC_2x^{n-2}y^2+{}^nC_3x^{n-3}y^3+\cdots+y^n=\displaystyle\sum_{r=0}^{n}\binom{n}{r}x^{n-r}y^r$
+
+where $n$ is a positive integer.
 
 ## Page 13
 
-Lecture Slides by Dr. Zuonaki Ongodiebi
+**Example:** Expand the following binomial expressions:
+
+(i) $(1+2x)^4$\quad (ii) $(x^2-y)^5$\quad (iii) $(1+x)^6$
+
+**Solution:**
+
+(i) $(1+2x)^4=1^4+{}^4C_1 1^3(2x)+{}^4C_2 1^2(2x)^2+{}^4C_3 1(2x)^3+(2x)^4$
+
+$=1+4(2x)+6(4x^2)+4(8x^3)+16x^4$
+
+$=1+8x+24x^2+32x^3+16x^4$
 
 ## Page 14
 
-Lecture Slides by Dr. Zuonaki Ongodiebi
+(ii) $(x^2-y)^5=(x^2)^5+{}^5C_1(x^2)^4(-y)+{}^5C_2(x^2)^3(-y)^2$
+
+$+{}^5C_3(x^2)^2(-y)^3+{}^5C_4(x^2)(-y)^4+(-y)^5$
+
+$=x^{10}-5x^8y+10x^6y^2-10x^4y^3+5x^2y^4-y^5$
+
+(iii) $(1+x)^6=1^6+{}^6C_1 1^5x+{}^6C_2 1^4x^2+{}^6C_3 1^3x^3+{}^6C_4 1^2x^4+{}^6C_5 1x^5+x^6$
+
+$=1+6x+15x^2+20x^3+15x^4+6x^5+x^6$
 
 ## Page 15
 
-Lecture Slides by Dr. Zuonaki Ongodiebi
+Observe that example (iii) is the easiest.
+
+It is simply the product of the binomial coefficient and $x$ in ascending power. The presence of 1 in any binomial expansion, simplifies the problem. This is the gateway to the expansion of a binomial expression when $n$ is a negative integer or a rational number
 
 ## Page 16
 
-Binomial Expansion For A Negative Or A Rational Index
-Lecture Slides by Dr. Zuonaki Ongodiebi
+# Binomial Expansion For A Negative Or A Rational Index
+
+$(1+x)^n=1+{}^nC_1x+{}^nC_2x^2+{}^nC_3x^3+{}^nC_4x^4+\cdots$
+
+$=1+\dfrac{n!}{(n-1)!1!}x+\dfrac{n!}{(n-2)!2!}x^2+\dfrac{n!}{(n-3)!3!}x^3+\dfrac{n!}{(n-4)!4!}x^4+\cdots$
+
+$=1+\dfrac{n(n-1)!}{(n-1)!1!}x+\dfrac{n(n-1)(n-2)!}{(n-2)!2!}x^2+\dfrac{n(n-1)(n-2)(n-3)!}{(n-3)!3!}x^3+\dfrac{n(n-1)(n-2)(n-3)(n-4)!}{(n-4)!4!}x^4+\cdots$
+
+$=1+nx+\dfrac{n(n-1)}{2!}x^2+\dfrac{n(n-1)(n-2)}{3!}x^3+\dfrac{n(n-1)(n-2)(n-3)}{4!}x^4+\cdots$
 
 ## Page 17
 
-Lecture Slides by Dr. Zuonaki Ongodiebi
+If \(n\) is a negative integer: \(n=-n\) [as printed; the slide appears to use \(-n\) as the negative index],
+
+\[
+(1+x)^{-n}=1-nx+\frac{(-n)(-n-1)}{2!}x^2+\frac{(-n)(-n-1)(-n-2)}{3!}x^3+\frac{(-n)(-n-1)(-n-2)(-n-3)}{4!}x^4+\cdots
+\]
+
+If \(n\) is a rational number: \(n=p/q\),
+
+\[
+(1+x)^{p/q}=1+\frac pqx+\frac{(p/q)(p/q-1)}{2!}x^2+\frac{(p/q)(p/q-1)(p/q-2)}{3!}x^3+\frac{(p/q)(p/q-1)(p/q-2)(p/q-3)}{4!}x^4+\cdots
+\]
+
+Footer: 12/15/2026 — Lecture Slides by Dr. Zuonaki Ongodiebie.
 
 ## Page 18
 
-Problems and Solutions
-Lecture Slides by Dr. Zuonaki Ongodiebi
+1. Find the first three terms of the expansion \((2+x)^3\).
+2. Determine the coefficient of \(x^4\) in the expansion of \(\dfrac{1}{\sqrt[3]{1+3x}}\).
+3. What is the coefficient of \(p^6\) in the expansion of \(\dfrac{1}{\sqrt[3]{2+p^3}}\)?
+4. What is the term independent of \(y\) in the expansion of \(\left(\dfrac{x^4}{2y^6}+\dfrac{2y^6}{2x}\right)^{10}\)?
+5. Determine the coefficient of \(x^2\) in the expansion of \((2-3x)^5(1+5x)^6\).
+6. If the coefficient of \(x^4\) is equal to that of \(x^6\) in \((1+x^2+ax^3)^4\), what is the value of \(a\)?
 
 ## Page 19
 
-Lecture Slides by Dr. Zuonaki Ongodiebi
+**1.**
+\[
+(2+x)^3=2^3+3(2)^2x+3(2)x^2+x^3
+=8+12x+6x^2+x^3.
+\]
+Therefore, the first three terms are \(8+12x+6x^2\).
+
+**2.**
+\[
+\frac1{\sqrt[3]{1+3x}}=\frac1{(1+3x)^{1/3}}=(1+3x)^{-1/3}.
+\]
+
+Note:
+\[
+(1+x)^n=1+nx+\frac{n(n-1)}{2!}x^2+\frac{n(n-1)(n-2)}{3!}x^3+\frac{n(n-1)(n-2)(n-3)}{4!}x^4+\cdots
+\]
+
+Thus,
+\[
+(1+3x)^{-1/3}=1-\frac13(3x)+\frac{(-1/3)(-1/3-1)}{2!}(3x)^2+\frac{(-1/3)(-1/3-1)(-1/3-2)}{3!}(3x)^3+\frac{(-1/3)(-1/3-1)(-1/3-2)(-1/3-3)}{4!}(3x)^4+\cdots
+\]
 
 ## Page 20
 
-Lecture Slides by Dr. Zuonaki Ongodiebi
+Now coefficient of \(x^4\) is
+\[
+\frac{(-1/3)(-1/3-1)(-1/3-2)(-1/3-3)}{4!}(3)^4
+=\frac{(-1/3)(-4/3)(-7/3)(-10/3)}{24}(3)^4
+=\frac{1\cdot4\cdot7\cdot10}{24}=\frac{70}{6}=\frac{35}{3}.
+\]
 
 ## Page 21
 
-Lecture Slides by Dr. Zuonaki Ongodiebi
+\[
+\frac1{\sqrt[3]{2+p^3}}=(2+p^3)^{-1/3}
+=\left[2\left(1+\frac{p^3}{2}\right)\right]^{-1/3}
+=2^{-1/3}\left(1+\frac{p^3}{2}\right)^{-1/3}.
+\]
+
+Using the binomial expansion,
+\[
+\left(1+\frac{p^3}{2}\right)^{-1/3}
+=1-\frac13\left(\frac{p^3}{2}\right)
++\frac{(-1/3)(-4/3)}{2!}\left(\frac{p^3}{2}\right)^2+\cdots
+=1-\frac{p^3}{6}+\frac{p^6}{18}+\cdots.
+\]
+
+Therefore,
+\[
+\frac1{\sqrt[3]{2+p^3}}=2^{-1/3}\left(1-\frac{p^3}{6}+\frac{p^6}{18}+\cdots\right),
+\]
+so the coefficient of \(p^6\) is
+\[
+\frac{2^{-1/3}}{18}=\frac{1}{18\sqrt[3]{2}}.
+\]
 
 ## Page 22
 
-Lecture Slides by Dr. Zuonaki Ongodiebi
+The term independent of \(y\) in
+\[
+\left(\frac{x^4}{2y^6}+\frac{2y^6}{2x}\right)^{10}
+\]
+is obtained from the middle term (choose 5 of each term):
+\[
+{10\choose5}\left(\frac{x^4}{2y^6}\right)^5\left(\frac{2y^6}{2x}\right)^5
+={10\choose5}\left(\frac{x^4\cdot2y^6}{2y^6\cdot2x}\right)^5
+={10\choose5}\left(\frac{x^3}{2}\right)^5
+=\frac{252}{32}x^{15}.
+\]
 
 ## Page 23
 
-Lecture Slides by Dr. Zuonaki Ongodiebi
+Determine the coefficient of \(x^2\) in \((2-3x)^5(1+5x)^6\).
+
+\[
+(2-3x)^5(1+5x)^6
+=(2^5-5(2^4)3x+10(2^3)(3x)^2+\cdots)(1+6(5x)+15(5x)^2+\cdots)
+\]
+\[
+=(32-240x+720x^2+\cdots)(1+30x+375x^2+\cdots).
+\]
+
+The \(x^2\)-terms are
+\[
+12{,}000x^2-7{,}200x^2+720x^2=5{,}520x^2.
+\]
+Therefore, the coefficient of \(x^2\) is \(5{,}520\).
 
 ## Page 24
 
-Lecture Slides by Dr. Zuonaki Ongodiebi
+If the coefficient of \(x^4\) is equal to that of \(x^6\) in \((1+x^2+ax^3)^4\), what is the value of \(a\)?
+
+\[
+(1+x^2+ax^3)^4=[1+x^2(1+ax)]^4
+\]
+\[
+=1+4x^2(1+ax)+6x^4(1+ax)^2+4x^6(1+ax)^3+x^8(1+ax)^4
+\]
+\[
+=1+4x^2+4ax^3+6x^4+12ax^5+(6a^2+4)x^6+\cdots.
+\]
+
+The coefficient of \(x^4\) is 6. The coefficient of \(x^6\) is \(6a^2+4\).
+\[
+6=6a^2+4,\qquad 2=6a^2,\qquad a^2=\frac13.
+\]
+The slide gives \(a=\sqrt{1/3}=1/\sqrt3\).
 
 ## Page 25
 
-Lecture Slides by Dr. Zuonaki Ongodiebi
+**Example:** Find the 7th term in the expansion of \((x+5)^{15}\).
+
+The \(k\)th term in the expansion of \((ax+b)^n\) is at \(r+1\), i.e. \(k=r+1\) or \(r=k-1\).
+
+For the 7th term, \(r=7-1=6\). Hence,
+\[
+{15\choose6}x^{15-6}(5^6)=5005(15625)x^9=78{,}203{,}125x^9.
+\]
+
+In general, the \(k\)th term in the expansion of \((ax+b)^n\) is given by
+\[
+\frac{n!}{(n-k+1)!(k-1)!}(ax)^{n-k+1}b^{k-1}.
+\]
 
 ## Page 26
 
-Lecture Slides by Dr. Zuonaki Ongodiebi
+**Example:** Determine the expansion of \(\dfrac1{1+x}\) up to the term with \(x^4\).
+
+\[
+\frac1{1+x}=(1+x)^{-1}
+=1+x(-1)+\frac{(-1)(-2)}{2!}x^2+\frac{(-1)(-2)(-3)}{3!}x^3+\frac{(-1)(-2)(-3)(-4)}{4!}x^4+\cdots
+\]
+\[
+=1-x+x^2-x^3+x^4-\cdots.
+\]
 
 ## Page 27
 
-Lecture Slides by Dr. Zuonaki Ongodiebi
+**Example:** If
+\[
+(1+x)^{1/2}=1+\frac12x-\frac18x^2+\frac1{16}x^3+\cdots,
+\]
+determine the approximate value of \(\sqrt{26.5}\) to four decimal places.
+
+\[
+\sqrt{26.5}=(26.5)^{1/2}=(25+1.5)^{1/2}
+=25^{1/2}\left(1+\frac{1.5}{25}\right)^{1/2}
+=5(1+0.06)^{1/2}
+\]
+\[
+=5\left[1+\frac12(0.06)-\frac18(0.06)^2+\frac1{16}(0.06)^3+\cdots\right]
+=5(1+0.03-0.00045+0.0000135+\cdots)
+\]
+\[
+=5(1.0295635)=5.1478175=5.1478\quad(\text{to 4 d.p.}).
+\]
 
 ## Page 28
 
-Lecture Slides by Dr. Zuonaki Ongodiebi
+1. Obtain the first three terms of the expansion of \(\dfrac1{\sqrt{4-x}}\) and hence find the value of \(\dfrac1{\sqrt{3.98}}\), correct to 4 decimal places.
+2. Find the values of \(n\) for which the coefficients of \(x^4\), \(x^5\) and \(x^6\) in the expansion \((1+x)^n\) are in arithmetic progression.
 
 ## Page 29
 
-Exercises
-Lecture Slides by Dr. Zuonaki Ongodiebi
+**(A) Area Under a Curve.** Consider the figure below.
+
+Diagram labels: vertical axis \(y\); horizontal axis \(x\); curve \(y=f(x)\); shaded area between \(x=a\) and \(x=b\), under the curve and above the x-axis, labelled
+\[
+\int_a^b f(x)\,dx.
+\]
 
 ---
 
@@ -21028,115 +21283,413 @@ Lecture Slides by Dr. Zuonaki Ongodiebi
 
 ## Page 4
 
-Complex Numbers
-Lecture Slides by Dr. Zuonaki Ongodiebi
+# Complex Numbers
+
+The notion of the complex number or the extended number system was introduced due to the failure of the real number system to admit solution of some algebraic equations. For example, $x^2+1=0$, $x^2+4x+8=0$ have no solution in the real number system $\mathbb{R}$
+
+For example; $x^2+1=0$ implies $x^2=-1$
+
+Recall, there is no real number $\mathbb{R}$ whose square is $-1$. Thus the symbol $i$ is used to denote the quantity whose square is $-1$ in the extended number system. That is $i^2=-1$.
+
+Note that Engineering and physics disciplines adopt the symbol $j$ instead of $i$ because these disciplines denote $i$ for current.
 
 ## Page 5
 
-Lecture Slides by Dr. Zuonaki Ongodiebi
+Now consider the equation
+
+$x^2+4x+8=0$
+
+By formula method,
+
+$x_{1,2}=\dfrac{-4\pm\sqrt{16-32}}{2}=\dfrac{-4\pm\sqrt{-16}}{2}=\dfrac{-4\pm\sqrt{-1(16)}}{2}$
+
+$=\dfrac{-4\pm\sqrt{16}\sqrt{-1}}{2}=\dfrac{-4\pm4i}{2}$
+
+$=-2\pm2i$
+
+$\Rightarrow x_1=-2+2i$
+
+$x_2=-2-2i$
+
+Thus $x_1=-2+2i$ and $x_2=-2-2i$ are complex numbers
 
 ## Page 6
 
-Lecture Slides by Dr. Zuonaki Ongodiebi
+# Investigation of $i$
+
+**Note:** $i=\sqrt{-1}$
+
+$i^2=-1$
+
+$i^3=i^2i=-1i=-i$
+
+$i^4=i^2\cdot i^2=(-1)(-1)=1$
+
+$i^8=(i^4)^2=1$
+
+$i^{50}=(i^4)^{12}\cdot i^2=1^{12}(-1)=-1$
 
 ## Page 7
 
-Lecture Slides by Dr. Zuonaki Ongodiebi
+We see that in the extended number system, all polynomial equations and in particular quadratic equation can be solved; whose solutions consist of all symbols of the form:
+
+$x+yi,\quad a+bi,\quad\text{or}\quad x+iy,\quad a+bi$
+
+where $x$ and $y$ are real numbers.
+
+Symbols of the form $x+iy$ where $x$ and $y$ are real numbers are called **complex numbers**.
+
+If we let $z$ to be a complex number,
+
+we can write $z=x+iy$
 
 ## Page 8
 
-Lecture Slides by Dr. Zuonaki Ongodiebi
+The real number $x$ is called the real part of $z$ and is denoted by $\operatorname{Re}z$, while the real number $y$ is called the imaginary part of $z$ and is denoted by $\operatorname{Im}z$.
+
+Given the complex number:
+
+$z=10-7i$
+
+we have $\operatorname{Re}z=10,\quad \operatorname{Im}z=-7$
+
+For $z=-\dfrac{5}{3}+\dfrac{8}{3}i$
+
+$\operatorname{Re}z=-\dfrac{5}{3},\quad \operatorname{Im}z=\dfrac{8}{3}$
+
+In general, for any complex number,
+
+$z=(\operatorname{Re}z)+(\operatorname{Im}z)i$
 
 ## Page 9
 
-Lecture Slides by Dr. Zuonaki Ongodiebi
+A complex number whose real part is zero is called a purely imaginary complex number.
+
+$z=0+7i\quad\text{or}\quad z=7i$
+
+while a complex number whose imaginary part is zero is purely real complex number
+
+$z=4+0i\quad\text{or}\quad z=4$
 
 ## Page 10
 
-Lecture Slides by Dr. Zuonaki Ongodiebi
+# Equality of Two Complex Numbers
+
+Two complex numbers $z_1=x+iy$ and $z_2=p+iq$ where $x,y,p,$ and $q$ are real numbers are said to be equal if their corresponding real parts are equal and their corresponding imaginary parts are equal. That is,
+
+$z_1=z_2$
+
+$x+iy=p+iq$
+
+$\Rightarrow x=p\text{ and }y=q$
+
+**Example:** if $x-7i=4+yi$; determine $x$ any $y$
+
+**Solution:** $x-7i=4+yi\Rightarrow x=4\text{ and }y=-7$
 
 ## Page 11
 
-Lecture Slides by Dr. Zuonaki Ongodiebi
+# Addition and Subtraction of Complex Numbers
+
+Suppose $z_1=x+iy$ and $z_2=p+iq$ are two complex numbers, then their sum denoted by $z_1+z_2$ is a complex number defined by
+
+$z_1+z_2=(x+iy)+(p+iq)$
+
+$=(x+p)+(y+q)i$
+
+Note that the real part of $z_1+z_2$ is $x+p$ and the imaginary part is $y+q$
+
+Thus $\operatorname{Re}(z_1+z_2)=\operatorname{Re}z_1+\operatorname{Re}z_2$
+
+$\operatorname{Im}(z_1+z_2)=\operatorname{Im}z_1+\operatorname{Im}z_2$
+
+Similarly for subtraction;
+
+$z_1-z_2=(x+iy)-(p+iq)$
+
+$=(x-p)+(y-q)i$
+
+and the real and imaginary part are $x-p$ and $y-q$ respectively
+
+Thus $\operatorname{Re}(z_1-z_2)=\operatorname{Re}z_1-\operatorname{Re}z_2$
+
+$\operatorname{Im}(z_1-z_2)=\operatorname{Im}z_1-\operatorname{Im}z_2$
 
 ## Page 12
 
-Lecture Slides by Dr. Zuonaki Ongodiebi
+# Multiplication of Complex Numbers
+
+The product of two complex numbers $z_1=x+iy$ and $z_2=p+iq$ denoted by $z_1\cdot z_2$ or $z_1z_2$ is a complex number defined by
+
+$z_1z_2=(x_1x_2-y_1y_2)+(x_1y_2+x_2y_1)i$
+
+ i.e., $(x_1+y_1i)(x_2+y_2i)=x_1x_2+x_1y_2i+x_2y_1i-y_1y_2$
+
+$=x_1x_2-y_1y_2+(x_1y_2+x_2y_1)i$
+
+Ex. If $z_1=-2+5i,\quad z_2=6-3i$, then
+
+$z_1z_2=(-2+5i)(6-3i)$
+
+$=-12+6i+30i+15$
+
+$=3+36i$
 
 ## Page 13
 
-Lecture Slides by Dr. Zuonaki Ongodiebi
+Ex. If $z_1=4-2i,\quad z_2=4+2i$, then
+
+$z_1z_2=(4-2i)(4+2i)$
+
+$=16+8i-8i+4$
+
+$=20\;\text{(Real number!)}$
+
+**Remark:** Whenever the product of two complex numbers results to a real number, it implies the complex numbers are conjugate pairs
 
 ## Page 14
 
-Lecture Slides by Dr. Zuonaki Ongodiebi
+# Conjugate of Complex Numbers
+
+Given the complex number $z=x+iy$; then its conjugate is denoted by
+
+$\overline{z}=x-iy$
+
+$z=x+iy\quad\Rightarrow\quad\overline{z}=x-iy$
+
+If $z=5+11i,\quad \overline{z}=\overline{5+11i}=5-11i$
+
+If $z=-3-7i,\quad \overline{z}=\overline{-3-7i}=-3+7i$
+
+If $z=4-2\sqrt3i,\quad \overline{z}=\overline{4-2\sqrt3i}=4+2\sqrt3i$
+
+(Note: The complex conjugate of $i$ is $-i$)
+
+**Properties of conjugation**
+
+(a) The complex conjugate of $\overline{z}=x-iy$ is $\overline{(\overline{z})}=\overline{x-iy}=x+iy=z$
+
+that is $\overline{(\overline{z})}=z$
 
 ## Page 15
 
-Lecture Slides by Dr. Zuonaki Ongodiebi
+(b) For any two complex numbers $z_1$ and $z_2$
+
+$\overline{z_1+z_2}=\overline{z_1}+\overline{z_2}$
+
+if $z_1=2+3i,\quad z_2=-5-7i$
+
+$z_1+z_2=-3-4i,\quad \overline{z_1+z_2}=-3+4i$
+
+that is $\overline{z_1}=2-3i,\quad \overline{z_2}=-5+7i$
+
+$\overline{z_1}+\overline{z_2}=-3+4i$
+
+$\Rightarrow\overline{z_1+z_2}=\overline{z_1}+\overline{z_2}$
 
 ## Page 16
 
-Lecture Slides by Dr. Zuonaki Ongodiebi
+(c) $\overline{z_1\cdot z_2}=\overline{z_1}\cdot\overline{z_2}$
+
+in (b) we have $z_1\cdot z_2=11-29i$
+
+$\Rightarrow\overline{z_1\cdot z_2}=11+29i$
+
+thus $\overline{z_1}\cdot\overline{z_2}=(2-3i)(-5+7i)$
+
+$=11+29i$
+
+(d) $z+\overline{z}=2\operatorname{Re}z,\quad z-\overline{z}=2i\operatorname{Im}z.$
+
+(e) $z\overline{z}=x^2+y^2$
+
+(f) $\overline{z^{-1}}=(\overline{z})^{-1}$
 
 ## Page 17
 
-Lecture Slides by Dr. Zuonaki Ongodiebi
+# Division of a Complex Number by a Complex Number
+
+Let $z_1=x_1+iy_1$ and $z_2=x_2+iy_2\ne0$ be two complex numbers then $z_1\div z_2$ or
+
+$\dfrac{z_1}{z_2}=\dfrac{z_1\overline{z_2}}{z_2\overline{z_2}}$
+
+This implies that to compute $\dfrac{z_1}{z_2}$ simply multiple both the numerator and the denominator by the conjugate of the denominator $\overline{z_2}$.
+
+This is known as **rationalization**.
 
 ## Page 18
 
-Lecture Slides by Dr. Zuonaki Ongodiebi
+**Example:** Evaluate $\dfrac{5-3i}{2-2i}$
+
+**Solution:**
+
+$\dfrac{5-3i}{2-2i}=\dfrac{5-3i}{2-2i}\times\dfrac{2+2i}{2+2i}$
+
+$=\dfrac{10+10i-6i+6}{4+4}$
+
+$=\dfrac{16+4i}{8}$
+
+$=2+\dfrac{1}{2}i$
 
 ## Page 19
 
-Modulus and Argument of a complex number
-Lecture Slides by Dr. Zuonaki Ongodiebi
+# Modulus and Argument of a complex number
+
+Recall that we had denoted a complex number
+
+$z=x+iy$
+
+which corresponds to an ordered pair of real numbers $(x,y)$. Thus a complex number can be represented by a point in the coordinate plane. This coordinate plane is the **Argand plane**.
+
+Hence Argand diagram is a graphical representation of complex numbers.
 
 ## Page 20
 
-Figure 1: Argand Diagram
-Lecture Slides by Dr. Zuonaki Ongodiebi
+[Argand diagram: horizontal real axis $\operatorname{Re}$ and vertical imaginary axis $\operatorname{Im}$, with the point $z=(x,y)$ shown at distance $r$ from the origin and angle $\theta$ from the positive real axis.]
+
+**Figure 1: Argand Diagram**
 
 ## Page 21
 
-Lecture Slides by Dr. Zuonaki Ongodiebi
+In figure 1;
+
+$x=r\cos\theta$
+
+$y=r\sin\theta$
+
+Since $z=x+iy$
+
+$\Rightarrow z=r\cos\theta+i(r\sin\theta)=r(\cos\theta+i\sin\theta)$
+
+$z=r(\cos\theta+i\sin\theta)$ is the **polar** form of a complex number while
+
+$z=x+iy$ is the **standard** form of a complex number
 
 ## Page 22
 
-Lecture Slides by Dr. Zuonaki Ongodiebi
+The **modulus** of a complex number $z$ denoted by $|z|$ is defined by $|z|=\sqrt{x^2+y^2}$
+
+**Argument of a complex number**
+
+The **argument** of a complex number $z$, denoted $\arg(z)$, is the angle between the positive real axis and the line joining the origin and $z$, represented as a point in the complex plane. In figure 1, $\theta$ is the argument of the complex number $z$
 
 ## Page 23
 
-Problems and Solutions
-Lecture Slides by Dr. Zuonaki Ongodiebi
+# Problems and Solutions
+
+**Problem 1:** Express each of the following complex numbers in the standard form:
+
+(i) $(2+3i)+(5-2i)$\quad (ii) $(3+7i)(4-5i)$\quad (iii) $(3+i)^2$
+
+(iv) $(1+i\sqrt3)(1-i\sqrt3)$\quad (v) $\dfrac{5+12i}{3+2i}$\quad (vi) $(1+i)^3$
+
+(vii) $\sqrt2\left(\cos\dfrac{\pi}{4}+i\sin\dfrac{\pi}{4}\right)$\quad (viii) $8\left(\cos\dfrac{10\pi}{3}+i\sin\dfrac{10\pi}{3}\right)$
+
+(ix) $4(\cos\pi+i\sin\pi)$
 
 ## Page 24
 
-Lecture Slides by Dr. Zuonaki Ongodiebi
+**Solution:**
+
+(i) $(2+3i)+(5-2i)=7+i=z=x+iy\Rightarrow x=7,\;y=1$
+
+(ii) $(3+7i)(4-5i)=12-15i+28i+35=47+13i$
+
+(iii) $(3+i)^2=(3+i)(3+i)=9+6i-1=8+6i$
+
+(iv) $(1+i\sqrt3)(1-i\sqrt3)=1+3=4+0i\quad\text{i.e., purely real.}$
+
+(v) $\dfrac{5+12i}{3+2i}\times\dfrac{3-2i}{3-2i}=\dfrac{15-10i+36i+24}{9+4}=\dfrac{39+26i}{13}=3+2i$
+
+(vi) $(1+i)^3=(1+i)(1+i)(1+i)=(1+i)[1+2i-1]$
+
+$=(1+i)(2i)=2i-2=-2+2i$
 
 ## Page 25
 
-Lecture Slides by Dr. Zuonaki Ongodiebi
+(vii) $\sqrt2\left(\cos\dfrac{\pi}{4}+i\sin\dfrac{\pi}{4}\right)=x+iy$
+
+$\Rightarrow x=\sqrt2\cos\dfrac{\pi}{4}=\sqrt2\cos45^\circ=\sqrt2\left(\dfrac{1}{\sqrt2}\right)=1$
+
+$y=\sqrt2\sin\dfrac{\pi}{4}=\sqrt2\sin45^\circ=\sqrt2\left(\dfrac{1}{\sqrt2}\right)=1$
+
+$\therefore\;\sqrt2\left(\cos\dfrac{\pi}{4}+i\sin\dfrac{\pi}{4}\right)=1+i$
 
 ## Page 26
 
-Lecture Slides by Dr. Zuonaki Ongodiebi
+(viii) $8\left(\cos\dfrac{10\pi}{3}+i\sin\dfrac{10\pi}{3}\right)=x+iy$
+
+$\Rightarrow x=8\cos\dfrac{10\pi}{3}=8\cos\dfrac{10\times180}{3}=8\cos600=8\cos(240+2\pi)$
+
+$=8\cos240=-8\cos(240-180)=-8\cos60=-8(1/2)=-4$
+
+$y=8\sin\dfrac{10\pi}{3}=8\sin\dfrac{10\times180}{3}=8\sin600=8\sin(240+2\pi)$
+
+$=8\sin240=-8\sin(240-180)=-8\sin60=-8\left(\dfrac{\sqrt3}{2}\right)=-4\sqrt3$
+
+$\therefore\;8\left(\cos\dfrac{10\pi}{3}+i\sin\dfrac{10\pi}{3}\right)=-4-4\sqrt3i$
 
 ## Page 27
 
-Lecture Slides by Dr. Zuonaki Ongodiebi
+(ix) $4(\cos\pi+i\sin\pi)=x+iy$
+
+$\Rightarrow x=4\cos\pi=4(-1)=-4$
+
+$y=4\sin\pi=4(0)=0$
+
+$\therefore\;z=-4+0i$
+
+**Problem 2.** Express each of the following complex number in polar form:
+
+(i) $\dfrac{\sqrt3}{2}+\dfrac{1}{2}i$\quad (ii) $-\dfrac{1}{2}+\dfrac{\sqrt3}{2}i$\quad (iii) $12+5i$
 
 ## Page 28
 
-Lecture Slides by Dr. Zuonaki Ongodiebi
+**Solution:** (i) $\dfrac{\sqrt3}{2}+\dfrac{1}{2}i=|z|(\cos\theta+i\sin\theta)$
+
+$r=|z|=\sqrt{x^2+y^2}=\sqrt{\dfrac{3}{4}+\dfrac{1}{4}}=1$
+
+Now $x=r\cos\theta$
+
+$\dfrac{\sqrt3}{2}=\cos\theta\quad\Rightarrow\quad\theta=\cos^{-1}\left(\dfrac{\sqrt3}{2}\right)=30^\circ=\dfrac{\pi}{6}$
+
+$y=r\sin\theta$
+
+$\dfrac{1}{2}=\sin\theta\quad\Rightarrow\quad\theta=\sin^{-1}\left(\dfrac{1}{2}\right)=30^\circ=\dfrac{\pi}{6}$
+
+$\therefore\;z=\cos\dfrac{\pi}{6}+i\sin\dfrac{\pi}{6}$
 
 ## Page 29
 
-Lecture Slides by Dr. Zuonaki Ongodiebi
+(ii) $-\dfrac{1}{2}+\dfrac{\sqrt3}{2}i=|z|(\cos\theta+i\sin\theta)$
+
+$|z|=\sqrt{\dfrac{1}{4}+\dfrac{3}{4}}=1$
+
+$x=r\cos\theta$
+
+$-\dfrac{1}{2}=\cos\theta\quad\Rightarrow\quad\theta=\cos^{-1}\left(-\dfrac{1}{2}\right)=\dfrac{2\pi}{3}$
+
+$y=r\sin\theta$
+
+$\dfrac{\sqrt3}{2}=\sin\theta\quad\Rightarrow\quad\theta=\sin^{-1}\left(\dfrac{\sqrt3}{2}\right)=\dfrac{2\pi}{3}$
+
+(Note: sine and cosine must be of the same quadrant)
+
+$\therefore\;z=\cos\left(\dfrac{2\pi}{3}\right)+i\sin\left(\dfrac{2\pi}{3}\right)$
 
 ## Page 30
 
-Lecture Slides by Dr. Zuonaki Ongodiebi
+(iii) $12+5i=r(\cos\theta+i\sin\theta)$
+
+$r=\sqrt{144+25}=\sqrt{169}=13$
+
+$12=13\cos\theta\quad\Rightarrow\quad\theta=\cos^{-1}\left(\dfrac{12}{13}\right)$
+
+$5=13\sin\theta\quad\Rightarrow\quad\theta=\sin^{-1}\left(\dfrac{5}{13}\right)$
+
+Or $\theta=\tan^{-1}\left(\dfrac{5}{12}\right)$
+
+$\therefore\;z=13\left(\cos\left(\tan^{-1}\left(\dfrac{5}{12}\right)\right)+i\sin\left(\tan^{-1}\left(\dfrac{5}{12}\right)\right)\right)$
 
 ---
 
@@ -52735,7 +53288,9 @@ f(-2)=-2, f(0)=0, f(1)=1
 
 ## Page 10
 
-[image-only slide — 1 image(s), no extractable text]
+**Identity Function**
+
+Graph of \(y=x\), a straight line passing through \((0,0)\) and \((1,1)\), with the negative-side point shown as \((-2,-2)\) [the image label appears to read “(-2, 2)”, although its plotted location is in the third quadrant]. Axes are labelled \(X, X', Y, Y'\).
 
 ## Page 11
 
@@ -52750,9 +53305,18 @@ Graph of H(x)
 
 ## Page 13
 
-(v) Modulus or Absolute Value Function
-The modulus or absolute value function on R is denoted by mod(x) and is defined by:
-Graph of Mod(x)
+**(v) Modulus or Absolute Value Function**
+
+The modulus or absolute value function on \(\mathbb R\) is denoted by \(\operatorname{mod}(x)\) and is defined by:
+\[
+\operatorname{mod}(x)\text{ or }|x|=
+\begin{cases}
+x,&x>0,\\
+0,&x=0,\\
+-x,&x<0.
+\end{cases}
+\]
+Caption: “Graph of Mod(x)”. The graph is V-shaped with vertex at the origin and label \(y=|x|\).
 
 ## Page 14
 
@@ -52762,24 +53326,50 @@ Graph of the functions (1) and (2)
 
 ## Page 15
 
-(vii) Polynomial Function: A polynomial function p(x) of degree n is defined as:
-where are constants
-Graphs of polynomial functions of degree 3 and 6 respectively
+**(vii) Polynomial Function:** A polynomial function \(p(x)\) of degree \(n\) is defined as:
+\[
+p(x)=a_nx^n+a_{n-1}x^{n-1}+\cdots+a_2x^2+a_1x+a_0,
+\]
+where \(a_n,a_{n-1},\ldots,a_0\) are constants.
+
+Examples shown in graphs:
+\[
+f(x)=-x^3+3x^2-2
+\]
+and
+\[
+f(x)=2x^6-13x^5+26x^4-7x^3-28x^2+20x.
+\]
+Caption: “Graphs of polynomial functions of degree 3 and 6 respectively”.
 
 ## Page 16
 
-(viii) Rational Function. A rational function is a function of the form
-where p(x) and q(x) are polynomial functions. For
-example is a rational function
+**(viii) Rational Function.** A rational function is a function of the form
+\[
+r(x)=\frac{p(x)}{q(x)},\qquad q(x)\ne0,
+\]
+where \(p(x)\) and \(q(x)\) are polynomial functions. For example,
+\[
+r(x)=\frac{4x+1}{2x+1}
+\]
+is a rational function. The graph marks the vertical asymptote \(x=-0.5\).
+
+---
+
+**Source-image note:** This batch also included `mth101-s7--p024.jpg` through `mth101-s7--p029.jpg`, which overlap pages from the preceding batch. They are transcribed here as received for this new batch.
 
 ## Page 17
 
-(ix) Trigonometric Functions: These are functions of sinx, cosx, tanx as well as their derived functions such as cosecx, secx, cotx etc. See graph below:
+**(ix) Trigonometric Functions:** These are functions of sin x, cos x, tan x as well as their derived functions such as cosec x, sec x, cot x etc. See graph below:
+
+The figure titled **“Trig Function Graphs”** shows the six graphs: sin x, cos x, tan x, csc x, sec x and cot x.
 
 ## Page 18
 
-(x) Hyperbolic Functions: These are functions which include: sinhx, coshx, tanhx, cothx, sechx and cschx
-See graph
+**(x) Hyperbolic Functions:** These are functions which include: sinh x, cosh x, tanh x, coth x, sech x and csch x. See graph.
+
+The six graphs are labelled:
+(a) \(y=\sinh x\), (b) \(y=\cosh x\), (c) \(y=\tanh x\), (d) \(y=\coth x\), (e) \(y=\sech x\), (f) \(y=\csch x\).
 
 ## Page 19
 
@@ -52797,21 +53387,47 @@ Summary: We have studied the following functions:
 
 ## Page 20
 
-ALGEBRA OF FUNCTIONS
-Functions may be combined by addition, subtraction, multiplication or division
-Example 1: Given that find
-(i) (ii)
-Solution:
+**ALGEBRA OF FUNCTIONS**
+
+Functions may be combined by addition, subtraction, multiplication or division.
+
+**Example 1:** Given that \(f(x)=2x+1\), \(g(x)=x^2+2x-1\), find:
+
+(i) \((f+g)x\) [function sum, written in standard notation as \((f+g)(x)\)]
+
+(ii) \((f+g)(3)\)
+
+**Solution:**
+
 (i)
-(ii) Since
+\[
+(f+g)(x)=f(x)+g(x)=(2x+1)+(x^2+2x-1)=x^2+4x.
+\]
+
+(ii) Since \((f+g)(x)=x^2+4x\),
+\[
+(f+g)(3)=3^2+4(3)=9+12=21.
+\]
 
 ## Page 21
 
-Example 2: Given that
-Evaluate
-Solution:
+**Example 2:** Given that \(f(x)=2x-11\), \(g(x)=4x+6\). Evaluate:
+
+(i) \((f-g)x\) and (ii) \((f-g)(-1)\).
+
+**Solution:**
+
 (i)
+\[
+(f-g)(x)=f(x)-g(x)=(2x-11)-(4x+6)=-2x-17.
+\]
+
 (ii)
+\[
+(f-g)(-1)=-2(-1)-17=2-17=-15.
+\]
+
+## MTH 102 — Integration
 
 ---
 
@@ -60826,10 +61442,9 @@ Relevant online materials
 
 ## Page 4
 
-y=f(x)
-APPLICATIONS OF INTEGRATION
-(A) Area Under a Curve.
-Consider the figure below:
+“See diagram below:”
+
+Diagram labels: axes \(x\) and \(y\); interval endpoints \(a\) and \(b\); curve/solid formed by rotation; a representative disk has thickness \(dx\), point \((x,y)\), and volume \(dV\). Rotation is indicated by an arrow labelled “Rotate.”
 
 ## Page 5
 
@@ -60896,7 +61511,11 @@ and is given by
 
 ## Page 18
 
-See diagram below:
+“See diagram”
+
+Diagram: upward-opening parabola with vertical axis \(y\) and horizontal axis \(x\), vertex at the origin. Two horizontal cross-sections are drawn at heights labelled \(c\) and \(d\), with the region between them shaded.
+
+## MTH 102 — Functions
 
 ## Page 19
 
@@ -61035,81 +61654,272 @@ known as the integral symbol.
 
 ## Page 5
 
-Having said that integration reverses the
-process of differentiation, it implies that
-since
+Having said that integration reverses the process of differentiation, it implies that since
+\[
+\frac{d}{dx}(\sin x)=\cos x\quad\Rightarrow\quad\int\cos x\,dx=\sin x,
+\]
+\[
+\frac{d}{dx}(x^3)=3x^2\quad\Rightarrow\quad\int3x^2\,dx=x^3.
+\]
 
 ## Page 6
 
-.
+\[
+\frac{d}{dx}(x^3+5)=3x^2\quad\Rightarrow\quad\int3x^2\,dx=x^3+5,
+\]
+\[
+\frac{d}{dx}(x^3-5)=3x^2\quad\Rightarrow\quad\int3x^2\,dx=x^3-5.
+\]
+
 Now suppose we are unaware of +5 in the 1st integral and -5 in the 2nd integral; it would have been impossible to know the exact results of the integral. As a result,
 
 ## Page 7
 
-we are required to add an arbitrary
-constant ‘c’ whenever we integrate any
-function. That is,
-where c is an arbitrary constant of
-integration.
+We are required to add an arbitrary constant ‘c’ whenever we integrate any function. That is,
+\[
+\int\cos x\,dx=\sin x+c,
+\qquad
+\int3x^2\,dx=x^3+c,
+\]
+where c is an arbitrary constant of integration.
 
 ## Page 8
 
 Now if
-Lets enumerate some standard integral
-results
+\[
+y=\frac{x^{n+1}}{n+1},\qquad \frac{dy}{dx}=x^n,
+\]
+then
+\[
+\int x^n\,dx=\frac{x^{n+1}}{n+1}+c
+\quad\text{(This is a fundamental result).}
+\]
+
+Lets enumerate some standard integral results.
 
 ## Page 9
 
-Standard Integral Results:
+**Standard Integral Results:**
+
+(i) \(\displaystyle\int x^n\,dx=\frac{x^{n+1}}{n+1}+c\)
+
+(ii) \(\displaystyle\int\cos x\,dx=\sin x+c\)
+
+(iii) \(\displaystyle\int\sin x\,dx=-\cos x+c\)
+
+(iv) \(\displaystyle\int\sec^2x\,dx=\tan x+c\)
+
+(v) \(\displaystyle\int\sec x\tan x\,dx=\sec x+c\)
+
+(vi) \(\displaystyle\int e^x\,dx=e^x+c\)
 
 ## Page 10
 
-.
+(vii) \(\displaystyle\int\frac1x\,dx=\ln x+c\)
+
+(viii) \(\displaystyle\int\frac1{1+x^2}\,dx=\tan^{-1}x+c\)
+
+(ix) \(\displaystyle\int\frac1{\sqrt{1-x^2}}\,dx=\sin^{-1}x+c\)
+
+(x) \(\displaystyle\int\frac{-1}{\sqrt{1-x^2}}\,dx=\cos^{-1}x+c\)
+
+(xi) \(\displaystyle\int\frac1{\sqrt{1+x^2}}\,dx=\sinh^{-1}x+c\)
+
+(xii) \(\displaystyle\int\frac1{\sqrt{x^2-1}}\,dx=\cosh^{-1}x+c\)
+
+(xiii) \(\displaystyle\int\frac1{1-x^2}\,dx=\tanh^{-1}x+c\)
 
 ## Page 11
 
-Example 36: (A) Standard Integral Form
+**Example 36: (A) Standard Integral Form**
+
 Integrate the following:
+
+(i) \(\displaystyle\int(x^3+2x+4)\,dx\)
+
+(ii) \(\displaystyle\int\left(\frac{10}{x}+\sin x+e^x\right)\,dx\)
+
+(iii) \(\displaystyle\int(x-1)(x+4)\,dx\)
+
+(iv) \(\displaystyle\int\sqrt{x}\,dx\)
+
+(v) \(\displaystyle\int\sqrt[3]{x^4}\,dx\)
 
 ## Page 12
 
-Solution:
+**Solution:**
+
+(i)
+\[
+\int(x^3+2x+4)\,dx=\frac{x^4}{4}+\frac{2x^2}{2}+4x+c
+=\frac{x^4}{4}+x^2+4x+c.
+\]
+
+(ii)
+\[
+\int\left(\frac{10}{x}+\sin x+e^x\right)dx
+=10\ln x-\cos x+e^x+c.
+\]
+
+(iii)
+\[
+\int(x-1)(x+4)\,dx=\int(x^2+3x-4)\,dx
+=\frac{x^3}{3}+\frac{3x^2}{2}-4x+c.
+\]
 
 ## Page 13
 
-.
+(iv)
+\[
+\int\sqrt{x}\,dx=\int x^{1/2}dx
+=\frac{x^{1/2+1}}{1/2+1}+c
+=\frac{x^{3/2}}{3/2}+c
+=\frac{2x^{3/2}}3+c.
+\]
+
+(v)
+\[
+\int\sqrt[3]{x^4}\,dx=\int x^{4/3}dx
+=\frac{x^{4/3+1}}{4/3+1}+c
+=\frac{x^{7/3}}{7/3}+c
+=\frac{3x^{7/3}}7+c.
+\]
 
 ## Page 14
 
-Example 37: (B) Integral of the form
-; let
+**Example 37: (B) Integral of the form**
+\[
+\int f(ax+b)\,dx;\quad\text{let }u=ax+b.
+\]
+
 Integrate the following:
+
+(i) \(\displaystyle\int(3x+7)^6\,dx\)
+
+(ii) \(\displaystyle\int\cos7x\,dx\)
+
+(iii) \(\displaystyle\int\sin10x\,dx\)
+
+(iv) \(\displaystyle\int\cosh26x\,dx\)
+
+(v) \(\displaystyle\int\sinh\left(\frac13x\right)dx\)
+
+(vi) \(\displaystyle\int e^{2x+1}\,dx\)
 
 ## Page 15
 
-Solution:
+(i) \(\displaystyle\int(3x+7)^6dx\); let \(u=3x+7\), \(\dfrac{du}{dx}=3\).
+
+\[
+\Rightarrow du=3dx\quad\therefore dx=\frac{du}{3}.
+\]
+
+Now
+\[
+\int(3x+7)^6dx=\int u^6\frac{du}{3}
+=\frac13\int u^6du=\frac13\cdot\frac{u^7}{7}+c
+=\frac{u^7}{21}+c.
+\]
+
+Therefore,
+\[
+\int(3x+7)^6dx=\frac{(3x+7)^7}{21}+c.
+\]
 
 ## Page 16
 
-[image-only slide — 3 image(s), no extractable text]
+(ii) \(\displaystyle\int\cos7x\,dx\); let \(u=7x\), \(\dfrac{du}{dx}=7\).
+
+\[
+\Rightarrow du=7dx\quad\therefore dx=\frac{du}{7}.
+\]
+
+Now
+\[
+\int\cos7x\,dx=\int\cos u\frac{du}{7}
+=\frac17\int\cos u\,du
+=\frac17\sin u+c
+=\frac17\sin7x+c.
+\]
+
+Therefore, \(\displaystyle\int\cos7x\,dx=\frac17\sin7x+c\).
 
 ## Page 17
 
-similarly,
+Similarly,
+
+(iii) \(\displaystyle\int\sin10x\,dx=-\frac1{10}\cos10x+c\)
+
+(iv) \(\displaystyle\int\cosh26x\,dx=\frac1{26}\sinh26x+c\)
+
+(v) \(\displaystyle\int\sinh\left(\frac13x\right)dx=3\cosh\left(\frac13x\right)+c\)
 
 ## Page 18
 
-.
+(iv) [label as printed] \(\displaystyle\int e^{2x+1}dx\); let \(u=2x+1\), \(\dfrac{du}{dx}=2\).
+
+\[
+\Rightarrow du=2dx\quad\therefore dx=\frac{du}{2}.
+\]
+
+Now
+\[
+\int e^{2x+1}dx=\int e^u\frac{du}{2}
+=\frac12\int e^u du=\frac12e^u+c
+=\frac12e^{2x+1}+c.
+\]
+
+Therefore, \(\displaystyle\int e^{2x+1}dx=\frac12e^{2x+1}+c\).
 
 ## Page 19
 
-Example 38: (C) Integral of the form
-Recall:
+**Example 38: (C) Integral of the form**
+\[
+\int\frac{f'(x)}{f(x)}dx=\ln f(x)+c.
+\]
+
+**Recall:** \(\displaystyle\int\frac1x dx=\ln x+c\).
+
 Integrate the following:
+
+(i) \(\displaystyle\int\frac{2x}{x^2+5}\,dx\)
+
+(ii) \(\displaystyle\int\frac{3x^2+4x}{x^3+2x^2-10}\,dx\)
+
+(iii) \(\displaystyle\int\frac5x\,dx\)
+
+(iv) \(\displaystyle\int\tan x\,dx\)
+
+(v) \(\displaystyle\int\cot x\,dx\)
 
 ## Page 20
 
-.
+(i)
+\[
+\int\frac{2x}{x^2+5}\,dx=\ln(x^2+5)+c.
+\]
+
+(ii)
+\[
+\int\frac{3x^2+4x}{x^3+2x^2-10}\,dx
+=\ln(x^3+2x^2-10)+c.
+\]
+
+(iii)
+\[
+\int\frac5x\,dx=5\int\frac1x\,dx=5\ln x+c.
+\]
+
+(iv)
+\[
+\int\tan x\,dx=\int\frac{\sin x}{\cos x}dx
+=-\int\frac{-\sin x}{\cos x}dx=-\ln\cos x+c.
+\]
+
+(v)
+\[
+\int\cot x\,dx=\int\frac{\cos x}{\sin x}dx=\ln\sin x+c.
+\]
 
 ## Page 21
 
