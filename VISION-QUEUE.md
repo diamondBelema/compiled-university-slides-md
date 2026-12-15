@@ -48,3 +48,18 @@ pdftoppm -png -r 150 /tmp/<deck>/<deck>.pdf /tmp/<deck>/p
 python3 tools/patch_md.py batch.jsonl
 python3 tools/build_manifest.py && python3 tools/build_all_notes.py
 ```
+
+## External OCR-agent workflow (preferred)
+
+Same pages, but rendered once into labeled batches for an external OCR
+agent (faster than in-session vision reads):
+
+- Staging (outside repo): `~/Documents/mth-queue/`
+  - `decks/<slug>/pNNN.jpg` — candidate page images per deck
+  - `batches/batch-NN/` — 20 images each, filenames `<slug>--pNNN.jpg`
+    encode deck + slide number, so returned headings map straight back
+  - `PROMPT.md` — copy-paste prompt for the OCR agent
+  - `returns/` — drop each batch's returned Markdown here
+- Send a batch + the prompt to the OCR agent, save its Markdown under
+  `returns/`, and the pages get patched into the corpus from the
+  `## <slug>--pNNN` headings.
