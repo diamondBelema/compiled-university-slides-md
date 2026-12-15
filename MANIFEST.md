@@ -324,22 +324,22 @@
 | `anatomy/Surface Anatomy of the Neck (handwritten notes).md` |  | Head & Neck |  |  | 4 | 3,545 | human | anatomy, head & neck |
 | `anatomy/THE SKULL.md` |  | Head & Neck | 300 |  | 90 | 4,304 | — | anatomy, head & neck |
 | `anatomy/5. OVERVIEW OF MALE & FEMALE REPRODUCTIVE SYSTEM - Copy.md` | Embryology |  | 200 | 1 | 50 | 4,841 | 47% | embryology, reproductive |
-| `anatomy/8. THIRD WEEK OF DEVELOPMENT.md` | Embryology |  | 200 | 1 | 9 | 1,079 | 63% | embryology |
+| `anatomy/8. THIRD WEEK OF DEVELOPMENT.md` | Embryology | ANA 305 | 300 | 1 | 9 | 1,079 | 63% | embryology |
 | `anatomy/ANA 222 Musculoskeletal system 2023.md` | Embryology | ANA 222 | 200 | 2 | 138 | 9,018 | 77% | embryology, musculoskeletal |
-| `anatomy/DEVELOPMENT OF BODY CAVITIES.md` | Embryology |  | 200 | 2 | 12 | 1,371 | 46% | embryology |
-| `anatomy/DEVELOPMENT OF THE DIGESTIVE SYSTEM_071249.md` | Embryology |  | 200 | 2 | 48 | 5,208 | 69% | digestive, embryology |
-| `anatomy/Development of the ear and the eyes.md` | Embryology |  | 300 |  | 35 | 3,300 | 61% | embryology, special senses |
-| `anatomy/Development of the respiratory system.md` | Embryology |  | 200 | 2 | 14 | 1,544 | 46% | embryology, respiratory, respiratory physiology |
-| `anatomy/Development of the tongue and thyroid gland.md` | Embryology |  | 300 |  | 20 | 1,724 | 61% | embryology, endocrine |
+| `anatomy/DEVELOPMENT OF BODY CAVITIES.md` | Embryology | ANA 305 | 300 | 1 | 12 | 1,371 | 46% | embryology |
+| `anatomy/DEVELOPMENT OF THE DIGESTIVE SYSTEM_071249.md` | Embryology | ANA 305 | 300 | 1 | 48 | 5,208 | 69% | digestive, embryology |
+| `anatomy/Development of the ear and the eyes.md` | Embryology | ANA 305 | 300 | 1 | 35 | 3,300 | 61% | embryology, special senses |
+| `anatomy/Development of the respiratory system.md` | Embryology | ANA 305 | 300 | 1 | 14 | 1,544 | 46% | embryology, respiratory, respiratory physiology |
+| `anatomy/Development of the tongue and thyroid gland.md` | Embryology | ANA 305 | 300 | 1 | 20 | 1,724 | 61% | embryology, endocrine |
 | `anatomy/Embryonic Period.md` | Embryology |  | 200 | 1 | 33 | 4,001 | 61% | embryology |
 | `anatomy/FERTILIZATION AND CLEAVAGE.md` | Embryology |  | 200 | 1 | 34 | 3,176 | 58% | embryology, reproductive |
 | `anatomy/FETAL MEMBRANE AND PLACENTATION.md` | Embryology |  | 200 | 1 | 44 | 4,808 | 47% | embryology |
 | `anatomy/HEART DIAGRAGM & URINARY SYSTEM.md` | Embryology |  | 200 | 2 | 62 | 12,066 | 75% | cardiovascular, embryology, renal/urinary, thorax |
 | `anatomy/INTEGUMENTARY.md` | Embryology |  | 200 | 2 | 18 | 1,662 | 61% | embryology, integumentary |
-| `anatomy/NEURO-EMBRYOGENESIS.md` | Embryology |  | 300 |  | 16 | 2,042 | 63% | embryology, neuroanatomy |
-| `anatomy/PHARYNGEAL APPARATUS LECTURE.md` | Embryology |  | 300 |  | 10 | 1,564 | 0% | embryology, head & neck |
-| `anatomy/SECOND WEEK OF HUMAN DEVELOPMENT.md` | Embryology |  | 200 | 1 | 13 | 1,173 | 70% | embryology |
-| `anatomy/DEVELOPMENT OF THE FACE '26.md` | Embryology | Head & Neck | 300 |  | 67 | 4,887 | 71% | embryology, head & neck, musculoskeletal |
+| `anatomy/NEURO-EMBRYOGENESIS.md` | Embryology | ANA 305 | 300 | 1 | 16 | 2,042 | 63% | embryology, neuroanatomy |
+| `anatomy/PHARYNGEAL APPARATUS LECTURE.md` | Embryology | ANA 305 | 300 | 1 | 10 | 1,564 | 0% | embryology, head & neck |
+| `anatomy/SECOND WEEK OF HUMAN DEVELOPMENT.md` | Embryology | ANA 305 | 300 | 1 | 13 | 1,173 | 70% | embryology |
+| `anatomy/DEVELOPMENT OF THE FACE '26.md` | Embryology | Head & Neck | 300 | 1 | 67 | 4,887 | 71% | embryology, head & neck, musculoskeletal |
 | `anatomy/ANA 310 CYTOGENETICS AND CHROMOSOMAL ABBERATION.md` | Genetics | ANA 310 | 300 |  | 96 | 7,586 | 61% | genetics |
 | `anatomy/INTRODUCTION ,HISTORICAL AND MEDICAL IMPORTANCE OF GENETICS IJEOMA.md` | Genetics |  | 300 |  | 48 | 5,445 | 53% | genetics |
 | `anatomy/ANATOMY OF D TRACHEA.md` | Gross Anatomy |  | 300 |  | 23 | 2,643 | 0% | gross anatomy, head & neck, respiratory |
@@ -358,35 +358,35 @@
 | `anatomy/ANTERIOR AND MEDIAL COMPARTMENTS OF THE THIGH.md` | Gross Anatomy | LOWER LIMB | 200 |  | 16 | 1,676 | 0% | gross anatomy, lower limb, musculoskeletal |
 | `anatomy/FOOT & ITS ARCHES 211.md` | Gross Anatomy | LOWER LIMB | 200 |  | 32 | 2,710 | 65% | gross anatomy, lower limb, musculoskeletal |
 | `anatomy/FOOT AND ITS MUSCLES.md` | Gross Anatomy | LOWER LIMB | 200 |  | 101 | 6,311 | 58% | gross anatomy, lower limb, musculoskeletal |
-| `anatomy/GLUTEAL REGION.md` | Gross Anatomy | LOWER LIMB | 200 |  | 115 | 8,749 | 81% | gross anatomy, lower limb, musculoskeletal |
+| `anatomy/GLUTEAL REGION.md` | Gross Anatomy | LOWER LIMB | 200 | 1 | 115 | 8,749 | 81% | gross anatomy, lower limb, musculoskeletal |
 | `anatomy/Hip Joint '26.md` | Gross Anatomy | LOWER LIMB | 200 |  | 45 | 3,150 | 77% | gross anatomy, lower limb, musculoskeletal |
 | `anatomy/LUMBOSACRAL PLEXUS_044701.md` | Gross Anatomy | LOWER LIMB | 200 |  | 35 | 4,156 | 46% | gross anatomy, lower limb, musculoskeletal |
 | `anatomy/PAMO  KNEE UNIVERSITY OF MEDICAL SCIENCES UPDATED.md` | Gross Anatomy | LOWER LIMB | 200 |  | 95 | 9,308 | 72% | gross anatomy, lower limb, musculoskeletal |
 | `anatomy/PAMO UNIVERSITY OF MEDICAL SCIENCES THIGH CURRENT ED.md` | Gross Anatomy | LOWER LIMB | 200 |  | 140 | 11,065 | 64% | gross anatomy, lower limb, musculoskeletal |
 | `anatomy/The Anterior and Medial Thigh regions &.md` | Gross Anatomy | LOWER LIMB | 200 |  | 53 | 4,156 | 68% | gross anatomy, lower limb, musculoskeletal |
 | `anatomy/THE POPLITEAL FOSSA UPDATED 2.md` | Gross Anatomy | LOWER LIMB | 200 |  | 22 | 2,274 | 58% | gross anatomy, lower limb, musculoskeletal |
-| `anatomy/16 PERINEUM PPT.md` | Gross Anatomy | PELVIS AND PERINEUM | 200 |  | 27 | 2,014 | 63% | gross anatomy, pelvis & perineum |
-| `anatomy/NEW Male and Female Pelvic Viscera.md` | Gross Anatomy | PELVIS AND PERINEUM | 200 |  | 66 | 4,930 | 71% | gross anatomy, pelvis & perineum |
-| `anatomy/Pelvis, Pelvic Walls & Joints.md` | Gross Anatomy | PELVIS AND PERINEUM | 200 |  | 72 | 6,771 | — | gross anatomy, musculoskeletal, pelvis & perineum |
-| `anatomy/PERINEUM PPT.md` | Gross Anatomy | PELVIS AND PERINEUM | 200 |  | 35 | 2,256 | 76% | gross anatomy, pelvis & perineum |
-| `anatomy/PHALLUS ANATOMY_080956.md` | Gross Anatomy | PELVIS AND PERINEUM | 200 |  | 33 | 3,022 | 33% | gross anatomy, pelvis & perineum, reproductive |
-| `anatomy/PROSTATE GLAND AND SEMINAL VESSICLES_081028.md` | Gross Anatomy | PELVIS AND PERINEUM | 200 |  | 37 | 3,212 | 43% | gross anatomy, pelvis & perineum, reproductive |
-| `anatomy/RECTUM NEW.md` | Gross Anatomy | PELVIS AND PERINEUM | 200 |  | 70 | 4,912 | 81% | gross anatomy, pelvis & perineum |
-| `anatomy/SCROTUM_081031.md` | Gross Anatomy | PELVIS AND PERINEUM | 200 |  | 22 | 1,451 | 71% | gross anatomy, pelvis & perineum |
-| `anatomy/URINARY BLADDER PPT LECTURE_071401.md` | Gross Anatomy | PELVIS AND PERINEUM | 200 |  | 36 | 3,128 | 71% | gross anatomy, pelvis & perineum, renal/urinary |
-| `anatomy/1 Thoracic Wall '25 1.md` | Gross Anatomy | THORAX AND ABDOMEN | 200 |  | 45 | 4,164 | 70% | gross anatomy, thorax |
-| `anatomy/1 Thoracic Wall '25 1 (2).md` | Gross Anatomy | THORAX AND ABDOMEN | 200 |  | 50 | 4,979 | 70% | gross anatomy, thorax |
-| `anatomy/10 Liver I '25.md` | Gross Anatomy | THORAX AND ABDOMEN | 200 |  | 54 | 7,594 | 70% | abdomen, digestive, gross anatomy |
-| `anatomy/11 Gallbladder, Pancreas and Spleen '25.md` | Gross Anatomy | THORAX AND ABDOMEN | 200 |  | 63 | 7,435 | 77% | abdomen, digestive, gross anatomy |
-| `anatomy/2 Thoracic Wall '25 2.md` | Gross Anatomy | THORAX AND ABDOMEN | 200 |  | 26 | 2,298 | 43% | gross anatomy, thorax |
-| `anatomy/5 THE ANTEROLATERAL ABDOMINAL WALL PPT.md` | Gross Anatomy | THORAX AND ABDOMEN | 200 |  | 35 | 3,210 | 77% | abdomen, gross anatomy |
+| `anatomy/16 PERINEUM PPT.md` | Gross Anatomy | PELVIS AND PERINEUM | 200 | 2 | 27 | 2,014 | 63% | gross anatomy, pelvis & perineum |
+| `anatomy/NEW Male and Female Pelvic Viscera.md` | Gross Anatomy | PELVIS AND PERINEUM | 200 | 2 | 66 | 4,930 | 71% | gross anatomy, pelvis & perineum |
+| `anatomy/Pelvis, Pelvic Walls & Joints.md` | Gross Anatomy | PELVIS AND PERINEUM | 200 | 2 | 72 | 6,771 | — | gross anatomy, musculoskeletal, pelvis & perineum |
+| `anatomy/PERINEUM PPT.md` | Gross Anatomy | PELVIS AND PERINEUM | 200 | 2 | 35 | 2,256 | 76% | gross anatomy, pelvis & perineum |
+| `anatomy/PHALLUS ANATOMY_080956.md` | Gross Anatomy | PELVIS AND PERINEUM | 200 | 2 | 33 | 3,022 | 33% | gross anatomy, pelvis & perineum, reproductive |
+| `anatomy/PROSTATE GLAND AND SEMINAL VESSICLES_081028.md` | Gross Anatomy | PELVIS AND PERINEUM | 200 | 2 | 37 | 3,212 | 43% | gross anatomy, pelvis & perineum, reproductive |
+| `anatomy/RECTUM NEW.md` | Gross Anatomy | PELVIS AND PERINEUM | 200 | 2 | 70 | 4,912 | 81% | gross anatomy, pelvis & perineum |
+| `anatomy/SCROTUM_081031.md` | Gross Anatomy | PELVIS AND PERINEUM | 200 | 2 | 22 | 1,451 | 71% | gross anatomy, pelvis & perineum |
+| `anatomy/URINARY BLADDER PPT LECTURE_071401.md` | Gross Anatomy | PELVIS AND PERINEUM | 200 | 2 | 36 | 3,128 | 71% | gross anatomy, pelvis & perineum, renal/urinary |
+| `anatomy/1 Thoracic Wall '25 1.md` | Gross Anatomy | THORAX AND ABDOMEN | 200 | 2 | 45 | 4,164 | 70% | gross anatomy, thorax |
+| `anatomy/1 Thoracic Wall '25 1 (2).md` | Gross Anatomy | THORAX AND ABDOMEN | 200 | 2 | 50 | 4,979 | 70% | gross anatomy, thorax |
+| `anatomy/10 Liver I '25.md` | Gross Anatomy | THORAX AND ABDOMEN | 200 | 2 | 54 | 7,594 | 70% | abdomen, digestive, gross anatomy |
+| `anatomy/11 Gallbladder, Pancreas and Spleen '25.md` | Gross Anatomy | THORAX AND ABDOMEN | 200 | 2 | 63 | 7,435 | 77% | abdomen, digestive, gross anatomy |
+| `anatomy/2 Thoracic Wall '25 2.md` | Gross Anatomy | THORAX AND ABDOMEN | 200 | 2 | 26 | 2,298 | 43% | gross anatomy, thorax |
+| `anatomy/5 THE ANTEROLATERAL ABDOMINAL WALL PPT.md` | Gross Anatomy | THORAX AND ABDOMEN | 200 | 2 | 35 | 3,210 | 77% | abdomen, gross anatomy |
 | `anatomy/ANA 221 stomach & intestine.md` | Gross Anatomy | THORAX AND ABDOMEN | 200 |  | 153 | 13,654 | 75% | abdomen, digestive, gross anatomy |
-| `anatomy/ANATOMY OF THE  POSTERIOR ABDOMINAL WALL.md` | Gross Anatomy | THORAX AND ABDOMEN | 200 |  | 44 | 7,595 | 45% | abdomen, gross anatomy |
-| `anatomy/ANTEROLATERAL ABDOMINAL WALL PPT.md` | Gross Anatomy | THORAX AND ABDOMEN | 200 |  | 40 | 3,331 | 49% | abdomen, gross anatomy |
-| `anatomy/NEW PUMS- MEDIASTINUM. NEW.md` | Gross Anatomy | THORAX AND ABDOMEN | 200 |  | 80 | 5,316 | 80% | gross anatomy, respiratory, thorax |
-| `anatomy/Plueral and Lungs New 200L.md` | Gross Anatomy | THORAX AND ABDOMEN | 200 |  | 126 | 11,926 | 66% | gross anatomy, respiratory, thorax |
-| `anatomy/The Overview of Mediastinum - middle mediastinum heart and pericardium .md` | Gross Anatomy | THORAX AND ABDOMEN | 200 |  | 85 | 7,645 | 58% | cardiovascular, gross anatomy, respiratory, thorax |
-| `anatomy/The Peritoneum, Peritoneal cavity, Mesentery and abdominal blood vessels,.md` | Gross Anatomy | THORAX AND ABDOMEN | 200 |  | 101 | 7,500 | 62% | abdomen, blood physiology, digestive, gross anatomy |
+| `anatomy/ANATOMY OF THE  POSTERIOR ABDOMINAL WALL.md` | Gross Anatomy | THORAX AND ABDOMEN | 200 | 2 | 44 | 7,595 | 45% | abdomen, gross anatomy |
+| `anatomy/ANTEROLATERAL ABDOMINAL WALL PPT.md` | Gross Anatomy | THORAX AND ABDOMEN | 200 | 2 | 40 | 3,331 | 49% | abdomen, gross anatomy |
+| `anatomy/NEW PUMS- MEDIASTINUM. NEW.md` | Gross Anatomy | THORAX AND ABDOMEN | 200 | 2 | 80 | 5,316 | 80% | gross anatomy, respiratory, thorax |
+| `anatomy/Plueral and Lungs New 200L.md` | Gross Anatomy | THORAX AND ABDOMEN | 200 | 2 | 126 | 11,926 | 66% | gross anatomy, respiratory, thorax |
+| `anatomy/The Overview of Mediastinum - middle mediastinum heart and pericardium .md` | Gross Anatomy | THORAX AND ABDOMEN | 200 | 2 | 85 | 7,645 | 58% | cardiovascular, gross anatomy, respiratory, thorax |
+| `anatomy/The Peritoneum, Peritoneal cavity, Mesentery and abdominal blood vessels,.md` | Gross Anatomy | THORAX AND ABDOMEN | 200 | 2 | 101 | 7,500 | 62% | abdomen, blood physiology, digestive, gross anatomy |
 | `anatomy/ARM, CUBITAL FOSSA & ELBOW JOINT 2.md` | Gross Anatomy | UPPER LIMB | 200 |  | 42 | 4,951 | 76% | gross anatomy, musculoskeletal, upper limb |
 | `anatomy/ARM, CUBITAL FOSSA AND AXILLA 1.md` | Gross Anatomy | UPPER LIMB | 200 |  | 43 | 3,499 | 42% | gross anatomy, musculoskeletal, upper limb |
 | `anatomy/AXILLA.md` | Gross Anatomy | UPPER LIMB | 200 |  | 97 | 9,499 | 57% | gross anatomy, musculoskeletal, upper limb |
@@ -395,7 +395,7 @@
 | `anatomy/The hand and the wrist joint .md` | Gross Anatomy | UPPER LIMB | 200 |  | 98 | 6,402 | 63% | gross anatomy, musculoskeletal, upper limb |
 | `anatomy/The Pectoral Region and Mammary gland.md` | Gross Anatomy | UPPER LIMB | 200 |  | 87 | 7,251 | 73% | gross anatomy, musculoskeletal, upper limb |
 | `anatomy/Cervical and Thoracic Osteology (7).md` | Gross Anatomy | Vertebral Column | 300 |  | 22 | 2,410 | 75% | gross anatomy, musculoskeletal, thorax |
-| `anatomy/Cervical vertebrae.md` | Gross Anatomy | Vertebral Column | 300 |  | 5 | 1,264 | human | gross anatomy, head & neck, musculoskeletal |
+| `anatomy/Cervical vertebrae.md` | Gross Anatomy | Vertebral Column | 300 | 1 | 5 | 1,264 | human | gross anatomy, head & neck, musculoskeletal |
 | `anatomy/VERTEBRAL COLUMN-CURRENT ;UPDATED - part1of2.md` | Gross Anatomy | Vertebral Column (part 1/2) | 300 |  | 62 | 4,745 | 62% | gross anatomy, musculoskeletal |
 | `anatomy/VERTEBRAL COLUMN-CURRENT ;UPDATED - part2of2.md` | Gross Anatomy | Vertebral Column (part 2/2) | 300 |  | 62 | 6,682 | 64% | gross anatomy, musculoskeletal |
 | `anatomy/4. Respiratory 1.md` | Histology |  | 200 | 2 | 45 | 3,365 | 71% | histology, respiratory, respiratory physiology |
@@ -417,7 +417,7 @@
 | `anatomy/Histology of the ear.md` | Histology |  | 300 |  | 34 | 4,089 | 46% | histology, special senses |
 | `anatomy/Histology of Trachea and Lungs.md` | Histology |  | 200 | 2 | 45 | 3,764 | 23% | head & neck, histology, respiratory, thorax |
 | `anatomy/INTEGUMENTARY SYSTEM.md` | Histology |  | 200 | 2 | 63 | 7,398 | 70% | histology, integumentary |
-| `anatomy/INTRODUCTION TO EPITHELIAL TISSUES '23.md` | Histology |  | 200 | 1 | 78 | 5,027 | 81% | histology, histology basics |
+| `anatomy/INTRODUCTION TO EPITHELIAL TISSUES '23.md` | Histology | ANA 203 | 200 | 1 | 78 | 5,027 | 81% | histology, histology basics |
 | `anatomy/Male Reproductive System '24.md` | Histology |  | 200 | 2 | 46 | 3,561 | 57% | histology, reproductive |
 | `anatomy/Muscle 1 skeletal.md` | Histology |  | 200 | 1 | 71 | 5,525 | 57% | histology, musculoskeletal |
 | `anatomy/Muscle 2 cardiac and smooth.md` | Histology |  | 200 | 1 | 48 | 4,095 | 53% | cardiovascular, histology, musculoskeletal |
@@ -466,7 +466,7 @@
 | `biochemistry/300-level/G-Proteins BCH 339- BCH319. Special Topics PAMO. Nov. 2025.md` |  | 300 Level | 300 |  | 3 | 1,518 | — | amino acids & proteins |
 | `biochemistry/300-level/BCH 339-319 HORMONAL CONTROL OF GLYCOGEN AND ADIPOSE TISSUE METABOLISM. PAMO NOV 2025.md` |  | 300 Level | 300 |  | 1 | 566 | — | carbohydrate metabolism, endocrine |
 | `biochemistry/300-level/immunology slide [Autosaved].md` |  | 300 Level | 300 |  | 80 | 13,296 | — | general |
-| `biochemistry/300-level/Integration of Metabolism BCM 313.md` |  | 300 Level | 300 |  | 66 | 3,687 | — | general |
+| `biochemistry/300-level/Integration of Metabolism BCM 313.md` |  | 300 Level | 300 | 1 | 66 | 3,687 | — | general |
 | `biochemistry/300-level/BCH 335 NUTRITION MBBS.md` |  | 300 Level | 300 |  | 48 | 4,081 | — | general |
 | `biochemistry/300-level/BCH 339-BCH 319 Special Topics. Second Messenger. PAMO . November .2025.md` |  | 300 Level | 300 |  | 2 | 1,323 | — | general |
 | `biochemistry/300-level/BCH 319 PAMO Special Topics February 2020.md` |  | 300 Level | 300 |  | 28 | 5,350 | — | general |
@@ -477,7 +477,7 @@
 | `biochemistry/amino-acid-chemistry/BIOCHEMICAL BASIS OF INHERITED DISEASES AND MANAGEMENT BCH 228. 2022.md` |  | Amino Acid Chemistry | 200 |  | 60 | 5,973 | — | amino acids & proteins |
 | `biochemistry/amino-acid-chemistry/2. Inborn Errors of Metabolism.md` |  | Amino Acid Chemistry | 200 |  | 15 | 1,814 | — | amino acids & proteins, molecular biology |
 | `biochemistry/amino-acid-chemistry/Nitrogen Metabolism and Amino Acid Biosynthesis (handwritten notes).md` |  | Amino Acid Chemistry |  |  | 9 | 2,852 | human | amino acids & proteins |
-| `biochemistry/amino-acid-chemistry/PROTEIN STRUCTURE 1.md` |  | Amino Acid Chemistry | 200 |  | 22 | 1,226 | — | amino acids & proteins |
+| `biochemistry/amino-acid-chemistry/PROTEIN STRUCTURE 1.md` |  | Amino Acid Chemistry | 200 | 1 | 22 | 1,226 | — | amino acids & proteins |
 | `biochemistry/bioenegertics/BCH 204 - BCH 234 MBBS.md` |  | Bioenegertics | 200 | 2 | 58 | 4,378 | — | general |
 | `biochemistry/bioenegertics/BCH 234.CCMAS PAMO 2026 Enzyme Assay in Clinical Medicine. June 2026..md` |  | Bioenegertics | 200 |  | 10 | 7,061 | — | amino acids & proteins |
 | `biochemistry/bioenegertics/BCH 234 mbbs.md` |  | Bioenegertics | 200 |  | 70 | 7,238 | — | general |
@@ -496,7 +496,7 @@
 | `biochemistry/carbohydrate-biochemistry/5 BCH 208 GLYCOGENOLYSIS PAMO 2025.md` |  | Carbohydrate Biochemistry | 200 | 2 | 7 | 622 | — | carbohydrate metabolism |
 | `biochemistry/carbohydrate-biochemistry/6 BCH 208 HEXOSE MONOPHOSPHATE SHUNT PAMO 2025.md` |  | Carbohydrate Biochemistry | 200 | 2 | 20 | 2,395 | — | carbohydrate metabolism |
 | `biochemistry/cell-buffer-and-ph/BCH 217 2023(water).md` |  | Cell Buffer And Ph | 200 |  | 40 | 3,367 | — | general |
-| `biochemistry/cell-buffer-and-ph/Biomolecules PUMS 231.md` |  | Cell Buffer And Ph | 200 |  | 70 | 5,101 | — | general |
+| `biochemistry/cell-buffer-and-ph/Biomolecules PUMS 231.md` |  | Cell Buffer And Ph | 200 | 1 | 70 | 5,101 | — | general |
 | `biochemistry/cell-buffer-and-ph/BCH 220.md` |  | Cell Buffer And Ph | 200 |  | 11 | 1,410 | — | general |
 | `biochemistry/cell-buffer-and-ph/Water, hydrogen bonding.md` |  | Cell Buffer And Ph | 200 |  | 22 | 1,832 | — | general |
 | `biochemistry/lipid-biochemistry/fqtty acid oxidation.md` |  | Lipid Biochemistry | 200 |  | 64 | 5,591 | — | lipid metabolism |
@@ -509,7 +509,7 @@
 | Path | Area | Region / Topic | Level | Sem | Pages | ~Tokens | OCR conf | Topics |
 |---|---|---|---:|---:|---:|---:|---:|---|
 | `community-medicine/Group 2.md` |  | 300 Level | 300 |  | 26 | 4,001 | — | general |
-| `community-medicine/pdf_Comm_diag_Research_PAMO_Mariere.md` |  | 300 Level | 300 |  | 39 | 3,848 | — | research methods |
+| `community-medicine/pdf_Comm_diag_Research_PAMO_Mariere.md` |  | 300 Level | 300 | 2 | 39 | 3,848 | — | research methods |
 | `community-medicine/group 4.md` |  | 300 Level | 300 |  | 31 | 2,122 | — | general |
 | `community-medicine/Foundations of _MDH.md` |  | 300 Level | 300 |  | 27 | 2,431 | — | general |
 | `community-medicine/MDH.md` |  | 300 Level | 300 |  | 23 | 12,161 | — | general |
@@ -525,7 +525,7 @@
 | `community-medicine/Group 3.md` |  | 300 Level | 300 |  | 33 | 5,281 | — | general |
 | `community-medicine/Group 12.md` |  | 300 Level | 300 |  | 56 | 6,548 | — | general |
 | `community-medicine/Group 11.md` |  | 300 Level | 300 |  | 49 | 5,710 | — | general |
-| `community-medicine/Group 13.md` |  | 300 Level | 300 |  | 28 | 2,995 | — | research methods |
+| `community-medicine/Group 13.md` |  | 300 Level | 500 | 1 | 28 | 2,995 | — | research methods |
 | `community-medicine/Group 6.md` |  | 300 Level | 300 |  | 24 | 2,897 | — | general |
 
 ## Course Outlines (2 files)
@@ -604,7 +604,7 @@
 | `physiology/300-level/neuroendocrinology/HISTORICAL ORIGINS AND CURRENT CONCEPTS OF CHANNELS OF...-1.md` |  | 300 Level | 300 |  | 58 | 7,059 | — | general |
 | `physiology/300-level/git-physiology/GIT GROUP 8.md` |  | 300 Level | 300 |  | 65 | 6,399 | — | abdomen, digestive |
 | `physiology/300-level/git-physiology/GIT GROUP 6.md` |  | 300 Level | 300 |  | 39 | 5,356 | — | gastrointestinal physiology, lipid metabolism |
-| `physiology/300-level/git-physiology/GIT GROUP 7.md` |  | 300 Level | 300 |  | 62 | 9,257 | — | gastrointestinal physiology |
+| `physiology/300-level/git-physiology/GIT GROUP 7.md` |  | 300 Level | 300 | 1 | 62 | 9,257 | — | gastrointestinal physiology |
 | `physiology/300-level/git-physiology/MOVEMENT IN THE SMALL INTESTINE.md` |  | 300 Level | 300 |  | 42 | 7,542 | — | general |
 | `physiology/300-level/neuroendocrinology/Neuroendo x Pineal gland by Dr Nwangwa.md` |  | 300 Level | 300 |  | 63 | 2,040 | — | general |
 | `physiology/300-level/neuroendocrinology/Neuroendocrine.md` |  | 300 Level | 300 |  | 81 | 6,042 | — | general |
@@ -666,9 +666,9 @@
 | `physiology/respiratory-physiology/RESP Vb (Control; MBBS.)_070021.md` |  | Respiratory Physiology | 200 |  | 30 | 2,562 | — | respiratory, respiratory physiology |
 | `physiology/respiratory-physiology/RESP VI (Appl Physiol)_070036.md` |  | Respiratory Physiology | 200 |  | 8 | 695 | — | respiratory, respiratory physiology |
 | `physiology/respiratory-physiology/RESP VIa (Deep Sea + High Altitude)_070038.md` |  | Respiratory Physiology | 200 |  | 16 | 1,230 | — | respiratory, respiratory physiology |
-| `physiology/respiratory-physiology/RESP VIb (EXERCISE AND RESPIRATION)_070043.md` |  | Respiratory Physiology | 200 |  | 8 | 517 | — | respiratory, respiratory physiology |
-| `physiology/respiratory-physiology/RESP IV (Transp)_072425.md` |  | Respiratory Physiology | 200 |  | 24 | 2,092 | — | respiratory, respiratory physiology |
-| `physiology/respiratory-physiology/Ventilation - Perfussion Ratio.md` |  | Respiratory Physiology | 200 |  | 16 | 1,405 | — | respiratory, respiratory physiology |
+| `physiology/respiratory-physiology/RESP VIb (EXERCISE AND RESPIRATION)_070043.md` |  | Respiratory Physiology | 200 | 2 | 8 | 517 | — | respiratory, respiratory physiology |
+| `physiology/respiratory-physiology/RESP IV (Transp)_072425.md` |  | Respiratory Physiology | 200 | 2 | 24 | 2,092 | — | respiratory, respiratory physiology |
+| `physiology/respiratory-physiology/Ventilation - Perfussion Ratio.md` |  | Respiratory Physiology | 200 | 2 | 16 | 1,405 | — | respiratory, respiratory physiology |
 | `physiology/special-senses/Essentials of Medical Physiology - Section 11 Special Senses.md` |  | Special Senses |  |  | 131 | 91,080 | — | general |
 
 ## Duplicate groups

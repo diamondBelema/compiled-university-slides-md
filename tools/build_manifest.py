@@ -212,6 +212,7 @@ if os.path.exists(SCORES):
             pass
 
 CCMAS_META = {}
+CCMAS_LIST = []
 try:
     _ol = json.load(open(os.path.join(ROOT, 'mcp-server/outlines.json')))
     for _code, _v in _ol.get('ccmas', {}).items():
@@ -219,8 +220,19 @@ try:
         if _v.get('level'):
             CCMAS_META[_k] = (_v.get('level'), _v.get('semester'))
             CCMAS_META[_k.rstrip('ABCDEFGHIJKLMNOPQRSTUVWXYZ')] = (_v.get('level'), _v.get('semester'))
+    CCMAS_LIST = list(_ol.get('ccmas', {}).items())
 except Exception:
     pass
+
+_TAG_STOP = {"general", "human", "introduction", "practical", "work", "basic",
+             "system", "systems", "clinical", "medical", "science", "sciences",
+             "course", "lecture", "lectures", "slides", "notes", "anatomy",
+             "physiology", "biochemistry", "medicine"}
+_TAG_PREFIXES = {'Anatomy': ('ANA',), 'Biochemistry': ('BCH',),
+                 'Physiology': ('PHS', 'PIO'), 'Community Medicine': ('COM',)}
+
+def _tag_words(s):
+    return {w for w in re.findall(r"[a-z]{5,}", (s or "").lower()) if w not in _TAG_STOP}
 
 entries = []
 for path in sorted(glob.glob(os.path.join(ROOT, '**', '*.md'), recursive=True)):
@@ -308,6 +320,25 @@ for path in sorted(glob.glob(os.path.join(ROOT, '**', '*.md'), recursive=True)):
         _bits.append(course_code)
     topic_path = ' > '.join(_bits)
 
+    inferred = False
+    if not course_code and course in _TAG_PREFIXES and CCMAS_LIST:
+        _doc_words = _tag_words(' '.join(x for x in (title, topic_path, region or '', area or '') if x))
+        _scored = []
+        for _code, _v in CCMAS_LIST:
+            if not _code.startswith(_TAG_PREFIXES[course]):
+                continue
+            _s = 3 * len(_doc_words & _tag_words(_v.get('title', ''))) \
+                + len(_doc_words & _tag_words(' '.join(_v.get('content', [])[:15])))
+            if _s:
+                _scored.append((_s, _code, _v))
+        _scored.sort(key=lambda x: -x[0])
+        if _scored and _scored[0][0] >= 6 and (len(_scored) == 1 or _scored[0][0] - _scored[1][0] >= 2):
+            course_code = _scored[0][1]
+            level = _scored[0][2].get('level') or level
+            if _scored[0][2].get('semester'):
+                semester = _scored[0][2]['semester']
+            inferred = True
+
     entries.append({
         'path': rel.replace(os.sep, '/'),
         'file': name,
@@ -318,6 +349,7 @@ for path in sorted(glob.glob(os.path.join(ROOT, '**', '*.md'), recursive=True)):
         'level': level,
         'semester': semester,
         'course_code': course_code,
+        'course_code_inferred': inferred,
         'pages': pages,
         'text_pages': textp,
         'ocr_pages': ocrp,
