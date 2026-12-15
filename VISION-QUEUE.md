@@ -14,7 +14,7 @@ formulas as LaTeX `$…$`. Then rebuild the manifest.
 
 | Deck | Pages | Candidates | Status |
 |---|---:|---:|---|
-| MTH 101 Slides.9pptx | 46 | 43 | pages 4–10 done (2026-12-15); 11–46 remain |
+| MTH 101 Slides.9pptx | 46 | 43 | done — agent return (31–46) + vision fill (4–30) |
 | MTH 101 Slides 5 | 75 | 72 | done — OCR-agent return applied (all 75 pages; p40 vision-filled) |
 | MTH 101 Slides 3(1) | 42 | 39 | done — OCR-agent return applied (all 42 pages) |
 | MTH 101 Slides.6 | 42 | 39 | done — OCR-agent return applied (pages 4–42) |
