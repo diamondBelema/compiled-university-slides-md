@@ -1599,7 +1599,7 @@
   "pages": 46,
   "text_pages": 46,
   "ocr_pages": 0,
-  "tokens_est": 753,
+  "tokens_est": 1018,
   "topics": [
    "general"
   ],
@@ -1609,9 +1609,7 @@
   "split_part": null,
   "ocr_confidence": null,
   "low_confidence_pages": 0,
-  "verified_transcription": false,
-  "near_duplicate_of": "100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides 5.md",
-  "similarity": 0.59
+  "verified_transcription": false
  },
  {
   "path": "100-level/1-first-semester/PHY 101 - General Physics/Lecture Slides/PAMO PHY101.md",

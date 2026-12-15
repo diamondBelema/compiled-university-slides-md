@@ -36,14 +36,14 @@
 
 | Course | Files | Pages | ~Tokens |
 |---|---:|---:|---:|
-| 100 Level | 261 | 4,955 | 633,126 |
+| 100 Level | 261 | 4,955 | 633,391 |
 | Anatomy | 124 | 6,774 | 612,319 |
 | Biochemistry | 58 | 2,434 | 290,303 |
 | Community Medicine | 19 | 677 | 81,723 |
 | Exam Questions | 43 | 321 | 95,616 |
 | Misc | 2 | 67 | 5,896 |
 | Physiology | 65 | 2,186 | 288,542 |
-| **All** | **572** | **17,414** | **2,007,525** |
+| **All** | **572** | **17,414** | **2,007,790** |
 
 ## 100 Level (261 files)
 
@@ -108,7 +108,7 @@
 | `100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides 7.md` |  | First Semester | 100 | 1 | 29 | 554 | — | general ⧉ `100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides 5.md` |
 | `100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides.10pptx..md` |  | First Semester | 100 | 1 | 30 | 559 | — | general ⧉ `100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides 5.md` |
 | `100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides.6.md` |  | First Semester | 100 | 1 | 42 | 693 | — | general ⧉ `100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides 5.md` |
-| `100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides.9pptx.md` |  | First Semester | 100 | 1 | 46 | 753 | — | general ⧉ `100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides 5.md` |
+| `100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides.9pptx.md` |  | First Semester | 100 | 1 | 46 | 1,018 | — | general |
 | `100-level/1-first-semester/PHY 101 - General Physics/Lecture Slides/PAMO PHY101.md` |  | First Semester | 100 | 1 | 397 | 21,318 | — | general |
 | `100-level/1-first-semester/PHY 101 - General Physics/Past Questions/PHY101 Solutions.md` |  | First Semester | 100 | 1 | 5 | 2,494 | — | general |
 | `100-level/1-first-semester/GST 111 - Communication in English/Lecture Slides/Sound Patterns In English Week One.md` |  | First Semester | 100 | 1 | 56 | 4,819 | — | general |
@@ -664,7 +664,6 @@ Canonical file first (most complete by page count).
   - `100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides 7.md` (59% vocabulary overlap)
   - `100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides.10pptx..md` (59% vocabulary overlap)
   - `100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides.6.md` (59% vocabulary overlap)
-  - `100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides.9pptx.md` (59% vocabulary overlap)
 - **`100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 6 Thallophytes (1).md`**
   - `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 4 Thallophytes (1).md` (59% vocabulary overlap)
   - `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 6 Thallophytes (1) 1749228695960.md` (59% vocabulary overlap)

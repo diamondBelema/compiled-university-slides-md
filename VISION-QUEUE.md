@@ -1,0 +1,50 @@
+# Vision queue — maths decks with equation images
+
+MTH 101/102 PowerPoint decks store most equations as **images**, so text
+extraction captures only titles/footers (MTH 101 averages ~60 chars/page
+vs ~200+ for normal decks). These pages need vision transcription:
+render the deck to PDF, read the page images, and patch the Markdown
+with `tools/patch_md.py` (JSONL: `{"file", "page", "text"}`), writing
+formulas as LaTeX `$…$`. Then rebuild the manifest.
+
+**Candidate pages** = slide contains picture(s) and extracted text
+(footer excluded) is under 200 chars.
+
+## MTH 101 (284 candidate pages)
+
+| Deck | Pages | Candidates | Status |
+|---|---:|---:|---|
+| MTH 101 Slides.9pptx | 46 | 43 | pages 4–10 done (2026-12-15); 11–46 remain |
+| MTH 101 Slides 5 | 75 | 72 | queued |
+| MTH 101 Slides 3(1) | 42 | 39 | queued |
+| MTH 101 Slides.6 | 42 | 39 | queued |
+| MTH 101 Slides 4 | 41 | 38 | queued |
+| MTH 101 Slides.10pptx. | 30 | 27 | queued |
+| MTH 101 Slides 7 | 29 | 26 | queued |
+
+## MTH 102 (256 candidate pages, incl. one duplicate deck)
+
+| Deck | Pages | Candidates | Status |
+|---|---:|---:|---|
+| MTH 102 Slides.3pptx (1) | 133 | 110 | queued — duplicate of Comprehensive/PDFpptx twins; fix one canonical only |
+| MTH 102 Slides.Integration 1ptx | 35 | 31 | queued |
+| MTH 102 Slides.2pptx (2) | 35 | 30 | queued |
+| MTH 102 Slides 1 (1) | 49 | 28 | queued |
+| MTH 102 Slides Integration 2 | 27 | 24 | queued |
+| Chisegum Owhoeli MTH 102 Slides | 21 | 8 | queued |
+| MTH 102 Slides | 48 | 6 | queued |
+| MTH 102 Slides.Integration | 130 | 4 | queued |
+| MTH 102 Slides 1 / Slides 5 / INT APPLICATIONS / Slides.3pptx Comprehensive / Slides.9 APPLICATIONS | 35–133 | 3 each | queued |
+
+MTH 102 `Slides.3 PDFpptx` extracts well already (avg ~208 chars/page,
+0 candidates) and needs no vision pass.
+
+## Method
+
+```bash
+soffice --headless --convert-to pdf --outdir /tmp/<deck> <deck.pptx>
+pdftoppm -png -r 150 /tmp/<deck>/<deck>.pdf /tmp/<deck>/p
+# read the candidate page images, write a JSONL of replacements
+python3 tools/patch_md.py batch.jsonl
+python3 tools/build_manifest.py && python3 tools/build_all_notes.py
+```

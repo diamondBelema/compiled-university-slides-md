@@ -42,36 +42,61 @@ Lecture Slides by Dr. Zuonaki Ongodiebi
 
 ## Page 4
 
-Trigonometry
-Lecture Slides by Dr. Zuonaki Ongodiebi
+# Trigonometry
+
+**Definition:** Trigonometry is the study of the **SIDES** and **ANGLES** of a **TRIANGLE**
+
+A triangle is a closed 2-dimensional shape with 3 sides, 3 angles and 3 vertices.
+
+Sum of angles of a triangle $=180°$
 
 ## Page 5
 
-Lecture Slides by Dr. Zuonaki Ongodiebi
+[Figure headed TRIANGLE: outline drawing of a triangle]
 
 ## Page 6
 
-Types of Triangles according to sides
-Lecture Slides by Dr. Zuonaki Ongodiebi
+## Types of Triangles according to sides
+
+- **Equilateral**: all sides 9 cm
+- **Isosceles**: 8 cm, 8 cm, 9 cm
+- **Scalene**: 8 cm, 7 cm, 9 cm
+
+[Diagram of the three triangles labelled Equilateral, Isosceles and Scalene with side lengths as above.]
 
 ## Page 7
 
-Right-angled Triangle
-Lecture Slides by Dr. Zuonaki Ongodiebi
+## Right-angled Triangle
+
+[Diagram of a right-angled triangle with the $90°$ angle marked.]
 
 ## Page 8
 
-Sides of a Right-angled Triangle/Trig Ratios
-Lecture Slides by Dr. Zuonaki Ongodiebi
+## Sides of a Right-angled Triangle/Trig Ratios
+
+For angle $\theta$ in a right-angled triangle: Opposite (vertical side opposite $\theta$), Adjacent (horizontal side next to $\theta$), Hypotenuse (sloping side opposite the right angle).
+
+$\sin\theta = \frac{Opposite}{Hypotenuse}$, $\cos\theta = \frac{Adjacent}{Hypotenuse}$, $\tan\theta = \frac{Opposite}{Adjacent}$
 
 ## Page 9
 
-Lecture Slides by Dr. Zuonaki Ongodiebi
+Trigonometric ratios are easily remembered with the MNEMONICS: **Soh - Cah - Toa**
+
+$\sin\theta = \frac{opposite}{hypotenuse}$; $\cos\theta = \frac{adjacent}{hypotenuse}$; $\tan\theta = \frac{opposite}{adjacent}$
+
+in abbriviated form, we can write:
+
+$\sin\theta = \frac{opp}{hypo}$, $\cos\theta = \frac{adj}{hypo}$, $\tan\theta = \frac{opp}{hypo}$
+
+Also,
+
+$\frac{1}{\sin\theta} = \mathrm{cosec}\,\theta$; $\frac{1}{\cos\theta} = \sec\theta$; $\frac{1}{\tan\theta} = \cot\theta$
 
 ## Page 10
 
-Angles
-Lecture Slides by Dr. Zuonaki Ongodiebi
+## Angles
+
+**Definition:** An angle is the geometric figure formed when two lines or rays meet at a common point called, the vertex
 
 ## Page 11
 
