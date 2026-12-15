@@ -1489,7 +1489,7 @@
   "pages": 75,
   "text_pages": 75,
   "ocr_pages": 0,
-  "tokens_est": 1062,
+  "tokens_est": 5295,
   "topics": [
    "general"
   ],
@@ -1525,8 +1525,8 @@
   "ocr_confidence": null,
   "low_confidence_pages": 0,
   "verified_transcription": false,
-  "near_duplicate_of": "100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides 5.md",
-  "similarity": 0.59
+  "near_duplicate_of": "100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides.6.md",
+  "similarity": 0.57
  },
  {
   "path": "100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides.10pptx..md",
@@ -1552,8 +1552,8 @@
   "ocr_confidence": null,
   "low_confidence_pages": 0,
   "verified_transcription": false,
-  "near_duplicate_of": "100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides 5.md",
-  "similarity": 0.59
+  "near_duplicate_of": "100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides.6.md",
+  "similarity": 0.57
  },
  {
   "path": "100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides.6.md",
@@ -1578,9 +1578,7 @@
   "split_part": null,
   "ocr_confidence": null,
   "low_confidence_pages": 0,
-  "verified_transcription": false,
-  "near_duplicate_of": "100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides 5.md",
-  "similarity": 0.59
+  "verified_transcription": false
  },
  {
   "path": "100-level/1-first-semester/MTH 101 - Elementary Mathematics/Lecture Slides/MTH 101 Slides.9pptx.md",
@@ -2468,7 +2466,7 @@
   "low_confidence_pages": 0,
   "verified_transcription": false,
   "near_duplicate_of": "100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 7 Bryophytes.md",
-  "similarity": 0.53
+  "similarity": 0.52
  },
  {
   "path": "100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/LN 3 FUNGI.md",
