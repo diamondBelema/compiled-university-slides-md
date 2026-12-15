@@ -819,9 +819,9 @@
   "course_code": "CHM 101",
   "course_code_inferred": false,
   "pages": 1,
-  "text_pages": 0,
-  "ocr_pages": 1,
-  "tokens_est": 121,
+  "text_pages": 1,
+  "ocr_pages": 0,
+  "tokens_est": 1545,
   "topics": [
    "general"
   ],
@@ -831,7 +831,7 @@
   "split_part": null,
   "ocr_confidence": null,
   "low_confidence_pages": 0,
-  "verified_transcription": false
+  "verified_transcription": true
  },
  {
   "path": "100-level/1-first-semester/CHM 101 - General Chemistry/Past Questions/IMG 20210704 140613 6.md",
@@ -847,7 +847,7 @@
   "pages": 1,
   "text_pages": 0,
   "ocr_pages": 1,
-  "tokens_est": 123,
+  "tokens_est": 153,
   "topics": [
    "general"
   ],
@@ -871,9 +871,9 @@
   "course_code": "CHM 101",
   "course_code_inferred": false,
   "pages": 1,
-  "text_pages": 0,
-  "ocr_pages": 1,
-  "tokens_est": 68,
+  "text_pages": 1,
+  "ocr_pages": 0,
+  "tokens_est": 863,
   "topics": [
    "general"
   ],
@@ -883,7 +883,7 @@
   "split_part": null,
   "ocr_confidence": null,
   "low_confidence_pages": 0,
-  "verified_transcription": false
+  "verified_transcription": true
  },
  {
   "path": "100-level/1-first-semester/CHM 101 - General Chemistry/Past Questions/IMG 20210704 140700 3.md",
@@ -899,7 +899,7 @@
   "pages": 1,
   "text_pages": 0,
   "ocr_pages": 1,
-  "tokens_est": 105,
+  "tokens_est": 134,
   "topics": [
    "general"
   ],
@@ -1679,7 +1679,7 @@
   "pages": 397,
   "text_pages": 397,
   "ocr_pages": 0,
-  "tokens_est": 21318,
+  "tokens_est": 36031,
   "topics": [
    "general"
   ],
@@ -3142,9 +3142,9 @@
   "course_code": "CHM 102",
   "course_code_inferred": false,
   "pages": 1,
-  "text_pages": 0,
-  "ocr_pages": 1,
-  "tokens_est": 118,
+  "text_pages": 1,
+  "ocr_pages": 0,
+  "tokens_est": 432,
   "topics": [
    "general"
   ],
@@ -3154,7 +3154,7 @@
   "split_part": null,
   "ocr_confidence": null,
   "low_confidence_pages": 0,
-  "verified_transcription": false
+  "verified_transcription": true
  },
  {
   "path": "100-level/2-second-semester/CHM 102 - General Chemistry II/Past Questions/IMG 20240125 WA0004.md",
@@ -3430,9 +3430,9 @@
   "course_code": "GST 112",
   "course_code_inferred": false,
   "pages": 1,
-  "text_pages": 0,
-  "ocr_pages": 1,
-  "tokens_est": 105,
+  "text_pages": 1,
+  "ocr_pages": 0,
+  "tokens_est": 979,
   "topics": [
    "general"
   ],
@@ -3442,7 +3442,7 @@
   "split_part": null,
   "ocr_confidence": null,
   "low_confidence_pages": 0,
-  "verified_transcription": false
+  "verified_transcription": true
  },
  {
   "path": "100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0097.md",
@@ -3458,7 +3458,7 @@
   "pages": 1,
   "text_pages": 0,
   "ocr_pages": 1,
-  "tokens_est": 82,
+  "tokens_est": 110,
   "topics": [
    "general"
   ],
@@ -3484,7 +3484,7 @@
   "pages": 1,
   "text_pages": 0,
   "ocr_pages": 1,
-  "tokens_est": 56,
+  "tokens_est": 85,
   "topics": [
    "general"
   ],
@@ -3496,7 +3496,7 @@
   "low_confidence_pages": 0,
   "verified_transcription": false,
   "near_duplicate_of": "100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0028.md",
-  "similarity": 0.87
+  "similarity": 0.71
  },
  {
   "path": "100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0109.md",
@@ -3512,7 +3512,7 @@
   "pages": 1,
   "text_pages": 0,
   "ocr_pages": 1,
-  "tokens_est": 67,
+  "tokens_est": 96,
   "topics": [
    "general"
   ],
@@ -3522,9 +3522,7 @@
   "split_part": null,
   "ocr_confidence": null,
   "low_confidence_pages": 0,
-  "verified_transcription": false,
-  "near_duplicate_of": "100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0022.md",
-  "similarity": 0.67
+  "verified_transcription": false
  },
  {
   "path": "100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0110.md",
@@ -3540,7 +3538,7 @@
   "pages": 1,
   "text_pages": 0,
   "ocr_pages": 1,
-  "tokens_est": 64,
+  "tokens_est": 93,
   "topics": [
    "general"
   ],
@@ -3552,7 +3550,7 @@
   "low_confidence_pages": 0,
   "verified_transcription": false,
   "near_duplicate_of": "100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0028.md",
-  "similarity": 0.87
+  "similarity": 0.71
  },
  {
   "path": "100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0111.md",
@@ -3568,7 +3566,7 @@
   "pages": 1,
   "text_pages": 0,
   "ocr_pages": 1,
-  "tokens_est": 96,
+  "tokens_est": 125,
   "topics": [
    "general"
   ],
@@ -3594,7 +3592,7 @@
   "pages": 1,
   "text_pages": 0,
   "ocr_pages": 1,
-  "tokens_est": 88,
+  "tokens_est": 117,
   "topics": [
    "general"
   ],
@@ -3620,7 +3618,7 @@
   "pages": 1,
   "text_pages": 0,
   "ocr_pages": 1,
-  "tokens_est": 87,
+  "tokens_est": 116,
   "topics": [
    "general"
   ],
@@ -3646,7 +3644,7 @@
   "pages": 1,
   "text_pages": 0,
   "ocr_pages": 1,
-  "tokens_est": 74,
+  "tokens_est": 103,
   "topics": [
    "general"
   ],
@@ -3658,7 +3656,7 @@
   "low_confidence_pages": 0,
   "verified_transcription": false,
   "near_duplicate_of": "100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0015.md",
-  "similarity": 0.66
+  "similarity": 0.61
  },
  {
   "path": "100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0115.md",
@@ -3674,7 +3672,7 @@
   "pages": 1,
   "text_pages": 0,
   "ocr_pages": 1,
-  "tokens_est": 102,
+  "tokens_est": 131,
   "topics": [
    "general"
   ],
@@ -3685,8 +3683,8 @@
   "ocr_confidence": null,
   "low_confidence_pages": 0,
   "verified_transcription": false,
-  "near_duplicate_of": "100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0096.md",
-  "similarity": 0.77
+  "near_duplicate_of": "100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0023.md",
+  "similarity": 0.69
  },
  {
   "path": "100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0116.md",
@@ -3702,7 +3700,7 @@
   "pages": 1,
   "text_pages": 0,
   "ocr_pages": 1,
-  "tokens_est": 87,
+  "tokens_est": 116,
   "topics": [
    "general"
   ],
@@ -3728,7 +3726,7 @@
   "pages": 1,
   "text_pages": 0,
   "ocr_pages": 1,
-  "tokens_est": 76,
+  "tokens_est": 105,
   "topics": [
    "general"
   ],
@@ -3754,7 +3752,7 @@
   "pages": 1,
   "text_pages": 0,
   "ocr_pages": 1,
-  "tokens_est": 56,
+  "tokens_est": 84,
   "topics": [
    "general"
   ],
@@ -3766,7 +3764,7 @@
   "low_confidence_pages": 0,
   "verified_transcription": false,
   "near_duplicate_of": "100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0098.md",
-  "similarity": 0.87
+  "similarity": 0.71
  },
  {
   "path": "100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0020.md",
@@ -3782,7 +3780,7 @@
   "pages": 1,
   "text_pages": 0,
   "ocr_pages": 1,
-  "tokens_est": 100,
+  "tokens_est": 129,
   "topics": [
    "general"
   ],
@@ -3793,8 +3791,8 @@
   "ocr_confidence": null,
   "low_confidence_pages": 0,
   "verified_transcription": false,
-  "near_duplicate_of": "100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0096.md",
-  "similarity": 0.77
+  "near_duplicate_of": "100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0023.md",
+  "similarity": 0.69
  },
  {
   "path": "100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0021.md",
@@ -3810,7 +3808,7 @@
   "pages": 1,
   "text_pages": 0,
   "ocr_pages": 1,
-  "tokens_est": 87,
+  "tokens_est": 116,
   "topics": [
    "general"
   ],
@@ -3822,7 +3820,7 @@
   "low_confidence_pages": 0,
   "verified_transcription": false,
   "near_duplicate_of": "100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0113.md",
-  "similarity": 0.83
+  "similarity": 0.73
  },
  {
   "path": "100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0022.md",
@@ -3836,9 +3834,9 @@
   "course_code": "GST 112",
   "course_code_inferred": false,
   "pages": 1,
-  "text_pages": 0,
-  "ocr_pages": 1,
-  "tokens_est": 71,
+  "text_pages": 1,
+  "ocr_pages": 0,
+  "tokens_est": 416,
   "topics": [
    "general"
   ],
@@ -3848,7 +3846,7 @@
   "split_part": null,
   "ocr_confidence": null,
   "low_confidence_pages": 0,
-  "verified_transcription": false
+  "verified_transcription": true
  },
  {
   "path": "100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0023.md",
@@ -3864,7 +3862,7 @@
   "pages": 1,
   "text_pages": 0,
   "ocr_pages": 1,
-  "tokens_est": 105,
+  "tokens_est": 134,
   "topics": [
    "general"
   ],
@@ -3874,9 +3872,7 @@
   "split_part": null,
   "ocr_confidence": null,
   "low_confidence_pages": 0,
-  "verified_transcription": false,
-  "near_duplicate_of": "100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0096.md",
-  "similarity": 0.69
+  "verified_transcription": false
  },
  {
   "path": "100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0024.md",
@@ -3892,7 +3888,7 @@
   "pages": 1,
   "text_pages": 0,
   "ocr_pages": 1,
-  "tokens_est": 96,
+  "tokens_est": 125,
   "topics": [
    "general"
   ],
@@ -3904,7 +3900,7 @@
   "low_confidence_pages": 0,
   "verified_transcription": false,
   "near_duplicate_of": "100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0111.md",
-  "similarity": 0.78
+  "similarity": 0.71
  },
  {
   "path": "100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0025.md",
@@ -3920,7 +3916,7 @@
   "pages": 1,
   "text_pages": 0,
   "ocr_pages": 1,
-  "tokens_est": 90,
+  "tokens_est": 119,
   "topics": [
    "general"
   ],
@@ -3946,7 +3942,7 @@
   "pages": 1,
   "text_pages": 0,
   "ocr_pages": 1,
-  "tokens_est": 88,
+  "tokens_est": 117,
   "topics": [
    "general"
   ],
@@ -3958,7 +3954,7 @@
   "low_confidence_pages": 0,
   "verified_transcription": false,
   "near_duplicate_of": "100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0112.md",
-  "similarity": 0.7
+  "similarity": 0.62
  },
  {
   "path": "100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0028.md",
@@ -3974,7 +3970,7 @@
   "pages": 1,
   "text_pages": 0,
   "ocr_pages": 1,
-  "tokens_est": 64,
+  "tokens_est": 94,
   "topics": [
    "general"
   ],
@@ -4642,7 +4638,7 @@
   "low_confidence_pages": 0,
   "verified_transcription": false,
   "near_duplicate_of": "100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/IMG 4470.md",
-  "similarity": 0.53
+  "similarity": 0.51
  },
  {
   "path": "100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/IMG 20200602 WA0355.md",
@@ -5650,9 +5646,9 @@
   "course_code": "MTH 102",
   "course_code_inferred": false,
   "pages": 1,
-  "text_pages": 0,
-  "ocr_pages": 1,
-  "tokens_est": 116,
+  "text_pages": 1,
+  "ocr_pages": 0,
+  "tokens_est": 613,
   "topics": [
    "general"
   ],
@@ -5662,7 +5658,7 @@
   "split_part": null,
   "ocr_confidence": null,
   "low_confidence_pages": 0,
-  "verified_transcription": false
+  "verified_transcription": true
  },
  {
   "path": "100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Past Questions/IMG 20220924 WA0003.md",
@@ -5832,9 +5828,9 @@
   "course_code": "MTH 102",
   "course_code_inferred": false,
   "pages": 1,
-  "text_pages": 0,
-  "ocr_pages": 1,
-  "tokens_est": 66,
+  "text_pages": 1,
+  "ocr_pages": 0,
+  "tokens_est": 268,
   "topics": [
    "general"
   ],
@@ -5844,7 +5840,7 @@
   "split_part": null,
   "ocr_confidence": null,
   "low_confidence_pages": 0,
-  "verified_transcription": false
+  "verified_transcription": true
  },
  {
   "path": "100-level/2-second-semester/PHY 102 - General Physics II/Lecture Slides/Phy102.md",
@@ -6014,9 +6010,9 @@
   "course_code": "PHY 102",
   "course_code_inferred": false,
   "pages": 1,
-  "text_pages": 0,
-  "ocr_pages": 1,
-  "tokens_est": 62,
+  "text_pages": 1,
+  "ocr_pages": 0,
+  "tokens_est": 181,
   "topics": [
    "general"
   ],
@@ -6026,7 +6022,7 @@
   "split_part": null,
   "ocr_confidence": null,
   "low_confidence_pages": 0,
-  "verified_transcription": false
+  "verified_transcription": true
  },
  {
   "path": "100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0156.md",
@@ -6092,9 +6088,9 @@
   "course_code": "PHY 102",
   "course_code_inferred": false,
   "pages": 1,
-  "text_pages": 0,
-  "ocr_pages": 1,
-  "tokens_est": 75,
+  "text_pages": 1,
+  "ocr_pages": 0,
+  "tokens_est": 100,
   "topics": [
    "general"
   ],
@@ -6104,7 +6100,7 @@
   "split_part": null,
   "ocr_confidence": null,
   "low_confidence_pages": 0,
-  "verified_transcription": false
+  "verified_transcription": true
  },
  {
   "path": "100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0162.md",
@@ -6430,9 +6426,9 @@
   "course_code": "PHY 102",
   "course_code_inferred": false,
   "pages": 1,
-  "text_pages": 0,
-  "ocr_pages": 1,
-  "tokens_est": 94,
+  "text_pages": 1,
+  "ocr_pages": 0,
+  "tokens_est": 113,
   "topics": [
    "general"
   ],
@@ -6442,7 +6438,7 @@
   "split_part": null,
   "ocr_confidence": null,
   "low_confidence_pages": 0,
-  "verified_transcription": false
+  "verified_transcription": true
  },
  {
   "path": "100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20230905 WA0050.md",
@@ -6716,9 +6712,9 @@
   "course_code": "PHY 108",
   "course_code_inferred": false,
   "pages": 1,
-  "text_pages": 0,
-  "ocr_pages": 1,
-  "tokens_est": 100,
+  "text_pages": 1,
+  "ocr_pages": 0,
+  "tokens_est": 976,
   "topics": [
    "general"
   ],
@@ -6728,7 +6724,7 @@
   "split_part": null,
   "ocr_confidence": null,
   "low_confidence_pages": 0,
-  "verified_transcription": false
+  "verified_transcription": true
  },
  {
   "path": "100-level/2-second-semester/PHY 108 - Physics Practical II/Past Questions/PHY 108-IMG 20230905 WA0034.md",
@@ -6770,7 +6766,7 @@
   "pages": 1,
   "text_pages": 0,
   "ocr_pages": 1,
-  "tokens_est": 90,
+  "tokens_est": 121,
   "topics": [
    "general"
   ],
@@ -6980,9 +6976,9 @@
   "area": "Gross Anatomy",
   "region": "LOWER LIMB",
   "level": 200,
-  "semester": null,
-  "course_code": null,
-  "course_code_inferred": false,
+  "semester": 1,
+  "course_code": "ANA 201b",
+  "course_code_inferred": true,
   "pages": 94,
   "text_pages": 71,
   "ocr_pages": 23,
@@ -7693,8 +7689,8 @@
   "region": null,
   "level": 200,
   "semester": 1,
-  "course_code": null,
-  "course_code_inferred": false,
+  "course_code": "ANA 203",
+  "course_code_inferred": true,
   "pages": 47,
   "text_pages": 34,
   "ocr_pages": 13,
@@ -7961,8 +7957,8 @@
   "region": null,
   "level": 200,
   "semester": 1,
-  "course_code": null,
-  "course_code_inferred": false,
+  "course_code": "ANA 203",
+  "course_code_inferred": true,
   "pages": 36,
   "text_pages": 26,
   "ocr_pages": 10,
@@ -8261,8 +8257,8 @@
   "region": null,
   "level": 200,
   "semester": 1,
-  "course_code": null,
-  "course_code_inferred": false,
+  "course_code": "ANA 203",
+  "course_code_inferred": true,
   "pages": 70,
   "text_pages": 48,
   "ocr_pages": 22,
@@ -8530,9 +8526,9 @@
   "area": "Gross Anatomy",
   "region": "UPPER LIMB",
   "level": 200,
-  "semester": null,
-  "course_code": null,
-  "course_code_inferred": false,
+  "semester": 1,
+  "course_code": "ANA 201",
+  "course_code_inferred": true,
   "pages": 58,
   "text_pages": 50,
   "ocr_pages": 8,
@@ -8587,8 +8583,8 @@
   "region": null,
   "level": 200,
   "semester": 2,
-  "course_code": null,
-  "course_code_inferred": false,
+  "course_code": "ANA 202b",
+  "course_code_inferred": true,
   "pages": 62,
   "text_pages": 48,
   "ocr_pages": 14,
@@ -8808,9 +8804,9 @@
   "area": "Neuroanatomy",
   "region": null,
   "level": 300,
-  "semester": null,
-  "course_code": null,
-  "course_code_inferred": false,
+  "semester": 1,
+  "course_code": "ANA 301",
+  "course_code_inferred": true,
   "pages": 46,
   "text_pages": 38,
   "ocr_pages": 8,
@@ -8997,9 +8993,9 @@
   "area": "Neuroanatomy",
   "region": null,
   "level": 300,
-  "semester": null,
-  "course_code": null,
-  "course_code_inferred": false,
+  "semester": 1,
+  "course_code": "ANA 301",
+  "course_code_inferred": true,
   "pages": 75,
   "text_pages": 59,
   "ocr_pages": 16,
@@ -9026,8 +9022,8 @@
   "region": null,
   "level": 200,
   "semester": 2,
-  "course_code": null,
-  "course_code_inferred": false,
+  "course_code": "ANA 204",
+  "course_code_inferred": true,
   "pages": 46,
   "text_pages": 12,
   "ocr_pages": 34,
@@ -9052,9 +9048,9 @@
   "area": "Histology",
   "region": null,
   "level": 200,
-  "semester": 1,
-  "course_code": null,
-  "course_code_inferred": false,
+  "semester": 2,
+  "course_code": "ANA 204",
+  "course_code_inferred": true,
   "pages": 71,
   "text_pages": 48,
   "ocr_pages": 23,
@@ -9763,9 +9759,9 @@
   "area": "Gross Anatomy",
   "region": "UPPER LIMB",
   "level": 200,
-  "semester": null,
-  "course_code": null,
-  "course_code_inferred": false,
+  "semester": 1,
+  "course_code": "ANA 201",
+  "course_code_inferred": true,
   "pages": 17,
   "text_pages": 0,
   "ocr_pages": 17,
@@ -9791,9 +9787,9 @@
   "area": "Gross Anatomy",
   "region": "LOWER LIMB",
   "level": 200,
-  "semester": null,
-  "course_code": null,
-  "course_code_inferred": false,
+  "semester": 1,
+  "course_code": "ANA 201b",
+  "course_code_inferred": true,
   "pages": 22,
   "text_pages": 20,
   "ocr_pages": 2,
@@ -9872,9 +9868,9 @@
   "area": "Gross Anatomy",
   "region": "LOWER LIMB",
   "level": 200,
-  "semester": null,
-  "course_code": null,
-  "course_code_inferred": false,
+  "semester": 1,
+  "course_code": "ANA 201b",
+  "course_code_inferred": true,
   "pages": 53,
   "text_pages": 49,
   "ocr_pages": 4,
@@ -10011,9 +10007,9 @@
   "area": "Gross Anatomy",
   "region": "UPPER LIMB",
   "level": 200,
-  "semester": null,
-  "course_code": null,
-  "course_code_inferred": false,
+  "semester": 2,
+  "course_code": "ANA 202a",
+  "course_code_inferred": true,
   "pages": 87,
   "text_pages": 82,
   "ocr_pages": 5,
@@ -10143,7 +10139,7 @@
   "low_confidence_pages": 5,
   "verified_transcription": false,
   "near_duplicate_of": "anatomy/Urinary System.md",
-  "similarity": 0.5
+  "similarity": 0.49
  },
  {
   "path": "anatomy/Urinary System.md",
@@ -10915,10 +10911,10 @@
   "course": "Biochemistry",
   "area": "Biochemistry",
   "region": "Amino Acid Chemistry",
-  "level": null,
-  "semester": null,
-  "course_code": null,
-  "course_code_inferred": false,
+  "level": 200,
+  "semester": 2,
+  "course_code": "BCH 206",
+  "course_code_inferred": true,
   "pages": 19,
   "text_pages": 19,
   "ocr_pages": 0,
@@ -11046,10 +11042,10 @@
   "course": "Biochemistry",
   "area": "Biochemistry",
   "region": "Amino Acid Chemistry",
-  "level": null,
-  "semester": null,
-  "course_code": null,
-  "course_code_inferred": false,
+  "level": 200,
+  "semester": 1,
+  "course_code": "BCH 205",
+  "course_code_inferred": true,
   "pages": 9,
   "text_pages": 9,
   "ocr_pages": 0,
@@ -11828,9 +11824,9 @@
   "area": "Community Medicine",
   "region": "300 Level",
   "level": 300,
-  "semester": null,
-  "course_code": null,
-  "course_code_inferred": false,
+  "semester": 2,
+  "course_code": "COM 310",
+  "course_code_inferred": true,
   "pages": 31,
   "text_pages": 31,
   "ocr_pages": 0,
@@ -12088,9 +12084,9 @@
   "area": "Community Medicine",
   "region": "300 Level",
   "level": 300,
-  "semester": null,
-  "course_code": null,
-  "course_code_inferred": false,
+  "semester": 2,
+  "course_code": "COM 310",
+  "course_code_inferred": true,
   "pages": 32,
   "text_pages": 32,
   "ocr_pages": 0,
@@ -12140,9 +12136,9 @@
   "area": "Community Medicine",
   "region": "300 Level",
   "level": 300,
-  "semester": null,
-  "course_code": null,
-  "course_code_inferred": false,
+  "semester": 2,
+  "course_code": "COM 302",
+  "course_code_inferred": true,
   "pages": 65,
   "text_pages": 61,
   "ocr_pages": 4,
@@ -12166,9 +12162,9 @@
   "area": "Community Medicine",
   "region": "300 Level",
   "level": 300,
-  "semester": null,
-  "course_code": null,
-  "course_code_inferred": false,
+  "semester": 2,
+  "course_code": "COM 310",
+  "course_code_inferred": true,
   "pages": 23,
   "text_pages": 23,
   "ocr_pages": 0,
@@ -12551,9 +12547,7 @@
   "split_part": null,
   "ocr_confidence": null,
   "low_confidence_pages": 0,
-  "verified_transcription": false,
-  "near_duplicate_of": "exam-questions/mb-300/1000307820.md",
-  "similarity": 0.45
+  "verified_transcription": false
  },
  {
   "path": "exam-questions/mb-300/1000307808.md",
@@ -13073,9 +13067,7 @@
   "split_part": null,
   "ocr_confidence": null,
   "low_confidence_pages": 0,
-  "verified_transcription": false,
-  "near_duplicate_of": "exam-questions/mb-300/1000307820.md",
-  "similarity": 0.45
+  "verified_transcription": false
  },
  {
   "path": "exam-questions/mb-300/IMG-20251123-WA0008.md",
@@ -13552,10 +13544,10 @@
   "course": "Physiology",
   "area": "Physiology",
   "region": "300 Level",
-  "level": 300,
-  "semester": null,
-  "course_code": null,
-  "course_code_inferred": false,
+  "level": 200,
+  "semester": 2,
+  "course_code": "PHS 202",
+  "course_code_inferred": true,
   "pages": 20,
   "text_pages": 0,
   "ocr_pages": 20,
@@ -13794,9 +13786,9 @@
   "area": "Physiology",
   "region": "300 Level",
   "level": 300,
-  "semester": null,
-  "course_code": null,
-  "course_code_inferred": false,
+  "semester": 1,
+  "course_code": "PHS 301",
+  "course_code_inferred": true,
   "pages": 47,
   "text_pages": 46,
   "ocr_pages": 1,
@@ -13847,9 +13839,9 @@
   "area": "Physiology",
   "region": "300 Level",
   "level": 300,
-  "semester": null,
-  "course_code": null,
-  "course_code_inferred": false,
+  "semester": 1,
+  "course_code": "PHS 301",
+  "course_code_inferred": true,
   "pages": 30,
   "text_pages": 30,
   "ocr_pages": 0,
@@ -13954,9 +13946,9 @@
   "area": "Physiology",
   "region": "300 Level",
   "level": 300,
-  "semester": null,
-  "course_code": null,
-  "course_code_inferred": false,
+  "semester": 1,
+  "course_code": "PHS 301",
+  "course_code_inferred": true,
   "pages": 45,
   "text_pages": 41,
   "ocr_pages": 4,
@@ -14716,10 +14708,10 @@
   "course": "Physiology",
   "area": "Physiology",
   "region": "Intro To Physiology",
-  "level": 200,
-  "semester": null,
-  "course_code": null,
-  "course_code_inferred": false,
+  "level": 300,
+  "semester": 1,
+  "course_code": "PHS 301",
+  "course_code_inferred": true,
   "pages": 24,
   "text_pages": 23,
   "ocr_pages": 1,
@@ -14875,10 +14867,10 @@
   "course": "Physiology",
   "area": "Physiology",
   "region": "Neuro Physiology",
-  "level": null,
-  "semester": null,
-  "course_code": null,
-  "course_code_inferred": false,
+  "level": 200,
+  "semester": 2,
+  "course_code": "PHS 206",
+  "course_code_inferred": true,
   "pages": 207,
   "text_pages": 207,
   "ocr_pages": 0,
@@ -14929,9 +14921,9 @@
   "area": "Physiology",
   "region": "Neuro Physiology",
   "level": 200,
-  "semester": null,
-  "course_code": null,
-  "course_code_inferred": false,
+  "semester": 2,
+  "course_code": "PHS 206",
+  "course_code_inferred": true,
   "pages": 21,
   "text_pages": 18,
   "ocr_pages": 3,
@@ -15167,9 +15159,9 @@
   "area": "Physiology",
   "region": "Renal Physiology",
   "level": 200,
-  "semester": null,
-  "course_code": null,
-  "course_code_inferred": false,
+  "semester": 2,
+  "course_code": "PHS 202",
+  "course_code_inferred": true,
   "pages": 64,
   "text_pages": 58,
   "ocr_pages": 6,
@@ -15247,9 +15239,9 @@
   "area": "Physiology",
   "region": "Respiratory Physiology",
   "level": 200,
-  "semester": null,
-  "course_code": null,
-  "course_code_inferred": false,
+  "semester": 2,
+  "course_code": "PHS 204",
+  "course_code_inferred": true,
   "pages": 10,
   "text_pages": 8,
   "ocr_pages": 2,
@@ -15301,9 +15293,9 @@
   "area": "Physiology",
   "region": "Respiratory Physiology",
   "level": 200,
-  "semester": null,
-  "course_code": null,
-  "course_code_inferred": false,
+  "semester": 2,
+  "course_code": "PHS 204",
+  "course_code_inferred": true,
   "pages": 8,
   "text_pages": 8,
   "ocr_pages": 0,

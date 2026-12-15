@@ -7790,32 +7790,173 @@ m) Mixture
 <!-- 100-level/1-first-semester/CHM 101 - General Chemistry/Past Questions/IMG 20210704 140607 6.md -->
 ## IMG 20210704 140607 6
 
-> Source: `IMG 20210704 140607 6.jpg` · 1 page · text 0 · OCR 1
+> Source: `IMG 20210704 140607 6.jpg` · 1 pages · text 1 · OCR 0 · human-verified transcription
 
 
 ## Page 1
 
-1 Ado= NSRS PAP LA
-BASIC SCIENCES UNIT
-pAMO UNIVERSITY OF MEDICAL SCIENCE (PUMS)
-©ORT HARCOURT, RIVERS STATE, NIGERIA !
-IRST SEMESTER % AMINATION, 2017/2018 ACADEMIC SESSION
-CHM 107- PRACTICAL CHEMISTRY
-attempt All Que: ions Time Allowed: 1.0 Hour
-; W ihe li | features 18 et likely to cause aceident in the laboratory”’
-ese is the appropriate plasswart for the measurement of hquid voiume é
-| ‘.‘VH\"‘\[
-( . “‘y-‘)}‘u ypropriat '\‘1‘?“1\\ |h: H»'}::\‘,‘;‘\‘:‘:l;,\r ‘\\‘Hi:ﬁ!\\r;;:«;
+# 1. CHM 107 Practical Chemistry — First Semester Examination, 2017/2018
+
+**Pamo University of Medical Science (PUMS), Basic Sciences Unit — Port Harcourt, Rivers State, Nigeria**  
+**Time allowed:** 1.0 hour. **Instruction:** Attempt all questions.
+
+## Section A (15 marks)
+
+1. Which of these is essential for safety in the laboratory?
+   - a. Mobile phone
+   - b. Camera
+   - c. Name tag
+   - d. Laboratory coat
+
+2. Which of the listed features is less likely to cause accident in the laboratory?
+   - a. Cover shoes
+   - b. Untied long hair
+   - c. Sandals
+   - d. Unbuttoned laboratory coat
+
+3. Which of these is the appropriate glassware for the measurement of liquid volume?
+   - a. Test tube
+   - b. Test tube holder
+   - c. Graduated cylinder
+   - d. Wash bottle
+
+4. Which of these is the appropriate item for handling test tubes while boiling?
+   - a. Crucible tong
+   - b. Bare hands
+   - c. Rag
+   - d. Test tube holder
+
+5. Which of these is employed to drop small volumes of liquid during quantitative work?
+   - a. Wash bottle
+   - b. Pasteur pipette
+   - c. Measuring cylinder
+   - d. Volumetric flask
+
+6. Which of these laboratory items did you use for weighing during Experiment 2?
+   - a. Analytical balance
+   - b. Centrifuge
+   - c. Single-pan balance
+   - d. Filter paper
+
+7. Desiccators are used for:
+   - a. Drying glassware and solids
+   - b. Cooling hot glassware
+   - c. Soaking dirty glassware
+   - d. Storing chemicals
+
+8. Which of these was not used during the preparation of standard solution (Experiment 2)?
+   - a. Filter paper
+   - b. Beaker
+   - c. Measuring cylinder
+   - d. Stirrer
+
+9. The molar mass of sodium hydroxide is 40 g mol⁻¹. What mass of the base will be required to prepare 0.5 M solution of the base in a 250 mL volumetric flask?
+   - a. 40
+   - b. 5
+   - c. 0.5
+   - d. 10
+
+10. Which of these is the correct meaning of molarity?
+   - a. Number of moles per litre of solvent
+   - b. Number of moles per kilogram of solution
+   - c. Number of moles per litre of solution
+   - d. Number of moles per 250 mL of solution
+
+11. Which of the following sublimed during your practical class?
+   - a. SiO₂
+   - b. NaCl
+   - c. Salt
+   - d. NH₄Cl
+
+12. Which of the following is the SI unit of mass?
+   - a. kg
+   - b. m
+   - c. mg
+   - d. g
+
+13. Filling a volumetric flask to the mark with distilled water implies:
+   - a. Marking the level of the water in the flask with a marking
+   - b. Adding the water above the mark
+   - c. Adding the water until it reaches the mark point in the flask
+   - d. Adding the water below the mark
+
+14. When you operated the spectrometer, the cuvet was used to:
+   - a. Store the test solution
+   - b. Adjust the wavelength of the instrument
+   - c. Transfer the test solution
+   - d. Hold the test solution during analysis
+
+15. The data obtained from the spectrometer during the laboratory class was:
+   - a. Concentration
+   - b. Density
+   - c. Absorbance
+   - d. Calibration plot
+
+## Section B (30 marks)
+
+**Define the following:**
+
+1. Sublimation
+2. Extraction
+3. Decantation
+4. Mixture
+5. Evaporation
+6. Standard solution
+7. Blank solution
+8. Calibration plot
+9. Stock solution
+10. Molarity
+
+## Section C
+
+1. Describe how you can weigh a solid sample in the laboratory by difference. (7 marks)
+2. How do decantation and filtration differ? (7 marks)
+3. During your laboratory class describe how you conducted the flame test for metals. (7 marks)
+4. With a 1000 μL micropipette, how can you transfer 4.5 mL solution into a 50 mL volumetric flask? (7 marks)
+5. What is the utility of the equation of the line and R² obtained from the calibration plot using the Excel worksheet? (7 marks)
+
+### Independent answer check — CHM 107
+
+**Section A likely answers:** 1 d; 2 a (assuming “Cover shoes” means *covered shoes*); 3 c; 4 d; 5 b is the intended option, but the wording is scientifically problematic; 6 c is likely, but depends on what was actually used in the class; 7 a; 8 a is likely, but depends on the class procedure; 9 b; 10 c; 11 d; 12 a; 13 c; 14 d; 15 c.
+
+- **Q5 is not strictly valid as written:** a Pasteur pipette can dispense drops, but it is not calibrated for accurate quantitative measurement. If “quantitative work” means accurate measured transfer, a calibrated pipette/burette would be expected, but neither is an option. “Pasteur pipette” is only a plausible intended answer if they mean approximate small-volume dispensing.
+- **Q6 and Q8 depend on the practical procedure** taught in Experiment 2; the photograph alone cannot prove which equipment was used. The likely answers above are not independently confirmable without the lab handout.
+- **Q2 wording:** “Cover shoes” is presumably “covered shoes.” If read literally, it is unclear.
+
+**Numerical check for Q9:**
+
+\[
+n = CV = (0.5\,\mathrm{mol/L})(0.250\,\mathrm{L})=0.125\,\mathrm{mol}
+\]
+\[
+m=nM_r=(0.125)(40)=5.0\,\mathrm{g}
+\]
+
+So **5 g (option b)** is correct.
+
+**Section C answer criteria:**
+
+1. Weighing by difference: weigh a clean, dry container with sample; transfer some sample to the receiving vessel; reweigh the container; the mass delivered is the decrease in container-plus-sample mass. Repeat transfers/reweighing as needed. Avoid returning excess sample to the stock bottle.
+2. Decantation pours off a liquid after settling, leaving sediment behind; filtration passes a mixture through a porous medium that retains solid particles.
+3. Flame test: clean a wire loop, moisten it, dip into sample, place in a non-luminous flame, observe/record flame colour, clean between samples. Expected colours depend on the metal ion (e.g. Na yellow; K lilac; Ca brick-red; Cu blue-green).
+4. Transfer 4.5 mL as four 1.000 mL aliquots plus one 0.500 mL aliquot, if the micropipette is adjustable and rated for these volumes; deliver each into the flask. Use the same calibrated pipette within its valid range, and avoid exceeding the 50 mL flask’s mark. The question should specify that the 1000 μL micropipette is adjustable and can set 500 μL.
+5. The line equation gives the calibration relationship (often absorbance vs concentration) and can be used to determine an unknown concentration from its measured response. R² describes goodness of fit/linearity; a value near 1 indicates the points fit the regression line closely, but does not by itself prove accuracy or validate the method.
+
+---
 
 ---
 
 <!-- 100-level/1-first-semester/CHM 101 - General Chemistry/Past Questions/IMG 20210704 140613 6.md -->
 ## IMG 20210704 140613 6
 
-> Source: `IMG 20210704 140613 6.jpg` · 1 page · text 0 · OCR 1
+> Source: `IMG 20210704 140613 6.jpg` · 1 pages · text 0 · OCR 1
 
 
 ## Page 1
+
+Duplicate/continuation photo — full transcription in `IMG 20210704 140706 0.md`.
+
+Original OCR text preserved below:
 
 18 ’,,w‘jfvrl‘\:‘;\l o)
 0} Pasn SBAA 134 no 9y} "I332oWol]
@@ -7841,40 +7982,69 @@ oy pasinbai aq [[1a 9584 ) [O SSBU 1BYA ‘y,lomfx Ot St 9PIXOJpAY WNIPOS JO SSE
 <!-- 100-level/1-first-semester/CHM 101 - General Chemistry/Past Questions/IMG 20210704 140621 5.md -->
 ## IMG 20210704 140621 5
 
-> Source: `IMG 20210704 140621 5.jpg` · 1 page · text 0 · OCR 1
+> Source: `IMG 20210704 140621 5.jpg` · 1 pages · text 1 · OCR 0 · human-verified transcription
 
 
 ## Page 1
 
-Define the following (continued)
+# 2. Chemistry Examination Page (continuation; paper title/page 1 not in the upload)
 
-n) Atomic orbital
+The image begins partway through a “Define the following (continued)” list:
 
-o) Electron configuratios
+- n. Atomic orbital
+- o. Electron configuration
+- p. Covalent radius
+- q. Ionization energy
+- r. Chemical bond
+- s. Electronegativity
+- t. Intermolecular force
 
-n) Covalent radius
+## Section C
 
-a) lonization energy
-Eletronegativit
+1. Briefly describe the cathode ray experiment and outline any six (6) of the findings.
+2. Calculate the frequency in s⁻¹ of an X-ray that has a wavelength of 8.21 nm. *(A handwritten note beside it appears to give the speed of light, approximately \(3.00\times10^8\,\mathrm{m/s}\).)*
+3. Outline the highlights of the Lewis theory of chemical bonding.
+4. Calculate the energy change, in joules, that occurs when an electron falls from the \(n_i=5\) to the \(n_f=3\) energy level in a hydrogen atom. \(B=2.179\times10^{-18}\,\mathrm{J}\).
+5. Ammonium sulphate, \((\mathrm{NH_4})_2\mathrm{SO_4}\), is a fertilizer commonly used by home gardeners.
+   - a. Calculate the formula mass of the fertilizer.
+   - b. On the Periodic Table, what are the period and group numbers of the atoms of different elements in the fertilizer formula?
+   - c. Write the Lewis dot structure for the ammonium ion, \([\mathrm{NH_4}]^+\), in the fertilizer formula.
+6. Sodium sulphate decahydrate, \(\mathrm{Na_2SO_4\cdot10H_2O}\), was one of the first synthetic chemicals used in medicine as a cathartic (a substance that purges the bowels).
+   - a. List all the atoms of different elements contained in the drug.
+   - b. Write the electron configuration using spdf notation for the different atoms.
+   - c. Write Lewis dot structures for the different atoms.
+7. Rubbing alcohol is about 70% 2-propanol, \(\mathrm{CH_3CHOHCH_3}\).
+   - a. What is the molecular formula of 2-propanol?
+   - b. What is the molecular mass of 2-propanol?
+   - c. What is the percent mass of oxygen in the molecule?
+   - d. Why is 2-propanol said to be polar?
 
-| Intermolecular 101¢
+### Independent answer check — chemistry continuation
 
-vection (
+2. \(f=c/\lambda=(3.00\times10^8)/(8.21\times10^{-9})\approx\mathbf{3.65\times10^{16}\,s^{-1}}\). The wavelength must be converted from nm to m.
+3. Expected Lewis-model points include valence electrons in bonding; electron transfer or sharing; formation of ionic or covalent bonds; and the tendency toward stable outer shells (octet, with common exceptions such as hydrogen’s duet).
+4. \(E_n=-B/n^2\), so \(\Delta E=E_3-E_5=-B(1/9-1/25)\approx\mathbf{-1.55\times10^{-19}\,J}\). Negative change means the atom emits that amount of energy.
+5. Formula mass \(\approx\mathbf{132.14\,g/mol}\) (or 132 u): N is period 2/group 15; H period 1/group 1; S period 3/group 16; O period 2/group 16. \(\mathrm{NH_4^+}\) has N central with four N–H single bonds, no lone pair on N, and an overall + charge: \([\mathrm{NH_4}]^+\).
+6. Elements present: Na, S, O, H. Electron configurations: Na 1s²2s²2p⁶3s¹; S 1s²2s²2p⁶3s²3p⁴; O 1s²2s²2p⁴; H 1s¹. Lewis symbols have 1, 6, 6, and 1 valence dots, respectively. The formula contains 2 Na, 1 S, 14 O, and 20 H atoms per formula unit.
+7. Formula \(\mathbf{C_3H_8O}\); molar mass about \(\mathbf{60.1\,g/mol}\); oxygen mass percentage \((16.00/60.1)\times100\approx\mathbf{26.6\%}\). It is polar because the C–O and O–H bonds are polar and their dipoles do not cancel in the molecule.
 
-R f] ke the ( thod IV eN iment & 1 outiy
-in) 1y descrit I
+**Validity note:** Q5(b) should say “elements” rather than “atoms,” since Periodic Table group and period identify elements. Q6(c) is asking for Lewis *symbols of atoms*, not Lewis structures of the whole hydrate; that wording is somewhat imprecise. Other prompts are answerable.
 
-2 ulale n irequenc imn | O At X rayv Lat i
+---
 
 ---
 
 <!-- 100-level/1-first-semester/CHM 101 - General Chemistry/Past Questions/IMG 20210704 140700 3.md -->
 ## IMG 20210704 140700 3
 
-> Source: `IMG 20210704 140700 3.jpg` · 1 page · text 0 · OCR 1
+> Source: `IMG 20210704 140700 3.jpg` · 1 pages · text 0 · OCR 1
 
 
 ## Page 1
+
+Duplicate/continuation photo — full transcription in `IMG 20210704 140621 5.md`.
+
+Original OCR text preserved below:
 
 2 Iaumedxa) uonn|os prepuels Jo uoneredard ay) FuLmp pasn K
 -
@@ -22902,7 +23072,13 @@ Circular motion, Moment of inertial, gyroscopes and precession, gravitation. New
 
 ## Page 3
 
-[image-only slide — 1 image(s), no extractable text]
+# What is Physics?
+
+*Physics* is: a body of knowledge that provide organized answer to our questions about the physical world.
+
+*Its goal*: to describe all phenomena in the physical world in terms of a few fundamental relationships (called the laws of Physics) between measurable properties of matter and energy.
+
+[Diagram: “All phenomena in the physical world” points to “Physical laws”; a downward arrow points to “Mathematical form”; a leftward arrow points to “Quantitative results”.]
 
 ## Page 4
 
@@ -22942,17 +23118,18 @@ GO to next slide.
 
 ## Page 6
 
-[image-only slide — 1 image(s), no extractable text]
+# Definition
 
-<!-- speaker notes -->
-$𝑊=𝐹𝑑cos𝜃$
-$𝑊=(60 𝑁)(100 𝑚)cos30^\circ =5196 𝐽$
-𝑊=𝐹𝑑 cos⁡𝜃
-𝑊=(60 𝑁)(100 𝑚) cos⁡〖30°〗=5196 𝐽
+## Mechanics:
+
+Branch of physical sciences concerned with the state of rest or motion of bodies subjected to forces.
 
 ## Page 7
 
-[image-only slide — 1 image(s), no extractable text]
+# Rigid Body Mechanics
+
+- Statics – Bodies at rest
+- Dynamics – Accelerated motion of bodies
 
 ## Page 8
 
@@ -23030,30 +23207,61 @@ cd
 
 ## Page 14
 
-Length
-Units
-• SI – meter, m
-meter – the distance traveled by light in vacuum during a given time
+# Length
+
+- Units
+- SI – meter, m
+- meter – the distance traveled by light in vacuum during a given time
+
+Measuring the meter
+
+$0.00\,\mathrm{s}$
+
+$0.01\,\mathrm{s}$
+
+Light source
+
+Light travels exactly $299{,}792{,}458\,\mathrm{m}$ in $1\,\mathrm{s}$.
 
 ## Page 15
 
-Mass
-Units
-• SI – kilogram, kg
-Kilogram - is the mass of a
-specific cylinder kept at the
-International Bureau of Standards in France
+# Mass
+
+- Units
+- SI – kilogram, kg
+- Kilogram - is the mass of a specific cylinder kept at the International Bureau of Standards in France
+
+[Image: a cylinder standard of mass enclosed beneath a glass cover.]
 
 ## Page 16
 
-Time
-Units
-• seconds, s
-Second – is the time of oscillation of radiation from a cesium atom
+# Time
+
+- Units
+- seconds, s
+- Second – is the time of oscillation of radiation from a cesium atom
+
+Radiation
+
+Cesium-133 atom
+
+[Diagram: a wavy radiation line emerges from a Cesium-133 atom.]
 
 ## Page 17
 
-Fundamental and Derived Units
+# Fundamental and Derived Units
+
+Type of Physical Quantities
+
+Fundamental Quantity
+
+Mass, Time = ?
+
+Derived Quantities
+
+Speed = Distance / Time
+
+[Image: a child stands with arms outstretched between the “Fundamental Quantity” and “Derived Quantities” labels.]
 
 ## Page 18
 
@@ -23066,10 +23274,13 @@ These three units are in most cases regarded as “redundant fundamental physica
 
 ## Page 19
 
-Fundamental and Derived Units Cont.
-Derived physical units are expressed in terms of the base units.
-For example, the velocity is usually given in units of m/s.
-Examples of derived units are:
+# Fundamental and Derived Units Cont.
+
+- Derived physical units are expressed in terms of the **base units**.
+- For example, the velocity is usually given in units of $\mathrm{m/s}$.
+- Examples of derived units are:
+
+Area, density, velocity, acceleration, force, frequency, energy, viscosity etc.
 
 ## Page 20
 
@@ -23122,7 +23333,17 @@ In a typical dimensional expressions, length is expressed by ‘L, mass by M’ 
 
 ## Page 23
 
-Dimensions of Units Cont.
+# Dimensions of Units Cont.
+
+| Fundamental quantities | Dimensional formula | Dimensions |
+|---|---|---|
+| Length | $[L]$ | 1 in L |
+| Mass | $[M]$ | 1 in M |
+| Time | $[T]$ | 1 in T |
+| Temperature | $[K]$ | 1 in K |
+| Current | $[A]$ | 1 in A |
+| Amount of substance | $[n]$ | 1 in n |
+| Luminous intensity | $[Cd]$ | 1 in Cd |
 
 ## Page 24
 
@@ -23199,8 +23420,11 @@ For M, x = 0
 
 ## Page 31
 
-Derivation of Equation (exercise) Cont.
-Therefore,
+# Derivation of Equation (exercise) Cont.
+
+- Therefore,
+
+$T = K M^0 L^{1/2} g^{-1/2} = K\sqrt{\frac{L}{g}}$
 
 ## Page 32
 
@@ -23249,7 +23473,17 @@ a
 
 ## Page 33
 
-Prefix and Symbol
+# Prefix and Symbol
+
+**Table 1.1 Some Units of Length, Mass, and Time**
+
+| Length | Mass | Time |
+|---|---|---|
+| 1 nanometer = 1 nm = $10^{-9}\,\mathrm{m}$<br>(a few times the size of the largest atom) | 1 microgram = 1 μg = $10^{-6}\,\mathrm{g} = 10^{-9}\,\mathrm{kg}$<br>(mass of a very small dust particle) | 1 nanosecond = 1 ns = $10^{-9}\,\mathrm{s}$<br>(time for light to travel 0.3 m) |
+| 1 micrometer = 1 μm = $10^{-6}\,\mathrm{m}$<br>(size of some bacteria and living cells) | 1 milligram = 1 mg = $10^{-3}\,\mathrm{g} = 10^{-6}\,\mathrm{kg}$<br>(mass of a grain of salt) | 1 microsecond = 1 μs = $10^{-6}\,\mathrm{s}$<br>(time for space station to move 8 mm) |
+| 1 millimeter = 1 mm = $10^{-3}\,\mathrm{m}$<br>(diameter of the point of a ballpoint pen) | 1 gram = 1 g = $10^{-3}\,\mathrm{kg}$<br>(mass of a paper clip) | 1 millisecond = 1 ms = $10^{-3}\,\mathrm{s}$<br>(time for sound to travel 0.35 m) |
+| 1 centimeter = 1 cm = $10^{-2}\,\mathrm{m}$<br>(diameter of your little finger) |  |  |
+| 1 kilometer = 1 km = $10^3\,\mathrm{m}$<br>(a 10-minute walk) |  |  |
 
 ## Page 34
 
@@ -23296,9 +23530,31 @@ However, to measure up to 1/100th and 1/1000th degree of precision the vernier a
 
 ## Page 39
 
-Diagram of Vernier Caliper and Micrometer Screw Guage
+# Diagram of Vernier Caliper and Micrometer Screw Guage
+
 Vernier Caliper
+
+locking screw
+
+vernier scale V
+
+main scale M
+
+jaws
+
 Micro meter screw guage
+
+locking nut
+
+linear scale M
+
+thimble
+
+circular scale V
+
+ratchet
+
+[Diagram: labeled drawings of a vernier caliper and a micrometer screw gauge.]
 
 ## Page 40
 
@@ -23316,23 +23572,60 @@ Basically clocks and stop watches are used for the measurement of time
 
 ## Page 42
 
-[image-only slide — 1 image(s), no extractable text]
+# Counting & Measuring: Accuracy & Precision
+
+## Precision
+
+One of the simplest methods of quantifying is to *count*.
+
+This methods is applicable wherever we have individual units, such as apples, oranges, people, or atoms.
+
+In principle, counting is an exact process of quantifying because we are using whole numbers, or integers, to express a quantity.
 
 ## Page 43
 
-[image-only slide — 1 image(s), no extractable text]
+Another method of quantifying is to *measure*.
+
+Unlike counting, the process of measurement is *not exact*.
+
+When we measure, we are no longer using integers to determine quantity. Instead, we are using the markings on a meter stick, or thermometer, or the ticks of a clock to measure quantities of length, temperature and time.
+
+All such marks and ticks have an inherent limit of precision that is determined by the design and construction of the measuring device.
 
 ## Page 44
 
-[image-only slide — 1 image(s), no extractable text]
+The limit of precision of a measuring device is $\pm\frac{1}{2}$ the smallest division of measurement the device is able to display.
+
+Thus:
+
+A meter stick with 1 mm divisions has a limiting precision of $\pm 0.5\,\mathrm{mm}$.
+
+A vernier caliper that can be read to the nearest 0.1 mm has a limiting precision of $\pm 0.05\,\mathrm{mm}$.
+
+A stopwatch with 0.5 second intervals has a precision of $\pm 0.25\,\mathrm{s}$.
+
+A digital stopwatch that displays to the nearest 0.1 s has a limiting precision of $\pm 0.05\,\mathrm{s}$.
 
 ## Page 45
 
-[image-only slide — 1 image(s), no extractable text]
+## Accuracy
+
+A different kind of measurement uncertainty involves the possibility of incorrect design or calibration of the instrument, or incorrect reading or interpretation of the instrument.
+
+Such errors are called **systematic errors**.
+
+These errors cause the measurement to be consistently higher or lower than the *true value*.
+
+Such a measurement is said to be inaccurate.
 
 ## Page 46
 
-[image-only slide — 1 image(s), no extractable text]
+## Random errors or statistical errors
+
+- If multiple measurements of the same quantity using the same instrument often differ by more than the precision of the instrument.
+- Caused by fluctuations on the physical property being measured, i.e; changes in temp, gas pressure, elec. voltage etc.
+- It cannot be eliminated
+- But can be reduced by increasing the number of measurements.
 
 ## Page 47
 
@@ -23346,7 +23639,29 @@ Significant figures (sig. figs) are those digits in a measurement that carry mea
 
 ## Page 48
 
-Significant Figures Cont.
+# Significant Figures Cont.
+
+**Example**
+
+Determine the number of sig. figs. For the following numbers
+
+|  |  |  |
+|---|---|---|
+| 21000 | 3250000 | 42210000 |
+| 0.0012 | 469 | 1786 |
+| 1.0 | 0.00843 | 508.6 |
+| 0.18 | 0.234 | 0.6780 |
+| 67 | 65.0 | 5.060 |
+
+**Solution**
+
+| Number | sig. figs. | Number | sig. figs. | Number | sig. figs. |
+|---|---|---|---|---|---|
+| 21000 | Two (rule 3) | 3250000 | Three (rule 3) | 42210000 | Four (rule 3) |
+| 0.0012 | Two (rule 4) | 469 | Three (rule 1) | 1786 | Four (rule 1) |
+| 1.0 | Two (rule 5) | 0.00843 | Three (rule 4) | 508.6 | Four (rule 2) |
+| 0.18 | Two (rule 4) | 0.234 | Three (rule 4) | 0.6780 | Four (rule 4) |
+| 67 | Two (rule 1) | 65.0 | Three (rule 5) | 5.060 | Four (rule 5) |
 
 ## Page 49
 
@@ -23424,7 +23739,16 @@ The magnitude of a vector is frequently written as $|A|$
 
 ## Page 58
 
-Unit Vectors
+# Unit Vectors
+
+Vectors can be represented in any of the coordinate systems. However we shall restrict ourselves to two dimensional systems. A unit vector has magnitude of one, and is denoted respectively by
+
+- **i** along x-axis
+- **j** along y-axis
+
+[Diagram: two-dimensional x-y axes with unit vectors **i** and **j**, and vector **r** from origin O to point P. Dashed projections mark coordinates $P_1$ and $P_2$; angle $\theta$ is shown between **r** and the x-axis.]
+
+**Figure 1.6:** Schematic representation of unit vectors
 
 ## Page 59
 
@@ -23444,10 +23768,19 @@ Two dimensional:
 
 ## Page 61
 
-61
-An arbitrary vector can be written as a sum of the basis set unit vectors.
-emweb.unl.edu
+# An arbitrary vector can be written as a sum of the basis set unit vectors.
+
+$\mathbf{A} = A_x\hat{\imath} + A_y\hat{\jmath} + A_z\hat{k}$
+
 Direction cosines
+
+$\cos\alpha = \frac{A_x}{A}$
+
+$\cos\beta = \frac{A_y}{A}$
+
+$\cos\gamma = \frac{A_z}{A}$
+
+[Diagram: three-dimensional coordinate axes with vector **A** and its components $A_x$, $A_y$, and $A_z$; the direction angles are $\alpha$, $\beta$, and $\gamma$.]
 
 ## Page 62
 
@@ -23481,21 +23814,33 @@ The sum of two vectors is also a vector
 
 ## Page 65
 
-13
-What is the magnitude of the sum of the following vectors?
-A
-9.3
-B
-12.3
-C
-5.1
-D
-10.7
-E
-3
-https://njctl.org/video/?v=N0jzk3Wi3Xc
+13 What is the magnitude of the sum of the following vectors?
+
+$\vec{A} = 2\hat{i} + 3\hat{j} - \hat{k}$
+
+$\vec{B} = -\hat{i} - 4\hat{j} + 2\hat{k}$
+
+$\vec{C} = 3\hat{i} + 4\hat{j}$
+
+- A  9.3
+- B  12.3
+- C  5.1
+- D  10.7
+- E  3
+
 Answer
+
 C
+
+$\vec{D} = \vec{A} + \vec{B} + \vec{C}$
+
+$= (2\hat{i} + 3\hat{j} - \hat{k}) + (-\hat{i} - 4\hat{j} + 2\hat{k}) + (3\hat{i} + 4\hat{j})$
+
+$= 4\hat{i} + 3\hat{j} + \hat{k}$
+
+$|\vec{D}| = \sqrt{(4)^2 + (3)^2 + (1)^2}$
+
+$|\vec{D}| = 5.1$
 
 ## Page 66
 
@@ -23538,7 +23883,27 @@ Vector Products
 
 ## Page 70
 
-Properties of scalar product
+# Properties of scalar product
+
+(i) $\mathbf{i}\cdot\mathbf{i} = \mathbf{j}\cdot\mathbf{j} = \mathbf{k}\cdot\mathbf{k} = 1$ and $\mathbf{i}\cdot\mathbf{j} = \mathbf{j}\cdot\mathbf{k} = \mathbf{k}\cdot\mathbf{i} = 0$
+
+(ii) This leads to $\mathbf{a}\cdot\mathbf{b} = (a_x\mathbf{i} + a_y\mathbf{j} + a_z\mathbf{k})\cdot(b_x\mathbf{i} + b_y\mathbf{j} + b_z\mathbf{k})$
+
+$= a_xb_x + a_yb_y + a_zb_z$ (this is a very useful relation)
+
+(iii) $\mathbf{a}\cdot\mathbf{b} = \mathbf{b}\cdot\mathbf{a}$ : commutative
+
+$\mathbf{a}\cdot(\mathbf{b} + \mathbf{c}) = \mathbf{a}\cdot\mathbf{b} + \mathbf{a}\cdot\mathbf{c}$ : distributive
+
+(iv) If $\mathbf{c} = \mathbf{a} + \mathbf{b}$
+
+Then $c^2 = \mathbf{c}\cdot\mathbf{c} = (\mathbf{a} + \mathbf{b})\cdot(\mathbf{a} + \mathbf{b})$
+
+$= a^2 + b^2 + 2\mathbf{a}\cdot\mathbf{b} = a^2 + b^2 + 2ab\cos(\theta_{ab})$
+
+(v) Parentheses are important
+
+Note $(\mathbf{u}\cdot\mathbf{v})\mathbf{w} \ne \mathbf{u}(\mathbf{v}\cdot\mathbf{w})$ because one is a vector along $\hat{\mathbf{w}}$, the other is along $\hat{\mathbf{u}}$.
 
 ## Page 71
 
@@ -23548,86 +23913,278 @@ The magnitude of the new vector is the magnitude of the vector multiplied by the
 
 ## Page 72
 
-Vector Products Cont.
+# Vector Products Cont.
+
+## Dot Product
+
+- Also called “scalar” product.
+- Type of vector multiplication.
+- Has TWO FORMULAS
+- THE RESULT OF A DOT PRODUCT IS ALWAYS A SCALAR QUANTITY
+
+If the given are the magnitude of the vectors and the angle between them, we use:
+
+$\vec{A}\cdot\vec{B} = |\vec{A}|\,|\vec{B}|\cos\theta$
+
+$|\vec{A}|$ — magnitude of $\vec{A}$
+
+$|\vec{B}|$ — magnitude of $\vec{B}$
+
+$\theta$ — angle between $\vec{A}$ and $\vec{B}$
 
 ## Page 73
 
-Scalar Product
+# Scalar Product
+
+Example: Find the dot product of two vectors with magnitudes 14.7 and 11.2 forming an angle of $77^\circ$ in between.
+
+$|\vec{A}| = 14.7$  //magnitude of the first vector
+
+$|\vec{B}| = 11.2$  //magnitude of the second vector
+
+$\theta = 77^\circ$  //angle in between the two vectors
+
+$\vec{A}\cdot\vec{B} = |\vec{A}|\,|\vec{B}|\cos\theta$  //write the formula
+
+$\vec{A}\cdot\vec{B} = |14.7|\,|11.2|\cos77^\circ$  //plug-in the values
+
+$\vec{A}\cdot\vec{B} = (164.64)\cos77^\circ$  //simplify
+
+$\vec{A}\cdot\vec{B} = (164.64)\cos77^\circ$  //simplify more
+
+$\vec{A}\cdot\vec{B} = 37.04$  //write the answer with confidence
 
 ## Page 74
 
-Example
+# Example
+
+Find the dot product of the two vectors below:
+
+$\vec{A} = 2\hat{i} - 2\hat{j} - 3\hat{k}$
+
+$\vec{B} = -11\hat{i} - 2\hat{j} + 5\hat{k}$
+
+$\vec{A}\cdot\vec{B} = A_xB_x + A_yB_y + A_zB_z$
+
+$\vec{A}\cdot\vec{B} = (2)(-11) + (-2)(-2) + (-3)(5)$
+
+$\vec{A}\cdot\vec{B} = (-22) + (4) + (-15)$
+
+$\vec{A}\cdot\vec{B} = -22 + 4 - 15$
+
+$\vec{A}\cdot\vec{B} = -33$
 
 ## Page 75
 
-and
-19
-Solve for the angle between vectors
-A
-98o
-B
-278o
-C
-57o
-D
-85o
-E
-124o
+19 Solve for the angle between vectors $\vec{A}$ and $\vec{B}$.
+
+$\vec{A} = +2\hat{i} - 4\hat{j} + 2\hat{k}$
+
+$\vec{B} = -1\hat{i} + 3\hat{j} + 5\hat{k}$
+
+- A  $98^\circ$
+- B  $278^\circ$
+- C  $57^\circ$
+- D  $85^\circ$
+- E  $124^\circ$
+
 Answer
+
+$\vec{A}\cdot\vec{B} = A_xB_x + A_yB_y + A_zB_z$
+
+$= (2)(-1) + (-4)(3) + (2)(5) = -4$
+
+$|\vec{A}| = \sqrt{(2)^2 + (-4)^2 + (2)^2} = 4.90$
+
+$|\vec{B}| = \sqrt{(-1)^2 + (3)^2 + (5)^2} = 5.92$
+
+$\vec{A}\cdot\vec{B} = |\vec{A}|\,|\vec{B}|\cos\theta$
+
+$\theta = \cos^{-1}\left(\frac{\vec{A}\cdot\vec{B}}{|\vec{A}|\,|\vec{B}|}\right) = \cos^{-1}\left(\frac{-4}{(4.90)(5.92)}\right)$
+
+$\theta = 98^\circ$
+
 A
 
 ## Page 76
 
-20
-Two vectors are given:
-A
-117o
-B
-76o
-C
-150o
-D
-29o
-E
-161o
-The angle between vectors A and B, in degrees, is:
-https://njctl.org/video/?v=BkKKnh__U9c
+20 Two vectors are given:
+
+$\vec{A} = -3\hat{i} + 6\hat{j} - 4\hat{k}$
+
+$\vec{B} = -5\hat{i} - 2\hat{j} - 2\hat{k}$
+
+The angle between vectors [illegible]
+
+- A  $117^\circ$
+- B  $76^\circ$
+- C  $150^\circ$
+- D  $29^\circ$
+- E  $161^\circ$
+
 Answer
+
+$\vec{A}\cdot\vec{B} = A_xB_x + A_yB_y + A_zB_z$
+
+$= (-3)(-5) + (6)(-2) + (-4)(-2) = 11$
+
+$|\vec{A}| = \sqrt{(-3)^2 + (6)^2 + (-4)^2} = 7.81$
+
+$|\vec{B}| = \sqrt{(-5)^2 + (-2)^2 + (-2)^2} = 5.74$
+
+$\vec{A}\cdot\vec{B} = |\vec{A}|\,|\vec{B}|\cos\theta$
+
+$\theta = \cos^{-1}\left(\frac{\vec{A}\cdot\vec{B}}{|\vec{A}|\,|\vec{B}|}\right) = \cos^{-1}\left(\frac{11}{(7.81)(5.74)}\right)$
+
+$\theta = 76^\circ$
+
 B
 
 ## Page 77
 
-Angle between two vectors
+# Angle between two vectors
+
+By definition $\cos(\theta) = \frac{\mathbf{a}\cdot\mathbf{b}}{ab}$
+
+## Example
+
+- The angle between vectors $\mathbf{a} = (3,1,5)$ and $\mathbf{b} = (2,1,3)$
+- $\cos\theta = \frac{3\times2 + 1\times1 + 5\times3}{\sqrt{(3^2+1^2+5^2)}\times\sqrt{(2^2+1^2+3^2)}} = \frac{22}{\sqrt{35}\times\sqrt{14}} = 0.994$
+- $\theta = 6.3^\circ$
 
 ## Page 78
 
-Example
+# Example
+
+If two vectors are perpendicular, their relative angle equals 90deg., and $\vec{a}\cdot\vec{b} = 0$. The scalar product therefore provides an easy test to determine whether two vectors are perpendicular.
+
+Suppose $\vec{a}$ and $\vec{b}$ are defined as follows:
+
+$\vec{a} = 7\hat{x} + 3\hat{y} - 12\hat{z}$
+
+$\vec{b} = 6\hat{x} - 2\hat{y} + 3\hat{z}$
+
+These two vectors are perpendicular since:
+
+$\vec{a}\cdot\vec{b} = 42 - 6 - 36 = 0$
 
 ## Page 79
 
-Vector Products Cont.
+# Vector Products Cont.
+
+## Cross Product
+
+- Also called “vector” product.
+- Type of vector multiplication.
+- Has TWO FORMULAS
+
+If the given are the magnitude of the vectors and the angle between them, we use:
+
+$\vec{A}\times\vec{B} = |\vec{A}|\,|\vec{B}|\sin\theta_{AB}$
+
+$|\vec{A}|$ — magnitude of $\vec{A}$
+
+$|\vec{B}|$ — magnitude of $\vec{B}$
+
+$\theta$ — angle between $\vec{A}$ and $\vec{B}$
+
+Right Hand Rule
+
+[Diagram: vectors $\mathbf{a}$ and $\mathbf{b}$ form an angle $\theta$; the cross product points along the normal direction. The reversed product is labeled $\mathbf{b}\times\mathbf{a} = -\mathbf{a}\times\mathbf{b}$. A hand illustrates the right-hand rule.]
 
 ## Page 80
 
-Vector product in components
+# Vector product in components
+
+A very useful property:
+
+$\mathbf{a}\times\mathbf{b} = (a_x, a_y, a_z)\times(b_x, b_y, b_z)$
+
+$= (a_x\mathbf{i} + a_y\mathbf{j} + a_z\mathbf{k})\times(b_x\mathbf{i} + b_y\mathbf{j} + b_z\mathbf{k})$
+
+Since $\mathbf{i}\times\mathbf{i} = \mathbf{j}\times\mathbf{j} = \mathbf{k}\times\mathbf{k} = 0$ and $\mathbf{i}\times\mathbf{j} = \mathbf{k}$ etc.
+
+$\mathbf{a}\times\mathbf{b} = (a_yb_z - a_zb_y)\mathbf{i} - (a_xb_z - a_zb_x)\mathbf{j} + (a_xb_y - a_yb_x)\mathbf{k}$
+
+This is much easier when we write in determinant form:
+
+$\mathbf{a}\times\mathbf{b} = \begin{vmatrix} \mathbf{i} & \mathbf{j} & \mathbf{k} \\ a_x & a_y & a_z \\ b_x & b_y & b_z \end{vmatrix}$.  (1)
 
 ## Page 81
 
-Vector Products Cont.
+# Vector Products Cont.
+
+Find the cross product of the two vectors below:
+
+$\vec{A} = A_x\hat{i} + A_y\hat{j} + A_z\hat{k}$
+
+$\vec{B} = B_x\hat{i} + B_y\hat{j} + B_z\hat{k}$
+
+$\vec{A}\times\vec{B} = [(A_yB_z - A_zB_y)\hat{i} + (A_zB_x - A_xB_z)\hat{j} + (A_xB_y - A_yB_x)\hat{k}]$
+
+Example: Find the cross product of the two vectors below:
+
+$\vec{A} = 2\hat{i} - 2\hat{j} - 3\hat{k}$
+
+$\vec{B} = -\hat{i} - 2\hat{j} + 5\hat{k}$
 
 ## Page 82
 
-Vector Products Cont.
+# Vector Products Cont.
+
+$\vec{A} = -2\hat{i} - 5\hat{j} + 2\hat{k}$
+
+$\vec{B} = -5\hat{i} - 2\hat{j} - 3\hat{k}$
+
+Solve for the magnitude of $\vec{A}\times\vec{B}$
+
+- A  33
+- B  29
+- C  25
+- D  21
+- E  17
 
 ## Page 83
 
+# Vector Products Cont.
+
 Two vectors are given:
+
+$\vec{A} = -2\hat{i} - 5\hat{j} + 2\hat{k}$
+
+$\vec{B} = -5\hat{i} - 2\hat{j} - 3\hat{k}$
+
+Solve for the magnitude of $\vec{A}\times\vec{B}$
+
 Worked Out Solution
-Solve for the magnitude of
+
+$\vec{A}\times\vec{B} = \begin{vmatrix} \hat{i} & \hat{j} & \hat{k} \\ A_x & A_y & A_z \\ B_x & B_y & B_z \end{vmatrix} = \hat{i}\begin{vmatrix} A_y & A_z \\ B_y & B_z \end{vmatrix} - \hat{j}\begin{vmatrix} A_x & A_z \\ B_x & B_z \end{vmatrix} + \hat{k}\begin{vmatrix} A_x & A_y \\ B_x & B_y \end{vmatrix}$
+
+$\vec{A}\times\vec{B} = \begin{vmatrix} \hat{i} & \hat{j} & \hat{k} \\ -2 & -5 & 2 \\ -5 & -2 & -3 \end{vmatrix} = \hat{i}\begin{vmatrix} -5 & 2 \\ -2 & -3 \end{vmatrix} - \hat{j}\begin{vmatrix} -2 & 2 \\ -5 & -3 \end{vmatrix} + \hat{k}\begin{vmatrix} -2 & -5 \\ -5 & -2 \end{vmatrix}$
+
+$\vec{A}\times\vec{B} = \hat{i}((-5\times(-3))-(-2\times2)) - \hat{j}((-2\times(-3))-(-5\times2)) + \hat{k}((-2\times(-2))-(-5\times(-5)))$
+
+$\vec{A}\times\vec{B} = 19\hat{i} - 16\hat{j} - 21\hat{k}$
+
+$|\vec{A}\times\vec{B}| = \sqrt{(19)^2 + (-16)^2 + (-21)^2} = 33$
 
 ## Page 84
 
-Vector Products Cont.
+# Vector Products Cont.
+
+Find the area of a parallelogram defined by coordinates (0,0,0), (1,3,4) and (2,1,3).
+
+- Make vectors $\mathbf{a} = (\mathbf{i} + 3\mathbf{j} + 4\mathbf{k})$ and $\mathbf{b} = (2\mathbf{i} + \mathbf{j} + 3\mathbf{k})$
+
+$\mathbf{a}\times\mathbf{b} = \begin{vmatrix} \mathbf{i} & \mathbf{j} & \mathbf{k} \\ 1 & 3 & 4 \\ 2 & 1 & 3 \end{vmatrix}$  (2)
+
+$\mathbf{a}\times\mathbf{b} = (3\times3 - 4\times1)\mathbf{i} - (1\times3 - 4\times2)\mathbf{j} + (1\times1 - 3\times2)\mathbf{k}$
+
+$= 5\mathbf{i} + 5\mathbf{j} - 5\mathbf{k}$
+
+- Thus the area is $\sqrt{(5^2 + 5^2 + 5^2)} = 8.7$
+
+This method certainly beats $1/2 \times$ base $\times$ height!
 
 ## Page 85
 
@@ -23665,9 +24222,13 @@ The position of an object along a straight line can be uniquely identified by it
 
 ## Page 89
 
-MOTION IN A STRAIGHT LINE CONT.
-Figure . One-dimensional position.
-Note: the position is fully specified by 1 coordinate (that is why this a 1 dimensional problem).
+# MOTION IN A STRAIGHT LINE CONT.
+
+[Diagram: one-dimensional position line showing $x < 0$ to the left of $x = 0$, and $x > 0$ to the right; a shaded object is on the positive side.]
+
+- Figure . One-dimensional position.
+
+- **Note:** the position is fully specified by 1 coordinate (that is why this a 1 dimensional problem).
 
 ## Page 90
 
@@ -23709,7 +24270,11 @@ $𝛥𝑥={𝑥}_{𝑓}-{𝑥}_{0}$
 
 ## Page 94
 
-DISPLACEMENT AND DISTANCE CONT.
+# DISPLACEMENT AND DISTANCE CONT.
+
+[Diagram: a woman is shown at initial and final positions; the x-axis indicates $x_0 = 1.5\,\mathrm{m}$ and $x_f = 3.5\,\mathrm{m}$, with a rightward displacement arrow.]
+
+$\Delta x = x_f - x_0 = +2.0\,\mathrm{m}$
 
 ## Page 95
 
@@ -23720,11 +24285,15 @@ Has magnitude only
 
 ## Page 96
 
-Example
-A woman walks 3 km due North (000) and then 4 km due East (090).
-Find her a) distance travelled
-b) displacement i.e. how far she is from where she started ?
-SOLUTION:
+# Example
+
+- A woman walks 3 km due North (000) and then 4 km due East (090).
+- Find her a) distance travelled
+- b) displacement i.e. how far she is from where she started ?
+
+- SOLUTION:
+
+[Diagram: path from A (Start) goes 3 km north to B, then 4 km east to C (Finish); a diagonal arrow from A to C is labeled “Displacement”.]
 
 ## Page 97
 
@@ -23738,13 +24307,33 @@ Displacement = 5 km (053)
 
 ## Page 98
 
-EXAMPLE
-If you drive 20 km east, then turn around and drive 15 km west, what is your (a) displacement (b) distance.
-Solution
+# EXAMPLE
+
+- If you drive 20 km east, then turn around and drive 15 km west, what is your (a) displacement (b) distance.
+
+- Solution
+  - $+20\,\mathrm{km} + -15\,\mathrm{km}$
+  - $5\,\mathrm{km}$
+  - 5 km east of your starting point
+
+What is your distance?
+
+- $20\,\mathrm{km} + 15\,\mathrm{km}$
+- $35\,\mathrm{km}$
 
 ## Page 99
 
-Speed and Velocity
+# Speed and Velocity
+
+These two quantities are fundamentally different.
+
+Average speed = $\frac{\text{distance}}{\text{time}}$
+
+Average velocity = $\frac{\text{displacement}}{\text{time}}$
+
+Velocity has an associated direction, being the same as that of the displacement.
+
+The unit for both these quantities is metres per second, $\mathrm{m\ s^{-1}}$.
 
 ## Page 100
 
@@ -23755,18 +24344,50 @@ It is clear from the definition of the average velocity that depends only on the
 
 ## Page 101
 
-EXAMPLE
-A bird flies 306 m east, then turns around and flies 406.5 m back west. This flight takes 15 s. What is the bird’s average velocity and speed
-SOLUTION
+# EXAMPLE
+
+- A bird flies 306 m east, then turns around and flies 406.5 m back west. This flight takes 15 s. What is the bird’s average velocity and speed
+- SOLUTION
+
+$\bar{v} = \frac{\Delta x}{\Delta t} = \frac{306\,\mathrm{m} - 406.5\,\mathrm{m}}{15\,\mathrm{s}} = -6.7\,\mathrm{m/s}$
+
+- 6.7 m/s west
+
+Average speed?
+
+- $v = \frac{\text{distance}}{\text{time}}$
+- $v = \frac{(306\,\mathrm{m} + 406.5\,\mathrm{m})}{15\,\mathrm{s}} = 47.5\,\frac{\mathrm{m}}{\mathrm{s}}$
+
+Which of these would we use to say how fast the bird is?
+
+- Speed
 
 ## Page 102
 
-VELOCITY AND GRAPHS
-A
+# VELOCITY AND GRAPHS
+
+- The slope of a position vs time graph is the velocity
+- Velocity is rate of change of position
+
+$\bar{v} = \frac{x - x_0}{t - t_0}$
+
+- If the graph is not a straight line, then use the slope of a tangent line drawn to that point.
+
+[Graph: displacement $x$ (m) versus time $t$ (s), with displacement tick labels 0, 500, 1000, 1500, 2000, 2500, 3000 and time tick labels 0, 5, 10, 15, 20, 25, 30. A rising curved position-time line passes through points P and Q, with tangents illustrating “Slope = v” and dashed intervals $\Delta t_P$, $\Delta x_P$, $\Delta t_Q$, and $\Delta x_Q$.]
 
 ## Page 103
 
-VELOCITY AND GRAPHS CONT.
+# VELOCITY AND GRAPHS CONT.
+
+The graph at right shows the height of a ball thrown straight up vs time. Find the velocity of the ball at 2 seconds.
+
+$v = \frac{x - x_0}{t - t_0}$
+
+$v = \frac{4.2\,\mathrm{cm} - 1.7\,\mathrm{cm}}{3\,\mathrm{s} - 1\,\mathrm{s}}$
+
+$v = \frac{2.5\,\mathrm{cm}}{2\,\mathrm{s}} = 1.3\,\frac{\mathrm{cm}}{\mathrm{s}}$
+
+[Graph: position (cm) versus time (s), with time tick labels 0 through 9 and position tick labels from 0 to 4.5 (including labels 1.7, 4.0, and 4.2); the ball’s height rises and then falls along a curved path, and a tangent is drawn near $t=2$ s.]
 
 ## Page 104
 
@@ -23777,32 +24398,78 @@ Note the similarity between average velocity and average acceleration
 
 ## Page 105
 
-ACCELERATION CONT.
-The instantaneous acceleration a is defined as
-The unit of acceleration is
+# ACCELERATION CONT.
+
+- The **instantaneous acceleration** $a$ is defined as
+
+$a = \lim_{\Delta t \to 0} \frac{v(t + \Delta t) - v(t)}{\Delta t} = \frac{dv}{dt}$
+
+- The unit of acceleration is
+
+- $[a] = \frac{[\Delta v]}{[\Delta t]} = \frac{\mathrm{m/s}}{\mathrm{s}} = \mathrm{m/s^2}$
 
 ## Page 106
 
-ACCELERATION CONT.
-Most times acceleration is usually expressed as
+# ACCELERATION CONT.
+
+- Most times acceleration is usually expressed as
+
+$a = \frac{v-u}{t}$
+
+where
+
+$v$ = final velocity
+
+$u$ = initial velocity
+
+$t$ = time taken
 
 ## Page 107
 
-Displacement Time Graphs
+# Displacement Time Graphs
+
+(i) Uniform velocity
+
+(ii) Uniform acceleration
+
+[Diagrams: two displacement-versus-time graphs. The uniform-velocity graph is a straight rising line from the origin; the uniform-acceleration graph curves upward from the origin. Both vertical axes are labeled “Displacement” and horizontal axes “Time”.]
 
 ## Page 108
 
-Velocity Time Graph
+# Velocity Time Graph
+
+(i) Uniform velocity
+
+(ii) Uniform acceleration
+
+[Diagrams: two velocity-versus-time graphs. The uniform-velocity graph is a horizontal line; the uniform-acceleration graph is a straight rising line from the origin. Both vertical axes are labeled “Velocity” and horizontal axes “Time”.]
 
 ## Page 109
 
-Acceleration-time and Velocity-time Graphs Cont.
+# Acceleration-time and Velocity-time Graphs Cont.
+
+[Three acceleration-time graphs with vertical axes labeled $a/\mathrm{m\ s^{-2}}$ and horizontal axes labeled $t/\mathrm{s}$:]
+
+- $a = 0$
+- acceleration is positive
+- acceleration is negative
 
 ## Page 110
 
-EXAMPLE
-A object dropped near the earth will accelerates downward at 9.8 m/s2, (use -9.8m/s2). If the initial velocity is 1 m/s downward, what will be it’s velocity at the end of 3 seconds.
-SOLUTION
+# EXAMPLE
+
+- A object dropped near the earth will accelerates downward at $9.8\,\mathrm{m/s^2}$, (use $-9.8\,\mathrm{m/s^2}$). If the initial velocity is 1 m/s downward, what will be it’s velocity at the end of 3 seconds.
+- SOLUTION
+
+$a = \frac{v_f - v_0}{t_f - t_0}$
+
+$-9.8\,\frac{\mathrm{m}}{\mathrm{s^2}} = \frac{v_f - (-1\,\frac{\mathrm{m}}{\mathrm{s}})}{3\,\mathrm{s}}$
+
+$-29.4\,\frac{\mathrm{m}}{\mathrm{s}} = v_f + 1\,\frac{\mathrm{m}}{\mathrm{s}}$
+
+$-30.4\,\frac{\mathrm{m}}{\mathrm{s}} = v_f$
+
+$30.4\,\mathrm{m/s}$ downward
 
 ## Page 111
 
@@ -23814,42 +24481,111 @@ As the body’s velocity increases steanily, the average acceleration is
 
 ## Page 112
 
-EQUATIONS OF MOTION CONT.
-(ii) Displacement, s = averages velocity x time
-But v = u + at
+# EQUATIONS OF MOTION CONT.
+
+(ii) Displacement, $s$ = averages velocity x time
+
+$s = \frac{v+u}{2}t$
+
+But
+
+$v = u + at$
+
 Therefore,
+
+$s = \frac{(u + at + u)t}{2} = ut + \frac{1}{2}at^2$
 
 ## Page 113
 
-EQUATIONS OF MOTION CONT.
-(iii) Final velocity, v
-Since,
-And
-Therefore
+# EQUATIONS OF MOTION CONT.
+
+- (iii) Final velocity, $v$
+- Since,
+
+$s = \frac{(v+u)t}{2}$
+
+- And
+
+$t = \frac{v-u}{a}$
+
+- Therefore
+
+$s = \frac{(v+u)}{2}\left(\frac{v-u}{a}\right)$
+
+$v^2 = u^2 + 2as$
 
 ## Page 114
 
-EQUATIONS OF MOTION CONT.
-In summary, the equations of motion are;
+# EQUATIONS OF MOTION CONT.
+
+- In summary, the equations of motion are;
+
+$v = u + at$
+
+$s = ut + \frac{1}{2}at^2$
+
+$v^2 = u^2 + 2as$
+
+where:
+
+$u$ - initial velocity of object at time $t = 0$
+
+$v$ - final velocity of object at time $t$
+
+$a$ - acceleration of object
+
+$t$ - time to accelerate from $u$ to $v$
+
+$s$ - displacement in time $t$.
 
 ## Page 115
 
-EQUATIONS OF MOTION CONT.
-The equations of motion can be applied provided;
-The motion is in a straight line
-The acceleration is uniform
+# EQUATIONS OF MOTION CONT.
+
+- The equations of motion can be applied provided;
+- The motion is in a straight line
+- The acceleration is uniform
+
+When using the equations of motion, note:
+
+- the quantities $u$, $v$, $s$ and $a$ are all vector quantities
+- a positive direction must be chosen and quantities in the reverse direction must be given a negative sign
+- a deceleration will be negative, for movement in the positive direction.
 
 ## Page 116
 
-EXAMPLE
-A plane starting from rest accelerates t0 40 m/s in 10 s. How far did the plane travel during this time
-SOLUTION
+# EXAMPLE
+
+- A plane starting from rest accelerates to 40 m/s in 10 s. How far did the plane travel during this time
+- SOLUTION
+
+$v = 40\,\mathrm{m/s},\ t = 10\,\mathrm{s},\ v_0 = 0,\ x_0 = 0,\ x = ?$
+
+$x = x_0 + \frac{1}{2}(v_0 + v)t$
+
+$x = 0 + \frac{1}{2}\left(0 + 40\,\frac{\mathrm{m}}{\mathrm{s}}\right)(10\,\mathrm{s})$
+
+$x = 200\,\mathrm{m}$
 
 ## Page 117
 
-EXAMPLE
-To avoid an accident, a car decelerates at 0.50 m/s2 for 3.0 s and covers 15 m of road. What was the car’s initial velocity
-SOLUTION
+# EXAMPLE
+
+To avoid an accident, a car decelerates at $0.50\,\mathrm{m/s^2}$ for 3.0 s and covers 15 m of road. What was the car’s initial velocity
+
+- SOLUTION
+
+$a = -0.5\,\mathrm{m/s^2},\ t = 3\,\mathrm{s},\ x = 15\,\mathrm{m},\ x_0 = 0,\ v_0 = ?$
+
+$x = x_0 + v_0t + \frac{1}{2}at^2$
+
+$15\,\mathrm{m} = 0 + v_0(3\,\mathrm{s}) + \frac{1}{2}\left(-0.5\,\frac{\mathrm{m}}{\mathrm{s^2}}\right)(3\,\mathrm{s})^2$
+
+$15\,\mathrm{m} = v_0(3\,\mathrm{s}) - 2.25\,\mathrm{m}$
+
+$17.25\,\mathrm{m} = v_0(3\,\mathrm{s})$
+
+$v_0 = 5.75\,\mathrm{m/s}$
 
 ## Page 118
 
@@ -23868,47 +24604,228 @@ Solving: a = 1ms-2; u = 2ms-1
 
 ## Page 119
 
-Free Fall Motion
+# Free Fall Motion
+
+- **Definition:** A motion of an object under the influence of gravity only, regardless of its initial motion.
+- Freely falling objects have an acceleration due to gravity which is acting in the downward direction, $g = 9.81\,\mathrm{m\ s^{-2}}$.
+
+[Diagram: a downward arrow labeled $g = 9.81\,\mathrm{m\ s^{-2}}$.]
 
 ## Page 120
 
-Equations of free fall motion – sign convention
+# Equations of free fall motion – sign convention
+
+|  | Upward Motion | Downward motion |
+|---|---|---|
+| Displacement, $s$ | +ve | -ve |
+| Velocity, $v$ | +ve | -ve |
+| Acceleration due to gravity, $g$ | -ve | -ve |
 
 ## Page 121
 
-Free Fall Motion
+# Free Fall Motion
+
+To describe and use the Equations of free fall motion:
+
+$s = v_0t - \frac{1}{2}gt^2$
+
+$v = v_0 - gt$
+
+$v^2 = v_0^2 - 2gs$
 
 ## Page 122
 
-Free – fall : downward motion
+# Free – fall : downward motion
+
+Object releases from rest at height, $h$. Its displacement, when it reaches the ground, $s = -h$
+
+[Diagram: an object starts at height $h$ at $t=0$ above the ground; a vertical arrow indicates the height/displacement down to the ground.]
 
 ## Page 123
 
-Example 1 : Downward motion
+# Example 1 : Downward motion
+
+An object is released from rest at height, 20 m from a building. Calculate the (i) time (ii) velocity when it reaches the ground.
+
+**Solution:**
+
+$v_0 = 0$ ; $s = -20\,\mathrm{m}$ ; $g = -9.81\,\mathrm{m\ s^{-2}}$
+
+Using $s = v_0t - \frac{1}{2}gt^2$
+
+$-20 = 0 - \frac{1}{2}(9.81)t^2$
+
+$t = 4.08\,\mathrm{s}$
+
+$v = v_0 - gt = 0 - (9.81)(4.08)$
+
+$= -40.02\,\mathrm{m\ s^{-1}}$ [ -ve: downward]
 
 ## Page 124
 
-Example 2 : Downward motion
+# Example 2 : Downward motion
+
+An object is released from rest at height, $h$, from a building. It takes 10 s to reach the ground.
+
+Calculate (i) the height of the building
+
+(ii) the velocity when the object hits the ground.
+
+**Solution:**
+
+$v_0 = 0,\ t = 10\,\mathrm{s},\ g = -9.81\,\mathrm{m\ s^{-2}}$
+
+Using $s = v_0t - \frac{1}{2}gt^2$
+
+$s = 0 - \frac{1}{2}(9.81)(10)^2$
+
+$= -491\,\mathrm{m}$ (the height is 491 m)
+
+$v = v_0 - gt = 0 - (9.81)(10)$
+
+$= -98.1\,\mathrm{m\ s^{-1}}$ (-ve: downward)
 
 ## Page 125
 
-Example 3 : Upward motion
+# Example 3 : Upward motion
+
+A ball is thrown vertically upward with $v_0 = 20\,\mathrm{m\ s^{-1}}$.
+
+Calculate (i) the maximum height
+
+(ii) the flight time.
+
+**Solution:**
+
+At maximum height, velocity, $v = 0$.
+
+$v_0 = 20\,\mathrm{m\ s^{-1}},\ g = 9.81\,\mathrm{m\ s^{-2}}$
+
+$v^2 = v_0^2 - 2gs$
+
+$0 = 20^2 - 2(9.81)H$
+
+$H = 20.4\,\mathrm{m}$
+
+Using $v = v_0 - gt$
+
+$0 = 20 - 9.81t$
+
+Flight time, $t = 2.04\,\mathrm{s}$
+
+[Diagram: a ball is launched upward from the ground with initial velocity $+v_0$; at maximum height, $v = 0$.]
 
 ## Page 126
 
-Example 4 :Upward and downward motion
+# Example 4 :Upward and downward motion
+
+An object is thrown vertically upward with velocity 10 m s$^{-1}$.
+
+Calculate (i) its final velocity when it reaches the ground
+
+(ii) the flight time
+
+**Solution:**
+
+Displacement, $s = 0$
+
+$v_0$ = initial velocity = $+10\,\mathrm{m\ s^{-1}}$
+
+Using $v^2 = v_0^2 - 2gs$
+
+$= (+10)^2 - 2(9.81)(0)$
+
+$v = -10\,\mathrm{m\ s^{-1}}$
+
+Using $s = v_0t - \frac{1}{2}gt^2$
+
+$0 = 10t - \frac{1}{2}(9.81)t^2$
+
+$t = 2.04\,\mathrm{s}$
+
+[Diagram: an object is launched upward from the ground with velocity $v_0$ and returns with downward velocity $v$.]
 
 ## Page 127
 
-Example 5 : Upward and downward motion
+# Example 5 : Upward and downward motion
+
+An object is launched from a table of height, 5 m with velocity 10 m s$^{-1}$, calculate;
+
+(a) The maximum height.
+
+(b) The time of flight
+
+(c) Its velocity and height when $t = 2\,\mathrm{s}$
+
+(d) Its velocity when it hits the ground.
+
+**Solution:**
+
+(a) Given: $v_0 = 10\,\mathrm{m\ s^{-1}}$; at maximum height, $v = 0$
+
+Using $v^2 = v_0^2 - 2gs$
+
+$0 = 10^2 - 2(9.81)H$
+
+$H = 5.10\,\mathrm{m}$
+
+Maximum height, $H = 5.10 + 5.0 = 10.10\,\mathrm{m}$
+
+[Diagram: an object starts at $t=0$ on a table; arrows indicate upward and downward motion, and the table height is marked $H$.]
 
 ## Page 128
 
-Upward and downward motion Cont.
+# Upward and downward motion Cont.
+
+(b) Displacement, $s = -5\,\mathrm{m}$, $v_0 = 10\,\mathrm{m\ s^{-1}}$, time of flight = $T$
+
+Using $s = v_0t - \frac{1}{2}gt^2$
+
+$-5 = 10T - \frac{1}{2}(9.81)T^2$
+
+$9.81T^2 - 20T - 10 = 0$
+
+$T = \frac{-(-20) \pm \sqrt{(-20)^2 - 4(9.81)(-10)}}{2(9.81)} = 2.45\,\mathrm{s}$ (accept positive value only)
+
+(c) Given $t = 2\,\mathrm{s}$, time of flight, $T = 2.45\,\mathrm{s}$
+
+Using $v = v_0 - gt$
+
+$v = (+10) - (9.81)(2) = -9.62\,\mathrm{m\ s^{-1}}$ (downward)
+
+Using $s = v_0t - \frac{1}{2}gt^2$
+
+$= (10)(2) - \frac{1}{2}(9.81)(2)^2$
+
+$= +0.38\,\mathrm{m}$
+
+It is moving downward and stops at point, P = 0.38 m above the table.
+
+Height = 5 + 0.38 = 5.38 m
+
+[Diagram labels: $t=0$, P, $+0.38\,\mathrm{m}$, H, “Initial position”, and “Final position”.]
 
 ## Page 129
 
-Upward and downward motion Cont.
+# Upward and downward motion Cont.
+
+(d) Time of flight, $T = 2.45\,\mathrm{s}$, $v_0 = +10\,\mathrm{m\ s^{-1}}$,
+
+Displacement, $s = -5\,\mathrm{m}$
+
+Using $v = v_0 - gt$;
+
+$v = 10 - (9.81)(2.45)$
+
+$v = -14.03\,\mathrm{m\ s^{-1}}$ (moving downward)
+
+Or Using $v^2 = v_0^2 - 2gs$;
+
+$v^2 = 10^2 - 2(9.81)(-5)$
+
+$v = \pm 14.07$
+
+$= -14.07\,\mathrm{m\ s^{-1}}$ (moving downward)
 
 ## Page 130
 
@@ -23952,8 +24869,15 @@ The vertical position of the base ball as a function of time is shown in the fig
 
 ## Page 134
 
-SOLUTION
-a) The starting points are the equations of motion:
+# SOLUTION
+
+[Graph: vertical axis $y$ (m), with tick labels 40, 20, 0, -20, -40, -60, -80, -100; horizontal axis $t$ (s), with tick labels 0, 2, 4, 6. A curve rises from $y=0$, reaches a maximum, then falls to about $y=-90$.]
+
+- a) The starting points are the equations of motion:
+
+$v(t) = v_0 - gt$
+
+$y(t) = y_0 + v_0t - \frac{1}{2}gt^2$
 
 ## Page 135
 
@@ -23977,9 +24901,17 @@ The ball reaches its highest point after 2.6 s
 
 ## Page 137
 
-SOLUTION CONT.
-b) The position of the ball at t1 = 2.6 s can be easily calculated
-c) The quation for y(t) can be easily rewritten as:
+# SOLUTION CONT.
+
+- b) The position of the ball at $t_1 = 2.6\,\mathrm{s}$ can be easily calculated
+
+$y(t=t_1) = v_0\frac{v_0}{g} - \frac{1}{2}g\left(\frac{v_0}{g}\right)^2$
+
+$= \frac{1}{2}\frac{v_0^2}{g} = 32\,\mathrm{m}$
+
+- c) The equation for $y(t)$ can be easily rewritten as:
+
+$\frac{1}{2}gt^2 - v_0t + y = y_0 = 0$
 
 ## Page 138
 
@@ -24075,35 +25007,110 @@ x = vx t
 
 ## Page 147
 
-RELATIVE MOTION
+# RELATIVE MOTION
+
+- **REFERENCE POINT** – the basis if the particle moves or not.
+- **RELATIVE MOTION** – the measurement of an object's motion with respect to any other object
+
+[Diagram: a car and a motorcycle are shown before overtaking and after overtaking.]
+
+before overtaking
+
+after overtaking
 
 ## Page 148
 
-RELATIVE MOTION CONT.
+# RELATIVE MOTION CONT.
+
+- Case 1: Car is your reference point
+
+[Diagram labels: car and motorcycle shown before and after overtaking; a leftward arrow indicates relative motion.]
+
+after overtaking
+
+before overtaking
+
+As the car (reference point) overtakes the motorcycle, the motorcycle seems to be moving leftward from the car (reference point).
+
+(-) direction
 
 ## Page 149
 
-RELATIVE MOTION CONT.
+# RELATIVE MOTION CONT.
+
+- Case 2: Motorcycle is your reference point
+
+[Diagram labels: car and motorcycle shown before and after overtaking; a rightward arrow indicates relative motion.]
+
+before overtaking
+
+after overtaking
+
+If you consider the motorcycle as the new reference point, the car seems to move rightward from it.
+
+(+) direction
 
 ## Page 150
 
-RELATIVE MOTION CONT.
+# RELATIVE MOTION CONT.
+
+The velocity of the object A relative to the object B can be given as,
+
+$V_{ab} = V_a - V_b$
+
+The velocity of the object B relative to the object A can be given as,
+
+$V_{ba} = V_b - V_a$
 
 ## Page 151
 
-RELATIVE MOTION CONT.
+# RELATIVE MOTION CONT.
+
+Randy was standing in the side of the railway and a train wagon passes by him at a velocity of -10 m/s.
+
+Troy is on the train and is walking towards the right at a velocity of 1m/s.
+
+Hint; treat each object as if it is moving in a 1-dimensional plane (x-axis).
+
+[Diagram labels: Troy (1 m/s) moves right; train (-10 m/s) moves left; Randy stands beside the train.]
 
 ## Page 152
 
-RELATIVE MOTION CONT.
+# RELATIVE MOTION CONT.
+
+(a) What is the velocity of the train relative to Randy’s position?
+
+- Objects compared: train and Randy
+- Reference Point: Randy
+
+$v_{train,Randy} = -10\,\mathrm{m/s}$
+
+[Diagram labels: train (-10 m/s) and Randy.]
 
 ## Page 153
 
-. RELATIVE MOTION CONT
+# RELATIVE MOTION CONT.
+
+(b) What is the velocity of Troy relative to Randy?
+
+- Objects compared: Troy (on the train) and Randy
+- Reference Point: Randy
+
+$v_{Troy,Randy} = -9\,\mathrm{m/s}$
+
+[Diagram labels: Troy (1 m/s), train (-10 m/s), and Randy.]
 
 ## Page 154
 
-RELATIVE MOTION CONT.
+# RELATIVE MOTION CONT.
+
+(c) Is Troy moving to the left or right of Randy?
+
+$v_{Troy,Randy} = -9\,\mathrm{m/s}$
+
+Troy is moving leftward of Randy.
+
+[Diagram labels: Troy (1 m/s), train (-10 m/s), and Randy.]
 
 ## Page 155
 
@@ -24128,7 +25135,11 @@ That is mass is a measure of inertia.
 
 ## Page 157
 
-[image-only slide — 1 image(s), no extractable text]
+# Newton’s Three Laws of Motion
+
+**First Law:** A particle originally at rest, or moving in a straight line with constant velocity, will remain in this state provided the particle is *not* subjected to unbalanced forces.
+
+[Diagram labels: forces $F_1$, $F_2$, and $F_3$ act on a particle; velocity $v$ points right. The particle is labeled “Equilibrium”.]
 
 ## Page 158
 
@@ -24147,25 +25158,43 @@ The acceleration of an object is directly proportional to the net force acting o
 
 ## Page 160
 
-[image-only slide — 1 image(s), no extractable text]
+# Newton’s Three Laws of Motion
+
+**Second Law:** A particle acted upon by an unbalanced force **F** experiences an acceleration **a** that has the same direction as the force and a magnitude that is directly proportional to the force. If **F** is applied to a particle of mass $m$ then: $F = ma$.
+
+[Diagram: a force $F$ acts rightward on a particle, with acceleration $a$ rightward; caption: “Accelerated motion”.]
 
 ## Page 161
 
-[image-only slide — 1 image(s), no extractable text]
+# Newton’s Three Laws of Motion
+
+**Second Law:** A particle acted upon by an unbalanced force **F** experiences an acceleration **a** that has the same direction as the force and a magnitude that is directly proportional to the force. If **F** is applied to a particle of mass $m$ then: $F = ma$.
+
+[Diagram: a force $F$ acts rightward on a particle, with acceleration $a$ rightward; caption: “Accelerated motion”.]
 
 ## Page 162
 
-Newton’s Second Law of Motion Cont.
+# Newton’s Second Law of Motion Cont.
+
+[Diagrams: a block on a horizontal surface is pulled by a hand using a spring scale. In the first case, the scale reads $F_1$ and acceleration is $a_1$; in the second, the scale reads $2F_1$ and acceleration is $2a_1$.]
+
+$\vec{a} = \frac{\sum F}{m} = \frac{F_{net}}{m}$
+
+$F_{net} = \sum F = ma$
 
 ## Page 163
 
-Newton’s Second Law of Motion Cont.
-From Newton’s second law:
-Momentum is the product of mass of the body and its velocity.
-F α (mv- mu)/t
-mv-mu = change in momentum
-F = m(v-u)/t
-But (v-u)/t = a
+# Newton’s Second Law of Motion Cont.
+
+- From Newton’s second law:
+
+$F_{net} = \sum F = ma$
+
+- Momentum is the product of mass of the body and its velocity.
+- $F \propto \frac{mv - mu}{t}$
+- $mv - mu$ = change in momentum
+- $F = \frac{m(v-u)}{t}$
+- But $\frac{v-u}{t} = a$
 
 ## Page 164
 
@@ -24186,18 +25215,34 @@ If object 1 and object 2 interact, the force exerted by object 1 on object 2 is 
 
 ## Page 166
 
-[image-only slide — 1 image(s), no extractable text]
+# Newton’s Three Laws of Motion
+
+**Third Law:** The mutual forces of action and reaction between two particles are equal, opposite and collinear.
+
+[Diagram labels: force of A on B; force of B on A; particles A and B; equal and opposite force arrows labeled $F$.]
+
+Action – reaction
 
 ## Page 167
 
-Free Body Diagram
-The most important step in solving problems involving Newton’s Laws is to draw the free body diagram
-Be sure to include only the forces acting on the object of interest
+# Free Body Diagram
+
+- The most important step in solving problems involving Newton’s Laws is to draw the free body diagram
+- Be sure to include only the forces acting on the object of interest
+
+[Diagram labels: x- and y-axes; a book supported by a hand, and its free-body diagram with upward force $F$ and downward weight $W$.]
+
+(a) Physical picture
+
+(b) Free-body diagram
 
 ## Page 168
 
-Example
-A light cord connects 2 objects of masses 10kg and 6kg respectively over a light frictionless pulley. Find the acceleration and tension in the cord.
+# Example
+
+- A light cord connects 2 objects of masses 10kg and 6kg respectively over a light frictionless pulley. Find the acceleration and tension in the cord.
+
+[Diagram: two hanging blocks A and B, labeled 10g and 6g, are joined over a pulley. Both cord sections are labeled $T$; the acceleration arrows point down on the A side and up on the B side, labeled $a\,\mathrm{m\ s^{-2}}$.]
 
 ## Page 169
 
@@ -24219,7 +25264,19 @@ One or two forces act on a puck that moves over frictionless ice along an x axis
 
 ## Page 171
 
-Example Cont.
+# Example Cont.
+
+(a) $F_1 = ma_x$
+
+$a_x = \frac{F_1}{m} = \frac{4.0\,\mathrm{N}}{0.2\,\mathrm{kg}} = 20\,\mathrm{m/s^2}$
+
+(b) $F_1 - F_2 = ma_x$
+
+$a_x = \frac{F_1 - F_2}{m} = \frac{4.0\,\mathrm{N} - 2.0\,\mathrm{N}}{0.2\,\mathrm{kg}} = 10\,\mathrm{m/s^2}$
+
+(c) $F_{3,x} - F_2 = ma_x$     $F_{3,x} = F_3\cos\theta$
+
+$a_x = \frac{F_3\cos\theta - F_2}{m} = \frac{1.0\,\mathrm{N}\cos30^\circ - 2.0\,\mathrm{N}}{0.2\,\mathrm{kg}} = -5.7\,\mathrm{m/s^2}$
 
 ## Page 172
 
@@ -24241,17 +25298,33 @@ Weight has a unit of N
 
 ## Page 174
 
-Normal Force
-Force from a solid surface which keeps object from falling through
-Direction: always perpendicular to the surface
-Magnitude: depends on situation
+# Normal Force
+
+- Force from a solid surface which keeps object from falling through
+- Direction: always perpendicular to the surface
+- Magnitude: depends on situation
+
+[Diagram labels: “Normal force” $\vec{F}_N$ upward and $\vec{F}_g$ downward on a block; axes $x$ and $y$; the block is shown on a table and in a free-body diagram.]
+
+(a)
+
+(b)
 
 ## Page 175
 
-Normal Force Cont.
-From the figures above,
-That is
-Therefore, since there is no motion on the y-direction, a =0 and
+# Normal Force Cont.
+
+- From the figures above,
+
+$N - F_g = ma_y$
+
+- That is
+
+$N - mg = ma_y$
+
+- Therefore, since there is no motion on the y-direction, $a = 0$ and
+
+$N = mg$
 
 ## Page 176
 
@@ -24263,12 +25336,17 @@ Equivalent to the set of component equations given by
 
 ## Page 177
 
-Example
-A lamp is suspended from a massless chain
-The forces acting on the lamp are
-the downward force of gravity
-the upward tension in the chain
-Applying equilibrium gives
+# Example
+
+- A lamp is suspended from a massless chain
+- The forces acting on the lamp are
+  - the downward force of gravity
+  - the upward tension in the chain
+- Applying equilibrium gives
+
+$\sum F_y = 0 \rightarrow T - F_g = 0 \rightarrow T = F_g$
+
+[Diagram: a suspended lamp with an upward tension vector $\vec{T}$ and a downward gravitational force vector $\vec{F}_g$.]
 
 ## Page 178
 
@@ -24277,9 +25355,26 @@ A traffic light weighing 100 N hangs from a vertical cable tied to two other cab
 
 ## Page 179
 
-Example Cont.
-From the free body diagram;
-Applying equilibrium equation to for the light
+# Example Cont.
+
+- From the free body diagram;
+- Applying equilibrium equation to for the light
+
+$\sum F_y = 0 \rightarrow T_3 - F_g = 0$
+
+$T_3 = F_g = 100\,\mathrm{N}$
+
+$\sum F_x = T_{1x} + T_{2x} = -T_1\cos37^\circ + T_2\cos53^\circ = 0$
+
+$\sum F_y = T_{1y} + T_{2y} + T_{3y}$
+
+$= -T_1\sin37^\circ + T_2\sin53^\circ - 100\,\mathrm{N} = 0$
+
+$T_2 = T_1\left(\frac{\cos37^\circ}{\cos53^\circ}\right) = 1.33T_1$
+
+$T_1 = 60\,\mathrm{N}$     $T_2 = 1.33T_1 = 80\,\mathrm{N}$
+
+[Diagram labels: tension vectors $\vec{T}_1$, $\vec{T}_2$, and $\vec{T}_3$; angles $37.0^\circ$ and $53.0^\circ$; axes $x$ and $y$; a traffic light with gravitational force $\vec{F}_g$.]
 
 ## Page 180
 
@@ -24289,20 +25384,32 @@ a) Two particles of mass m1 and m2 are connected as shown below by a light inext
 
 ## Page 181
 
-Example Cont.
-Body m1
-m1g –T = m1a (i)
-Body m2
-T – m2g = m2a (ii)
-Eqn (i) – eqn (ii)
-(m1-m2)g = (m1 + m2)a
+# Example Cont.
+
+- Body $m_1$
+- $m_1g - T = m_1a$ (i)
+- Body $m_2$
+- $T - m_2g = m_2a$ (ii)
+- Eqn (i) – eqn (ii)
+- $(m_1 - m_2)g = (m_1 + m_2)a$
+
+$a = g\left(\frac{m_1 - m_2}{m_1 + m_2}\right)$
 
 ## Page 182
 
-Example Cont.
-From equation 2
-That is
-Which is
+# Example Cont.
+
+- From equation 2
+
+$T = m_2g\left(\frac{m_1 - m_2}{m_1 + m_2}\right) + m_2g$
+
+- That is
+
+$T = m_2g\left(\left[\frac{m_1 - m_2}{m_1 + m_2}\right] + 1\right)$
+
+- Which is
+
+$T = \left[\frac{2gm_1m_2}{m_1 + m_2}\right]$
 
 ## Page 183
 
@@ -24350,20 +25457,61 @@ N
 
 ## Page 187
 
-SOLUTION
-Upward motion
-That is
-And
-In this case
-Downward motion:
+# SOLUTION
+
+- Upward motion
+
+[illegible]
+
+- That is
+
+$N = mg + ma = m(g+a)$
+
+$m = \frac{w}{g} = \frac{800\,\mathrm{N}}{9.8\,\mathrm{m/s^2}} = 80\,\mathrm{N}$
+
+- And
+
+$N = 80(2.0 + 9.8) = 624\,\mathrm{N}$
+
+- In this case
+
+$N > mg$
+
+- Downward motion:
+
+$N = 80(-2.0 + 9.8) = 624\,\mathrm{N}$
+
+$N < mg$
 
 ## Page 188
 
-[image-only slide — 1 image(s), no extractable text]
+# Force
+
+Generally considered as a push of a pull exerted by one body on another.
+
+Interaction occurs when there is direct contact between the bodies.
+
+Gravitational, electrical and magnetic forces do not require direct contact.
+
+Force is characterized by magnitude, direction and point of application.
 
 ## Page 189
 
-Force Cont.
+# Force Cont.
+
+- A force is a push or a pull.
+- A force is an interaction between two objects or between an object and its environment.
+- A force is a vector quantity, with magnitude and direction.
+
+[Diagrams: a hand pushes a block and a hand pulls a block; force vectors point right.]
+
+Push
+
+$\vec{F}$ (force)
+
+Pull
+
+$\vec{F}$
 
 ## Page 190
 
@@ -24387,11 +25535,39 @@ Momentum depends upon the variables mass and velocity
 
 ## Page 192
 
-Momentum Cont.
+# Momentum Cont.
+
+*Momentum may be defined by its equation:*
+
+Momentum is a quantity defined as the product of the mass and velocity of an object.
+
+momentum = mass x velocity
+
+$p = mv$
+
+$m$ = mass
+
+$v$ = velocity
 
 ## Page 193
 
-Unit of Momentum
+# Unit of Momentum
+
+- The equation illustrates that momentum is directly proportional to an object’s mass and the object’s velocity.
+
+$p = mv$
+
+$m$ = mass
+
+$v$ = velocity
+
+The units for momentum would be **mass units x velocity units**.
+
+The standard metric unit of momentum is the $\mathrm{kg\cdot m/s}$.
+
+Momentum describes an object’s motion.
+
+[Image: a ball in a hand.]
 
 ## Page 194
 
@@ -24404,54 +25580,196 @@ The momentum of a particle depends on its mass and velocity
 
 ## Page 195
 
-Large Momentum Examples
+# Large Momentum Examples
+
+- Huge ship moving at a small velocity
+
+$P = Mv$
+
+- High velocity bullet
+
+$P = mV$
 
 ## Page 196
 
-Momentum Cont.
-Momentum (p) = mass x velocity
+# Momentum Cont.
+
+- Momentum (p) = mass x velocity
+
+[Illustration: a truck and a roller skate.]
+
+- A really slow moving truck and an extremely fast roller skate can have the same momentum.
 
 ## Page 197
 
-Momentum Cont.
+# Momentum Cont.
+
+Question:
+
+- Under what circumstances would the roller skate and the truck have the same momentum?
+- Answer: If ratio of $\frac{v_s}{v_t} = \frac{m_t}{m_s}$
+- A 1000 kg truck moving at 0.01 m/s has the same momentum as a 1 kg skate moving at 10 m/s. Both have a momentum of 10 kg m/sec. ($1000 \times .01 = 1 \times 10 = 10$)
 
 ## Page 198
 
-Momentum Cont.
+# Momentum Cont.
+
+A 2250 kg pickup truck has a velocity of 25 m/s to the east. What is the momentum of the truck?
+
+$p = mv = (2250\,\mathrm{kg})(25\,\mathrm{m/s})$
+
+$= 56{,}250\,\mathrm{kg\cdot m/s}$
+
+to the east
 
 ## Page 199
 
-Momentum: Sample Problem
+# Momentum: Sample Problem
+
+Determine the momentum of a …
+
+a. 60-kg halfback moving eastward at 9 m/s.
+
+$p = 540\ \text{kg}\cdot\text{m/s}$, east
+
+b. 1000-kg car moving northward at 20 m/s
+
+$p = 20\,000\ \text{kg}\cdot\text{m/s}$, north
+
+c. 40-kg freshman moving southward at 2 m/s.
+
+$p = 80\ \text{kg}\cdot\text{m/s}$, south
 
 ## Page 200
 
-Impulse.
-From Newton’s, second law
-Impulse of force is the product of force and the duration of its action or impulse is the change in momentum of the body which is acted on by the force
+# Impulse.
+
+- From Newton’s, second law
+
+$$
+F = ma
+$$
+
+$$
+a = \frac{v-u}{t}
+$$
+
+$$
+F = \frac{m(v-u)}{t}
+$$
+
+$$
+Ft = m(v-u)
+$$
+
+- Impulse of force is the product of force and the duration of its action or impulse is the change in momentum of the body which is acted on by the force
 
 ## Page 201
 
-Changing Momentum
+# Changing Momentum
+
+The more momentum an object has, the harder that it is to stop.
+
+Thus, it would require a greater amount of force or a longer amount of time (or both) to bring an object with more momentum to a halt.
+
+In football, the defensive player applies a force for a given amount of time to stop the momentum of the offensive player with the ball.
 
 ## Page 202
 
-Changing Momentum Cont.
+# Changing Momentum Cont.
+
+When the ball is moving very fast, the player must exert a large force to change the ball’s momentum and bring the ball to a stop.
+
+Impulse = Change in momentum
 
 ## Page 203
 
-Changing Momentum Cont.
+# Changing Momentum Cont.
+
+- A force is applied to an object to change its momentum.
+- Impulse – the product of the force, and the time over which the force is applied.
+
+Impulse = $\Delta p = m(v_f - v_i)$
+
+- Impulse – Momentum Theorem – the impulse experienced by the object equals the change in momentum
+
+Impulse = Change in momentum
 
 ## Page 204
 
-Changing Momentum Cont.
+# Changing Momentum Cont.
+
+Impulse = $\Delta p = m(v_f - v_i)$
+
+Impulse momentum equation:
+
+$$
+f = \frac{\Delta p}{\Delta t}
+$$
+
+$f$ = force
+
+$\Delta p$ = change in momentum (impulse)
+
+$\Delta t$ = time interval
+
+$$
+\Delta p = f\,\Delta t
+$$
+
+impulse = (Force)(change in time)
+
+$$
+f = \frac{m(v_f - v_i)}{\Delta t}
+$$
+
+solving for the force needed for an impulse
 
 ## Page 205
 
-Changing Momentum Cont.
+# Changing Momentum Cont.
+
+- Assume the force and acceleration are constant
+
+$$
+\vec{F} = m\vec{a} = m\frac{\Delta\vec{v}}{\Delta t} = m\frac{\vec{v}_f-\vec{v}_i}{\Delta t}
+$$
+
+- Since momentum is mass times velocity, the force can be related to the momentum
+
+$$
+\vec{F}\,\Delta t = m(\vec{v}_f-\vec{v}_i) = \vec{p}_f-\vec{p}_i
+$$
+
+$$
+\mathit{impulse} = \vec{F}\,\Delta t = \Delta\vec{p}
+$$
+
+- This is the impulse theorem
 
 ## Page 206
 
-Example
+# Example
+
+A 2250 kg car traveling to the west is slowed down uniformly from 20.0 m/s to 5.00 m/s in 4.00s. What constant force acted on the car during this time?
+
+$m = 2250\ \text{kg}$  
+$vi = 20.0\ \text{m/s}$ to the west  
+$vf = 5.00\ \text{m/s}$ to the west  
+$\Delta t = 4.00s$  
+$f = ?$
+
+$$
+f = \frac{m(v_f-v_i)}{t}
+$$
+
+$$
+f = \frac{2250\text{kg}(5\text{m/s}-20\text{m/s})}{4.0s}
+$$
+
+$= -84,375\ \text{kg}\cdot\text{m/s}$ to the west
+
+$= 84,375\ \text{kg}\cdot\text{m/s}$ to the east
 
 ## Page 207
 
@@ -24509,7 +25827,13 @@ An inelastic collision is a collision in which part of the kinetic energy is tra
 
 ## Page 212
 
-ELASTIC AND INELASTIC COLLISIONS CONT.
+# ELASTIC AND INELASTIC COLLISIONS CONT.
+
+| Elastic or perfectly elastic collision | Inelastic collision | Perfectly inelastic collision |
+|---|---|---|
+| Kinetic energy is conserved | Kinetic energy is not conserved | Kinetic energy is not conserved |
+| Linear momentum is conserved | Linear momentum is conserved | Linear momentum is conserved |
+| Bodies separate after collision, e.g. collision of gas molecules | Bodies separate after collision e.g. a ball bouncing from a concrete floor | Bodies stick together and move with a common velocity. E.g. a trailer colliding with a saloon car. |
 
 ## Page 213
 
@@ -24676,9 +26000,13 @@ The unit of work is the Joule (J). From the definition of the work it is clear t
 
 ## Page 227
 
-EXAMPLE
-Marcy pulls a backpack on wheels down the 100-m hall. The 60-N force is applied at an angle of 30° above the horizontal. How much work is done by Marcy?
-W = 5200 J
+# EXAMPLE
+
+- Marcy pulls a backpack on wheels down the 100-m hall. The 60-N force is applied at an angle of 30° above the horizontal. How much work is done by Marcy?
+
+- $W = 5200\ \text{J}$
+
+[Diagram: A woman pulls a wheeled backpack with force $F$ angled upward at $\theta$ to the horizontal, moving a distance $s$; labels include $F$, $\theta$, $s$, and (a).]
 
 ## Page 228
 
@@ -24830,15 +26158,47 @@ Conservation of linear momentum expresses the fact that a body or system of bodi
 
 ## Page 238
 
-[image-only slide — 1 image(s), no extractable text]
+# Conservative Forces
+
+If the body is under the influence of a CONSERVATIVE FORCE
+
+∴ The body will have the same KINETIC ENERGY, (and velocity) at the beginning and at the end of the loop.
+
+Since WORK is the CHANGE in KINETIC ENERGY, the net work in a closed loop is..
+
+∴ Zero
+
+No net work is done in a closed loop
 
 ## Page 239
 
-[image-only slide — 1 image(s), no extractable text]
+# Principle 1
+
+Consider the closed loop A - B - A
+
+Since the total work over the loop must be zero for a conservative force ..
+
+∴ We know that
+
+$W1 = -W2$
+
+[Diagram: A closed loop between points A and B, with paths labeled W1 and W2 and arrows indicating direction.]
 
 ## Page 240
 
-[image-only slide — 1 image(s), no extractable text]
+# Principle 2
+
+Now consider that W1 and W2 both have the same starting and finish points.
+
+Since in the previous situation, W1=-W2, then in this situation, W1=W2
+
+The work done is the same irrespective of which path is taken.
+
+This is called:
+
+PATH INDEPENDENCE
+
+[Diagram: Two paths between points A and B labeled W1 and W2, with arrows indicating direction.]
 
 ## Page 241
 
@@ -24860,9 +26220,19 @@ This means that gravity does negative work on the man as he moves from A to B.
 
 ## Page 243
 
-EXAMPLE
+# EXAMPLE
+
+How much work is done against the force of gravity by a man who weighs 75N when he walks up the stairs in his house? The stairs are 20m high.
+
+Solution
+
+Since the final position of the man is 20m higher than his original position, the work done is equal to the lifting force times 20m.
+
 Therefore,
+
 work done = (75N)(20m) = 1,500 J
+
+[Diagram: A man walks up a staircase; the figure shows two positions of the man and a vertical height difference.]
 
 ## Page 244
 
@@ -25090,79 +26460,261 @@ and vc = 13.17 m/s
 
 ## Page 263
 
-[image-only slide — 1 image(s), no extractable text]
+# SYSTEM OF PARTICLES
+
+- Well-defined collection of a large number of particles that may or may not interact with each other or are connected to each other.
+
+[Diagram: Particle system around origin O on x-, y-, and z-axes, with a particle of mass $m_i$, position vector $r_i$, centre of mass (cm), and centre-of-mass position vector $r_{cm}$.]
 
 ## Page 264
 
-[image-only slide — 1 image(s), no extractable text]
+# SYSTEM OF PARTICLES (Contd.)
+
+- May be actual particles of rigid bodies in translational motion.
+- The particle which interacts with each other apply force on each other
+
+The force of interaction $\vec{F}_{ij}$ and $\vec{F}_{ji}$ between a pair of $i^{th}$ and $j^{th}$ particle.
+
+- These forces of mutual interaction between the particle of the system are called the internal force of the system.
 
 ## Page 265
 
-[image-only slide — 1 image(s), no extractable text]
+# SYSTEM OF PARTICLES (Contd.)
+
+- Term External force means a force that is acting on any one particle, which is included in the system by some other body outside the system.
 
 ## Page 266
 
-[image-only slide — 1 image(s), no extractable text]
+# Centre of Mass
+
+- The Centre of mass of a system of particles or a body is the point inside or outside the body where the entire mass of the body is assumed to be concentrated.
+- Point at which algebraic sum of the mass moments of the particles reduces to zero.
 
 ## Page 267
 
-[image-only slide — 1 image(s), no extractable text]
+# Centre of mass
+
+- The centre of mass may lie within, outside, on the surface of the body.
+
+Centre of mass at a point
+
+Centre of Mass for different shapes
+
+[Images: A hand balancing an irregular flat object at a point; examples of a circle, ring, square, and triangle with centre-of-mass points indicated.]
 
 ## Page 268
 
-[image-only slide — 1 image(s), no extractable text]
+When a bulk object (say a bat) is thrown at an angle in air
+
+[Diagram: A person throws a bat; successive bat positions follow a parabolic trajectory.]
+
+Actually, only one point takes the parabolic path and all the other points take different paths. ----- CENTRE OF MASS
 
 ## Page 269
 
-[image-only slide — 1 image(s), no extractable text]
+# Centre of mass for distributed point masses
+
+Let $m_1, m_2, m_3 \ldots m_n$ be point masses of $n$ particles.
+
+Let, $x_1, x_2, x_3 \ldots x_n$ be the position of the respective particles along X-coordinate.
+
+$$
+x_{CM} = \frac{\sum m_i x_i}{M}
+$$
+
+$$
+y_{CM} = \frac{\sum m_i y_i}{M}
+$$
+
+$$
+z_{CM} = \frac{\sum m_i z_i}{M}
+$$
+
+[Diagram: Coordinate axes with particles $m_1$, $m_2$, $m_3$, and $m_4$, centre-of-mass point $(x_{CM},y_{CM},z_{CM})$, and position vector $\vec{r}_{CM}$.]
 
 ## Page 270
 
-[image-only slide — 1 image(s), no extractable text]
+# Centre of mass
+
+- If three particles of masses $m_1, m_2, m_3$, are located at points $(x_1,y_1,z_1)$, $(x_2,y_2,z_2)$ and $(x_3,y_3,z_3)$ with position vectors $\vec{r}_1, \vec{r}_2$ and $\vec{r}_3$, then
+
+$$
+X_{CM} = \frac{m_1x_1 + m_2x_2 + m_3x_3}{m_1 + m_2 + m_3}
+$$
+
+$$
+Y_{CM} = \frac{m_1y_1 + m_2y_2 + m_3y_3}{m_1 + m_2 + m_3}
+$$
+
+$$
+Z_{CM} = \frac{m_1z_1 + m_2z_2 + m_3z_3}{m_1 + m_2 + m_3}
+$$
+
+$$
+\vec{r}_{CM} = \frac{m_1\vec{r}_1 + m_2\vec{r}_2 + m_3\vec{r}_3}{m_1 + m_2 + m_3}
+$$
+
+The above formulae can be extended to any number of particles.
+
+$$
+r_{cm} = \frac{\text{Sum of mass moments of all particles about origin}}{\text{Total mass}}
+$$
 
 ## Page 271
 
-[image-only slide — 1 image(s), no extractable text]
+# Example 9:
+
+Two masses, 2 kg and 4 kg are located on the x-axis at $x = 2$ m and $x = 5$ m respectively. Determine the centre of mass of this system.
+
+Solution: $m_1 = 2$ kg; $m_2 = 4$ kg
+
+[Diagram: Mass $m_1$ at 2 m and mass $m_2$ at 5 m on the x-axis, with CM marked at 4 m.]
+
+$$
+x_{CM} = \frac{\sum_{i=1}^{2} m_i x_i}{\sum_{i=1}^{2} m_i} = \frac{m_1x_1 + m_2x_2}{m_1 + m_2}
+$$
+
+$$
+x_{CM} = \frac{(2)(2) + (4)(5)}{(2+4)}
+$$
+
+$x_{CM} = 4$ m from $x = 0$
+
+OR
+
+2 m from $m_1$
 
 ## Page 272
 
-[image-only slide — 1 image(s), no extractable text]
+# Example 10:
+
+A system consists of three particles have the following masses and coordinates:
+
+(1) 2 kg, (1,1); (2) 4 kg, (2,0) and (3) 6 kg, (2,2).
+
+Determine the coordinate of the centre of mass of the system.
+
+Solution: $m_1 = 1$ kg, $m_2 = 2$ kg, $m_3 = 3$ kg
+
+The x coordinate of the CM is
+
+$$
+x_{CM} = \frac{\sum_{i=1}^{3} m_i x_i}{\sum_{i=1}^{3} m_i} = \frac{m_1x_1 + m_2x_2 + m_3x_3}{m_1 + m_2 + m_3}
+$$
+
+$$
+x_{CM} = \frac{(2)(1) + (4)(2) + (6)(2)}{(2+4+6)} \quad\rightarrow\quad x_{CM} = 1.83
+$$
 
 ## Page 273
 
-[image-only slide — 1 image(s), no extractable text]
+Solution:
+
+The y coordinate of the CM is
+
+$$
+y_{CM} = \frac{\sum_{i=1}^{3} m_i y_i}{\sum_{i=1}^{3} m_i} = \frac{m_1y_1 + m_2y_2 + m_3y_3}{m_1 + m_2 + m_3}
+$$
+
+$$
+y_{CM} = \frac{(2)(1) + (4)(0) + (6)(2)}{(2+4+6)} \quad\rightarrow\quad y_{CM} = 1.17
+$$
+
+Therefore the coordinate of the CM is
+
+$(1.83, 1.17)$
 
 ## Page 274
 
-[image-only slide — 1 image(s), no extractable text]
+# Newton’s Law for a System of Particles
+
+- Newton's second law states that, when a force acts on a particle, this force is equal to mass times acceleration.
+
+$$
+\sum \vec{F}_{i,ext} + \sum \vec{F}_{i,int} = m_i\vec{a}_i
+$$
+
+$$
+\begin{aligned}
+&\left(\sum \vec{F}_{1,ext} + \sum \vec{F}_{1,int}\right)\\
++\;&\left(\sum \vec{F}_{2,ext} + \sum \vec{F}_{2,int}\right)\\
++\;&\ldots + \left(\sum \vec{F}_{n,ext} + \sum \vec{F}_{n,int}\right)\\
+=\;&m_1\vec{a}_1 + m_2\vec{a}_2 + \ldots + m_n\vec{a}_n
+\end{aligned}
+$$
+
+[Diagram: Particles in a system with external and internal force vectors on $m_i$, centre of mass $G$, and axes $X$, $Y$, and $Z$.]
 
 ## Page 275
 
-[image-only slide — 1 image(s), no extractable text]
+# Newton’s Law for a System of Particles
+
+- Motion of Centre of Mass is governed by Newton’s law of motion
+
+Then the acceleration of the centre of mass is given by
+
+$$
+\vec{a}_{CM} = \frac{\sum \vec{F}_i}{\sum m_i} = \frac{\sum m_i\vec{a}_i}{\sum m_i}
+$$
+
+$$
+\vec{a}_{CM} = \frac{\text{Resultant force on the system}}{\text{Total mass}}
+$$
+
+- The law is valid only for a closed system (No change in mass of the system)
 
 ## Page 276
 
-[image-only slide — 1 image(s), no extractable text]
+# Motion of centre of mass
+
+- If a system experiences no external force, the center-of-mass of the system will remain at rest, or will move at constant velocity if it is already moving.
+- The state of rest or uniform motion of the centre of mass of a body in a direction will not change unless it is acted upon by an external unbalanced force in that direction
 
 ## Page 277
 
-[image-only slide — 1 image(s), no extractable text]
+# Velocity, acceleration and linear Momentum of Centre of Mass
+
+|  |  |
+|---|---|
+| Position of centre of mass | $\vec{R}_{CM} = \dfrac{m_1\vec{r}_1 + m_2\vec{r}_2 + \ldots}{m_1 + m_2 + \ldots}$ |
+| Velocity of centre of mass | $\vec{v}_{CM} = \dfrac{m_1\vec{v}_1 + m_2\vec{v}_2 + \ldots}{m_1 + m_2 + \ldots}$ |
+| Acceleration of centre of mass | $\vec{a}_{CM} = \dfrac{m_1\vec{a}_1 + m_2\vec{a}_2 + \ldots}{m_1 + m_2 + \ldots}$ |
+| Momentum of centre of mass | $\vec{p}_{CM} = M\vec{v}_{cm}$<br>$= (m_1 + m_2 + \ldots)\vec{v}_{cm}$<br>$= m_1\vec{v}_1 + m_2\vec{v}_2 + \ldots$<br>$= \vec{p}_1 + \vec{p}_2 + \ldots$ |
 
 ## Page 278
 
-[image-only slide — 1 image(s), no extractable text]
+# Motion of Rigid body
+
+Three types of Motion
+
+- Translatory motion
+- Combination of Translatory and Rotational motion
+- Pure Rotational motion
 
 ## Page 279
 
-[image-only slide — 1 image(s), no extractable text]
+# Translatory Motion
+
+- During purely translational motion (motion with no rotation), all points on a rigid body move with the same velocity.
+- Entire mass is assumed to be concentrates at the Centre of Mass
+- System of forces acting can be reduced to single force passing through the Centre of Mass
+
+[Diagrams: A body slides down an inclined plane with points $P_1$ and $P_2$; a force $F$ acts through a block’s centre of mass on a smooth surface. Other labels: A, B, C, and $\theta$.]
 
 ## Page 280
 
-[image-only slide — 1 image(s), no extractable text]
+# Combination of Translation and Rotation
+
+- System of forces acting on a body can be reduced to a single force not passing the centre of mass or two unequal parallel forces.
+
+[Diagrams: A force acts on a block away from its centre of mass, with friction labeled $\mu$ and $F_f$; a rolling circle has points A, B, and C, a curved arrow, and a rightward arrow.]
 
 ## Page 281
 
-[image-only slide — 1 image(s), no extractable text]
+# Rotation of a rigid body
+
+- Fan rotating at a speed, with centre pivoted at a point
+- Rigid body reduced to two equal unlike parallel forces
 
 ## Page 282
 
@@ -25178,7 +26730,14 @@ The moment of the force P about a point such as O is equal.
 
 ## Page 283
 
-[image-only slide — 1 image(s), no extractable text]
+# Rotation of a rigid body
+
+- Pivot – applied force is equal and opposite to the force
+
+[Diagram: A bar at a pivot with opposing forces $F$ on either side.]
+
+- When the body rotates, the particles on it moves in circle, the centre of which lie on a straight line called “Axis of rotation”
+- Body moves in a plane perpendicular to the axis of rotation. This plane is called “plane of rotation”
 
 ## Page 284
 
@@ -25197,7 +26756,27 @@ the sum of anticlockwise moments is equal to the sum of clockwise moments.
 
 ## Page 286
 
-[image-only slide — 1 image(s), no extractable text]
+# Case studies
+
+(a) $\sum F = 10 - 5 = 5\ \text{N}$
+
+$$
+\sum \tau = 10 \times 1 + 5 \times 1\ (\text{Both CW}) = 15\ \text{N m}
+$$
+
+$\sum F \ne 0$, $\sum \tau \ne 0$ the body will translate and rotate.
+
+(b) $\sum F = 10 + 10 = 20\ \text{N}$
+
+$$
+\sum \tau = 10 \times 1 - 10 \times 1 = 0
+$$
+
+(cw) (ccw)
+
+$\sum F \ne 0$, $\tau = 0$ the body is in pure translation.
+
+[Diagrams: Two bars with centre of mass (CM) marked and applied forces of 10 N and 5 N in (a), and 10 N at both ends in (b); distances from CM are 1 m each.]
 
 ## Page 287
 
@@ -25281,11 +26860,34 @@ In rotation, a body is usually regarded as a system of connected “particles”
 
 ## Page 295
 
-[image-only slide — 1 image(s), no extractable text]
+# Moment of inertia, $I$
+
+- Figure 7.9 shows a rigid body about a fixed axis O with angular velocity $\omega$.
+
+[Diagram: A rigid body rotates around fixed axis O with angular velocity $\omega$; particles $m_1$, $m_2$, $m_3$, and $m_n$ are at distances $r_1$, $r_2$, $r_3$, and $r_n$. Figure 7.9.]
+
+- is defined as the sum of the products of the mass of each particle and the square of its respective distance from the rotation axis.
 
 ## Page 296
 
-[image-only slide — 1 image(s), no extractable text]
+OR
+
+$$
+I = m_1r_1^2 + m_2r_2^2 + m_3r_3^2 + \ldots m_nr_n^2 = \sum_{i=1}^{n} m_i r_i^2
+$$
+
+where $I$: moment of inertia of a rigid body about rotation axis  
+$m$: mass of particle  
+$r$: distance from the particle to the rotation axis
+
+- It is a scalar quantity.
+- Moment of inertia, $I$ in the rotational kinematics is analogous to the mass, $m$ in linear kinematics.
+- The dimension of the moment of inertia is $ML^2$.
+- The S.I. unit of moment of inertia is $\text{kg m}^2$.
+- The factors which affect the moment of inertia, $I$ of a rigid body:
+  - a. the mass of the body,
+  - b. the shape of the body,
+  - c. the position of the rotation axis.
 
 ## Page 297
 
@@ -25323,19 +26925,93 @@ This means that the moment of inertia of a body is directly proportional to the 
 
 ## Page 300
 
-[image-only slide — 1 image(s), no extractable text]
+# Moment of Inertia (Contd.)
+
+- For a mass distribution
+
+$$
+I = \int r^2\,dm
+$$
+
+$r \rightarrow$ distance of elementary mass $dm$ from the axis
+
+- I depends on
+  - Mass of the body.
+  - Mass distribution
+  - Position of axis of rotation
+- I does not depend on
+  - Angular velocity
+  - Angular acceleration
+  - Torque
+  - Angular momentum
 
 ## Page 301
 
-[image-only slide — 1 image(s), no extractable text]
+# Example 11:
+
+Four spheres are arranged in a rectangular shape of sides 250 cm and 120 cm as shown in Figure 7.10.
+
+[Figure 7.10: Four spheres at corners of a rectangle, masses 2 kg, 3 kg, 4 kg, and 5 kg; the rectangle is 250 cm by 120 cm, with centre O and line AB through its centre.]
+
+The spheres are connected by light rods. Determine the moment of inertia of the system about an axis
+
+a. through point O,
+
+b. along the line AB.
 
 ## Page 302
 
-[image-only slide — 1 image(s), no extractable text]
+Solution: $m_1 = 2$ kg, $m_2 = 3$ kg, $m_3 = 4$ kg, $m_4 = 5$ kg
+
+a. rotation axis about point O,
+
+[Diagram: Four corner masses $m_1$, $m_2$, $m_3$, and $m_4$ around O, with distances $r_1$, $r_2$, $r_3$, and $r_4$; half dimensions are 0.6 m and 1.25 m.]
+
+Since $r_1 = r_2 = r_3 = r_4 = r$ thus
+
+$$
+r = \sqrt{(0.6)^2 + (1.25)^2} = 1.39\ \text{m}
+$$
+
+and the connecting rods are light therefore
+
+$$
+I_O = m_1r_1^2 + m_2r_2^2 + m_3r_3^2 + m_4r_4^2
+$$
+
+$$
+I_O = r^2(m_1 + m_2 + m_3 + m_4) = (1.39)^2(2 + 3 + 4 + 5)
+$$
+
+$$
+I_O = 27.0\ \text{kg m}^2
+$$
 
 ## Page 303
 
-[image-only slide — 1 image(s), no extractable text]
+Solution: $m_1 = 2$ kg, $m_2 = 3$ kg, $m_3 = 4$ kg, $m_4 = 5$ kg
+
+b. rotation axis along the line AB,
+
+[Diagram: Four masses $m_1$, $m_2$, $m_3$, and $m_4$ at the corners of a rectangle; axis AB passes horizontally between the rows, and each mass is a distance $r_i$ from the axis.]
+
+$r_1 = r_2 = r_3 = r_4 = r = 0.6$ m therefore
+
+$$
+I_{AB} = m_1r_1^2 + m_2r_2^2 + m_3r_3^2 + m_4r_4^2
+$$
+
+$$
+I_{AB} = r^2(m_1 + m_2 + m_3 + m_4)
+$$
+
+$$
+I_{AB} = (0.6)^2(2 + 3 + 4 + 5)
+$$
+
+$$
+I_{AB} = 5.04\ \text{kg m}^2
+$$
 
 ## Page 304
 
@@ -25377,187 +27053,526 @@ Angular momentum = Iω
 
 ## Page 307
 
-[image-only slide — 1 image(s), no extractable text]
+# Parallel axis theorem
+
+- The moment of inertia of a body about an axis parallel to the body passing through its centre is equal to the sum of the moment of inertia of the body about the parallel axis passing through the centre of mass and the product of the mass of the body times the square of the distance of between the two axes.
+
+$$
+I_{CD} = I_{AB} + mh^2
+$$
+
+AB → Centroidal axis  
+CD → parallel axis  
+$h$ → distance between the axes
+
+- Applied to body of any size and shape
+
+[Diagram: Two parallel axes AB and CD through a body, with centre of mass G and perpendicular separation $h$.]
 
 ## Page 308
 
-[image-only slide — 1 image(s), no extractable text]
+# Example 12:
+
+Determine the moment of inertia of a solid cylinder of radius $R$ and mass $M$ about an axis tangent to its edge and parallel to its symmetry axis as shown in Figure 7.11.
+
+[Figure 7.11: A solid cylinder with centre of mass (CM), radius $R$, and distance $d$ between its symmetry axis and a parallel tangent axis.]
+
+Given the moment of inertia of the solid cylinder about axis through the centre of mass is
+
+$$
+I_{CM} = \frac{1}{2}MR^2
+$$
 
 ## Page 309
 
-[image-only slide — 1 image(s), no extractable text]
+Solution:
+
+[Diagrams: Initial cylinder rotating about its centre-of-mass axis and final cylinder rotating about a parallel tangent axis, with distance $d$ between axes; both show radius $R$.]
+
+From the diagram, $d = R$
+
+By using the parallel axis theorem,
+
+$$
+I = I_{CM} + Md^2
+$$
+
+$$
+I = \frac{1}{2}MR^2 + MR^2
+$$
+
+$$
+I = \frac{3}{2}MR^2
+$$
 
 ## Page 310
 
-[image-only slide — 1 image(s), no extractable text]
+# Perpendicular axes theorem
+
+- The moment of inertia of a “plane lamina” about an axis “perpendicular to its plane” is equal to the sum of the moments of inertia of the lamina about two mutually perpendicular axes concurrent with the perpendicular axis-and lying in the plane of the body.
+
+[Diagram: A plane lamina with axes AB and CD in its plane, perpendicular to each other, and axis EF perpendicular to the plane; all three axes intersect at O.]
+
+$$
+I_{EF} = I_{AB} + I_{CD}
+$$
+
+AB, CD – Axes in the plane of the body (AB $\perp$ CD)
+
+EF – Axis perpendicular to the plane of the body
+
+Axes AB, CD and EF intersect at O.
 
 ## Page 311
 
-[image-only slide — 1 image(s), no extractable text]
+# Radius of Gyration
+
+- The radius of gyration of a body about a particular axis, is the distance from the axis at which a point object of same mass as that of the body should be placed, so that the moment of inertia of the particle is equal to the moment of inertia of the body.
+
+- $I = mk^2$
+
+$k$ → radius of gyration.
+
+$$
+k = \sqrt{\frac{I}{m}}
+$$
+
+Unit – m
+
+- Radius of gyration depends upon
+  - Axis of rotation
+  - mass distribution
 
 ## Page 312
 
-[image-only slide — 1 image(s), no extractable text]
+# Radius of Gyration
+
+- For a body made of discrete particles of mass $m$ and radius $r_1, r_2, \ldots r_n$
+
+$$
+k = \sqrt{\frac{r_1^2 + r_2^2 + \ldots + r_n^2}{n}}
+$$
+
+- RMS value of all the radii
+
+- If the mass and radius of gyration of a body are given
+
+$$
+I = mk^2
+$$
+
+$m$ → mass
+
+$k$ → Radius of gyration
 
 ## Page 313
 
-[image-only slide — 1 image(s), no extractable text]
+# COUPLE OF FORCES
+
+- Two equal and opposite forces with some finite perpendicular distance between them is called couple
+
+[Diagram: Two equal, opposite vertical forces separated by a horizontal distance act on a bent bar.]
 
 ## Page 314
 
-[image-only slide — 1 image(s), no extractable text]
+# COUPLE OF FORCES
+
+- The perpendicular distance between the forces is called arm of couple
+- Resultant force offered by a couple is zero
+- Couple produces a torque
+
+$$
+\vec{\tau} = \vec{r} \times \vec{F}
+$$
+
+- $\tau$ is also called moment of force
+- Torque or moment of force of couple about any point lying on the plane of the couple is the same
 
 ## Page 315
 
-[image-only slide — 1 image(s), no extractable text]
+# COUPLE OF FORCES
+
+- Any system of forces which produce zero resultant force, and a non zero torque can be considered as equivalent to a system of one or more couples.
+- A couple can be called positive or negative depending upon the sense of rotation it produces.
+
+Anticlockwise  +ve
+
+Clockwise  -ve
 
 ## Page 316
 
-[image-only slide — 1 image(s), no extractable text]
+# Torque
+
+- Ability of a force to produce rotation in a body about an axis
+
+[Diagram: A force $F$ applied at point B produces a torque about point A; the perpendicular distance is AC and the angle is $\theta$.]
+
+Consider a force F acting at a point B. The torque produced by the force about A
+
+$$
+\vec{\tau} = \vec{r} \times \vec{F}
+$$
+
+- $|\tau| = rF\sin\theta = F\cdot AC$
+
+$= Force \times$ perpendicular distance of the line of action of the force from the point.
 
 ## Page 317
 
-[image-only slide — 1 image(s), no extractable text]
+# Torque
+
+- The perpendicular distance of the line of action of the force from the point is called moment arm of the force.
+- Torque is also called moment of force.
+- The radial component of force cannot produce torque.
+- The direction of torque can be found out using right hand thumb rule between $\vec{r}$ and $\vec{F}$.
+- Usually the torque is specified with a sense, either clockwise or anticlockwise
 
 ## Page 318
 
-[image-only slide — 1 image(s), no extractable text]
+# ANGULAR ACCELERATION - NEWTON’S LAW OF ROTATIONAL MOTION
+
+- A body will continue in its state or rest or uniform rotational motion unless it is acted upon by an external unbalanced torque to change that state.
+- The rate of change of angular momentum is equal to the net torque acting on the body
+
+$$
+\vec{\tau} = \frac{d\vec{L}}{dt} = \frac{d}{dt}(I\vec{\omega}) = I\frac{d}{dt}(\vec{\omega}) = I\vec{\alpha}
+$$
+
+- Torque = Moment of inertia x angular acceleration
 
 ## Page 319
 
-[image-only slide — 1 image(s), no extractable text]
+# Angular momentum of a point mass
+
+Consider a point mass ‘m’ travelling with velocity $\vec{v}$. The angular momentum of the mass about a point O is given by $\vec{L} = \vec{r} \times m\vec{v}$ where $\vec{r}$ is the vector from O to the location of the point mass. i.e. angular momentum is the moment of linear momentum.
 
 ## Page 320
 
-[image-only slide — 1 image(s), no extractable text]
+# ANGULAR MOMENTUM OF RIGID BODY
+
+- Angular momentum of a rigid body about an axis is the moment of linear momentum of the body about that axis
+
+[Diagram: A rigid body with position vector $r$, linear momentum $p$, point F, perpendicular distance $d$, and angle $\theta$.]
 
 ## Page 321
 
-[image-only slide — 1 image(s), no extractable text]
+# ANGULAR MOMENTUM OF RIGID BODY
+
+$$
+\vec{L} = \vec{r} \times \vec{p}
+$$
+
+$\vec{r}$ → position vector
+
+$\vec{p}$ → linear momentum
+
+$$
+|\vec{L}| = \text{momentum} \times \text{perpendicular distance of the line of action of momentum from the axis}
+$$
+
+$$
+= mvd
+$$
+
+$$
+= mvr\sin\theta
+$$
 
 ## Page 322
 
-[image-only slide — 1 image(s), no extractable text]
+# ANGULAR MOMENTUM OF RIGID BODY
+
+- $|L| = mr^2\omega = I\omega$
+- Rotational KE $= \frac{1}{2}I\omega^2 = \frac{L^2}{2I}$
+
+(i) $L = I\omega$ is the angular momentum of a body about the centre of rotation.
+
+(ii) $\vec{L} = \vec{r} \times \vec{p}$ is the angular momentum about any point
 
 ## Page 323
 
-[image-only slide — 1 image(s), no extractable text]
+# Relation between Angular Momentum (L) and Angular velocity
+
+$$
+\vec{L} = \text{Moment of }\vec{p}
+$$
+
+$$
+|\vec{L}| = m|\vec{v}| \times \text{perpendicular distance}
+$$
+
+$$
+= m|\vec{v}| \times d
+$$
+
+$$
+= m|\vec{v}| \times r\sin\theta
+$$
+
+$$
+= mr\omega \times r\sin\theta\ [\text{Here }\theta\text{ about the axis is }90^\circ]
+$$
+
+$$
+L = mr^2\omega
+$$
+
+$$
+L = I\omega \quad [\because\ I = mr^2]
+$$
+
+In case of circular motion, as the angle between linear momentum and radius vector is always 90°, then $L = pr = mvr = mr^2\omega = I\omega$.
 
 ## Page 324
 
-[image-only slide — 1 image(s), no extractable text]
+# ANGULAR MOMENTUM OF RIGID BODY HAVING TRANSLATIONAL AND ROTATIONAL MOTION
+
+Angular momentum of the body about a point outside the body
+
+= Angular momentum of the centre of mass about the axis + angular momentum of the body about the centre of mass
+
+[Diagram: A rigid body rolls/translates and rotates; points O, A, B, centre of mass, vectors $r_1$, $r_2$, velocity $v_{CM}$, and angular velocity $\omega$ are indicated.]
+
+$$
+\vec{L}_{BO} = \vec{L}_{AO} + \vec{L}_{BA}
+$$
+
+$$
+L = \vec{r}_1 \times (m\vec{v}_{CM}) + I_{CM}\vec{\omega}
+$$
+
+$$
+= \vec{r}_1 \times (m\vec{v}_{CM}) + mr_2^2\vec{\omega}
+$$
+
+$I_{CM}$ – moment of inertia of the body about the centre of mass
 
 ## Page 325
 
-[image-only slide — 1 image(s), no extractable text]
+# ANGULAR MOMENTUM OF RIGID BODY
+
+- Angular momentum is a vector quantity.
+- It is an axial vector.
+- Unit: $\text{kg m}^2\text{ s}^{-1}$  Dimension: $ML^2T^{-1}$
 
 ## Page 326
 
-[image-only slide — 1 image(s), no extractable text]
+- If the net external torque acting on a body or a system of particles is zero, the total angular momentum of the rigid body/system of particles is conserved.
+
+\[
+\tau_{\text{ext}} = 0 \;\Rightarrow\; L = \text{constant}
+\]
+
+\[
+I_1\omega_1 = I_2\omega_2
+\]
 
 ## Page 327
 
-[image-only slide — 1 image(s), no extractable text]
+- **Ballet dancer stretches arms**
+  - Moment of inertia increases.
+  - External torque is zero.
+  - Angular momentum is constant.
+  - Angular speed (\(\omega\)) decreases.
+- When she brings her arms towards her body, \(\omega\) increases.
 
 ## Page 328
 
-[image-only slide — 1 image(s), no extractable text]
+- **Earth revolving around the Sun**
+  - The only force acting is the gravitational pull of the Sun on Earth.
+  - This is the central force, so \(\tau = 0\).
+  - Angular momentum remains constant.
 
 ## Page 329
 
-[image-only slide — 1 image(s), no extractable text]
+If the Earth shrinks to \(\frac{1}{n}\) of its present radius without a change in mass:
+
+\[
+I\omega = \text{constant}
+\]
+
+\[
+\text{i.e.}\quad \frac{R^2}{T} = \text{constant}
+\]
+
+\[
+\frac{R_1^2}{T_1} = \frac{R_2^2}{T_2}
+\;\Rightarrow\;
+T_2 = \frac{R_2^2}{R_1^2}T_1 = \frac{T_1}{n^2}
+\]
+
+- Time \((T_2)\) decreases.
+- Angular velocity \((\omega_2)\) increases.
 
 ## Page 330
 
-[image-only slide — 1 image(s), no extractable text]
+- A body will continue in its state of rest or uniform rotational motion unless it is acted upon by an external unbalanced torque to change that state.
+- The rate of change of angular momentum is equal to the net torque acting on the body.
+
+\[
+\vec{\tau} = \frac{d\vec{L}}{dt}
+= \frac{d}{dt}(I\vec{\omega})
+= I\frac{d\vec{\omega}}{dt}
+= I\vec{\alpha}
+\]
+
+- Torque = moment of inertia × angular acceleration.
 
 ## Page 331
 
-[image-only slide — 1 image(s), no extractable text]
+- Resultant torque acting on a body about a point = moment of inertia of the body about that point × angular acceleration.
 
 ## Page 332
 
-[image-only slide — 1 image(s), no extractable text]
+\[
+\tau = I\alpha
+\]
+
+- The equation \(\tau = I\alpha\) is valid only if the moment of inertia of the body is constant.
+- If \(I\) changes with time:
+
+\[
+\tau = \frac{dL}{dt}
+= \frac{d}{dt}(I\omega)
+= I\alpha + \omega\frac{dI}{dt}
+\]
+
+- This can be applied to particles moving in non-circular paths, shrinking or expanding bodies, etc.
 
 ## Page 333
 
-[image-only slide — 0 image(s), no extractable text]
+Coordinate systems
 
 ## Page 334
 
-[image-only slide — 0 image(s), no extractable text]
+The slide lists four coordinate systems:
+
+- Cartesian
+- Polar
+- Cylindrical
+- Spherical
 
 ## Page 335
 
-[image-only slide — 0 image(s), no extractable text]
+- Recall that 2D Cartesian coordinate space has an origin and two axes that pass through the origin.
+- A 2D polar coordinate space also has an origin (known as the **pole**), which has the same basic purpose: it defines the center of the coordinate space.
+- A polar coordinate space only has one axis, sometimes called the **polar axis**, which is usually depicted as a ray from the origin.
 
 ## Page 336
 
-[image-only slide — 0 image(s), no extractable text]
+Diagram labels: **Origin (or “Pole”)** and **Polar axis**. The diagram shows concentric circles centered at the origin and a ray extending from the origin along the polar axis.
 
 ## Page 337
 
-[image-only slide — 0 image(s), no extractable text]
+- In Cartesian coordinates we described a 2D point using two signed distances, \(x\) and \(y\).
+- Polar coordinates use a distance and an angle.
+- By convention, the distance is usually called \(r\) (short for *radius*) and the angle is usually called \(\theta\).
 
 ## Page 338
 
-[image-only slide — 0 image(s), no extractable text]
+The diagrams illustrate locating a point by its angle \(\theta\) from the polar axis and its radial distance \(r\) from the pole. The point is written \((r,\theta)\).
 
 ## Page 339
 
-[image-only slide — 0 image(s), no extractable text]
+- The grid circles show lines of constant \(r\).
+- The straight grid lines that pass through the origin show lines of constant \(\theta\), consisting of points that are the same direction from the origin.
+
+Examples shown on the diagram: \((3,70^\circ)\), \((3,135^\circ)\), \((2,45^\circ)\), \((2,0^\circ)\), \((2.5,-45^\circ)\), \((1,-90^\circ)\), \((3,-135^\circ)\), and \((1.75,160^\circ)\).
 
 ## Page 340
 
-[image-only slide — 0 image(s), no extractable text]
+1. Can the radial distance \(r\) ever be negative?
+2. Can \(\theta\) ever go outside of \(-180^\circ \leq \theta \leq 180^\circ\)?
+3. The value of the angle directly west of the origin (i.e. for points where \(x < 0\) and \(y = 0\) using Cartesian coordinates) is ambiguous. Is \(\theta\) equal to \(+180^\circ\) or \(-180^\circ\) for these points?
+4. The polar coordinates for the origin itself are also ambiguous. Clearly \(r = 0\), but what value of \(\theta\) should we use? Wouldn’t any value work?
 
 ## Page 341
 
-[image-only slide — 0 image(s), no extractable text]
+The points \((-r,\theta)\) and \((r,\theta)\) lie on the same line through \(O\) and at the same distance \(|r|\) from \(O\), but on opposite sides of \(O\). The diagram also labels the opposite direction by the angle \(\theta + \pi\).
 
 ## Page 342
 
-[image-only slide — 0 image(s), no extractable text]
+- If \(r > 0\), the point \((r,\theta)\) lies in the same quadrant as \(\theta\).
+- If \(r < 0\), it lies in the quadrant on the opposite side of the pole.
+  - Notice that \((-r,\theta)\) represents the same point as \((r,\theta + \pi)\).
 
 ## Page 343
 
-[image-only slide — 0 image(s), no extractable text]
+Plot the points whose polar coordinates are given:
+
+- a. \((1, 5\pi/4)\)
+- b. \((2, 3\pi)\)
+- c. \((2, -2\pi/3)\)
+- d. \((-3, 3\pi/4)\)
 
 ## Page 344
 
-[image-only slide — 0 image(s), no extractable text]
+The point \((1, 5\pi/4)\) is plotted.
 
 ## Page 345
 
-[image-only slide — 0 image(s), no extractable text]
+The point \((2, 3\pi)\) is plotted.
 
 ## Page 346
 
-[image-only slide — 0 image(s), no extractable text]
+The point \((2,-2\pi/3)\) is plotted.
 
 ## Page 347
 
-[image-only slide — 0 image(s), no extractable text]
+The point \((-3,3\pi/4)\) is plotted.
+
+- It is located three units from the pole in the fourth quadrant.
+- This is because the angle \(3\pi/4\) is in the second quadrant and \(r=-3\) is negative.
 
 ## Page 348
 
-[image-only slide — 0 image(s), no extractable text]
+\[
+x = r\cos\theta
+\]
+\[
+y = r\sin\theta
+\]
 
 ## Page 349
 
-[image-only slide — 0 image(s), no extractable text]
+Due to aliasing, there isn’t only one right answer: there are infinitely many \((r,\theta)\) pairs that describe the point \((x,y)\).
+
+- Usually, we want canonical coordinates.
+- We can easily compute \(r\) using:
+
+\[
+r = \sqrt{x^2+y^2}
+\]
+
+Pythagoras’ theorem.
 
 ## Page 350
 
-[image-only slide — 0 image(s), no extractable text]
+\[
+\frac{y}{x} = \frac{r\sin\theta}{r\cos\theta}
+\]
+\[
+\frac{y}{x} = \frac{\sin\theta}{\cos\theta}
+\]
+\[
+y/x = \tan\theta
+\]
+\[
+\theta = \arctan(y/x)
+\]
 
 ## Page 351
 
-[image-only slide — 0 image(s), no extractable text]
+There are two problems with this approach:
+
+1. If \(x=0\), then the division is undefined.
+2. The second is that arctan has a range from \(-90^\circ\) to \(+90^\circ\).
+
+The basic problem is that the division \(y/x\) effectively discards some useful information when \(x=y\). Both \(x\) and \(y\) can either be positive or negative, resulting in four different possibilities, corresponding to the four different quadrants that may contain the point. But the division \(y/x\) results in a single value.
 
 ## Page 352
 
-[image-only slide — 0 image(s), no extractable text]
+Convert the point \((2,\pi/3)\) from polar to Cartesian coordinates.
 
 ## Page 353
 
@@ -25716,19 +27731,90 @@ It states that, the force that exist between two masses, 𝑚1 and 𝑚2 , separ
 
 ## Page 373
 
-Example
+Jimmy is attracted to Betty. Jimmy’s mass is 90.0 kg and Betty’s mass is 57.0 kg. If Jim is standing 10.0 meters away from Betty, what is the gravitational force between them?
+
+\[
+F_G = \frac{GM_1M_2}{r^2}
+\]
+
+\[
+F_G = \frac{(6.67\times10^{-11}\,\mathrm{N\,m^2/kg^2})(90.0\,\mathrm{kg})(57.0\,\mathrm{kg})}{(10.0\,\mathrm{m})^2}
+\]
+
+\[
+F_G = \frac{3.42\times10^{-7}\,\mathrm{N\,m^2}}{100.\,\mathrm{m^2}}
+\]
+
+\[
+F_G = 3.42\times10^{-9}\,\mathrm{N} = 3.42\,\mathrm{nN}
+\]
 
 ## Page 374
 
-Example
+The Moon is attracted to the Earth. The mass of the Earth is \(6.0\times10^{24}\) kg and the mass of the Moon is \(7.4\times10^{22}\) kg. If the Earth and Moon are 345,000 km apart, what is the gravitational force between them?
+
+\[
+F_G = \frac{GM_1M_2}{r^2}
+\]
+
+\[
+F_G = (6.67\times10^{-11}\,\mathrm{N\,m^2/kg^2})\frac{(6.0\times10^{24}\,\mathrm{kg})(7.4\times10^{22}\,\mathrm{kg})}{(3.45\times10^8\,\mathrm{m})^2}
+\]
+
+\[
+F_G = 2.49\times10^{20}\,\mathrm{N}
+\]
 
 ## Page 375
 
-Gravitational Field
+- Gravitational field = an area of influence surrounding a massive body.
+- Field strength = acceleration due to gravity \((g)\).
+
+\[
+g = \frac{GM}{r^2}
+\]
+
+- Notice that field strength does not depend on the mass of a second object.
+
+\[
+\frac{GM_1M_2}{r^2} = M_2g = F_G = F_w
+\]
+
+- So gravity causes mass to have weight.
 
 ## Page 376
 
-Gravitational Field Strength
+The mass of the Earth is \(6.0\times10^{24}\) kg and its radius is 6378 km. What is the gravitational field strength at Earth’s surface?
+
+\[
+g = \frac{GM}{r^2}
+\]
+
+\[
+g = \frac{(6.67\times10^{-11}\,\mathrm{N\,m^2/kg^2})(6.0\times10^{24}\,\mathrm{kg})}{(6.378\times10^6\,\mathrm{m})^2}
+\]
+
+\[
+g = 9.8\,\mathrm{m/s^2}
+\]
+
+A planet has a radius of 3500 km and a surface gravity of \(3.8\,\mathrm{m/s^2}\). What is the mass of the planet?
+
+\[
+3.8\,\mathrm{m/s^2} = \frac{(6.67\times10^{-11}\,\mathrm{N\,m^2/kg^2})(M)}{(3.5\times10^6\,\mathrm{m})^2}
+\]
+
+\[
+3.8\,\mathrm{m/s^2} = \frac{(6.67\times10^{-11}\,\mathrm{N\,m^2/kg^2})(M)}{1.2\times10^{13}\,\mathrm{m^2}}
+\]
+
+\[
+4.6\times10^{13}\,\mathrm{m^3/s^2} = (6.67\times10^{-11}\,\mathrm{N\,m^2/kg^2})(M)
+\]
+
+\[
+M = 6.9\times10^{23}\,\mathrm{kg}
+\]
 
 ## Page 377
 
@@ -25739,8 +27825,27 @@ work done is equal to change in energy,
 
 ## Page 378
 
-Escape Velocity and Orbiting Velocity Cont.
-1
+That is:
+
+\[
+g = \frac{GM_e}{R^2}
+\]
+
+Therefore:
+
+\[
+G\frac{M_e}{R} = \frac{1}{2}v^2;\qquad v^2 = \frac{2GM_e}{R}
+\]
+
+and
+
+\[
+v = \sqrt{\frac{2GM_e}{R}},\quad\text{but}\quad g = G\frac{M_e}{R^2} \Rightarrow GM_e = gR^2
+\]
+
+\[
+\therefore\quad v = \sqrt{\frac{2gR^2}{R}} = \sqrt{2gR}
+\]
 
 ## Page 379
 
@@ -25828,39 +27933,121 @@ All of your values for the mass of the Sun should be relatively similar and clos
 
 ## Page 389
 
-[image-only slide — 1 image(s), no extractable text]
+A satellite is a solid object which revolves around some body due to the effect of gravitational forces.
+
+**Types of satellites:**
+
+1. Passive satellites
+2. Active satellites
+
+**Passive satellites:** A passive satellite only reflects received signals back to Earth. Example: the Moon is a natural satellite of Earth.
+
+**Active satellites:** Active satellites are complicated structures having a processing equipment called a transponder. An active satellite acts as a repeater.
 
 ## Page 390
 
-[image-only slide — 1 image(s), no extractable text]
+1. An Earth station sends a message in the GHz range (**uplink**).
+2. The satellite receives and retransmits signals back (**downlink**).
+3. The difference between downlink and uplink frequency is 2 GHz.
+
+Diagram labels: Satellite; Uplink; Downlink; Transmitting Earth station; Receiving Earth station.
 
 ## Page 391
 
-[image-only slide — 1 image(s), no extractable text]
+- Low-Earth Orbit (LEOs)
+- Medium-Earth Orbit (MEOs)
+- Geostationary Orbit (GEOs)
 
 ## Page 392
 
-[image-only slide — 1 image(s), no extractable text]
+- Altitude: 600–1000 km.
+- Satellite gives it a better signal strength.
+
+**Advantages:**
+- Reduces transmission delay.
+
+**Disadvantages:**
+- Smaller coverage area.
+- Shorter life span (5–8 years).
 
 ## Page 393
 
-[image-only slide — 1 image(s), no extractable text]
+- MEOs orbit between the altitudes of 8,000–20,000 km above the Earth.
+- MEO satellites have a larger coverage.
+- These orbits are primarily reserved for communications satellites that cover the North and South Pole.
+- MEOs are placed in an elliptical (oval-shaped) orbit.
 
 ## Page 394
 
-[image-only slide — 1 image(s), no extractable text]
+- From ground level the satellite appears fixed.
+- GEO satellites have a 24-hour view of a particular area.
+- Coverage to 40% of the area of the planet by this satellite.
 
 ## Page 395
 
-Satellites motion and orbits
+- Satellites move in circular (or more generally, elliptical) orbits.
+- Compute their period and speed by applying Newton’s 2nd Law in the radial direction.
+
+\[
+\sum F_r = \frac{mv^2}{r}
+\]
+
+\[
+\frac{GMm}{r^2} = \frac{mv^2}{r}
+\;\Rightarrow\;
+\text{Orbital speed } v = \sqrt{\frac{GM}{r}}
+\]
+
+\[
+T = \frac{2\pi r}{v} = \frac{2\pi r}{\sqrt{GM/r}}
+\]
+
+\[
+\text{Orbital period } T = \frac{2\pi r^{3/2}}{\sqrt{GM}}
+\]
 
 ## Page 396
 
-Satellites motion and orbits Cont.
+Venus rotates slowly about its axis, the period being 243 days. The mass of Venus is \(4.87\times10^{24}\) kg. Determine the radius for a synchronous satellite in orbit about Venus.
+
+**Solution:**
+
+Given: \(M_V = 4.87\times10^{24}\) kg, \(T_V = 243\) days.
+
+Recognize: Synchronous means that the period of the satellite equals the period of Venus, \(T_s=T_V\).
+
+Convert \(T_V\) to seconds and find \(r_s\).
 
 ## Page 397
 
-Satellites motion and orbits Cont.
+Convert the period of Venus to seconds:
+
+\[
+T_V = 243\,\text{days}
+\left(\frac{24\,\text{hr}}{1\,\text{day}}\right)
+\left(\frac{60\,\text{min}}{1\,\text{hr}}\right)
+\left(\frac{60\,\text{sec}}{1\,\text{min}}\right)
+= 2.10\times10^7\,\text{s}
+\]
+
+\[
+T_s = \frac{2\pi r_s^{3/2}}{\sqrt{GM_V}}
+\quad\Rightarrow\quad
+r_s^{3/2} = \frac{T_s\sqrt{GM_V}}{2\pi}
+\]
+
+\[
+r_s^{3/2} =
+\frac{(2.10\times10^7\,\text{s})\sqrt{(6.6726\times10^{-11}\,\mathrm{N\,m^2/kg^2})(4.87\times10^{24}\,\text{kg})}}{2\pi}
+\]
+
+\[
+= 6.025\times10^{13}\,\text{m}^{3/2}
+\quad\Rightarrow\quad
+r_s = 1.54\times10^9\,\text{m}
+\]
+
+Compare this to the radius of Venus: \(6.05\times10^6\,\text{m}\).
 
 ---
 
@@ -41284,29 +43471,44 @@ o, =
 <!-- 100-level/2-second-semester/CHM 102 - General Chemistry II/Past Questions/IMG 20230716 WA0037.md -->
 ## IMG 20230716 WA0037
 
-> Source: `IMG 20230716 WA0037.jpg` · 1 page · text 0 · OCR 1
+> Source: `IMG 20230716 WA0037.jpg` · 1 pages · text 1 · OCR 0 · human-verified transcription
 
 
 ## Page 1
 
-Kl
-¢ o oum * auaxayopAd
-L ¢ MO+ CHOSHDHIHD )
-¢ ¢ UM+ THDSHDHD @
-¢ e mouug + H=HD P
-&€ INTH + THDHD'HD
-& € VPRE + HOTHO'HD'HD 9
-& € DEHOY +  DPDIHIHIHD e
-suomes) Fumolio) aup aaido) 'S
-9UBKIY-E 0 SIS 3402W038 om) a1 o) sainpns eI b
-HOJo 'SI3U05) OM) JO saInNIS JPM E
-S ) SR (B P $13U32U3q 4o sejnuwio) sepnaajow ayl 7
-L 10 UonezpLgAY sey saualy T
-e RO g R
-S W [Spew sT] ZaSaL " Ay
-'NOISS3S JI3AYDY 1202/0202 SIWIHD TvaND 20T WD
-(SWnd) 3NIDS WoIGIN s
-40 uiSuan ot SIS ONOD3S
+# 3. CHM 102 — General Chemistry II, Test 2 (15 marks; 25 minutes)
+
+**Pamo University of Medical Science (PUMS), Second Semester, 2020/2021 Academic Session**
+
+1. Alkenes have hybridization of __________ and bond angle of __________.
+2. The molecular formula of benzene is __________ and empirical formula is __________.
+3. Write structures of two isomers of \(\mathrm{C_3H_6}\).
+4. Draw structures for the two geometric isomers of 3-hexene.
+5. Complete the following reactions:
+   - a. \(\mathrm{CH_3CH_2CH_2Cl + KOH(alc) \rightarrow ?}\)
+   - b. \(\mathrm{CH_3CH_2CH_2OH + acid,\Delta \rightarrow ?}\)
+   - c. \(\mathrm{CH_3CH=CH_2 + H_2,Ni \rightarrow ?}\)
+   - d. \(\mathrm{CH_2=CH_2 + Br_2\ in\ CCl_4 \rightarrow ?}\)
+   - e. \(\mathrm{CH_3CH=CH_2 + HBr,H_2O_2 \rightarrow ?}\)
+   - f. \(\mathrm{CH_3CH_2CH=CH_2 + H_2O,H^+ \rightarrow ?}\)
+   - g. Cyclohexene \(+\ \mathrm{KMnO_4}\ \rightarrow ?\)
+
+### Independent answer check — CHM 102
+
+1. \(sp^2\); approximately \(120^\circ\).
+2. \(\mathrm{C_6H_6}\); empirical formula \(\mathrm{CH}\).
+3. Propene, \(\mathrm{CH_3CH=CH_2}\), and cyclopropane.
+4. cis-(Z)-3-hexene and trans-(E)-3-hexene.
+5. Likely products:
+   - a. Propene \((\mathrm{CH_3CH=CH_2})\) by elimination, plus KCl and H₂O.
+   - b. Propene plus H₂O by acid-catalysed dehydration.
+   - c. Propane \((\mathrm{CH_3CH_2CH_3})\).
+   - d. 1,2-dibromoethane \((\mathrm{BrCH_2CH_2Br})\).
+   - e. 1-bromopropane \((\mathrm{CH_3CH_2CH_2Br})\), anti-Markovnikov addition.
+   - f. Mainly butan-2-ol by acid-catalysed Markovnikov hydration (often formed as a mixture of stereoisomers).
+   - g. **Not uniquely answerable without reaction conditions.** Cold, dilute alkaline KMnO₄ gives cis-1,2-cyclohexanediol; hot, concentrated KMnO₄ oxidatively cleaves the double bond. The question needs temperature/concentration/medium.
+
+---
 
 ---
 
@@ -44780,38 +46982,83 @@ PERIOD OF TRANS-ATLANTIC SLAVE TRADE : This period is dated 1444 to 1810. 1444 i
 <!-- 100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0096.md -->
 ## IMG 20200601 WA0096
 
-> Source: `IMG 20200601 WA0096.jpg` · 1 page · text 0 · OCR 1
+> Source: `IMG 20200601 WA0096.jpg` · 1 pages · text 1 · OCR 0 · human-verified transcription
 
 
 ## Page 1
 
-& docs.google.com
-O 14th Century
-@ 15th century
-O 16th century
-(O 17th century
-The critical economic advantage 1 point
-of pre-colonial “Nigerian”
-societies was that :
-O There was food and shelter for
-everyone
-O there were no bank charges for
-banking one’s money.
-@ There were roads linking trade centers
-O There was employment for everyone
-willing to work
----------was the general pretext 1 point
-ﬂ under which European
+## Legible quiz items
+
+1. **Kano had been established as a reputable trans-Sahara trade city by the __________.**
+   - Options shown: 14th century; 15th century; 16th century; 17th century.
+   - Selected: **15th century**. The graded screenshot marks this correct.
+
+2. **The critical economic advantage of pre-colonial “Nigerian” societies was that:**
+   - There was food and shelter for everyone.
+   - There were no bank charges for banking one’s money.
+   - There were roads linking trade centers.
+   - There was employment for everyone willing to work.
+   - The screenshot shows **“There were roads linking trade centers”** selected, but no grading feedback for this item is visible.
+
+3. **__________ was the general pretext under which European colonization of Africa and other parts of the world operated.**
+   - Evangelism; Civilization; Education; Trade.
+   - A graded screenshot marks **Trade** as the correct answer. Another screenshot shows **Education** selected and marked wrong.
+
+4. **The Portuguese first came to Nigeria through Bini Kingdom in __________.**
+   - The 14th century; the first half of the 15th century; the second half of the 15th century; the 16th century.
+   - Selected: **the second half of the 15th century**; the screenshot marks it correct.
+
+5. **The turning point of British contact with territory that became Nigeria was __________.**
+   - The Trans-Atlantic Slave Trade; The Opium War; The Gun-Boat-Diplomacy; The Gold and Spices trades.
+   - **The Gun-Boat-Diplomacy** is shown as correct.
+
+6. **The Lagos King dethroned by the British in 1851 was called __________.**
+   - Nana; Jaja; Kosoko; Ovonramwen; Option 6; Option 2.
+   - Selected: **Kosoko**; marked correct.
+
+7. **The Oba of Benin was forcibly dethroned by the British in the year __________.**
+   - 1897; 1898; 1899; 1896.
+   - Selected: **1897**; marked correct.
+
+8. **The procurement of spices and …** — only the beginning of the next question is visible; the rest of the stem and answer choices are cropped off.
+
+9. **The empire of Othman dan Fodio was terminated with the overthrow of Sultan Attahiru Ahmadu in the year __________.**
+   - 1901; 1902; 1903; 1904.
+   - Selected: **1903**; marked correct.
+
+10. **Which period of European presence in Africa contributed hugely to financing European scientific and technological advance?**
+    - Gold and spice trade; Slave trade; legitimate commerce; Gun boat diplomacy.
+    - Selected: **legitimate commerce**; marked correct.
+
+11. **The period of the transatlantic slave trade could be dated as __________.**
+    - 1444–1810; 1415–1800; 1804–1950; other options are cut off.
+    - Selected: **1444–1810**; marked correct by the form.
+
+12. **The act of extending rule and exploiting other peoples is technically called:** (beginning of stem is cropped in the screenshot)
+    - Colonialism; Slave Trade; Legitimate commerce; Expansionism.
+    - **Legitimate commerce** was selected and marked wrong; the form displays **Expansionism** as its correct answer.
+
+13. **The __________ had a fine species of native democracy constituted of largely incorruptible leaders.**
+    - The screenshot cuts off the remaining answer choices and does not show the selected/correct option.
+
+14. **King Jaja was tricked and kidnapped to Accra and exiled to the West Indies for maintaining his rights against the British invaders over __________.**
+    - The stem is cut off after “over”; only the first options “Plantain Trade” and “Cocoa Trade” are visible in one screenshot. The answer/options are incomplete, so I cannot verify the marked choice from these images.
+
+15. A partially shown quiz result reads: **“__________ was the general pretext under which European colonization of Africa and other parts of the world operated.”** Selected **Pre-colonial** is marked wrong; the form shows **Pre-Industrial** as the correct answer. The beginning of the question is cropped, so the full stem is unknown.
 
 ---
 
 <!-- 100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0097.md -->
 ## IMG 20200601 WA0097
 
-> Source: `IMG 20200601 WA0097.jpg` · 1 page · text 0 · OCR 1
+> Source: `IMG 20200601 WA0097.jpg` · 1 pages · text 0 · OCR 1
 
 
 ## Page 1
+
+Duplicate/continuation photo — full transcription in `IMG 20200601 WA0096.md`.
+
+Original OCR text preserved below:
 
 & docs.google.com
 
@@ -44847,10 +47094,14 @@ PR - S~
 <!-- 100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0098.md -->
 ## IMG 20200601 WA0098
 
-> Source: `IMG 20200601 WA0098.jpg` · 1 page · text 0 · OCR 1
+> Source: `IMG 20200601 WA0098.jpg` · 1 pages · text 0 · OCR 1
 
 
 ## Page 1
+
+Duplicate/continuation photo — full transcription in `IMG 20200601 WA0096.md`.
+
+Original OCR text preserved below:
 
 & docs.google.com
 U Nana
@@ -44873,10 +47124,14 @@ O 189%
 <!-- 100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0109.md -->
 ## IMG 20200601 WA0109
 
-> Source: `IMG 20200601 WA0109.jpg` · 1 page · text 0 · OCR 1
+> Source: `IMG 20200601 WA0109.jpg` · 1 pages · text 0 · OCR 1
 
 
 ## Page 1
+
+Duplicate/continuation photo — full transcription in `IMG 20200601 WA0096.md`.
+
+Original OCR text preserved below:
 
 ) @ docs.google.com )
 i pEToo:
@@ -44899,10 +47154,14 @@ n O 17th Century
 <!-- 100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0110.md -->
 ## IMG 20200601 WA0110
 
-> Source: `IMG 20200601 WA0110.jpg` · 1 page · text 0 · OCR 1
+> Source: `IMG 20200601 WA0110.jpg` · 1 pages · text 0 · OCR 1
 
 
 ## Page 1
+
+Duplicate/continuation photo — full transcription in `IMG 20200601 WA0096.md`.
+
+Original OCR text preserved below:
 
 @ docs.google.com
 
@@ -44936,10 +47195,14 @@ B O 189
 <!-- 100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0111.md -->
 ## IMG 20200601 WA0111
 
-> Source: `IMG 20200601 WA0111.jpg` · 1 page · text 0 · OCR 1
+> Source: `IMG 20200601 WA0111.jpg` · 1 pages · text 0 · OCR 1
 
 
 ## Page 1
+
+Duplicate/continuation photo — full transcription in `IMG 20200601 WA0096.md`.
+
+Original OCR text preserved below:
 
 Done @ docs.google.com  sA G,
 VIS WY PO UT DS Al
@@ -44963,10 +47226,14 @@ O Plantain Trade
 <!-- 100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0112.md -->
 ## IMG 20200601 WA0112
 
-> Source: `IMG 20200601 WA0112.jpg` · 1 page · text 0 · OCR 1
+> Source: `IMG 20200601 WA0112.jpg` · 1 pages · text 0 · OCR 1
 
 
 ## Page 1
+
+Duplicate/continuation photo — full transcription in `IMG 20200601 WA0096.md`.
+
+Original OCR text preserved below:
 
 @ docs.google.com
 
@@ -45000,10 +47267,14 @@ century
 <!-- 100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0113.md -->
 ## IMG 20200601 WA0113
 
-> Source: `IMG 20200601 WA0113.jpg` · 1 page · text 0 · OCR 1
+> Source: `IMG 20200601 WA0113.jpg` · 1 pages · text 0 · OCR 1
 
 
 ## Page 1
+
+Duplicate/continuation photo — full transcription in `IMG 20200601 WA0096.md`.
+
+Original OCR text preserved below:
 
 @ docs.google.com
 
@@ -45035,10 +47306,14 @@ o O 18041950
 <!-- 100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0114.md -->
 ## IMG 20200601 WA0114
 
-> Source: `IMG 20200601 WA0114.jpg` · 1 page · text 0 · OCR 1
+> Source: `IMG 20200601 WA0114.jpg` · 1 pages · text 0 · OCR 1
 
 
 ## Page 1
+
+Duplicate/continuation photo — full transcription in `IMG 20200601 WA0096.md`.
+
+Original OCR text preserved below:
 
 Done @ docs.google.com  sA G,
 rule and exploit other peoples
@@ -45061,10 +47336,14 @@ n O Yoruba
 <!-- 100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0115.md -->
 ## IMG 20200601 WA0115
 
-> Source: `IMG 20200601 WA0115.jpg` · 1 page · text 0 · OCR 1
+> Source: `IMG 20200601 WA0115.jpg` · 1 pages · text 0 · OCR 1
 
 
 ## Page 1
+
+Duplicate/continuation photo — full transcription in `IMG 20200601 WA0096.md`.
+
+Original OCR text preserved below:
 
 @ docs.google.com
 
@@ -45099,10 +47378,14 @@ n centers
 <!-- 100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0116.md -->
 ## IMG 20200601 WA0116
 
-> Source: `IMG 20200601 WA0116.jpg` · 1 page · text 0 · OCR 1
+> Source: `IMG 20200601 WA0116.jpg` · 1 pages · text 0 · OCR 1
 
 
 ## Page 1
+
+Duplicate/continuation photo — full transcription in `IMG 20200601 WA0096.md`.
+
+Original OCR text preserved below:
 
 i @ docs.google.com i
 X ---------was the general 0/1
@@ -45126,10 +47409,14 @@ oy S g —
 <!-- 100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0015.md -->
 ## IMG 20210913 WA0015
 
-> Source: `IMG 20210913 WA0015.jpg` · 1 page · text 0 · OCR 1
+> Source: `IMG 20210913 WA0015.jpg` · 1 pages · text 0 · OCR 1
 
 
 ## Page 1
+
+Duplicate/continuation photo — full transcription in `IMG 20200601 WA0096.md`.
+
+Original OCR text preserved below:
 
 Done @ docs.google.com 1Y ¢
 rule and exploit other peoples
@@ -45152,10 +47439,14 @@ n O Yoruba
 <!-- 100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0019.md -->
 ## IMG 20210913 WA0019
 
-> Source: `IMG 20210913 WA0019.jpg` · 1 page · text 0 · OCR 1
+> Source: `IMG 20210913 WA0019.jpg` · 1 pages · text 0 · OCR 1
 
 
 ## Page 1
+
+Duplicate/continuation photo — full transcription in `IMG 20200601 WA0096.md`.
+
+Original OCR text preserved below:
 
 @& docs.google.com
 U Nana
@@ -45178,10 +47469,14 @@ QO 189%
 <!-- 100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0020.md -->
 ## IMG 20210913 WA0020
 
-> Source: `IMG 20210913 WA0020.jpg` · 1 page · text 0 · OCR 1
+> Source: `IMG 20210913 WA0020.jpg` · 1 pages · text 0 · OCR 1
 
 
 ## Page 1
+
+Duplicate/continuation photo — full transcription in `IMG 20200601 WA0096.md`.
+
+Original OCR text preserved below:
 
 g @ docs.google.com :
 +/ Kano had been established as a1/1
@@ -45206,10 +47501,14 @@ O There were roads linking trade
 <!-- 100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0021.md -->
 ## IMG 20210913 WA0021
 
-> Source: `IMG 20210913 WA0021.jpg` · 1 page · text 0 · OCR 1
+> Source: `IMG 20210913 WA0021.jpg` · 1 pages · text 0 · OCR 1
 
 
 ## Page 1
+
+Duplicate/continuation photo — full transcription in `IMG 20200601 WA0096.md`.
+
+Original OCR text preserved below:
 
 & docs.google.com
 
@@ -45241,36 +47540,40 @@ O 14151800
 <!-- 100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0022.md -->
 ## IMG 20210913 WA0022
 
-> Source: `IMG 20210913 WA0022.jpg` · 1 page · text 0 · OCR 1
+> Source: `IMG 20210913 WA0022.jpg` · 1 pages · text 1 · OCR 0 · human-verified transcription
 
 
 ## Page 1
 
-& docs.google.com
-s eRespeTion
-O Colonial
-(® Pre-colonial X
-(O slave-Trade
-(O Pre-Industrial
-Correct answer
-(® Pre-Industrial
-v/ Kano had been established as a1/1
-reputable trans-Sahara trade
-city by the .............
-(O 14th Century
-@ 15th century v
-(O 16th century
-n O 17th Century
+## A. GST112 screenshots — repeated/continued quiz
+
+The first six files (`gst112--IMG 20210913 WA0022.jpg` through `WA0026.jpg` and `WA0028.jpg`) repeat the history questions already summarized in the earlier review. They provide clearer feedback for some cards:
+
+- The **Kano / 15th century** response is marked correct.
+- The **pre-colonial economic advantage** item shows “There were roads linking trade centers” selected, but no grading result is visible.
+- The **British gunboat diplomacy** response is marked correct.
+- The **Jaja** item is marked 1/1, but the selected choice is below the crop; the image shows only the beginning of the options (“Plantain Trade” and “Cocoa Trade”). The answer cannot be read from the upload.
+- **Trade** is displayed as the form’s correct answer for the European-colonization “general pretext” item. The selected “Education” response is marked wrong.
+- **1903** is marked correct for the Sokoto/Othman dan Fodio question.
+- **The second half of the 15th century** is marked correct for the Portuguese/Bini question.
+- **Kosoko** is marked correct for the Lagos 1851 item, and **1897** is marked correct for the Oba of Benin item.
+- The cropped “__________ period” item shows **Pre-Industrial** as the form’s correct answer and **Pre-colonial** selected incorrectly, but its missing stem prevents independent checking.
+
+These do not change the earlier review’s validity notes: the answer key that calls the definition of extending rule over other peoples “Expansionism” is conceptually suspect; and “1444–1810” is not a sound complete date range for the transatlantic slave trade. The new screenshots do not show either of those cards clearly enough to revise that assessment.
 
 ---
 
 <!-- 100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0023.md -->
 ## IMG 20210913 WA0023
 
-> Source: `IMG 20210913 WA0023.jpg` · 1 page · text 0 · OCR 1
+> Source: `IMG 20210913 WA0023.jpg` · 1 pages · text 0 · OCR 1
 
 
 ## Page 1
+
+Duplicate/continuation photo — full transcription in `IMG 20200601 WA0096.md`.
+
+Original OCR text preserved below:
 
 @& docs.google.com
 O 14th Century
@@ -45295,10 +47598,14 @@ willing to work
 <!-- 100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0024.md -->
 ## IMG 20210913 WA0024
 
-> Source: `IMG 20210913 WA0024.jpg` · 1 page · text 0 · OCR 1
+> Source: `IMG 20210913 WA0024.jpg` · 1 pages · text 0 · OCR 1
 
 
 ## Page 1
+
+Duplicate/continuation photo — full transcription in `IMG 20200601 WA0096.md`.
+
+Original OCR text preserved below:
 
 Done & docs.google.com oA &
 VTS WY PO UT DETUSTT e
@@ -45322,10 +47629,14 @@ O Plantain Trade
 <!-- 100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0025.md -->
 ## IMG 20210913 WA0025
 
-> Source: `IMG 20210913 WA0025.jpg` · 1 page · text 0 · OCR 1
+> Source: `IMG 20210913 WA0025.jpg` · 1 pages · text 0 · OCR 1
 
 
 ## Page 1
+
+Duplicate/continuation photo — full transcription in `IMG 20200601 WA0096.md`.
+
+Original OCR text preserved below:
 
 = @ docs.google.com 3
 X ---------was the general 0/1
@@ -45349,10 +47660,14 @@ msenlanmial o
 <!-- 100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0026.md -->
 ## IMG 20210913 WA0026
 
-> Source: `IMG 20210913 WA0026.jpg` · 1 page · text 0 · OCR 1
+> Source: `IMG 20210913 WA0026.jpg` · 1 pages · text 0 · OCR 1
 
 
 ## Page 1
+
+Duplicate/continuation photo — full transcription in `IMG 20200601 WA0096.md`.
+
+Original OCR text preserved below:
 
 & docs.google.com
 
@@ -45386,10 +47701,14 @@ n O The 16th century
 <!-- 100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0028.md -->
 ## IMG 20210913 WA0028
 
-> Source: `IMG 20210913 WA0028.jpg` · 1 page · text 0 · OCR 1
+> Source: `IMG 20210913 WA0028.jpg` · 1 pages · text 0 · OCR 1
 
 
 ## Page 1
+
+Duplicate/continuation photo — full transcription in `IMG 20200601 WA0096.md`.
+
+Original OCR text preserved below:
 
 @ docs.google.com
 
@@ -64012,32 +66331,41 @@ Wishing you the very best!
 <!-- 100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Past Questions/IMG 20220801 WA0001.md -->
 ## IMG 20220801 WA0001
 
-> Source: `IMG 20220801 WA0001.jpg` · 1 page · text 0 · OCR 1
+> Source: `IMG 20220801 WA0001.jpg` · 1 pages · text 1 · OCR 0 · human-verified transcription
 
 
 ## Page 1
 
-W0 cwms—< i <5 & @ H
-BN 30 Jeswaoedsip omt 5y, < 7= 4 S 9P €0 G0 S
-RMEnE 6F (9) iunz 39 (0} HEnEEz amnz ¢ (q) juns
-I‘ i 57 WOQE PAINIOS 71 = X put () = X 0N
-- = ¢ 2 PAIOS 341 0 njos ) SN
-o) = gy (p ] wrnbs 6 (1) SINE =
-g x| " [RFUENTEITT TR
-)+ x s (3)
-e rum (p 1vass [ aunpeagt 5
-o $ SURTR LU W |
-}
-( w = (p)
-. B L
-: 4 *
-H‘J»—. =~ v o[ awnjesy g
-‘ )+ L2 (@)
-Be=—s ) o+ + V I+ (0 2p,, L1 [ snpag 8
-i e
-" o ] B 9+, %9 )42 (w) -p,.a! awnpEay p
-" . = E
-M@ Eaw v'—édj .
+## B. MTH102 — calculus multiple-choice page (photo)
+
+The image is dark and blurred. These are the items that can be read with reasonable confidence; the page heading and portions of several expressions/options are not legible.
+
+2. Find the antiderivative of \(\cosh 9x\).
+3. Evaluate a definite integral whose integrand appears to be \(\frac{3x}{x^2+9}\); the limits/options are too blurred to transcribe reliably.
+4. Evaluate an integral involving an exponential; the exponent and limits are not legible enough to verify.
+5. Evaluate an integral involving \(17^{3x}\) (as it appears in the photograph); exact exponent/integrand is uncertain.
+6. Evaluate an integral that appears to involve a power of \(\cos x\) multiplied by \(\sin x\); the exponent is unclear.
+7. Determine \(\int \frac{6}{(x-2)(x+1)}\,dx\) (denominator appears to be \((x-2)(x+1)\)).
+8. Find the value of a definite integral whose integrand appears to be \(3x^2-1\); the limits are too blurred to be certain.
+9. Evaluate \(\int \sec x\tan x\,dx\).
+10. Determine the area enclosed by the curve \(4x^3-3x^2+1\), the ordinates \(x=-1\), \(x=2\), and the x-axis. The visible choices include **9 square units**, **30 square units**, **−15 square units**, **15 square units**, and one unclear option.
+11. Determine the volume of a solid of revolution; the curve/equation is too blurred to transcribe reliably. The visible statement refers to bounds/lines at \(x=0\) and \(x=12\) and rotation about an axis, but the curve and axis wording are unclear.
+12. Given a particle’s velocity appears to be \(v=t^2-5\), what is its displacement?
+13–15. The stems/formulas and limits are not sufficiently legible to transcribe or check reliably.
+
+### Checks for readable MTH102 items
+
+- Q2: \(\int \cosh(9x)\,dx=\frac{1}{9}\sinh(9x)+C\).
+- Q7, if the denominator is indeed \((x-2)(x+1)\):
+  \[
+  \frac{6}{(x-2)(x+1)}=\frac{2}{x-2}-\frac{2}{x+1},\qquad
+  \int=2\ln\left|\frac{x-2}{x+1}\right|+C.
+  \]
+- Q9: \(\int \sec x\tan x\,dx=\sec x+C\).
+- Q10 validity issue: if the curve and bounds have been read correctly, the **signed** integral from −1 to 2 is 9. But “area enclosed” means the absolute area; the curve crosses the x-axis between −1 and 0, so the geometric area is not 9. The question is ambiguous/mis-keyed unless it intended signed area (or the polynomial was misread). A sharper image is needed to verify the equation and choices.
+- Q12, if \(v=t^2-5\): displacement is \(s(t)=\frac{t^3}{3}-5t+C\); a numerical displacement needs a time interval and/or initial position.
+
+---
 
 ---
 
@@ -64301,35 +66629,31 @@ B 02 wies
 <!-- 100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Past Questions/Snapchat 475330777.md -->
 ## Snapchat 475330777
 
-> Source: `Snapchat 475330777.jpg` · 1 page · text 0 · OCR 1
+> Source: `Snapchat 475330777.jpg` · 1 pages · text 1 · OCR 0 · human-verified transcription
 
 
 ## Page 1
 
-“
-T Hedeg]  pe;
-!\ Eviagy :
-.[' . e o b) & ’ »
-%l A""F-:'[f‘r g s
-1, I!\ L 7 \ ’ »
-! Irs ) (c) § -
-i e )
-. ir : - e | !
-< {
-288 F IS ol
-0 &rmnes ~njug
-o o ~ :
-iz"“ el oo bl 1BE
-N | Pal Sy B
-" . :
-”-. ':'f é'i' leds ool
-N i B3N A T
-A | AT
-el a Y | o ! “r
-i)
-|
-'\!
-“
+## C. MTH102 — projected calculus questions (Snapchat photo)
+
+The projected text is also blurred. The following are the readable items or portions:
+
+4. Evaluate an indefinite integral; integrand is not reliably legible.
+5. Determine the third derivative of a function that appears to be exponential; exact function is unclear.
+6. Determine the range of \(f(x)=\sqrt{4-x^2}\).
+7. Evaluate \(\displaystyle\lim_{x\to\infty}\frac{20x^2+5}{4x^2-7x+3}\).
+8. Determine \(dy/dx\) at \(x=1,y=1\) for an implicitly defined relation; the relation is too blurred to read.
+9. Find the first derivative of a function that appears to involve a power of \(x\) and \(\ln x\); exponent is unclear.
+10. Determine the value of \(x\) at which the minimum point of \(y=x^3+2x^2-3\) occurs.
+11. Differentiate a function of the form \(y=x^{(\text{unclear exponent})}\); exponent is unclear.
+
+### Checks for readable projected questions
+
+- Q6: domain is \([-2,2]\) and range is **\([0,2]\)**.
+- Q7: the limit is the ratio of leading coefficients, **5**.
+- Q10: \(y'=3x^2+4x=x(3x+4)\), so stationary points are \(x=0\) and \(x=-4/3\). Since \(y''=6x+4\), \(x=0\) is the local minimum. Answer: **0**.
+
+---
 
 ---
 
@@ -66628,20 +68952,26 @@ Google Classroom — 100 LEVEL GENERAL CLASS (photo of screen)
 <!-- 100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0155.md -->
 ## PHY 102-IMG 20200602 WA0155
 
-> Source: `PHY 102-IMG 20200602 WA0155.jpg` · 1 page · text 0 · OCR 1
+> Source: `PHY 102-IMG 20200602 WA0155.jpg` · 1 pages · text 1 · OCR 0 · human-verified transcription
 
 
 ## Page 1
 
-,l_u.'!\i CLASS @
-VWIHWAM 1
-A -23x10"-6C charge exerts a repulsive Lot e Tl
-3 force of magnitude 0.35 N on an unknown © - i
-3 eharge 0.20 m away. What are the magnitude el W ‘[
-3 and polarity of the unknown charge? w |
-;; Ciass comment=
-‘g B
-b 14
+### Question 7 — Coulomb’s law
+
+“A \(-2.3\times10^{-6}\,\mathrm C\) charge exerts a repulsive force of magnitude 0.35 N on an unknown charge 0.20 m away. What are the magnitude and polarity of the unknown charge?”
+
+The visible choices are approximately \(-6.8\times10^{-7}\,\mathrm C\), \(+6.8\times10^{-7}\,\mathrm C\), \(-1.2\times10^{-6}\,\mathrm C\), and \(+1.2\times10^{-6}\,\mathrm C\).
+
+**Check:** Repulsion means the unknown charge has the same sign as the given negative charge. By Coulomb’s law,
+
+\[
+|q|=\frac{Fr^2}{k|Q|}
+=\frac{(0.35)(0.20)^2}{(8.99\times10^9)(2.3\times10^{-6})}
+\approx 6.8\times10^{-7}\,\mathrm C.
+\]
+
+Therefore \(q\approx\mathbf{-6.8\times10^{-7}\,\mathrm C}\). The item is valid; the negative sign follows from “repulsive.”
 
 ---
 
@@ -66685,23 +69015,18 @@ Google Classroom — 100 LEVEL GENERAL CLASS (photo of screen)
 <!-- 100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20200602 WA0159.md -->
 ## PHY 102-IMG 20200602 WA0159
 
-> Source: `PHY 102-IMG 20200602 WA0159.jpg` · 1 page · text 0 · OCR 1
+> Source: `PHY 102-IMG 20200602 WA0159.jpg` · 1 pages · text 1 · OCR 0 · human-verified transcription
 
 
 ## Page 1
 
-o @ue @ @y @im @l @pow EMmy OTek Oma T
-JLEVEL GENERAL CLASS # @
-. Doe V0 AM
-0 TWo charges Q1 and —Q2 are separated by a s iz .
-Histance r. The charges attract each other with a
-force F. What is the new force between the Y
-Sharges if the distance is tripled?
-L @ st d ®
-q Class comments. ‘
-e ©
--
-i ? o
+### Question 9 — inverse-square force
+
+“Two charges Q₁ and −Q₂ are separated by a distance \(r\). The charges attract each other with a force \(F\). What is the new force between the charges if the distance is tripled?”
+
+Options shown: \(2F\), \(4F\), \(F/4\), \(F/9\). The screenshot shows \(F/9\) selected.
+
+**Check:** Coulomb force varies as \(1/r^2\); tripling separation gives \(F'=F/3^2=\mathbf{F/9}\). The selected answer is correct.
 
 ---
 
@@ -67025,24 +69350,18 @@ sroemalé o @ ~wo
 <!-- 100-level/2-second-semester/PHY 102 - General Physics II/Past Questions/PHY 102-IMG 20230905 WA0049.md -->
 ## PHY 102-IMG 20230905 WA0049
 
-> Source: `PHY 102-IMG 20230905 WA0049.jpg` · 1 page · text 0 · OCR 1
+> Source: `PHY 102-IMG 20230905 WA0049.jpg` · 1 pages · text 1 · OCR 0 · human-verified transcription
 
 
 ## Page 1
 
-R Tt """f""""‘ms‘wumuw.r\db', A
-Mg 8 W A 2-A- BN 32 i) . . . i
-9, Equipotential surfaces (A) are dloser in regions of large electric fields compared to regions of lower
-electric felds. (8) will be more crowded near sharp edges of  conductor. (C) will always be equally
+### Question 9 — equipotential surfaces
 
-spaced. (D) both () and (b) are correct
-T
-i ) st T ———— Biiiz =
-ro:maB¢ a~G
-L 4 > -
-L ' T
-= ] g ;
-h ’\" = ]
+“Equipotential surfaces (A) are closer in regions of large electric fields compared to regions of lower electric fields. (B) will be more crowded near sharp edges of a conductor. (C) will always be equally spaced. (D) both (a) and (b) are correct.”
+
+**Check:** A and B are true; C is false. **D** is the correct choice. The top of the photo shows part of a 20 V circuit/question, but not enough context to transcribe or review that preceding item.
+
+---
 
 ---
 
@@ -67388,28 +69707,120 @@ i formeasuring the angle of indidence in prism is
 <!-- 100-level/2-second-semester/PHY 108 - Physics Practical II/Past Questions/PHY 108-IMG 20230905 WA0033.md -->
 ## PHY 108-IMG 20230905 WA0033
 
-> Source: `PHY 108-IMG 20230905 WA0033.jpg` · 1 page · text 0 · OCR 1
+> Source: `PHY 108-IMG 20230905 WA0033.jpg` · 1 pages · text 1 · OCR 0 · human-verified transcription
 
 
 ## Page 1
 
-" -
-=
-5
-4. Inan experimentto determine currentandvoltage relatonship i ca m, the olowing
-readingswere obtaned
-(17— o oV ]
-e 00 5 |
-o 00 r* =
-o - — e
-e £ . =]
-[ 00 Ar = =
-Y E— YT} =
-10gis) = nlogic'+logK
-Queitions
-o ) Plot a graph of Log (1) against log,,V -
-. ( Determine the intercepton Loga(l) axis which s fog & L
-pa ) Write down the equation for the currant-voltage relationship for the car lamp -
+## E. PHY108 — Physics Practical Examination, 2017/2018
+
+**Pamo University of Medical Sciences, Basic Sciences Unit, Port Harcourt**  
+**Second Semester Examination, 2017/2018 Academic Session**  
+**Course:** PHY108 (Physics Practical). **Time:** 2 hours. **Instruction:** Answer all the questions.
+
+### Question 1
+
+Give the symbol and function of the following electrical components:
+
+| Component | Symbol | Function |
+|---|---|---|
+| Cell |  |  |
+| Ammeter |  |  |
+| Voltmeter |  |  |
+| Key |  |  |
+| Galvanometer |  |  |
+
+### Question 2
+
+In an electrical experiment to determine the equivalent value of resistances in parallel and series, three resistors of resistance \(R_1=2\,\Omega\), \(R_2=3\,\Omega\), and \(R_3=6\,\Omega\), and a 6.0 V cell were given.
+
+1. Draw a circuit diagram when the three resistors are connected in parallel.
+2. Draw a circuit diagram when the three resistors are connected in series.
+3. Find the total resistance in each case.
+
+### Question 3
+
+In an experiment to determine the internal resistance of a cell, the following readings were obtained. E.M.F. of the cell, \(E=3.0\,\mathrm V\).
+
+| \(R\) (ohms) | \(V\) (volt) | \(E-V\) | \(V/(E-V)\) |
+|---:|---:|---:|---:|
+| 1 | 1.2 |  |  |
+| 2 | 1.75 |  |  |
+| 3 | 2.00 |  |  |
+
+(The image ends after the table; any continuation is not included.)
+
+### Question 4 — current and voltage in a car lamp
+
+“In an experiment to determine current and voltage relationship in a car lamp, the following readings were obtained.”
+
+| \(I\) (A) | \(V\) (V) | \(\log_{10}(I)\) | \(\log_{10}(V)\) |
+|---:|---:|---:|---:|
+| 0.6 | 1.00 |  |  |
+| 0.75 | 2.00 |  |  |
+| 1.05 | 5.00 |  |  |
+| 1.3 | 8.00 |  |  |
+| 1.35 | 9.00 |  |  |
+| 1.45 | 10.00 |  |  |
+
+**Hint:** The relationship between current and voltage in a car lamp is non-linear and is given as \(I=KV^n\).
+
+Transforming the equation:
+
+\[
+\log_{10} I=n\log_{10}V+\log_{10}K
+\]
+
+Questions:
+
+1. Fill the values of \(\log_{10}(I)\) and \(\log_{10}(V)\) in the table.
+2. Plot a graph of \(\log_{10}(I)\) against \(\log_{10}(V)\).
+3. Calculate the slope of the graph.
+4. Determine the intercept on the \(\log_{10}(I)\) axis, which is \(\log K\).
+5. Determine the value of \(K\).
+6. Write down the equation for the current-voltage relationship for the car lamp.
+
+### Independent answer check — PHY108
+
+**Q1:** Standard symbols: cell = one long and one short parallel line; ammeter = circle with A, connected in series to measure current; voltmeter = circle with V, connected in parallel to measure potential difference; key/switch = breakable circuit contact; galvanometer = circle with G, detects/measures small current.
+
+**Q2:**
+
+- Series: \(R_s=2+3+6=\mathbf{11\,\Omega}\).
+- Parallel: \(1/R_p=1/2+1/3+1/6=1\), so \(R_p=\mathbf{1\,\Omega}\).
+- The 6.0 V cell is not needed to calculate equivalent resistance; it is used in the circuit drawings/experiment.
+
+**Q3:** The measured values are consistent with an internal resistance of about \(\mathbf{1.5\,\Omega}\):
+
+| \(R\) (Ω) | \(V\) (V) | \(E-V\) (V) | \(V/(E-V)\) |
+|---:|---:|---:|---:|
+| 1 | 1.20 | 1.80 | 0.667 |
+| 2 | 1.75 | 1.25 | 1.40 |
+| 3 | 2.00 | 1.00 | 2.00 |
+
+Using \(V/(E-V)=R/r\), the three estimates of \(r\) are 1.50 Ω, 1.43 Ω, and 1.50 Ω (small differences are due to rounding/measurement). The question is valid if the intended method uses this relation.
+
+**Q4 logs and fitted relationship:**
+
+| \(I\) (A) | \(V\) (V) | \(\log_{10}I\) | \(\log_{10}V\) |
+|---:|---:|---:|---:|
+| 0.60 | 1 | −0.2218 | 0.0000 |
+| 0.75 | 2 | −0.1249 | 0.3010 |
+| 1.05 | 5 | 0.0212 | 0.6990 |
+| 1.30 | 8 | 0.1139 | 0.9031 |
+| 1.35 | 9 | 0.1303 | 0.9542 |
+| 1.45 | 10 | 0.1614 | 1.0000 |
+
+A least-squares straight-line fit of \(\log_{10}I\) against \(\log_{10}V\) gives approximately:
+
+\[
+n\approx0.381,\qquad \log_{10}K\approx-0.2315,
+\qquad K\approx0.587.
+\]
+
+Thus, with the rounded data, \(I\approx0.587V^{0.381}\) (with units implicit in the chosen A and V units), and \(R^2\approx0.9959\). Rounding graph points can shift the last digits. This is an empirical power-law fit, not a universal exact law for all lamps.
+
+---
 
 ---
 
@@ -67444,10 +69855,14 @@ i I omplete the table
 <!-- 100-level/2-second-semester/PHY 108 - Physics Practical II/Past Questions/PHY 108-IMG 20230905 WA0035.md -->
 ## PHY 108-IMG 20230905 WA0035
 
-> Source: `PHY 108-IMG 20230905 WA0035.jpg` · 1 page · text 0 · OCR 1
+> Source: `PHY 108-IMG 20230905 WA0035.jpg` · 1 pages · text 0 · OCR 1
 
 
 ## Page 1
+
+Duplicate/continuation photo — full transcription in `PHY 108-IMG 20230905 WA0033.md`.
+
+Original OCR text preserved below:
 
 BASIC SCIENCES UNTI{
 FAMO UNIVERSITY OF MEDICAL SCIENCES, PORT HARCOURT
