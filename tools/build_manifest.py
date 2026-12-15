@@ -224,6 +224,11 @@ try:
 except Exception:
     pass
 
+try:
+    OVERRIDES = json.load(open(os.path.join(ROOT, 'tools/course_code_overrides.json')))
+except Exception:
+    OVERRIDES = {}
+
 _TAG_STOP = {"general", "human", "introduction", "practical", "work", "basic",
              "system", "systems", "clinical", "medical", "science", "sciences",
              "course", "lecture", "lectures", "slides", "notes", "anatomy",
@@ -299,10 +304,13 @@ for path in sorted(glob.glob(os.path.join(ROOT, '**', '*.md'), recursive=True)):
 
     sc = scores.get(os.path.splitext(name)[0], [])
     split = re.search(r' - part(\d+)of(\d+)$', title)
-    m = re.search(r'\b(?:ANA|BCH|PHS|COM|ENV|MLS)\s?-?\s?(\d{3})\b', title + ' ' + name, re.I)
+    m = re.search(r'\b(?:ANA|BCH|PHS|PIO|COM|ENV|MLS)\s?-?\s?(\d{3})(?![0-9])', title + ' ' + name, re.I)
     course_code = m.group(0).replace('-', ' ').replace('  ', ' ').strip().upper() if m else None
     if course == '100 Level':
         course_code = rel.split(os.sep)[2].split(' - ')[0].replace('-', ' ').upper()
+    _rel_fwd = rel.replace(os.sep, '/')
+    if _rel_fwd in OVERRIDES:  # human-reviewed assignments (tools/course_code_overrides.json)
+        course_code = OVERRIDES[_rel_fwd]
     if course_code:
         _k = re.sub(r'[^A-Z0-9]', '', course_code.upper()).rstrip('ABCDEFGHIJKLMNOPQRSTUVWXYZ')
         if _k in CCMAS_META:
@@ -320,7 +328,7 @@ for path in sorted(glob.glob(os.path.join(ROOT, '**', '*.md'), recursive=True)):
         _bits.append(course_code)
     topic_path = ' > '.join(_bits)
 
-    inferred = False
+    inferred = _rel_fwd in OVERRIDES
     if not course_code and course in _TAG_PREFIXES and CCMAS_LIST:
         _doc_words = _tag_words(' '.join(x for x in (title, topic_path, region or '', area or '') if x))
         _scored = []
