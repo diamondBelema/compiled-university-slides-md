@@ -271,6 +271,72 @@ def browse_topics(
 
 
 @mcp.tool()
+def search_courses(query: str, limit: int = 10) -> list[dict]:
+    """Discover official courses by words, code, level or semester, e.g.
+    'anatomy 200 level first semester'. Returns CCMAS/allocation matches
+    with corpus coverage counts."""
+    q = query.lower()
+    words = [w for w in re.findall(r"[a-z]{3,}", q)
+             if w not in ("level", "first", "second", "semester", "course", "courses", "the", "and")]
+    lm = re.search(r"\b([1-6])00\b", q)
+    level_hint = int(lm.group(1)) * 100 if lm else None
+    sem_hint = 1 if "first" in q else 2 if "second" in q else None
+    prefix = next((p for p in ("ANA", "BCH", "PHS", "PIO", "COM", "MTH", "BIO",
+                               "CHM", "PHY", "GST", "MED", "MLS", "ENV", "ENT")
+                   if p.lower() in q or p in _ncode(query)), "")
+    merged = {}
+    for code, v in OUTLINES.get("ccmas", {}).items():
+        merged[_ncode(code)] = {**v, "code": code, "source": "CCMAS"}
+    for code, v in OUTLINES.get("allocation", {}).items():
+        b = _ncode(code)
+        if b in merged:
+            merged[b]["content"] = v.get("content", [])
+        else:
+            merged[b] = {"title": v["title"], "level": None, "semester": None,
+                         "units": None, "code": code, "source": "allocation",
+                         "content": v.get("content", [])}
+    # corpus-derived PAMO codes (e.g. ANA 221) not in CCMAS/allocation
+    for e in DOCS:
+        b = _ncode(e.get("course_code") or "")
+        if b and b not in merged:
+            merged[b] = {"title": e["title"], "level": e.get("level"),
+                         "semester": e.get("semester"), "units": None,
+                         "code": e.get("course_code"), "source": "corpus (PAMO)",
+                         "content": []}
+    scored = []
+    for b, v in merged.items():
+        score = 0
+        title_l = v["title"].lower()
+        content_l = " ".join(v.get("content", [])[:8]).lower()
+        for w in words:
+            if w in title_l:
+                score += 3
+            elif w in content_l:
+                score += 1
+        if prefix and b.startswith(prefix):
+            score += 4
+        if level_hint and v.get("level") == level_hint:
+            score += 3
+        if sem_hint:
+            score += 4 if v.get("semester") == sem_hint else (-3 if v.get("semester") is not None else 0)
+        docs = [e for e in DOCS if _ncode(e.get("course_code") or "") == b]
+        if docs:
+            score += 3
+        if _ncode(query) == b:
+            score += 6
+        if score <= 0:
+            continue
+        scored.append((score, {
+            "course_code": v["code"], "title": v["title"],
+            "level": v.get("level"), "semester": v.get("semester"),
+            "units": v.get("units"), "source": v["source"],
+            "corpus_documents": len(docs),
+            "corpus_pages": sum(e["pages"] for e in docs)}))
+    scored.sort(key=lambda x: -x[0])
+    return [r for _, r in scored[:max(1, min(limit, 30))]]
+
+
+@mcp.tool()
 def get_course_outline(course_code: str) -> dict:
     """Official CCMAS/allocation outline for a course code, plus corpus
     coverage (documents/pages found, textbook sections for physiology)
@@ -286,8 +352,10 @@ def get_course_outline(course_code: str) -> dict:
     textbook = ([e for e in DOCS if "Essentials of Medical Physiology" in e["file"]]
                 if is_phys else [])
     gaps = []
-    if al:
-        for bullet in al[1].get("content", []):
+    content_lines = (al[1].get("content", []) if al else
+                     (cc[1].get("content", [])[:12] if cc else []))
+    if content_lines:
+        for bullet in content_lines:
             words = [w for w in re.findall(r"[a-z]{5,}", bullet.lower())][:5]
             if not words:
                 continue
@@ -314,11 +382,31 @@ def get_course_outline(course_code: str) -> dict:
                             "hits": c} for p, c in rows if p in ENTRY]
             except Exception:
                 related = []
+    closest = []
+    if cc is None:
+        _pm = re.match(r"[A-Z]+", base)
+        prefix = _pm.group(0) if _pm else ""
+        seed = set(re.findall(r"[a-z]{4,}", (course_code + " " +
+                     " ".join(e["title"] for e in docs)).lower()))
+        scored = []
+        for code2, v2 in OUTLINES.get("ccmas", {}).items():
+            if prefix and not _ncode(code2).startswith(prefix):
+                continue
+            text = (v2["title"] + " " + " ".join(v2.get("content", []))).lower()
+            score = sum(1 for w in seed if w in text)
+            if score:
+                scored.append((score, code2, v2))
+        scored.sort(key=lambda x: -x[0])
+        closest = [{"course_code": c, "title": v["title"], "level": v["level"],
+                    "semester": v.get("semester"), "overlap": s}
+                   for s, c, v in scored[:3]]
     return {
         "course_code": cc[0] if cc else course_code.upper(),
         "related_documents": related,
         "ccmas": ({"title": cc[1]["title"], "level": cc[1]["level"],
+                   "semester": cc[1].get("semester"),
                    "units": cc[1]["units"], "status": cc[1]["status"]} if cc else None),
+        "closest_ccmas": closest,
         "allocation": ({"title": al[1]["title"], "content": al[1]["content"]} if al else None),
         "corpus_documents": [
             {"title": e["title"], "path": e["path"], "pages": e["pages"],

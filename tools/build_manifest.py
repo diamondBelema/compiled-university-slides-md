@@ -211,14 +211,14 @@ if os.path.exists(SCORES):
         except Exception:
             pass
 
-CCMAS_LEVEL = {}
+CCMAS_META = {}
 try:
     _ol = json.load(open(os.path.join(ROOT, 'mcp-server/outlines.json')))
     for _code, _v in _ol.get('ccmas', {}).items():
         _k = re.sub(r'[^A-Z0-9]', '', _code.upper())
         if _v.get('level'):
-            CCMAS_LEVEL[_k] = _v['level']
-            CCMAS_LEVEL[_k.rstrip('ABCDEFGHIJKLMNOPQRSTUVWXYZ')] = _v['level']
+            CCMAS_META[_k] = (_v.get('level'), _v.get('semester'))
+            CCMAS_META[_k.rstrip('ABCDEFGHIJKLMNOPQRSTUVWXYZ')] = (_v.get('level'), _v.get('semester'))
 except Exception:
     pass
 
@@ -293,8 +293,12 @@ for path in sorted(glob.glob(os.path.join(ROOT, '**', '*.md'), recursive=True)):
         course_code = rel.split(os.sep)[2].split(' - ')[0].replace('-', ' ').upper()
     if course_code:
         _k = re.sub(r'[^A-Z0-9]', '', course_code.upper()).rstrip('ABCDEFGHIJKLMNOPQRSTUVWXYZ')
-        if _k in CCMAS_LEVEL:
-            level = CCMAS_LEVEL[_k]
+        if _k in CCMAS_META:
+            _lv, _sm = CCMAS_META[_k]
+            if _lv:
+                level = _lv
+            if _sm:
+                semester = _sm
 
     _bits = [course]
     for _b in (area, region):

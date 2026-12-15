@@ -344,7 +344,7 @@
 | `anatomy/INTRODUCTION ,HISTORICAL AND MEDICAL IMPORTANCE OF GENETICS IJEOMA.md` | Genetics |  | 300 |  | 48 | 5,445 | 53% | genetics |
 | `anatomy/ANATOMY OF D TRACHEA.md` | Gross Anatomy |  | 300 |  | 23 | 2,643 | 0% | gross anatomy, head & neck, respiratory |
 | `anatomy/INFRATEMPORAL FOSSA 2.md` | Gross Anatomy |  | 300 |  | 28 | 2,444 | 42% | gross anatomy, head & neck |
-| `anatomy/ANA 311 ORAL CAVITY [Autosaved].md` | Gross Anatomy | Head & Neck | 300 |  | 65 | 7,286 | 75% | digestive, gross anatomy, head & neck |
+| `anatomy/ANA 311 ORAL CAVITY [Autosaved].md` | Gross Anatomy | Head & Neck | 300 | 1 | 65 | 7,286 | 75% | digestive, gross anatomy, head & neck |
 | `anatomy/ANATOMY OF THE HYOID BONE  (1).md` | Gross Anatomy | Head & Neck | 300 |  | 32 | 2,376 | 69% | gross anatomy, head & neck, musculoskeletal |
 | `anatomy/ANTERIOR TRIANGLE OF THE NECK.md` | Gross Anatomy | Head & Neck | 300 |  | 27 | 3,267 | 27% | gross anatomy, head & neck |
 | `anatomy/FASCIAL COVERING OF THE NECK.md` | Gross Anatomy | Head & Neck | 300 |  | 17 | 4,667 | 46% | gross anatomy, head & neck |
@@ -478,30 +478,30 @@
 | `biochemistry/amino-acid-chemistry/2. Inborn Errors of Metabolism.md` |  | Amino Acid Chemistry | 200 |  | 15 | 1,814 | — | amino acids & proteins, molecular biology |
 | `biochemistry/amino-acid-chemistry/Nitrogen Metabolism and Amino Acid Biosynthesis (handwritten notes).md` |  | Amino Acid Chemistry |  |  | 9 | 2,852 | human | amino acids & proteins |
 | `biochemistry/amino-acid-chemistry/PROTEIN STRUCTURE 1.md` |  | Amino Acid Chemistry | 200 |  | 22 | 1,226 | — | amino acids & proteins |
-| `biochemistry/bioenegertics/BCH 204 - BCH 234 MBBS.md` |  | Bioenegertics | 200 |  | 58 | 4,378 | — | general |
+| `biochemistry/bioenegertics/BCH 204 - BCH 234 MBBS.md` |  | Bioenegertics | 200 | 2 | 58 | 4,378 | — | general |
 | `biochemistry/bioenegertics/BCH 234.CCMAS PAMO 2026 Enzyme Assay in Clinical Medicine. June 2026..md` |  | Bioenegertics | 200 |  | 10 | 7,061 | — | amino acids & proteins |
 | `biochemistry/bioenegertics/BCH 234 mbbs.md` |  | Bioenegertics | 200 |  | 70 | 7,238 | — | general |
 | `biochemistry/bioenegertics/bch 234 mbbs enzymes.md` |  | Bioenegertics | 200 |  | 49 | 5,541 | — | general |
 | `biochemistry/bioenegertics/bch 234 oxidatiive phosphorylation.md` |  | Bioenegertics | 200 |  | 43 | 5,456 | — | general |
-| `biochemistry/carbohydrate-1/BCH 203-CARBS.md` |  | Carbohydrate 1 | 200 |  | 36 | 4,876 | — | carbohydrate metabolism |
+| `biochemistry/carbohydrate-1/BCH 203-CARBS.md` |  | Carbohydrate 1 | 200 | 1 | 36 | 4,876 | — | carbohydrate metabolism |
 | `biochemistry/carbohydrate-1/BCH 203 MBBS Reactions of sugars.md` |  | Carbohydrate 1 | 200 |  | 57 | 5,390 | — | carbohydrate metabolism |
 | `biochemistry/carbohydrate-1/BCH 233 PAMO 2025 DR NWAKAKU-1.md` |  | Carbohydrate 1 | 200 |  | 42 | 5,344 | — | carbohydrate metabolism |
-| `biochemistry/carbohydrate-biochemistry/BCH 208 MBBS.md` |  | Carbohydrate Biochemistry | 200 |  | 69 | 12,054 | — | carbohydrate metabolism |
-| `biochemistry/carbohydrate-biochemistry/BCH 208 URONIC ACID_091127.md` |  | Carbohydrate Biochemistry | 200 |  | 102 | 9,358 | — | carbohydrate metabolism, neuroanatomy |
-| `biochemistry/carbohydrate-biochemistry/BCH 208 CORI AND ALANINE CYCLES.md` |  | Carbohydrate Biochemistry | 200 |  | 22 | 1,712 | — | carbohydrate metabolism |
-| `biochemistry/carbohydrate-biochemistry/BCH 208-MBBS-GLYCOLYSIS &TCA.md` |  | Carbohydrate Biochemistry | 200 |  | 91 | 7,740 | — | carbohydrate metabolism |
-| `biochemistry/carbohydrate-biochemistry/2 BCH 208 PAMO 2025.docxPresentation Lecturing.md` |  | Carbohydrate Biochemistry | 200 |  | 33 | 2,835 | — | carbohydrate metabolism |
-| `biochemistry/carbohydrate-biochemistry/3 GLUCONEOGENESIS BCH 208 PAMO 2025.md` |  | Carbohydrate Biochemistry | 200 |  | 32 | 1,898 | — | carbohydrate metabolism |
-| `biochemistry/carbohydrate-biochemistry/4 BCH 208 GLYCOGENESIS PAMO 2025.md` |  | Carbohydrate Biochemistry | 200 |  | 12 | 130 | — | carbohydrate metabolism |
-| `biochemistry/carbohydrate-biochemistry/5 BCH 208 GLYCOGENOLYSIS PAMO 2025.md` |  | Carbohydrate Biochemistry | 200 |  | 7 | 622 | — | carbohydrate metabolism |
-| `biochemistry/carbohydrate-biochemistry/6 BCH 208 HEXOSE MONOPHOSPHATE SHUNT PAMO 2025.md` |  | Carbohydrate Biochemistry | 200 |  | 20 | 2,395 | — | carbohydrate metabolism |
+| `biochemistry/carbohydrate-biochemistry/BCH 208 MBBS.md` |  | Carbohydrate Biochemistry | 200 | 2 | 69 | 12,054 | — | carbohydrate metabolism |
+| `biochemistry/carbohydrate-biochemistry/BCH 208 URONIC ACID_091127.md` |  | Carbohydrate Biochemistry | 200 | 2 | 102 | 9,358 | — | carbohydrate metabolism, neuroanatomy |
+| `biochemistry/carbohydrate-biochemistry/BCH 208 CORI AND ALANINE CYCLES.md` |  | Carbohydrate Biochemistry | 200 | 2 | 22 | 1,712 | — | carbohydrate metabolism |
+| `biochemistry/carbohydrate-biochemistry/BCH 208-MBBS-GLYCOLYSIS &TCA.md` |  | Carbohydrate Biochemistry | 200 | 2 | 91 | 7,740 | — | carbohydrate metabolism |
+| `biochemistry/carbohydrate-biochemistry/2 BCH 208 PAMO 2025.docxPresentation Lecturing.md` |  | Carbohydrate Biochemistry | 200 | 2 | 33 | 2,835 | — | carbohydrate metabolism |
+| `biochemistry/carbohydrate-biochemistry/3 GLUCONEOGENESIS BCH 208 PAMO 2025.md` |  | Carbohydrate Biochemistry | 200 | 2 | 32 | 1,898 | — | carbohydrate metabolism |
+| `biochemistry/carbohydrate-biochemistry/4 BCH 208 GLYCOGENESIS PAMO 2025.md` |  | Carbohydrate Biochemistry | 200 | 2 | 12 | 130 | — | carbohydrate metabolism |
+| `biochemistry/carbohydrate-biochemistry/5 BCH 208 GLYCOGENOLYSIS PAMO 2025.md` |  | Carbohydrate Biochemistry | 200 | 2 | 7 | 622 | — | carbohydrate metabolism |
+| `biochemistry/carbohydrate-biochemistry/6 BCH 208 HEXOSE MONOPHOSPHATE SHUNT PAMO 2025.md` |  | Carbohydrate Biochemistry | 200 | 2 | 20 | 2,395 | — | carbohydrate metabolism |
 | `biochemistry/cell-buffer-and-ph/BCH 217 2023(water).md` |  | Cell Buffer And Ph | 200 |  | 40 | 3,367 | — | general |
 | `biochemistry/cell-buffer-and-ph/Biomolecules PUMS 231.md` |  | Cell Buffer And Ph | 200 |  | 70 | 5,101 | — | general |
 | `biochemistry/cell-buffer-and-ph/BCH 220.md` |  | Cell Buffer And Ph | 200 |  | 11 | 1,410 | — | general |
 | `biochemistry/cell-buffer-and-ph/Water, hydrogen bonding.md` |  | Cell Buffer And Ph | 200 |  | 22 | 1,832 | — | general |
 | `biochemistry/lipid-biochemistry/fqtty acid oxidation.md` |  | Lipid Biochemistry | 200 |  | 64 | 5,591 | — | lipid metabolism |
 | `biochemistry/lipid-biochemistry/BCH 239 Lipid Metabolism PAMO new.md` |  | Lipid Biochemistry | 200 |  | 101 | 11,507 | — | lipid metabolism |
-| `biochemistry/nucliec-acid/BCH 202 [Autosaved].md` |  | Nucliec Acid | 200 |  | 34 | 2,519 | — | general |
+| `biochemistry/nucliec-acid/BCH 202 [Autosaved].md` |  | Nucliec Acid | 200 | 2 | 34 | 2,519 | — | general |
 | `biochemistry/nucliec-acid/DNA RNA conformations and modifications (handwritten notes).md` |  | Nucliec Acid |  |  | 48 | 5,497 | human | genetics |
 
 ## Community Medicine (19 files)
@@ -611,8 +611,8 @@
 | `physiology/300-level/OVARIAN PHYSIOLOGY AND OOGENESIS.md` |  | 300 Level | 300 |  | 13 | 894 | — | reproductive |
 | `physiology/300-level/git-physiology/GIT GROUP 11.md` |  | 300 Level | 300 |  | 41 | 4,648 | — | abdomen, digestive, gastrointestinal physiology |
 | `physiology/300-level/endocrinology/Parathyroid Gland and Calcium Metabolism (1).md` |  | 300 Level | 300 |  | 20 | 1,390 | — | general |
-| `physiology/300-level/pathophysiology/PHS 305 -pathophysiology I (MBBS 300L).md` |  | 300 Level | 300 |  | 18 | 3,572 | — | general |
-| `physiology/300-level/pathophysiology/PHS 311 Pathophs (MBBS 300L).md` |  | 300 Level | 300 |  | 29 | 6,620 | — | general |
+| `physiology/300-level/pathophysiology/PHS 305 -pathophysiology I (MBBS 300L).md` |  | 300 Level | 300 | 1 | 18 | 3,572 | — | general |
+| `physiology/300-level/pathophysiology/PHS 311 Pathophs (MBBS 300L).md` |  | 300 Level | 300 | 1 | 29 | 6,620 | — | general |
 | `physiology/300-level/endocrinology/Pregnancy, Parturition and Lactation.md` |  | 300 Level | 300 |  | 44 | 4,635 | — | general |
 | `physiology/300-level/git-physiology/GIT GROUP 5.md` |  | 300 Level | 300 |  | 30 | 2,244 | — | amino acids & proteins, gastrointestinal physiology |
 | `physiology/300-level/endocrinology/Endocrine system. Dr. Nwagwa.md` |  | 300 Level | 300 |  | 20 | 1,967 | — | general |
@@ -620,7 +620,7 @@
 | `physiology/300-level/git-physiology/GIT GROUP 9 - The Large Intestine.md` |  | 300 Level | 300 |  | 45 | 4,498 | — | abdomen, digestive, environmental health |
 | `physiology/300-level/git-physiology/SALIVARY GLAND.md` |  | 300 Level | 300 |  | 20 | 2,815 | — | digestive |
 | `physiology/300-level/git-physiology/GASTRIC SECRETION.md` |  | 300 Level | 300 |  | 31 | 5,158 | — | abdomen, digestive, gastrointestinal physiology |
-| `physiology/300-level/endocrinology/THE THYROID GLAND.md` |  | 300 Level | 300 |  | 18 | 2,056 | — | endocrine, reproductive |
+| `physiology/300-level/endocrinology/THE THYROID GLAND.md` |  | 300 Level | 300 | 1 | 18 | 2,056 | — | endocrine, reproductive |
 | `physiology/300-level/git-physiology/GIT GROUP 13.md` |  | 300 Level | 300 |  | 53 | 6,900 | — | general |
 | `physiology/blood-physiology/AIDS Note.md` |  | Blood Physiology | 200 |  | 36 | 4,037 | — | blood physiology |
 | `physiology/blood-physiology/Essentials of Medical Physiology - Section 2 Blood and Body Fluids.md` |  | Blood Physiology |  |  | 112 | 72,193 | — | blood physiology, homeostasis |
@@ -629,7 +629,7 @@
 | `physiology/blood-physiology/Lecture note on Platelets.md` |  | Blood Physiology | 200 |  | 128 | 9,009 | — | blood physiology |
 | `physiology/blood-physiology/reticuloendothelialsystem.md` |  | Blood Physiology | 200 |  | 34 | 1,728 | — | blood physiology |
 | `physiology/cardiovascular-system/Essentials of Medical Physiology - Section 8 Cardiovascular System.md` |  | Cardiovascular System |  |  | 153 | 99,755 | — | cardiovascular |
-| `physiology/cardiovascular-system/PHS 205 (MBBS) - CVS.md` |  | Cardiovascular System | 200 |  | 69 | 9,313 | — | cardiovascular |
+| `physiology/cardiovascular-system/PHS 205 (MBBS) - CVS.md` |  | Cardiovascular System | 200 | 1 | 69 | 9,313 | — | cardiovascular |
 | `physiology/cardiovascular-system/PHS 212 and 216.md` |  | Cardiovascular System | 200 |  | 34 | 4,079 | — | cardiovascular |
 | `physiology/endocrine-system/Essentials of Medical Physiology - Section 6 Endocrinology.md` |  | Endocrine System |  |  | 91 | 63,521 | — | endocrine |
 | `physiology/gastrointestinal-system/Essentials of Medical Physiology - Section 4 Digestive System.md` |  | Gastrointestinal System |  |  | 85 | 53,874 | — | digestive, gastrointestinal physiology |
@@ -657,7 +657,7 @@
 | `physiology/neuro-physiology/sensory system_075645.md` |  | Neuro Physiology | 200 |  | 40 | 6,688 | — | neuroanatomy |
 | `physiology/neuro-physiology/VESTIBULAR APPARATUS_075822.md` |  | Neuro Physiology | 200 |  | 25 | 6,267 | — | neuroanatomy |
 | `physiology/renal-physiology/Essentials of Medical Physiology - Section 5 Renal Physiology and Skin.md` |  | Renal Physiology |  |  | 63 | 39,468 | — | integumentary, renal physiology, renal/urinary |
-| `physiology/renal-physiology/BODY FLUID_084128.md` |  | Renal Physiology | 200 |  | 17 | 3,001 | — | renal physiology, renal/urinary |
+| `physiology/renal-physiology/BODY FLUID_084128.md` |  | Renal Physiology | 200 | 2 | 17 | 3,001 | — | renal physiology, renal/urinary |
 | `physiology/renal-physiology/RENAL PHYSIOLOGY_084631.md` |  | Renal Physiology | 200 |  | 64 | 11,687 | — | renal physiology, renal/urinary |
 | `physiology/reproductive-system/Essentials of Medical Physiology - Section 7 Reproductive System.md` |  | Reproductive System |  |  | 64 | 42,733 | — | reproductive |
 | `physiology/respiratory-physiology/Resp IV (Pics)_072357.md` |  | Respiratory Physiology | 200 |  | 9 | 716 | — | respiratory, respiratory physiology |
