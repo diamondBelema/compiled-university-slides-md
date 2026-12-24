@@ -1,5 +1,7 @@
 # University Slides — Markdown Notes
 
+[![M8ven Score](https://m8ven.ai/badge/mcp/diamondbelema/compiled-university-slides-md)](https://m8ven.ai/mcp/diamondbelema/compiled-university-slides-md?s=readme)
+
 Text-only Markdown notes from **572 lecture documents** (17,414 slides/pages, about 2.01M tokens)
 for a Nigerian medical degree (100–300 level): anatomy, biochemistry, physiology, community
 medicine, 100-level basic sciences, plus a bank of past exam questions. Page markers are kept,
