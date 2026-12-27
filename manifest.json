@@ -8519,6 +8519,34 @@
   "verified_transcription": false
  },
  {
+  "path": "anatomy/Fetal Circulation and Heart Development (handwritten notes).md",
+  "file": "Fetal Circulation and Heart Development (handwritten notes).md",
+  "title": "Fetal Circulation and Heart Development (handwritten notes)",
+  "course": "Anatomy",
+  "area": "Anatomy",
+  "region": null,
+  "level": 200,
+  "semester": 1,
+  "course_code": "ANA 205",
+  "course_code_inferred": true,
+  "pages": 0,
+  "text_pages": 0,
+  "ocr_pages": 0,
+  "tokens_est": 4276,
+  "topics": [
+   "anatomy",
+   "cardiovascular",
+   "thorax"
+  ],
+  "topic_path": "Anatomy",
+  "source_file": "Biochemistry_Notes_Batch3.docx + Biochemistry_Notes_Final.docx",
+  "source_root": "anatomy-handwritten",
+  "split_part": null,
+  "ocr_confidence": null,
+  "low_confidence_pages": 0,
+  "verified_transcription": false
+ },
+ {
   "path": "anatomy/Forearm.md",
   "file": "Forearm.md",
   "title": "Forearm",
@@ -9038,6 +9066,34 @@
   "split_part": null,
   "ocr_confidence": 0.57,
   "low_confidence_pages": 11,
+  "verified_transcription": false
+ },
+ {
+  "path": "anatomy/Mandible and Muscles of Mastication (handwritten notes).md",
+  "file": "Mandible and Muscles of Mastication (handwritten notes).md",
+  "title": "Mandible and Muscles of Mastication (handwritten notes)",
+  "course": "Anatomy",
+  "area": "Anatomy",
+  "region": "Head & Neck",
+  "level": 300,
+  "semester": 1,
+  "course_code": "ANA 301",
+  "course_code_inferred": true,
+  "pages": 0,
+  "text_pages": 0,
+  "ocr_pages": 0,
+  "tokens_est": 2470,
+  "topics": [
+   "anatomy",
+   "head & neck",
+   "musculoskeletal"
+  ],
+  "topic_path": "Anatomy > Head & Neck",
+  "source_file": "Biochemistry_Notes_Batch3.docx + Biochemistry_Notes_Final.docx",
+  "source_root": "anatomy-handwritten",
+  "split_part": null,
+  "ocr_confidence": null,
+  "low_confidence_pages": 0,
   "verified_transcription": false
  },
  {
