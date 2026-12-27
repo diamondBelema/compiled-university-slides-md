@@ -1,6 +1,6 @@
 # Manifest
 
-587 lecture documents across 8 courses: text-only, page-aligned to the sources.
+593 lecture documents across 8 courses: text-only, page-aligned to the sources.
 
 ## How an agent should use this
 
@@ -37,14 +37,14 @@
 | Course | Files | Pages | ~Tokens |
 |---|---:|---:|---:|
 | 100 Level | 261 | 4,955 | 679,229 |
-| Anatomy | 126 | 6,774 | 619,065 |
+| Anatomy | 132 | 6,937 | 633,874 |
 | Biochemistry | 58 | 2,434 | 290,303 |
 | Community Medicine | 19 | 677 | 81,723 |
 | Course Outlines | 2 | 285 | 188,612 |
 | Exam Questions | 43 | 321 | 95,616 |
 | Misc | 2 | 67 | 5,896 |
 | Physiology | 76 | 3,275 | 1,006,075 |
-| **All** | **587** | **18,788** | **2,966,519** |
+| **All** | **593** | **18,951** | **2,981,328** |
 
 ## 100 Level (261 files)
 
@@ -312,17 +312,23 @@
 | `100-level/2-second-semester/CHM 102 - General Chemistry II/Past Questions/WhatsApp Image 2023 06 29 At 18.04.24.md` |  | Second Semester | 100 | 2 | 1 | 180 | — | general |
 | `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/Functions  Limits and continuity - Slidra.md` |  | Second Semester | 100 | 2 | 20 | 2,295 | — | general |
 
-## Anatomy (126 files)
+## Anatomy (132 files)
 
 | Path | Area | Region / Topic | Level | Sem | Pages | ~Tokens | OCR conf | Topics |
 |---|---|---|---:|---:|---:|---:|---:|---|
 | `anatomy/ABSORPTION IN THE SMALL INTESTINE.md` |  |  | 300 |  | 11 | 1,076 | — | abdomen, anatomy, digestive, gastrointestinal physiology |
-| `anatomy/Fetal Circulation and Heart Development (handwritten notes).md` |  | ANA 205 | 200 | 1 | 0 | 4,276 | — | anatomy, cardiovascular, thorax |
+| `anatomy/ANATOMY OF THE EXTERNAL EAR AND AUDITORY TUBE.md` |  |  |  |  | 31 | 3,608 | — | anatomy, special senses |
+| `anatomy/anatomy of the middle ear.md` |  |  |  |  | 12 | 1,561 | — | anatomy, special senses |
+| `anatomy/Fetal Circulation and Heart Development (handwritten notes).md` |  | ANA 205 | 200 | 1 | 16 | 4,484 | — | anatomy, cardiovascular, thorax |
+| `anatomy/GROUP_20_INNER EAR.md` |  |  |  |  | 36 | 3,355 | — | anatomy, special senses |
 | `anatomy/Introduction of the small intestine.md` |  |  | 300 |  | 4 | 448 | — | abdomen, anatomy, digestive |
 | `anatomy/Kidney, Ureter and Suprarenal Glands (handwritten notes).md` |  |  |  |  | 3 | 3,085 | human | abdomen, anatomy, renal/urinary |
+| `anatomy/PTERYGOPALATINE FOSSA & PTERYGOID CANAL.md` |  |  |  |  | 22 | 2,226 | — | anatomy |
 | `anatomy/ANATOMY OF THE MANDIBULE.md` |  |  | 300 |  | 24 | 2,516 | — | anatomy |
+| `anatomy/THE ANATOMY OF THE PAROTID GLAND.md` |  |  |  |  | 26 | 1,722 | — | anatomy |
+| `anatomy/The Infratemporal FOSSA (87 & 88).md` |  |  |  |  | 13 | 2,042 | — | anatomy, head & neck |
 | `anatomy/CRANIAL FOSSA.md` |  | Head & Neck | 300 |  | 53 | 2,231 | — | anatomy, head & neck |
-| `anatomy/Mandible and Muscles of Mastication (handwritten notes).md` |  | Head & Neck | 300 | 1 | 0 | 2,470 | — | anatomy, head & neck, musculoskeletal |
+| `anatomy/Mandible and Muscles of Mastication (handwritten notes).md` |  | Head & Neck | 300 | 1 | 7 | 2,557 | — | anatomy, head & neck, musculoskeletal |
 | `anatomy/Surface Anatomy of the Neck (handwritten notes).md` |  | Head & Neck |  |  | 4 | 3,545 | human | anatomy, head & neck |
 | `anatomy/THE SKULL.md` |  | Head & Neck | 300 |  | 90 | 4,304 | — | anatomy, head & neck |
 | `anatomy/5. OVERVIEW OF MALE & FEMALE REPRODUCTIVE SYSTEM - Copy.md` | Embryology |  | 200 | 1 | 50 | 4,841 | 47% | embryology, reproductive |

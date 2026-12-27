@@ -1,6 +1,6 @@
 # University Slides — All Notes
 
-587 documents, text-only, page markers preserved. Generated from the per-lecture files; edit those, not this.
+593 documents, text-only, page markers preserved. Generated from the per-lecture files; edit those, not this.
 
 ## Contents
 
@@ -268,7 +268,7 @@
 - PHY 108-QUESTIONS — `100-level/2-second-semester/PHY 108 - Physics Practical II/Past Questions/PHY 108-QUESTIONS.md`
 - PHY 108 — `100-level/2-second-semester/PHY 108 - Physics Practical II/Past Questions/PHY 108.md`
 
-### Anatomy (126)
+### Anatomy (132)
 
 - 1 osteology of the skull — `anatomy/1 osteology of the skull.md`
 - 1 Thoracic Wall '25 1 (2) — `anatomy/1 Thoracic Wall '25 1 (2).md`
@@ -290,8 +290,10 @@
 - ANA 311 ORAL CAVITY [Autosaved] — `anatomy/ANA 311 ORAL CAVITY [Autosaved].md`
 - ANATOMY OF D TRACHEA — `anatomy/ANATOMY OF D TRACHEA.md`
 - ANATOMY OF THE POSTERIOR ABDOMINAL WALL — `anatomy/ANATOMY OF THE  POSTERIOR ABDOMINAL WALL.md`
+- ANATOMY OF THE EXTERNAL EAR AND AUDITORY TUBE — `anatomy/ANATOMY OF THE EXTERNAL EAR AND AUDITORY TUBE.md`
 - ANATOMY OF THE HYOID BONE (1) — `anatomy/ANATOMY OF THE HYOID BONE  (1).md`
 - THE ANATOMY OF THE MANDIBULE — `anatomy/ANATOMY OF THE MANDIBULE.md`
+- anatomy of the middle ear — `anatomy/anatomy of the middle ear.md`
 - ANTERIOR AND MEDIAL COMPARTMENTS OF THE THIGH — `anatomy/ANTERIOR AND MEDIAL COMPARTMENTS OF THE THIGH.md`
 - ANTERIOR TRIANGLE OF THE NECK — `anatomy/ANTERIOR TRIANGLE OF THE NECK.md`
 - ANTEROLATERAL ABDOMINAL WALL PPT — `anatomy/ANTEROLATERAL ABDOMINAL WALL PPT.md`
@@ -335,6 +337,7 @@
 - FOOT AND ITS MUSCLES — `anatomy/FOOT AND ITS MUSCLES.md`
 - Forearm — `anatomy/Forearm.md`
 - GLUTEAL REGION — `anatomy/GLUTEAL REGION.md`
+- GROUP_20_INNER EAR — `anatomy/GROUP_20_INNER EAR.md`
 - HEART DIAGRAGM & URINARY SYSTEM — `anatomy/HEART DIAGRAGM & URINARY SYSTEM.md`
 - Hip Joint '26 — `anatomy/Hip Joint '26.md`
 - Histology of Blood 22 23 — `anatomy/Histology of Blood 22 23.md`
@@ -372,6 +375,7 @@
 - Plueral and Lungs New 200L — `anatomy/Plueral and Lungs New 200L.md`
 - POSTERIOR TRIANGLE OF NECK — `anatomy/POSTERIOR TRIANGLE OF NECK.md`
 - PROSTATE GLAND AND SEMINAL VESSICLES_081028 — `anatomy/PROSTATE GLAND AND SEMINAL VESSICLES_081028.md`
+- PTERYGOPALATINE FOSSA & PTERYGOID CANAL — `anatomy/PTERYGOPALATINE FOSSA & PTERYGOID CANAL.md`
 - RECTUM NEW — `anatomy/RECTUM NEW.md`
 - Scalp and the face — `anatomy/Scalp and the face.md`
 - SCROTUM_081031 — `anatomy/SCROTUM_081031.md`
@@ -380,10 +384,12 @@
 - Surface Anatomy of the Neck (handwritten notes) — `anatomy/Surface Anatomy of the Neck (handwritten notes).md`
 - TEMPORAL INFRA TEM — `anatomy/TEMPORAL INFRA TEM.md`
 - Thalamus 2026 — `anatomy/Thalamus 2026.md`
+- THE ANATOMY OF THE PAROTID GLAND — `anatomy/THE ANATOMY OF THE PAROTID GLAND.md`
 - The Anterior and Medial Thigh regions & — `anatomy/The Anterior and Medial Thigh regions &.md`
 - THE ARM — `anatomy/THE ARM.md`
 - The Auditory Pathway — `anatomy/The Auditory Pathway.md`
 - The hand and the wrist joint — `anatomy/The hand and the wrist joint .md`
+- The Infratemporal FOSSA (87 & 88) — `anatomy/The Infratemporal FOSSA (87 & 88).md`
 - The Lymphoid tissue — `anatomy/The Lymphoid tissue.md`
 - The Orbit and Eye — `anatomy/The Orbit and Eye.md`
 - The Overview of Mediastinum - middle mediastinum heart and pericardium — `anatomy/The Overview of Mediastinum - middle mediastinum heart and pericardium .md`
@@ -90773,6 +90779,277 @@ References
 
 ---
 
+<!-- anatomy/ANATOMY OF THE EXTERNAL EAR AND AUDITORY TUBE.md -->
+## ANATOMY OF THE EXTERNAL EAR AND AUDITORY TUBE
+
+> Source: `ANATOMY OF THE EXTERNAL EAR AND AUDITORY TUBE_073558.pptx` · 31 pages · text 31 · OCR 0
+
+## Page 1
+
+1
+A</a:r><a:br><a:rPr lang="en-US" sz="2400" dirty="0"/></a:br><a:r><a:rPr lang="en-US" sz="2400" b="1" dirty="0"/><a:t>SEMINAR PRESENTATION ON THE ANATOMY OF THE EXTERNAL EAR AND AUDITORY TUBE </a:r><a:br><a:rPr lang="en-US" sz="2400" b="1" dirty="0"/></a:br><a:r><a:rPr lang="en-US" sz="2400" b="1" dirty="0" smtClean="0"/><a:t>PRESENTED BY</a:r><a:br><a:rPr lang="en-US" sz="2400" dirty="0" smtClean="0"/></a:br><a:r><a:rPr lang="en-GB" sz="2400" b="1" dirty="0" smtClean="0"/><a:t> </a:r><a:br><a:rPr lang="en-GB" sz="2400" b="1" dirty="0"/></a:br><a:r><a:rPr lang="en-GB" sz="2400" b="1" dirty="0" smtClean="0"><a:cs typeface="Times New Roman" panose="02020603050405020304" pitchFamily="18" charset="0"/></a:rPr><a:t>NATHAN COUSELE (U2019/4792049)</a:r><a:br><a:rPr lang="en-US" sz="2400" b="1" dirty="0"><a:cs typeface="Times New Roman" panose="02020603050405020304" pitchFamily="18" charset="0"/></a:rPr></a:br><a:r><a:rPr lang="en-GB" sz="2400" b="1" dirty="0"><a:cs typeface="Times New Roman" panose="02020603050405020304" pitchFamily="18" charset="0"/></a:rPr><a:t>SUNMIBOLA ALEX ADESANYA (U2019/4792050)</a:r><a:br><a:rPr lang="en-US" sz="2400" dirty="0" smtClean="0"/></a:br><a:r><a:rPr lang="en-GB" sz="2400" b="1" dirty="0" smtClean="0"/><a:t>
+COURSE TITLE:  ANA 413.2</a:r><a:br><a:rPr lang="en-US" sz="2400" dirty="0"><a:solidFill><a:schemeClr val="tx1"><a:lumMod val="75000"/><a:lumOff val="25000"/></a:schemeClr></a:solidFill><a:latin typeface="+mj-lt"/><a:cs typeface="Times New Roman" panose="02020603050405020304" pitchFamily="18" charset="0"/></a:rPr></a:br><a:r><a:rPr lang="en-GB" sz="2400" b="1" dirty="0" smtClean="0"><a:solidFill><a:schemeClr val="tx1"><a:lumMod val="75000"/><a:lumOff val="25000"/></a:schemeClr></a:solidFill><a:latin typeface="+mj-lt"/><a:cs typeface="Times New Roman" panose="02020603050405020304" pitchFamily="18" charset="0"/></a:rPr><a:t>COURSE CODE: SEMINAR COURSE IN ANATOMICAL SCIENCES</a:r><a:br><a:rPr lang="en-US" sz="2400" dirty="0"><a:solidFill><a:schemeClr val="tx1"><a:lumMod val="75000"/><a:lumOff val="25000"/></a:schemeClr></a:solidFill><a:latin typeface="+mj-lt"/><a:cs typeface="Times New Roman" panose="02020603050405020304" pitchFamily="18" charset="0"/></a:rPr></a:br><a:r><a:rPr lang="en-GB" sz="2400" b="1" dirty="0"><a:solidFill><a:schemeClr val="tx1"><a:lumMod val="75000"/><a:lumOff val="25000"/></a:schemeClr></a:solidFill><a:latin typeface="+mj-lt"/><a:cs typeface="Times New Roman" panose="02020603050405020304" pitchFamily="18" charset="0"/></a:rPr><a:t> LECTURERS: PROF JOY OLOTU AND DR. EDIBAMODE
+
+## Page 2
+
+OUTLINE
+Introduction
+Auricle
+External auditory meatus
+Tympanic membrane
+Vasculature
+Innervation
+Lymphatics
+Auditory tube
+Clinical application
+2
+
+## Page 3
+
+3
+INTRODUCTION
+The external ear includes the auricle (pinna) and the ear canal.
+Its function is to gather and focus sound energy onto the eardrum (Chon et al., 2011).
+Structurally, it comprises the auricle and the external acoustic meatus.
+The external acoustic meatus terminates at the tympanic membrane (eardrum).
+The ear can be divided into three parts: the external ear, middle ear, and inner ear (Standring, 2008).
+
+## Page 4
+
+Fig 1 Anatomy of the Human Ear (Auricle) (Google image, 2024)
+
+## Page 5
+
+The auricle is a paired structure found on either side of the head
+The auricle captures and directs sound waves towards the external acoustic meatus.
+It is mostly composed of cartilage, except for the lobule.
+The helix forms the outer curvature of the auricle.
+The concha acts as a hollow depression that directs sound into the external acoustic meatus.
+THE AURICLE
+5
+
+## Page 6
+
+The helicis major arises from the spina helicis and inserts into the anterior border of the helix.
+The helicis minor covers the crus helicis and is obliquely oriented.
+The tragicus is a short, flattened muscle on the lateral surface of the tragus, also known as the mini lobe (Shane, 2016).
+INTRINSIC MUSCLES OF EXTERNAL EAR
+6
+Fig.2 Muscles of the ear (Shane, 2016)
+
+## Page 7
+
+7
+The antitragicus originates from the outer part of the antitragus and inserts into the cauda helicis and antihelix.
+The transverse muscle extends from the eminentia conchae to the prominence corresponding with the scapha on the cranial surface of the pinna.
+The oblique muscle on the cranial surface extends from the upper and back part of the concha to the convexity immediately above it, contributing to the intricate topography of the auricle.
+
+## Page 8
+
+The extrinsic auricular muscles include the anterior, superior, and posterior auricular muscles, surrounding the outer ear (Standring, 2008).
+The superior auricular muscle is the largest, followed by the posterior and anterior muscles.
+In humans, these muscles have limited function compared to some mammals, mainly adjusting the direction of the pinna.
+The auricle is composed of cartilage and skin, comprising structures like the tragus, helix, and lobule.
+EXTRINSIC AURICULAR MUSCLES
+8
+
+## Page 9
+
+9
+Fig 3. Extrinsic muscles of the ear,  (Netter, 2014)
+
+## Page 10
+
+Ear Canal:
+The ear canal extends from the outer ear to the ear drum, measuring approximately an inch in length.
+The outer one third of the ear canal is composed of cartilage, while the inner two thirds are bone.
+Ear Drum:
+The ear drum, or tympanic membrane, is about the size of a dime and remains the same size from birth through adulthood.
+It is a transparent gray membrane with the middle ear bone (malleus) attached to its center.
+INTERNAL STRUCTURES
+10
+
+## Page 11
+
+The external acoustic meatus extends from the deep part of the concha to the tympanic membrane.
+Its structure includes cartilaginous walls in the outer third and bony walls in the inner two-thirds.
+The meatus follows an S-shaped curve: initially superoanterior, then superoposterior, and finally inferoanterior.
+This curved path helps in protecting the ear from direct impact and facilitates the transmission of sound waves towards the tympanic membrane.
+EXTERNAL ACOUSTIC MEATUS
+11
+
+## Page 12
+
+The tympanic membrane is located at the distal end of the external acoustic meatus.
+It is a connective tissue structure covered with skin externally and a mucous membrane internally.
+The membrane is attached to the temporal bone by a fibrocartilaginous ring.
+Otoscopy can observe structures within the middle ear through the translucent tympanic membrane.
+TYMPANIC MEMBRANE
+12
+
+## Page 13
+
+13
+Fig 4. internal structures of the ear (Google image, 2024)
+
+## Page 14
+
+The external ear is supplied by branches of the external carotid artery:
+Posterior auricular artery
+Superficial temporal artery
+Occipital artery
+Maxillary artery (deep auricular branch) – supplies the deep aspect of the external acoustic meatus and tympanic membrane only.
+Venous drainage is via veins following the arteries listed above.
+VASCULATURE OF THE EXTERNAL EAR
+14
+
+## Page 15
+
+15
+Fig.5 Arterial supply to the external ear (Netter, 2014)
+
+## Page 16
+
+The sensory innervation to the skin of the auricle comes from numerous nerves:
+Greater auricular nerve (branch of the cervical plexus) – innervates the skin of the auricle
+Lesser occipital nerve (branch of the cervical plexus) – innervates the skin of the auricle
+Auriculotemporal nerve (branch of the mandibular nerve) – innervates the skin of the auricle and external auditory meatus.
+INNERVATION
+16
+
+## Page 17
+
+17
+Fig.6 Innervation of the external ear (Google image, 2024)
+
+## Page 18
+
+Branches of the facial and vagus nerves – innervates the deeper aspect of the auricle and external auditory meatus
+Some individuals can complain of an involuntary cough when cleaning their ears – this is due to stimulation of the auricular branch of the vagus nerve (the vagus nerve is also responsible for the cough reflex).
+Lymphatic drainage of external ear
+The lymphatic drainage of the external ear is to the superficial parotid, mastoid, upper deep cervical and superficial cervical nodes (Pan et al., 2011).
+18
+
+## Page 19
+
+The auditory tube, also known as the Eustachian tube or pharyngotympanic tube, connects the middle ear with the nasopharynx.
+It is partially bony and partially fibrocartilaginous in structure.
+The tube functions to equalize pressure between the tympanic cavity and ambient air.
+It opens during activities like swallowing, yawning, or the Valsalva maneuver, and also during changes in atmospheric pressure.
+AUDITORY TUBE
+19
+
+## Page 20
+
+20
+The auditory tube connects the anterior wall of the middle ear (tympanic cavity) to the lateral wall of the nasopharynx at the level of the inferior nasal concha.
+It extends through the petrous portion of the temporal bone and into the fleshy lateral wall of the nasopharynx.
+The tube has both bony and cartilaginous parts, with cartilage embedded in its wall.
+Fig. 7 the Auditory tube connects the tympanic cavity to the nasopharynx  (Google image, 2023)
+
+## Page 21
+
+In adults, the auditory tube is approximately 43 mm long, widest at the tympanic and pharyngeal openings, and narrowest at the isthmus
+Bony part of the auditory tube
+The bony part of the auditory tube comprises the posterolateral third of the structure.
+It arises from the protympanum, an anterior subcompartment of the tympanic cavity.
+This part communicates with the musculotubal canal of the temporal bone.
+The bony part narrows and terminates at the isthmus of the auditory tube
+21
+
+## Page 22
+
+Cartilaginous part
+Supported by a curled triangular plate of fibrocartilage.
+This fibrocartilage is located in a groove between the greater wing of the sphenoid bone and the petrous portion of the temporal bone.
+The apex of the triangular cartilage is attached to the bony part of the auditory tube, while the base projects towards the nasopharynx.
+22
+Fig 8. bony and cartilaginous part of the auditory tube (Google image, 2023
+
+## Page 23
+
+Mucosa of the auditory tube
+The mucosa of the auditory tube is continuous with the mucosa of the tympanic cavity and the nasopharynx.
+In the bony part of the auditory tube, the mucosa starts as a thin layer of simple cuboidal or columnar epithelium.
+This transitions to a thicker layer of ciliated pseudostratified epithelium in the cartilaginous part.
+The cartilaginous part contains mucous glands known as tubal glands, similar to respiratory epithelium in the nasopharynx.
+23
+
+## Page 24
+
+24
+There are four muscles that are responsible for auditory tube functioning
+Levator veli palatini:
+Arises from the temporal bone and auditory tube cartilage.
+Elevates the palate during swallowing to prevent food from entering the nasopharynx.
+MUSCLES OF THE AUDITORY TUBE
+Fig.9 Muscles of the Auditory tube (Netter, 2014)
+
+## Page 25
+
+Tensor veli palatini:
+Originates from the sphenoid bone and auditory tube.
+Tenses the soft palate and opens the auditory tube during swallowing.
+Salpingopharyngeus:
+Originates from the auditory tube and elevates the pharynx during swallowing; innervated by the vagus nerve.
+Tensor tympani:
+Dampens sounds; arises from the auditory tube and sphenoid bone, inserts onto the handle of the malleus, and is innervated by the trigeminal nerve.
+Ostmann Fat Pad: Fatty tissue that helps close the auditory tube and reduces pressure transfer from the nasopharynx to the middle ear.
+25
+
+## Page 26
+
+Blood Supply (Bony Part): The bony part is supplied by the middle meningeal artery and caroticotympanic arteries.
+Blood Supply (Cartilaginous Part): The cartilaginous part is supplied by the deep auricular artery, pharyngeal branch of the pterygoid canal, or ascending palatine artery.
+Venous Drainage: Venous blood drains into the pterygoid venous plexus.
+Innervation (Bony Part): The bony part is innervated by the tympanic nerve/plexus, from the glossopharyngeal nerve (CN IX).
+Innervation (Cartilaginous Part): The cartilaginous part is innervated by branches of the pharyngeal nerve (CN V3) via the pterygopalatine ganglion.
+BLOOD SUPPLY AND INNERVATION
+26
+
+## Page 27
+
+Pressure Equalization: The auditory tube equalizes middle ear pressure with atmospheric pressure during changes, like altitude changes in a plane.
+Middle Ear Adjustment: When descending in a plane or diving, the tube helps adjust pressure by allowing air to flow in or out to balance pressure on the tympanic membrane.
+Mucus Drainage: The ciliated epithelium of the auditory tube helps drain mucus from the middle ear.
+Middle Ear Aeration: The auditory tube also aids in aerating the middle ear.
+FUNCTIONS OF THE AUDITORY TUBE
+27
+
+## Page 28
+
+Preauricular Fistula: A long narrow tube near the tragus, often inherited as autosomal recessive. It can lead to chronic infections later in life (Van wyk, 2015).
+Atresia of the External Auditory Meatus: A malformation that leads to the absence or closure of the ear canal. This condition can cause hearing impairment.
+Aplasia of the Pinna: The absence or underdevelopment of the outer ear. It may result in functional and cosmetic issues.
+Konigsmark Syndrome: Characterized by small ears and atresia of the external auditory canal. It causes conductive hearing loss and is inherited autosomal recessively.
+CLINICAL RELEVANCE
+28
+
+## Page 29
+
+Otitis Media: The auditory tube can transmit infections from the nasopharynx to the middle ear, commonly causing otitis media in children.
+Tube Angle: Children's auditory tubes are more horizontal (about 10 degrees) compared to adults (35 degrees), increasing the risk of middle ear infections.
+Patulous Tube: A patulous auditory tube remains intermittently open, leading to autophony where patients hear their own body sounds.
+Obstructive Disorders: Obstructive issues can arise from glue ear, enlarged adenoids, hay fever, or persistent rhinitis, affecting the function of the auditory tube.
+29
+
+## Page 30
+
+Chon, B. H., Blandford, A. D., Hwang, C. J., Petkovsek, D., Zheng, A., Zhao, C., Cao, J., Grissom, N., & Perry, J. D. (2021). Dimensions, function and applications of the auricular muscle in facial plastic surgery. Aesthetic Plastic Surgery, 45(1), 309–314. https://doi.org/10.1007/s00266-020-02045-x
+Netter, F. H. (2014). Atlas of human anatomy (6th ed.). Philadelphia, PA: Elsevier.
+On-Kee Kwong, A. (2015). Ear foreign body removal procedures: Overview, indications, contraindications. Medscape. Retrieved October 18, 2015, from https://emedicine.medscape.com/article/1449430-overview
+Pan, W.-R., Suami, H., & Taylor, G. I. (2011). Lymphatic drainage of the external ear. Head & Neck, 33(1), 60–64. https://doi.org/10.1002/hed.21408
+Standring, S., Borley, N. R., & Gray, H. (2008). Gray's anatomy. Elsevier.
+Van Wyk, F. C. (2015). Cerumen impaction removal: Overview, indications, contraindications. Medscape. Retrieved October 18, 2015, from https://emedicine.medscape.com/article/1413544-overview
+REFERENCES
+30
+
+## Page 31
+
+Thank You
+
+---
+
 <!-- anatomy/ANATOMY OF THE HYOID BONE  (1).md -->
 ## ANATOMY OF THE HYOID BONE  (1)
 
@@ -91454,6 +91731,125 @@ StatPearls. (2023). Anatomy, head and neck, mandible. StatPearls Publishing.
 ## Page 24
 
 THANK YOU
+
+---
+
+<!-- anatomy/anatomy of the middle ear.md -->
+## anatomy of the middle ear
+
+> Source: `anatomy of the middle ear_073634.pptx` · 12 pages · text 12 · OCR 0
+
+## Page 1
+
+THE UNIVERSITY OF PORT HARCOURT THE DEPARTMENT OF HUMAN ANATOMY SEMINAR PRESENTATION BY GROUP 19 ON
+THE ANATOMY OF THE MIDDLE EAR
+         Presented to
+        Dr.Edibamode
+OKELUE ANASTACIA EBERE U2020/4792086
+DIMKPA  EMIRENTENA .D U2020/4792088
+                                                                                                                           July,2025
+
+## Page 2
+
+TABLE OF CONTENT
+Introduction
+Gross Anatomy of the middle ear
+Diagram of the middle ear
+Boundaries of the tympanic membrane
+Contents of the middle ear:-Auditory ossicles, muscles of the middle ear,Nerves and Eustachian tube
+Embryology of the middle ear:-Development of the Tympanic Cavity,Development of the Auditory Ossicles, formation of the Tympanic Membrane ,Development of Muscles and Nerves
+Conclusion
+References
+
+## Page 3
+
+INTRODUCTION
+The middle ear is a small but vital part of the auditory system, nestled within the temporal bone.
+It acts like a bridge, carrying sound vibrations from the air in the external ear to the fluid-filled inner ear.
+This process involves a chain of tiny bones called ossicles, which amplify sound to make hearing possible.
+The middle ear also maintains pressure balance through the Eustachian tube, protecting the delicate structures of the ear.
+(B.d Chaurasia and Keith Moore)
+
+## Page 4
+
+DIAGRAM OF THE MIDDLE EAR
+
+## Page 5
+
+GROSS ANATOMY OF THE MIDDLE EAR
+The middle ear is an air-filled pressurized space within the petrous portion of the temporal bone, extending from the tympanic membrane (eardrum) to the lateral wall of the internal ear. It is lined by mucous membrane and communicates with the nasopharynx anteriorly via the pharyngotympanic (Eustachian) tube and the mastoid antrum and air cells posteriorly. Structurally, the middle ear is made up of two parts: the tympanic cavity and epitympanic recess. The tympanic cavity is directly medial to the tympanic membrane, whereas the epitympanic recess is the space superior to the membrane.
+
+## Page 6
+
+BOUNDARIES OF THE TYMPANIC MEMBRANE
+
+Tympanic Cavity: The main chamber, divided into the tympanic cavity proper (medial to the eardrum) and epitympanic recess (superior to the eardrum). It has six walls (Chaurasia, 2020, p. 258; Loukopoulou, 2023):
+Lateral Wall: Tympanic membrane, a thin, oval structure angled relative to the external acoustic meatus, vibrating when struck by sound waves. Its inner surface shows the malleus handle attached at the umbo (center) and lateral process (superiorly) (Moore et al., 2020, p. 903).
+Medial Wall: Features the promontory (cochlear bulge), oval window (stapes attachment), and round window (covered by a secondary membrane to balance cochlear pressure) (Netter, 2019, p. 79).
+Anterior Wall: Contains the Eustachian tube opening and tensor tympani canal.
+Posterior Wall: Includes the aditus ad antrum (to mastoid) and pyramidal eminence (stapedius origin).
+Roof: Tegmen tympani, a thin bone separating the cavity from the cranial cavity.
+Floor: Thin bone over the jugular bulb.
+
+## Page 7
+
+CONTENTS OF THE MIDDLE EAR
+Auditory Ossicles
+Three small bones forming a chain, easily seen in gross dissection:
+*Malleus (Hammer): Head (in epitympanic recess), neck, handle (attached to eardrum); joins incus.
+*Incus (Anvil): Body, short process (ligament-anchored), long process (to stapes).
+*Stapes (Stirrup): Head, two crura, footplate (in oval window); smallest bone.
+
+## Page 8
+
+Muscles of the middle ear
+Two muscles protect and regulate sound transmission:
+Tensor Tympani:
+Origin: Cartilaginous Eustachian tube and sphenoid bone.
+Insertion: Handle of the malleus.
+Nerve Supply: Mandibular nerve (CN V3).
+Action: Tightens the tympanic membrane, reducing vibration amplitude for loud sounds.
+Stapedius:
+Origin: Pyramidal eminence in the posterior wall.
+Insertion: Neck of the stapes.
+Nerve Supply: Facial nerve (CN VII).
+Action: Pulls the stapes back, limiting movement to protect the inner ear from intense vibrations.
+(Chaurasia, 2020, p. 260; Standring, 2021, p. 628)
+
+## Page 9
+
+Nerve and Eustachian tube
+Eustachian Tube:
+Length: 3–4 cm; connects middle ear to nasopharynx.
+Composition: Bony (proximal 1/3), cartilaginous (distal 2/3).
+Function: Equalizes pressure, drains mucus.
+               Nerves:
+Chorda Tympani: Facial nerve branch; carries taste (anterior tongue) and parasympathetic fibers.
+Tympanic Plexus: Glossopharyngeal nerve (CN IX); sensory innervation to mucosa.
+(Drake et al., 2020)
+
+## Page 10
+
+EMBRYOLOGY OF THE MIDDLE EAR
+Tympanic Cavity and Eustachian Tube: Derived from the first pharyngeal pouch (endoderm), forming the tubotympanic recess by the 4th–8th weeks. The cartilaginous Eustachian tube matures by the 12th week. In children, its shorter, horizontal orientation increases otitis media risk (Sadler, 2020, p. 286).
+Ossicles: Malleus and incus form from the first pharyngeal arch (Meckel’s cartilage), stapes from the second arch (Reichert’s cartilage). Ossification begins at 16 weeks; ossicles reach adult size by birth (Sadler, 2020, p. 287; Gest, 2025).
+Muscles: Tensor tympani (first arch, CN V3) and stapedius (second arch, CN VII) arise from pharyngeal arch mesoderm (Chaurasia, 2020, p. 263).
+Tympanic Membrane: Comprises three layers: outer (ectoderm, first pharyngeal cleft), middle (mesoderm, fibrous), inner (endoderm, first pharyngeal pouch). Forms by the 8th month; malformations may cause hearing loss (Sadler, 2020, p. 288).
+
+## Page 11
+
+CONCLUSION
+The middle ear is a small but powerful part of how we hear, using its ossicles, muscles, and Eustachian tube to amplify sound and keep the ear healthy. Its development from pharyngeal arches and pouches is a delicate process, and mistakes can lead to hearing problems from birth.
+(B.D. Chaurasia and Keith Moore)
+
+## Page 12
+
+REFERENCE
+Chaurasia, B. D. (2020). B.D. Chaurasia’s Human Anatomy: Regional and Applied Dissection and Clinical, Vol. 3: Head and Neck (8th ed.). New Delhi: CBS Publishers.
+Drake, R. L., Vogl, A. W., & Mitchell, A. W. M. (2020). Gray’s Anatomy for Students (4th ed.). Philadelphia: Elsevier.
+Moore, K. L., Dalley, A. F., & Agur, A. M. R. (2020). Clinically Oriented Anatomy (8th ed.). Philadelphia: Wolters Kluwer.
+Sadler, T. W. (2020). Langman’s Medical Embryology (14th ed.). Philadelphia: Wolters Kluwerr.
+Netter, F. H. (2019). Atlas of Human Anatomy (7th ed.). Philadelphia: Elsevier
 
 ---
 
@@ -122872,13 +123268,12 @@ mplanted embryo
 <!-- anatomy/Fetal Circulation and Heart Development (handwritten notes).md -->
 ## Fetal Circulation and Heart Development (handwritten notes)
 
-> Source: handwritten note images (WhatsApp, IMG-20261226-WA0012–WA0027) · 16 images · transcribed
+> Source: handwritten note images (WhatsApp, IMG-20261226-WA0012–WA0027) · 16 pages · text 16 · OCR 0
 
-## IMG-20261226-WA0012.jpg
+## Page 1
 
+**Image:** `IMG-20261226-WA0012.jpg`  **Original note page:** 17
 ![IMG-20261226-WA0012.jpg](IMG-20261226-WA0012.jpg)
-
-**Page 17**
 
 d bulbus cordis is represented by d infundibulum (Conus arteriosus) which continues into d pulmonary trunk. In d lf. ventricle d B.C forms d walls of d aortic vestibule, that continue into d ascending aorta.
 
@@ -122896,11 +123291,10 @@ The interventricular septum is a musculo-membranous which partitions d primitive
 
 ---
 
-## IMG-20261226-WA0013.jpg
+## Page 2
 
+**Image:** `IMG-20261226-WA0013.jpg`  **Original note page:** 22
 ![IMG-20261226-WA0013.jpg](IMG-20261226-WA0013.jpg)
-
-**Page 22**
 
 ii) D pressure in d Left atrium is lower than that of d Right atrium.
 
@@ -122922,11 +123316,10 @@ ii) D pressure in d Left atrium is lower than that of d Right atrium.
 
 ---
 
-## IMG-20261226-WA0014.jpg
+## Page 3
 
+**Image:** `IMG-20261226-WA0014.jpg`  **Original note page:** 24
 ![IMG-20261226-WA0014.jpg](IMG-20261226-WA0014.jpg)
-
-**Page 24**
 
 ### CHANGES IN THE CIRCULATION AFTER BIRTH
 
@@ -122944,11 +123337,10 @@ larger volume of blood reaches d left atrium from d lungs. As a result pressure 
 
 ---
 
-## IMG-20261226-WA0015.jpg
+## Page 4
 
+**Image:** `IMG-20261226-WA0015.jpg`  **Original note page:** 15
 ![IMG-20261226-WA0015.jpg](IMG-20261226-WA0015.jpg)
-
-**Page 15**
 
 ### FATE OF THE BULBUS CORDIS
 
@@ -122965,11 +123357,10 @@ D interventricular septum [crossed out: has] separates the primitive ventricle i
 
 ---
 
-## IMG-20261226-WA0016.jpg
+## Page 5
 
+**Image:** `IMG-20261226-WA0016.jpg`  **Original note page:** 23
 ![IMG-20261226-WA0016.jpg](IMG-20261226-WA0016.jpg)
-
-**Page 23**
 
 carried by d 2 umbilical arteries to d placenta for oxygenation & returned to d embryo heart via d umbilical vein.
 
@@ -122979,11 +123370,10 @@ carried by d 2 umbilical arteries to d placenta for oxygenation & returned to d 
 
 ---
 
-## IMG-20261226-WA0017.jpg
+## Page 6
 
+**Image:** `IMG-20261226-WA0017.jpg`  **Original note page:** 16
 ![IMG-20261226-WA0017.jpg](IMG-20261226-WA0017.jpg)
-
-**Page 16**
 
 By d 5th week bulbar ridge bulges out of d opposite walls of d bulbus cordis into d lumen. At d same time a similar ridge called truncal ridges are formed in d truncus arteriosus. Both ridges are derived largely from d neural crest cell that migrate from d primordial pharynx & pharyngeal arches. Both ridges undergo a 180° spiral course & later fuse to form d Aortico-pulmonary septum
 
@@ -123001,11 +123391,10 @@ This septum subdivides d bulbus cordis & Truncus arteriosus into 2 arterial chan
 
 ---
 
-## IMG-20261226-WA0018.jpg
+## Page 7
 
+**Image:** `IMG-20261226-WA0018.jpg`  **Original note page:** 25
 ![IMG-20261226-WA0018.jpg](IMG-20261226-WA0018.jpg)
-
-**Page 25**
 
 **(ii) Functional closure of the Foramen ovale**
 - D increased pressure inside d Left atrium (due to d establishment of d pulmonary circulation) & d decreased pressure inside d right atrium (due to d stoppage of d placental blood flow) causes firm apposition of d Septum primum to d Septum secondum leading to closure of foramen ovale
@@ -123025,11 +123414,10 @@ During d 1st year of post natal life some of d vessels become fibrosed and chang
 
 ---
 
-## IMG-20261226-WA0019.jpg
+## Page 8
 
+**Image:** `IMG-20261226-WA0019.jpg`  **Original note page:** 20
 ![IMG-20261226-WA0019.jpg](IMG-20261226-WA0019.jpg)
-
-**Page 20**
 
 Ventricular wall cavitation is d process where d initially smooth, thick myocardium of d embryonic heart becomes a sponge-like network of muscular bundle (trabeculae). This localized erosion & remodeling is driven by blood flow, apoptosis & rapid cellular growth
 
@@ -123042,11 +123430,10 @@ The pericardial cavity is derived from d intra-embryonic coelom that lies in d m
 
 ---
 
-## IMG-20261226-WA0020.jpg
+## Page 9
 
+**Image:** `IMG-20261226-WA0020.jpg`  **Original note page:** 27
 ![IMG-20261226-WA0020.jpg](IMG-20261226-WA0020.jpg)
-
-**Page 27**
 
 iii) In d Left atrium, d bld reaching it mixes with little amount of venous bld returning from d lung buds
 
@@ -123067,11 +123454,10 @@ Heart malformations are relatively common to as high as 25% of all congenital ma
 
 ---
 
-## IMG-20261226-WA0021.jpg
+## Page 10
 
+**Image:** `IMG-20261226-WA0021.jpg`  **Original note page:** 19
 ![IMG-20261226-WA0021.jpg](IMG-20261226-WA0021.jpg)
-
-**Page 19**
 
 septum but do not reach it. This gap below is the inter-ventricular foramen usually close by d end of d 7th week by the membranous part of d interventricular septum. This membranous part is formed by proliferation of all cushions surrounding d gap i.e
 - (a) right & left bulbar ridges that form d Aortico-pulmonary septum
@@ -123084,11 +123470,10 @@ septum but do not reach it. This gap below is the inter-ventricular foramen usua
 
 ---
 
-## IMG-20261226-WA0022.jpg
+## Page 11
 
+**Image:** `IMG-20261226-WA0022.jpg`  **Original note page:** 26
 ![IMG-20261226-WA0022.jpg](IMG-20261226-WA0022.jpg)
-
-**Page 26**
 
 - (a) D Left umbilical vein becomes d Ligamentum teres of the Liver (Hepatis) which extends from d umbilicus to d left branch of portal vein
 - (b) Ductus venosus becomes d Ligamentum venosum of d Liver which extends from d left branch of d portal vein to d IVC
@@ -123101,11 +123486,10 @@ septum but do not reach it. This gap below is the inter-ventricular foramen usua
 
 ---
 
-## IMG-20261226-WA0023.jpg
+## Page 12
 
+**Image:** `IMG-20261226-WA0023.jpg`  **Original note page:** 14
 ![IMG-20261226-WA0023.jpg](IMG-20261226-WA0023.jpg)
-
-**Page 14**
 
 ### Tricuspid Atresia
 
@@ -123130,11 +123514,10 @@ Remember d bulbus cordis is divisible into 3 parts: proximal, middle (Conus) and
 
 ---
 
-## IMG-20261226-WA0024.jpg
+## Page 13
 
+**Image:** `IMG-20261226-WA0024.jpg`  **Original note page:** 29
 ![IMG-20261226-WA0024.jpg](IMG-20261226-WA0024.jpg)
-
-**Page 29**
 
 2. **Persistent Truncus Arteriosus**
    - This is due to failure of fusion of d 2 spiral ridges to form d aortico-pulmonary septum.
@@ -123163,11 +123546,10 @@ Remember d bulbus cordis is divisible into 3 parts: proximal, middle (Conus) and
 
 ---
 
-## IMG-20261226-WA0025.jpg
+## Page 14
 
+**Image:** `IMG-20261226-WA0025.jpg`  **Original note page:** 21
 ![IMG-20261226-WA0025.jpg](IMG-20261226-WA0025.jpg)
-
-**Page 21**
 
 ### FOETAL CIRCULATION
 
@@ -123183,11 +123565,10 @@ Remember d bulbus cordis is divisible into 3 parts: proximal, middle (Conus) and
 
 ---
 
-## IMG-20261226-WA0026.jpg
+## Page 15
 
+**Image:** `IMG-20261226-WA0026.jpg`  **Original note page:** 28
 ![IMG-20261226-WA0026.jpg](IMG-20261226-WA0026.jpg)
-
-**Page 28**
 
 - The heart & its great vss lie as a mirror image to their normal position
 - In dextrocardia with situs inversus, its effect is low & as such d heart fxns normal unlike d isolated dextrocardia that is usually complicated with several cardiac abnormalities
@@ -123208,11 +123589,10 @@ ii. **Ectopia cordis** - Is a rare condition in which d heart is exposed to d su
 
 ---
 
-## IMG-20261226-WA0027.jpg
+## Page 16
 
+**Image:** `IMG-20261226-WA0027.jpg`  **Original note page:** 18
 ![IMG-20261226-WA0027.jpg](IMG-20261226-WA0027.jpg)
-
-**Page 18**
 
 D muscular part of d septum grows upwards [crossed out: upwards] from d floor of d bulbo-ventricular cavity (near its apex) and divides d lower dilated part of d cavity into right & left halves
 
@@ -129212,6 +129592,290 @@ Stability
 
 • The femoral head dislocates posteriorly and comes to lie on the
   gluteal surface of the ileum.
+
+---
+
+<!-- anatomy/GROUP_20_INNER EAR.md -->
+## GROUP_20_INNER EAR
+
+> Source: `GROUP_20_INNER EAR.pptx` · 36 pages · text 29 · OCR 0
+
+## Page 1
+
+UNIVERSITY OF PORTHARCOURT FACULTY OF BASIC MEDICAL SCIENCESDEPARTMENT OF HUMAN ANATOMY
+A SEMINAR PRESENTATION ON
+ANATOMY OF THE INNER EAR
+BY
+GROUP 20 (U2020)
+PRESENTED TO:
+DR. JOSIAH S. HART (HEAD OF DEPARTMENT)
+DR. EDIBAMODE E.  (COURSE COORDINATOR)
+MISS OBAA C. U (COURSE COORDINATOR)
+
+## Page 2
+
+GROUP MEMBERS
+TUBURU CELEBRITY        				U2020/4792090
+GAWA BARIJASI FAITHFUL          	U2020/4792092
+NDUKA TOCHUKWU GREAT         	U2020/4792093
+MATTHEW CONFIDENCE S.       		U2020/4792094
+
+## Page 3
+
+TABLE OF CONTENTS
+INTRODUCTION
+MAIN COMPONENTS OF THE INNER EAR
+FLUIDS OF THE EAR
+BONY LABYRINTH  AND ITS CONTENTS
+MEMBRANOUS LABYRINTH AND ITS CONTENTS
+SEMICIRCULAR DUCTS AND ENDOLYMPHATIC DUCT AND SAC
+CLINICAL RELEVANCE
+CONCLUSION
+REFERENCES
+
+## Page 4
+
+INTRODUCTION
+The inner ear, also known as the labyrinth, is the deepest part of the ear and is found inside the temporal bone of the skull. It has two main jobs: helping us hear sounds and keeping us balanced. Inside the inner ear are special structures like the cochlea, which helps us hear, and the vestibular system, which helps us stay steady and know our position in space. These parts work by turning sound waves and head movements into signals that the brain can understand (Snell, 2020)
+
+## Page 5
+
+
+## Page 6
+
+MAIN COMPONENTS OF THE INNER EAR
+The inner ear has two main parts, both important for hearing and balance:
+Bony Labyrinth
+The bony labyrinth is the tough, outer part of the inner ear. It’s carved into the petrous part of the temporal bone and protects the soft inner structures. It includes the cochlea, vestibule, and semicircular canals, and it’s filled with a fluid called perilymph (Tortora & Derrickson, 2019
+Membranous Labyrinth
+The membranous labyrinth is a soft, tube-like structure that lies inside the bony labyrinth. It’s filled with endolymph and floats in the surrounding perilymph. This part contains the sensory organs that detect sound, head movement, and balance (Snell, 2020)
+
+## Page 7
+
+
+## Page 8
+
+FLUIDS OF THE EAR
+Perilymph
+Perilymph fills the space between the bony and membranous labyrinths. It is similar to cerebrospinal fluid—rich in sodium (Na⁺) and low in potassium (K⁺). This fluid helps carry mechanical vibrations from sound waves or head movements to the sensory structures inside (Tortora & Derrickson, 2019).
+Endolymph
+Endolymph fills the inside of the membranous labyrinth. It has a high potassium and low sodium content, which is the opposite of perilymph. This unique balance is crucial for the function of the hair cells—the tiny receptors that detect sound and motion (Snell, 2020). Together, perilymph and endolymph help turn physical movements and vibrations into electrical signals that the brain can understand.
+
+## Page 9
+
+BONY LABYRINTH
+The bony labyrinth, which is filled with perilymph, is the outer, rigid part of the inner ear. It has three main sections, each with a specific function:
+Parts of the Bony Labyrinth:
+Cochlea
+The cochlea is a spiral-shaped structure that looks like a snail shell. It contains the hearing organ and is responsible for converting sound vibrations into nerve signals that the brain interprets as sound (Tortora & Derrickson, 2019).
+
+## Page 10
+
+Vestibule
+The vestibule is the central part of the bony labyrinth. It acts as a connecting point between the cochlea and the semicircular canals. It also plays a role in detecting linear movements of the head (Snell, 2020).
+Semicircular Canals
+These are three curved tubes—anterior, posterior, and lateral—arranged at right angles to each other. They help detect rotational movements of the head and are essential for maintaining balance and equilibrium (Moore et al., 2018)
+
+## Page 11
+
+
+## Page 12
+
+THE COCHLEA
+The cochlea is a spiral-shaped, snail-like structure that plays a key role in hearing. It transforms sound vibrations into nerve signals that the brain can understand.
+Internal Structure of the Cochlea
+Inside the cochlea are three fluid-filled compartments:
+Scala Vestibuli
+Starts at the oval window where vibrations from the inner ear enter
+Filled with perilymph
+
+## Page 13
+
+Scala Media (also called the cochlear duct)
+Lies between the other two chambers
+Filled with endolymph
+Contains the organs of corti, the main hearing organ.
+Scala Tympani
+Ends at the round window which helps to release the pressure of the fluid movements
+Also filled with perilymph
+
+## Page 14
+
+Organ of Corti
+The Organ of Corti sits on the basilar membrane inside the Scala media. It contains hair cells, which are the sensory receptors for hearing. When sound waves travel through the cochlea, they create fluid movements that bend these hair cells, causing them to generate electrical signals. These signals are sent to the brain through the cochlear nerve (Tortora & Derrickson, 2019; Snell, 2020)
+
+## Page 15
+
+
+## Page 16
+
+THE VESTIBULE
+The vestibular system is the part of the inner ear that helps us maintain balance and sense our body’s position. It’s made up of the utricle, saccule, and semicircular canals, all located within the membranous labyrinth.
+Utricle and Saccule
+These two small sacs are located in the vestibule and contain special sensory areas called maculae.
+The maculae have hair cells that detect linear acceleration (like moving forward or upward) and changes in head position (Tortora & Derrickson, 2019)
+Tiny crystals called otoliths sit on top of the hair cells, helping them respond to gravity and motion
+
+## Page 17
+
+Semicircular Canals
+There are three semicircular canals (anterior, posterior, and lateral), each positioned at a different angle.
+At the base of each canal is a swollen area called the ampulla
+Inside the ampulla is the crista ampullaris, which contains hair cells that detect rotational movements of the head (Snell, 2020)
+Vestibular Nerve
+The hair cells in the utricle, saccule, and semicircular canals send signals through the vestibular nerve to the brainstem and cerebellum. These parts of the brain help coordinate balance, posture, and eye movements (Moore et al., 2018)
+
+## Page 18
+
+
+## Page 19
+
+SEMICIRCULAR CANALS
+The semicircular canals are three loop-shaped structures that are part of the bony labyrinth. They are key components of the vestibular system and are responsible for detecting rotational (angular) movements of the head
+There are three canals:
+Anterior (superior) canal
+Posterior canal
+Lateral (horizontal) canal
+
+## Page 20
+
+These canals are arranged at right angles to each other, like the corners of a box. This arrangement allows the brain to detect head movements in all directions—up/down, side to-side, and tilting motions (Tortora & Derrickson, 2019).
+Each canal has a swollen end called the ampulla, which contains the crista ampullaris, a sensory structure that responds to fluid movement caused by head rotation.
+
+## Page 21
+
+MEMBRANOUS LABYRINTH
+The membranous labyrinth is a delicate, fluid-filled system of sacs and tubes lined with epithelium, suspended inside the bony labyrinth. Though it follows the shape of the bony labyrinth, it is smaller and floats in perilymph, while its internal space is filled with endolymph, a fluid that is rich in potassium (K⁺) and essential for activating sensory cells (Snell, 2020).
+Key Components of the Membranous Labyrinth:
+Cochlear Duct (Scala media)
+Located inside the cochlea
+Contains the organ of corti, the main sensory organ for hearing.
+
+## Page 22
+
+Utricle and Saccule
+Located in the vestibule
+Detect linear acceleration and head position
+Semicircular ducts
+Found within the semicircular canals
+Detect rotational movements of the head
+Endolymphatic Duct and Sac
+Involved in the regulation and drainage of endolymph
+Together, these structures play a crucial role in hearing, balance, and spatial orientation (Tortora & Derrickson, 2019)
+
+## Page 23
+
+
+## Page 24
+
+COCHLEAR DUCT (SCALA MEDIA)
+The cochlear duct, also known as the Scala media, is a membranous structure located within the cochlea. It is part of the membranous labyrinth and is filled with endolymph, a potassium-rich fluid essential for hair cell function (Snell, 2020).
+Key Feature: The Organ of Corti
+Located inside the cochlear duct, resting on the basilar membrane
+Serves as the receptor organ for hearing
+Contains hair cells (inner and outer) that detect sound vibrations
+These hair cells convert mechanical vibrations into electrical impulses, which are sent to the brain via the cochlear nerve (Tortora & Derrickson, 2019)
+This process allows us to perceive sound and understand speech, music, and environmental noises.
+
+## Page 25
+
+ORGAN OF CORTI
+The Organ of Corti is the main sensory organ for hearing, located within the cochlear duct (Scala media) on top of the basilar membrane. It contains a complex arrangement of auditory sensory cells (hair cells) and supporting cells.
+Key Components:
+Hair cells
+Two types: inner and outer hair cells
+These are the receptor cells that respond to vibrations
+
+## Page 26
+
+Stereocilia ("hairs")
+Small hair-like projections on top of the hair cells
+When sound vibrations move the fluid in the cochlea, the stereocilia bend, triggering a response
+How it works:
+Bending of the stereocilia generates an electrical signal
+This signal is carried along the auditory (cochlear) nerve to the brain, where it is interpreted as sound (Tortora & Derrickson, 2019)
+
+## Page 27
+
+
+## Page 28
+
+UTRICLE AND SACCULE
+The utricle and saccule are balance organs located within the vestibule of the membranous labyrinth. They are filled with endolymph and are part of the vestibular system, which helps us maintain balance and spatial orientation.
+Key Features:
+Each structure contains a maculae, a specialized area with hair cells that detect motion. These maculae are sensitive to:
+Linear acceleration (e.g., moving forward in a car or rising in an elevator)
+Head position relative to gravity (e.g., tilting your head)
+
+## Page 29
+
+Specific roles
+Utricle: Detects horizontal movements (e.g., side-to-side or forward)
+Saccule: Detects vertical movements (e.g., jumping or nodding)
+When the head moves, tiny crystals called otoliths shift on the surface of the macula, bending the hair cells and sending signals through the vestibular nerve to the brain for balance control (Snell, 2020; Tortora & Derrickson, 2019).
+
+## Page 30
+
+ENDOLYMPHATIC DUCT AND SAC
+The endolymphatic duct and sac are important components of the membranous labyrinth. They play a key role in regulating the pressure and volume of endolymph, which is essential for maintaining normal inner ear function and balance.
+Anatomy:
+The endolymphatic duct begins at the junction of the utricle and saccule via the utriculosaccular duct
+It travels through a small bony canal called the vestibular aqueduct
+The duct then reaches the endolymphatic sac, which lies between the layers of the dura mater on the posterior surface of the petrous part of the temporal bone (Moore et al., 2018)
+
+## Page 31
+
+Function:
+The endolymphatic sac is involved in the absorption and drainage of excess endolymph
+It helps maintain inner ear fluid balance and prevents pressure buildup
+Dysfunction in this system can contribute to conditions like Ménière’s disease, which causes vertigo, hearing loss, and ringing in the ears (Tortora & Derrickson, 2019)
+
+## Page 32
+
+CLINICAL RELEVANCE
+A strong understanding of the inner ear’s anatomy is crucial for recognizing, diagnosing, and treating various hearing and balance disorders. Damage or dysfunction in different parts of the inner ear can lead to specific clinical symptoms.
+Common Inner Ear Disorders:
+Sensorineural Hearing Loss
+Caused by damage to the Organ of Corti, hair cells, or the cochlear nerve
+Leads to permanent hearing loss that cannot be corrected by conventional hearing aids (Snell, 2020)
+
+## Page 33
+
+Ménière’s Disease
+Due to abnormal accumulation of endolymph
+Symptoms: vertigo, tinnitus, hearing loss, and a feeling of fullness in the ear (Tortora & Derrickson, 2019)
+Benign Paroxysmal Positional Vertigo (BPPV)
+Occurs when otoliths from the utricle become dislodged and enter the semicircular ducts
+Triggers brief episodes of dizziness or spinning sensation with head movement
+Vestibular Neuritis
+Inflammation of the vestibular nerve
+Results in sudden, severe vertigo, often without hearing loss
+
+## Page 34
+
+Vestibular Neuritis
+Inflammation of the vestibular nerve
+Results in sudden, severe vertigo, often without hearing loss
+Labyrinthitis
+Affects both hearing and balance, often following viral infections
+Why it matters; Detailed knowledge of the anatomy of the inner ear.
+Improves interpretation of audiological and vestibular tests
+Aids in accurate diagnosis of inner ear conditions
+Supports the development of targeted and effective treatment plans
+
+## Page 35
+
+CONCLUSION
+The inner ear is a highly specialized and complex structure that plays a vital role in the senses of hearing and balance. Its design—featuring the bony and membranous labyrinths, specialized fluids (perilymph and endolymph), and sensory cells—enables it to detect and transmit a wide range of sound and motion stimuli.
+A clear and thorough understanding of the inner ear’s anatomy is essential not only for academic purposes but also for the accurate diagnosis and management of various auditory and vestibular disorders, such as Ménière’s disease, sensorineural hearing loss, and BPPV.
+This knowledge forms the foundation for effective clinical evaluation, treatment planning, and medical research related to the auditory and vestibular systems.
+
+## Page 36
+
+REFERENCES
+Moore, K. L., Dalley, A. F., & Agur, A. M. R. (2018). Clinically Oriented Anatomy (8th ed.). Wolters Kluwer
+Snell, R. S. (2020). Clinical Anatomy by Regions (10th ed.). Wolters Kluwer.
+Tortora, G. J., & Derrickson, B. (2019). Principles of Anatomy and Physiology (15th ed.). Wiley.
 
 ---
 
@@ -142135,13 +142799,12 @@ Bulbourethral gland (Cowper's)
 <!-- anatomy/Mandible and Muscles of Mastication (handwritten notes).md -->
 ## Mandible and Muscles of Mastication (handwritten notes)
 
-> Source: handwritten note images (WhatsApp, IMG-20261226-WA0004–WA0010) · 7 images · transcribed
+> Source: handwritten note images (WhatsApp, IMG-20261226-WA0004–WA0010) · 7 pages · text 7 · OCR 0
 
-## IMG-20261226-WA0004.jpg
+## Page 1
 
+**Image:** `IMG-20261226-WA0004.jpg`  **Original note page:** 1
 ![IMG-20261226-WA0004.jpg](IMG-20261226-WA0004.jpg)
-
-**Page [1]**
 
 *(Top note: `I 2/2 C 1/1 P 2/2 M 3/3`)*
 
@@ -142159,11 +142822,10 @@ The mandible ossifies partly in membrane and partly in cartilage (from d 1st pha
 
 ---
 
-## IMG-20261226-WA0005.jpg
+## Page 2
 
+**Image:** `IMG-20261226-WA0005.jpg`  **Original note page:** 5
 ![IMG-20261226-WA0005.jpg](IMG-20261226-WA0005.jpg)
-
-**Page [5]**
 
 The articular disc is completely attached to d capsule of d joint throughout its periphery. The capsule attaches to d margin of d articular area of d temporal bone and around d neck of mandible.
 
@@ -142183,11 +142845,10 @@ These ligaments play a minor role in d stability and support of d joint. The maj
 
 ---
 
-## IMG-20261226-WA0006.jpg
+## Page 3
 
+**Image:** `IMG-20261226-WA0006.jpg`  **Original note page:** 2
 ![IMG-20261226-WA0006.jpg](IMG-20261226-WA0006.jpg)
-
-**Page [2]**
 
 Anterior-medial to d oblique line is [unreadable] tuberance which form d point of d chin.
 
@@ -142203,11 +142864,10 @@ On d medial surface of d ramus is d mandibular foramen which opens into d mandib
 
 ---
 
-## IMG-20261226-WA0007.jpg
+## Page 4
 
+**Image:** `IMG-20261226-WA0007.jpg`  **Original note page:** 6
 ![IMG-20261226-WA0007.jpg](IMG-20261226-WA0007.jpg)
-
-**Page [6]**
 
 and d temporal bone.
 
@@ -142241,11 +142901,10 @@ and d temporal bone.
 
 ---
 
-## IMG-20261226-WA0008.jpg
+## Page 5
 
+**Image:** `IMG-20261226-WA0008.jpg`  **Original note page:** 4
 ![IMG-20261226-WA0008.jpg](IMG-20261226-WA0008.jpg)
-
-**Page [4]**
 
 It occurs b/w d head of d mandible and d mandibular fossa & d articular tubercle of d temporal bone. Covering these bony surfaces are cartilage; while within d joint is an intra-articular disc. [crossed out]
 
@@ -142260,11 +142919,10 @@ The circumference of d disc is connected externally to the lateral temporomandib
 
 ---
 
-## IMG-20261226-WA0009.jpg
+## Page 6
 
+**Image:** `IMG-20261226-WA0009.jpg`  **Original note page:** 7
 ![IMG-20261226-WA0009.jpg](IMG-20261226-WA0009.jpg)
-
-**Page [7]**
 
 ### MOVEMENTS OF THE MANDIBLE AT TMJ
 
@@ -142287,11 +142945,10 @@ It is a condition where d head of d mandible rides over d crest of d articular t
 
 ---
 
-## IMG-20261226-WA0010.jpg
+## Page 7
 
+**Image:** `IMG-20261226-WA0010.jpg`  **Original note page:** 3
 ![IMG-20261226-WA0010.jpg](IMG-20261226-WA0010.jpg)
-
-**Page [3]**
 
 The mylohyoid groove passes from behind d ramus of d mandible downwards and runs below d posterior end of d mylohyoid line, which divides the medial surface of d body into the sublingual fossa (above d line) and submandibular fossa (below d line). The mylohyoid line is for d attachment of d mylohyoid muscle. The body of d mandible is smooth on its medial aspect above and below d mylohyoid line. The sublingual fossa is a triangular depression for d sublingual gland and d deep submandibular gland. The submandibular fossa is a concave hollow area for d submandibular gland (superficial part). Below the mylohyoid line anteriorly, at d inferior margin of d mandible is the digastric fossa for d attachment of d anterior belly of d digastric muscle. Superior to d digastric fossa and above d anterior ends of d mylohyoid line and posterior to the posterior surface of d symphysis menti are the superior and inferior genial or mental spines for d attachment of genioglossus and geniohyoid muscles respectively.
 
@@ -163247,6 +163904,277 @@ obstetrics and gynecology, 187(1), 93-98.
 
 ---
 
+<!-- anatomy/PTERYGOPALATINE FOSSA & PTERYGOID CANAL.md -->
+## PTERYGOPALATINE FOSSA & PTERYGOID CANAL
+
+> Source: `PTERYGOPALATINE FOSSA &PTERYGOID CANAL.ppt` · 22 pages · text 22 · OCR 0
+
+## Page 1
+
+UNIVERSITY OF POR THARCOURT
+           FACULTY OF BASIC MEDICAL SCIENCES
+              COLLEGE OF HEALTH SCIENCES
+             DEPARTMENT OF HUMAN ANATOMY
+
+                SEMINAR PRESENTATION ON
+
+       PTERYGOPALATINE FOSSA & PTERYGOID CANAL
+
+                      PRESENTED BY
+
+                 DIMKPA TONY CHIBUZOR
+                     U2018/4792058
+
+COURSE TITLE:          SEMINAR COURSE IN ANATOMICAL
+                 SCIENCES
+
+COURSE CODE:            ANA 413.2
+
+COURSE COORDINATOR:     DR. EDIBAMODE
+                                          OCTOBER, 2023
+
+## Page 2
+
+OUTLINE
+Introduction
+Borders
+Gateways
+Communications
+Contents
+Attachment
+Applied Anatomy
+
+## Page 3
+
+PTERYGOPALATINE FOSSA & PTERYGOID CANAL
+INTRODUCTION
+Terminologies:
+Pterygoid: The term "pterygoid" is derived from the Greek words
+"pteryx" meaning "wing," and "eidos" meaning "form" or "shape". It
+is primarily used in anatomy to refer to a pair of small, wing-like
+bones or processes in the skull, particularly in the area of the jaw.
+Palatine: Used to describe structures related to hard and soft
+palate
+Fossa: The word "fossa" originates from Latin, meaning "ditch" or
+"trench." It is used to describe anatomical depressions or cavities.
+Canal: Refers to a tubular passage or duct-like structure within the
+body.
+
+## Page 4
+
+Definition:
+The pterygopalatine fossa is an inverted teardrop-
+shaped space between bones on the lateral side of
+the skull immediately posterior to the maxilla.
+
+
+
+
+                                     Fig. 2.0: source: googleimage.com
+ Fig 1.0: source: Google image.com
+
+## Page 5
+
+BORDERS
+Anterior: Posterior wall of the maxillary sinus.
+Posterior: Pterygoid process of the sphenoid
+bone.
+Inferior: Palatine bone and palatine canals.
+Superior: Inferior orbital fissure of the eye.
+Medial: Perpendicular plate of the palatine bone
+Lateral: Pterygomaxillary fissure
+
+## Page 6
+
+GATEWAYS
+Seven foramina and fissures provide apertures through which
+structures enter and leave the pterygopalatine fossa. The
+foramen rotundum and pterygoid canal communicate with the
+middle cranial fossa and open onto the posterior wall.
+• A small palatovaginal canal opens onto the posterior wall and
+  leads to the nasopharynx.
+• The palatine canal leads to the roof of the oral cavity (hard
+  palate) and opens inferiorly.
+• The sphenopalatine foramen opens onto the lateral wall of the
+  nasal cavity and is in the medial wall.
+• The lateral aspect of the pterygopalatine fossa is continuous
+  with the infratemporal fossa via a large gap (the
+  pterygomaxillary fissure) between the posterior surface of the
+  maxilla and pterygoid process of the sphenoid bone.
+• The superior aspect of the anterior wall of the fossa opens into
+  the floor of the orbit via the inferior orbital fissure.
+
+## Page 7
+
+Figure 3.0: source: googleimage.com
+
+## Page 8
+
+Figure 4.0: Source: googleimages.com
+
+## Page 9
+
+Communications: Pterygopalatine fossa communicates
+via fissures and foramina in its walls with the:
+•      Middle cranial fossa,
+•      Infratemporal fossa,
+•      Floor of the orbit,
+•      Lateral wall of the nasal cavity,
+•      Oropharynx, and
+•      Roof of the oral cavity.
+
+## Page 10
+
+CONTENTS
+The main contents of the pterygopalatine fossa are:
+1. Third part of maxillary artery and it's branches
+2. Maxillary division of the trigeminal nerve (CNV2)
+3. Vidian nerve (greater and deep petrosal nerve)
+4. Pterygopalatine ganglion
+
+## Page 11
+
+FUNCTIONS OF THE STRUCTURES PASSING PTERYGOPALATINE FOSSA
+•   Maxillary nerve (V2): The maxillary nerve, a branch of the trigeminal
+    nerve (cranial nerve V), enters the pterygopalatine fossa through the
+    foramen rotundum. It carries sensory information from the upper teeth,
+    palate, and part of the face.
+•   Maxillary artery: The maxillary artery, a branch of the external carotid
+    artery, enters the pterygopalatine fossa. It gives rise to multiple
+    branches that supply blood to various structures in the face, including
+    the muscles of mastication, palate, and nasal cavity.
+•    Zygomatic nerve: This branch of the maxillary nerve provides sensory
+     innervation to the skin of the cheek and temple.
+•    Infraorbital nerve: Emerging from the maxillary nerve, the infraorbital nerve exits
+     the pterygopalatine fossa via the infraorbital foramen. It supplies sensation to
+     the lower eyelid, upper lip, and the skin of the cheek.
+•    Sphenopalatine artery: A branch of the maxillary artery, the sphenopalatine
+     artery supplies blood to the nasal cavity and palate
+Pterygopalatine ganglion: This is a parasympathetic ganglion situated within the
+fossa. It receives parasympathetic fibers from the facial nerve (VII) via the greater
+petrosal nerve and regulates secretory functions in the lacrimal and nasal glands.
+
+## Page 12
+
+Greater petrosal nerve: This is a branch of the facial nerve
+(cranial nerve VII) that carries parasympathetic fibers
+responsible for stimulating lacrimal glands and mucous
+glands in the nasal cavity. These fibers control tear
+production and nasal gland secretions.
+Deep petrosal nerve: This is a branch of the carotid sympathetic plexus, carrying
+sympathetic fibers. These fibers are involved in controlling blood vessel
+constriction and other functions in the head.
+
+## Page 13
+
+Figure 5.0: (source: googleimage.com)
+
+## Page 14
+
+MUSCULAR ATTACHMENT
+The pterygopalatine fossa itself does not have muscular
+attachments. However, muscles in the surrounding areas may
+indirectly influence structures within the pterygopalatine fossa.
+Here are some muscles near the pterygopalatine fossa and
+their relationships:
+Superior Pharyngeal Constrictor Muscle: This muscle, which is part of the
+pharyngeal constrictor group, attaches to the pterygopalatine fossa's lateral wall. It
+plays a role in the process of swallowing.
+Tensor Veli Palatini Muscle: The tensor veli palatini muscle, located in the soft
+palate, has an indirect connection to the pterygopalatine fossa. It arises from the
+scaphoid fossa of the sphenoid bone, which is close to the pterygopalatine fossa.
+This muscle is involved in various functions, including opening the auditory tube
+during swallowing and yawning.
+
+## Page 15
+
+Figure 6.0: (source : Google image com)
+
+## Page 16
+
+PTERYGOID CANAL
+The pterygoid canal is a bony canal running horizontally
+through the root of the pterygoid process of the sphenoid
+bone. It opens anteriorly into the pterygopalatine fossa.
+Posteriorly it continues through the cartilage filling the
+foramen lacerum and opens into the middle cranial fossa just
+anteriorinferior to the internal carotid artery as the vessel
+enters the cranial cavity through the carotid canal.
+
+## Page 17
+
+Figure 7.0: (source:
+googleimage.com)
+
+## Page 18
+
+Borders of the Pterygoid canal
+Anteriorly: The pterygoid canal opens into the
+pterygopalatine fossa, a small space in the skull.
+Posteriorly: It communicates with the foramen lacerum, which is a triangular
+opening in the base of the skull. The pterygoid canal's posterior border is formed
+by the sphenoid bone.
+
+Medially: The pterygoid canal is separated from the nasal cavity by a thin bony
+wall and the palatine bone.
+
+Laterally: It is bounded by the pterygoid process of the sphenoid bone.
+
+## Page 19
+
+CONTENTS OF THE PTERYGOID CANAL
+The pterygoid canal transmits the following:
+ The nerve of the Pterygoid canal
+ Artery of the pterygoid canal
+ The vein of the canal
+
+## Page 20
+
+APPLIED ANATOMY
+Nerve Damage: Damage to the nerves in the pterygopalatine
+fossa can result in sensory or motor deficits. The infraorbital
+nerve, which passes through this region, is responsible for
+sensation in the upper jaw and nose. Damage to it can lead to
+numbness or altered sensation in these areas.
+
+
+A lesion anywhere along the course of parasympathetic fibers
+that leave the brain as part of the facial nerve [VII] and are
+ultimately carried to the lacrimal gland along branches of the
+ophthalmic nerve [V 1] results in "dry eye" and can eventually
+lead to loss of vision in the affected eye.
+Vascular Damage: There are blood vessels in the pterygopalatine fossa, including
+branches of the maxillary artery. Damage to these blood vessels can lead to
+hemorrhage.
+
+## Page 21
+
+REFERENCES
+Gray's anatomy, 3rd edition (2014), p.992-999
+Chummy S. Sinnatamby. Last's Anatomy. (1999) ISBN: 9780443056116 -
+   Google Books
+David MATO, Hajime YOKOTA, Seiichiro HIRONO, Juan MARTINO,
+   Naokatsu SAEKI. The Vidian Canal: Radiological Features in Japanese
+   Population and Clinical Implications. (2021) Neurologia medico-
+   chirurgica. 55 (1): 71.
+K.L. Moore, A.F. Dalley & A.M.R. Agur: Moore Clinically Oriented Anatomy,
+    7th edition, Wolters Kluwer Health, Lippincott Williams & Wilkins (2014),
+    p. 951-954
+S. Tashi, B.S. Purohit, M. Becker & P. Mundana (2016). The
+    pterygopalatine fossa: imaging anatomy, communications, and
+    pathology revisited. Insights into Imaging, 7(4), 589-599
+wikipedia website - Wikipedia: The free encyclopedia. (2004, July 22).
+    Sources: wikipedia
+website - Wikipedia: The free encyclopedia. (2004, July 22).
+
+## Page 22
+
+THANKS
+   FOR
+LISTENING
+
+---
+
 <!-- anatomy/RECTUM NEW.md -->
 ## RECTUM NEW
 
@@ -168194,6 +169122,227 @@ CONNECTIONS OF THE MEDIAL GENICULATE BODY
 
 ---
 
+<!-- anatomy/THE ANATOMY OF THE PAROTID GLAND.md -->
+## THE ANATOMY OF THE PAROTID GLAND
+
+> Source: `THE ANATOMY OF THE PAROTID GLAND.pptx` · 26 pages · text 25 · OCR 0
+
+## Page 1
+
+UNIVERSITY OF PORTHARCOURT
+FACULTY  OF BASIC MEDICAL SCIENCES
+DEPARTMENT OF HUMAN ANATOMY
+SEMINAR TOPIC: ANATOMY OF THE PAROTID GLAND
+PRESENTED BY
+VICTOR DEEKA PLEASANT
+U2019/4792073 AND
+WELI WOSU C. DIVINE
+U2019/4792075
+COURSE CODE:		      ANA 413.3
+LECTURER:			     PROF. JOY OLOTU
+			        DR. EDIBAMODE
+JULY 2024
+
+## Page 2
+
+TABLE OFCONTENTS
+INTRODUCTION
+CAPSULE OF THE GLAND
+BOUNDARIES
+EXTERNAL FEATURES
+RELATIONS
+STRUCTURES WITHIN THE GLAND
+PAROTID DUCT
+HISTOLOGY AND EMBRYOLOGY
+CLINICAL
+REFERNCE
+
+## Page 3
+
+INTRODUCTION
+The parotid gland is the largest of the salivary glands.
+ It weigh about 25g.
+ it is situated below the EXTERNAL ACOUSTIC MEATUS between the Ramus of the mandible and the sternocleidomastoid.
+BOUNDARIES
+Superiorly: Zygomatic arch
+Posteriorly: Anterior border of sternocleidomstoid
+Medially: Ramus of mandible
+Anteriorly: Anterior border of masseter muscle
+Inferiorly: Angle and inferior border of mandible.
+
+## Page 4
+
+Fig: 1 position of parotid gland
+
+## Page 5
+
+CAPSULE OF PAROTID GLAND
+Investing layer of the deep cervical fascia formed a capsule for the gland. It is supplied by greater auricular nerve.
+The fascia splits to enclose the gland
+SUPERFICIAL LAMINA
+Attached above to the zygomatic arch
+
+## Page 6
+
+DEEP LAMINA
+Attached to styloid process, tympanic plate, and palatine border of ramus of mandible.
+Portion of the deep lamina extending between styloid process and mandible is thickened to form stylomandibular  ligament which separated the parotid gland from submandibular salivary gland
+The ligament is pierced by external carotid artery
+
+## Page 7
+
+Fig 3 capsules of the parotid gland
+
+## Page 8
+
+EXTERNAL FEATURES
+The gland resembles a three sided pyramid
+The apex of the pyramid is directed downward
+The gland has four surfaces
+Superior
+Superficial
+Anteromedial
+Posteromedial
+
+## Page 9
+
+The surfaces are separated by three borders
+Anterior
+Posterior
+Medial/pharyngeal
+
+## Page 10
+
+Fig 3: External features of  parotid gland
+
+## Page 11
+
+RELATIONS
+The apex overlaps the posterior belly of the digastrics and adjoining part of the carotid triangle
+Cervical branch of facial nerve and the two divisions of the retromandibular vein emerge near the apex
+
+## Page 12
+
+SURFACE
+Superior surface: it is related to
+The cartilaginous part of the external acoustic meatus
+The posterior surface of the temporomandibular joint
+The superficial temporal vessels.
+The auriculotemporal nerve
+Superficial surface: it is the largest
+Skin
+The parotid fascia which is thick and adherent to the gland
+
+## Page 13
+
+Superficial fascia containing the anterior branches of the great auricular nerve, the preauricular or superficial parotid lymph nodes and posterior fibres of the platysma and risorius.
+ Anteromedial surface: it is grooved by the posterior border of the ramus of the mandible.
+The masseter
+The lateral surface of the temporomandibular joint.
+The posterior border of the ramus of the mandible
+The medial pterygoid
+
+## Page 14
+
+Posteromedial surface:
+ the mastoid process, with the sternocleidomastoid and the posterior belly of the digastric
+The styloid process, with structures attached to it
+The external carotid artery enters the gland through this surface and the internal carotid artery lies deep to the styloid process
+Borders
+Anterior border
+Parotid duct
+Most of the terminal branches of the facial nerve
+The transverse facial vessels.
+
+## Page 15
+
+Posterior border
+It separates the superficial surface from the posteromedial surface. It overlaps the sternocleidomastoid.
+Medial border
+ it separates the anteromedial surface from the posteromedial surface. It is related to the lateral wall of the pharynx
+
+## Page 16
+
+Fig 5: Relation of the gland
+
+## Page 17
+
+STRUCTURES WITHIN PAROTID GLAND
+From medial to the lateral side
+Arteries: the external carotid artery enters the gland through its posteromedial surface. The maxillary artery leaves the gland through its anteromedial surface. The superficial temporal artery gives tranverse facial artery and emerges at the anterior part of the superior surface.
+Veins: the retromandibular vein is formed within the  gland by the union of the superficial temporal and maxillary veins. In the lower part of the gland, the vein divides into anterior and posterior divisions which emerge close to the apex of the gland.
+The facial nerve exits from cranial cavity through stylomatoid foramen and enters the gland through the upper part of  its posteromedial surface and divides into its terminal branches within the gland. The branches leave the gland through its anteromedial surface and appear on the surface at the inferior border.
+
+## Page 18
+
+PAROTID DUCT
+it is thick  walled and is about 5cm long. It emerges from the middle of the anterior border of the gland. It runs forwards and slightly downwards on the masseter.
+   RELATIONS
+SUPERIORLY
+Accessory parotid gland.
+The transverse facial vessels
+Upper buccal branch of the facial nerve.
+
+## Page 19
+
+INFERIORLY
+The lower buccal branch of the facial nerve. At the anterior border of the masseter, the parotid duct turns medially and pierces
+The buccal pad of fat
+The buccopharyngeal fascia
+The buccinator
+
+## Page 20
+
+
+## Page 21
+
+Blood supply of the parotid gland
+External carotid artery supply the gland.
+Venous return is to the retromandibular vein
+The veins drain into the external jugular vein
+and the internal jugular vein.
+NERVE SUPPLY
+Parasympathetic nerve; otic ganglion
+Sympathetic nerve; superior cervical ganglion
+Sensory nerve ; auriculotemporal and great auricular nerve
+
+## Page 22
+
+Fig 4 Artery supply of the parotid gland
+[chaurasia 2015]
+
+## Page 23
+
+Fig 5 venous drainage of the parotid gland
+
+## Page 24
+
+HISTOLOGY
+    As an exocrine gland, the parotid gland is composed of a lobular system of branching ducts that are separated by connective tissue septa. Like its fellow major salivary glands, the parotid gland is also surrounded by a dense connective tissue capsule.
+EMBRYOLOGY
+     The parotid glands are the first of the three paired major salivary glands to start forming. The process begins in the 6th gestational week with a primitive scaffold or primordial anlage of the parotid gland that acts as a scaffold for future gland development.
+
+## Page 25
+
+CLINICALS
+Parotitis
+Parotid gland tumours
+Blockage of Parotid Duct
+
+## Page 26
+
+REFERENCE
+Bull, P. (2002) Lecture Notes On Diseases Of The Ear, Nose And Throat (9th ed.). Blackwell Science.
+Hukkanen, R., Dintzis, S., & Treuting, P. (2018). Salivary Glands. Comparative Anatomy And Histology, 135-145. doi: 10.1016/b978-0-12-802900-8.00008-7
+Lalwani, A. (2012) Current Diagnosis & Treatment In Otolaryngology, Head & Neck Surgery (3rd ed.). Mcgraw-Hill Education LLC.
+Mescher, A, and Junqueira, L. (2016) Junqueira's Basic Histology (14th ed.). Mcgraw-Hill.
+Moore K, Persaud T, & Torchia M (2013). The developing human (9th ed.). Philadelphia, PA: Elsevier-Saunders.
+Myers, E, and Ferris, R (2007). Salivary Gland Disorders. jumper.
+Netter, F. (2014). Atlas of Human Anatomy (6th ed.). PHILADELPHIA, PA: Saunders.
+Standring, S. (2009). Gray's Anatomy (40th ed.). Edinburgh: Elsevier Churchill Livingstone.
+
+---
+
 <!-- anatomy/The Anterior and Medial Thigh regions &.md -->
 ## The Anterior and Medial Thigh regions &
 
@@ -171300,6 +172449,111 @@ Lunhate
 
 
 ## Page 98
+
+---
+
+<!-- anatomy/The Infratemporal FOSSA (87 & 88).md -->
+## The Infratemporal FOSSA (87 & 88)
+
+> Source: `The Infratemporal FOSSA (87 & 88).pptx` · 13 pages · text 13 · OCR 0
+
+## Page 1
+
+TOPIC:		THE INFRATEMPORAL FOSSA
+
+## Page 2
+
+OUTLINE
+INTRODUCTION
+DIAGRAM
+ANATOMICAL BOUNDARIES
+CONTENTS
+ADJACENT SPACES AND THEIR COMMUNICATION
+CLINICAL SIGNIFICANCE
+ IMAGING TECHNIQUES FOR ASSESSMENT
+CONCLUSION
+REFERENCE
+
+## Page 3
+
+INTRODUCTION
+The infratemporal fossa is a complex anatomical space located beneath the base of the skull, bounded by several important structures. It is primarily defined as a deep space situated lateral to the pterygoid plates of the sphenoid bone, medial to the ramus of the mandible, anterior to the styloid process and posterior to the maxilla ( Youssef et al., 2014 ).
+This fossa contains vital components such as muscles involved in mastication (the masseter and pterygoid muscles), branches of the mandibular nerve (V3), and various blood vessels including the maxillary artery and its branches. The infratemporal fossa plays a crucial role in dental procedures, maxillofacial surgery, and understanding facial pain syndromes due to its proximity to key anatomical landmarks (Jain et al., 2012).
+
+## Page 4
+
+Figure1: Diagram of the left infratemporal fossa. (Source: Casale & Bordoni, 2019)
+
+## Page 5
+
+ANATOMICAL BOUNDARIES
+Superior Boundary: defined by the infratemporal surface of the greater wing of the sphenoid bone.
+Inferior Boundary: Formed by the Medial pterygoid muscle.
+Anterior Boundary: Delineated by the maxilla.
+Posterior Boundary: Defined by the styloid process and the mastoid process of the temporal bone.
+Lateral Boundary: The lateral boundary consists primarily of the ramus of the mandible, which separates it from other spaces like the parotid gland (Krishnaraj et al., 2022). The temporomandibular joint (TMJ) also plays a role in this area.&#10;Medial Boundary The medial wall is formed by the lateral pterygoid plate, which serves as an attachment point for muscles involved in mastication (Erdem et al., 2022). This area also contains important vascular elements such as branches from maxillary artery.
+
+## Page 6
+
+CONTENTS
+The Infratemporal Fossa contains several anatomical structures:
+Muscle:
+Medial Pterygoid Muscle: Responsible for elevating and protruding the mandible.
+Lateral Pterygoid Muscle: Plays a key role in depressing and protracting the mandible during mastication (Womil et al., 2013).
+2.	Nerves:
+Mandibular Nerve (V3): A branch of the trigeminal nerve that provides sensory innervation to lower teeth and motor innervation to muscles of mastication.
+Chorda Tympani Nerve: A branch of facial nerve VII that carries taste sensations from anterior two-thirds of the tongue and parasympathetic fibers to salivary glands (Riccardo et al., 2014).
+
+## Page 7
+
+CONTENTS CONT’D
+3.	Blood Vessels:
+Maxillary Artery: A major artery supplying deep facial structures; branches include inferior alveolar artery and middle meningeal artery.
+Pterygoid Venous Plexus: A network of veins that drains blood from deep facial regions into larger venous systems (Mosaheb et al., 2022).
+4.	Other Structures:
+The infratemporal fossa also houses parts of the maxillary sinus, as well as connections to other spaces such as the pterygopalatine fossa.
+
+## Page 8
+
+ADJACENT SPACES AND THEIR COMMUNICATION
+Pterygopalatine Fossa: The infratemporal fossa communicates with the pterygopalatine fossa through the pterygomaxillary fissure. This connection allows for the passage of branches from the maxillary artery and maxillary nerve (V2), facilitating sensory innervation to regions such as the nasal cavity and palate (Kumar et al., 2019).&#10;Temporal Fossa: Superiorly, communication occurs with the temporal fossa via the temporalis muscle. This area is crucial for muscular function during mastication and provides pathways for vessels and nerves that supply this region (Hwang et al., 2020).&#10;Cranial Cavity: The infratemporal fossa connects to the cranial cavity through several foramina, including:
+Foramen ovale: Transmits mandibular nerve (V3) and accessory meningeal artery.&#10;Foramen spinosum: Allows passage of middle meningeal artery. These connections are vital for both sensory innervation and vascular supply to cranial structures (Kumar et al., 2019).
+
+## Page 9
+
+CLINICAL SIGNIFICANCE
+Clinical Implications in Dentistry In dentistry, particularly in procedures like wisdom tooth extraction or implant placement, knowledge of the infratemporal fossa is critical. Complications can arise if surgical instruments inadvertently damage surrounding nerves or blood vessels. For instance, injury to the inferior alveolar nerve can lead to paresthesia or loss of sensation in the lower lip (Som et al., 1987).&#10;Pathological Considerations Infections originating from dental abscesses can spread to the infratemporal fossa, leading to serious conditions such as cavernous sinus thrombosis or Ludwig’s angina. These complications require immediate medical attention due to their potential life-threatening nature (Shin et al., 2000).&#10;Surgical Approaches Surgeons must have a thorough understanding of this region when performing procedures such as maxillofacial surgeries or treating temporomandibular joint disorders. Accessing the infratemporal fossa may involve intraoral or extraoral approaches depending on the pathology being addressed (Robert et al., 2020).
+
+## Page 10
+
+IMAGING TECHNIQUES FOR ASSESSMENT
+Computed Tomography(CT): CT scans are highly effective for assessing bony structures and can provide detailed images of the infratemporal fossa. The use of thin slices allows for high-resolution images that can reveal subtle pathologies. CT is particularly useful in evaluating trauma, as it can quickly identify fractures or dislocations in this area (Kumar et al., 2020). Additionally, CT angiography can be employed to assess vascular structures within the ITF.
+Magnetic Resonance Imaging (MRI): MRI is superior in visualizing soft tissues and is often used when there is a suspicion of neoplastic or inflammatory processes within the infratemporal fossa. It provides excellent contrast resolution and can differentiate between various types of soft tissue lesions (Sinha et al., 2019). MRI is particularly useful in evaluating conditions such as trigeminal neuralgia or masses affecting cranial nerves.
+Ultrasound (US): Ultrasound is less commonly used for direct imaging of the infratemporal fossa but can be beneficial in specific scenarios, such as guiding fine needle aspiration biopsies or assessing superficial lesions (Huang et al., 2021). It provides real-time imaging and can help evaluate vascular structures without radiation exposure.
+
+## Page 11
+
+CONCLUSION
+The infratemporal fossa is a complex and fascinating region of the head and neck, containing critical structures and pathways.
+Understanding its anatomy and clinical significance is essential for:
+Accurate diagnosis and treatment of pathologies in the region
+Safe and effective surgical approaches
+Appreciation of the intricate relationships between adjacent structures
+
+## Page 12
+
+REFERENCE
+Youssef, A., Carrau, R. L., Tantawy, A., & Ibrahim, A. A. (2014). Endoscopic approach to the infratemporal fossa. Alexandria Journal of Medicine, 50(2), 127-130.
+Casale, J., & Bordoni, B. (2019). Anatomy, head and neck, infratemporal fossa.
+Jain, S., Kumar, A., Dhongade, H., Varma, R., Hathiram, B. T., & Khattar, V. S. (2012). Imaging of parapharyngeal space and infratemporal fossa. Int J Otorhinolaryngol Clin, 4(3), 113-121.
+Mosaheb, S., Afifi, L., Wisco, J. J., & Zumwalt, A. C. (2022). The effective use of the Anatomage table as a teaching tool for learning the Infratemporal Fossa. The FASEB Journal, 36.
+Erdem, H., Cevik, Y., Safak, N. K., Soames, R. W., Pehlivan, U. A., Boyan, N., & Oguz, O. (2023). Morphometric analysis of the infratemporal fossa using three-dimensional (3D) digital models. Surgical and Radiologic Anatomy, 45(6), 729-734.
+Shin, J. H., Lee, H. K., Kim, S. Y., Khang, S. K., Park, S. H., Choi, C. G., & Suh, D. C. (2000). Castleman's disease in the retropharyngeal space: CT and MR imaging findings. American journal of neuroradiology, 21(7), 1337-1339.
+Som, P. M., Braun, I. F., Shapiro, M. D., Reede, D. L., Curtin, H. D., & Zimmerman, R. A. (1987). Tumors of the parapharyngeal space and upper neck: MR imaging characteristics. Radiology, 164(3), 823-829.
+
+## Page 13
+
+THANK YOU FOR LISTENING
 
 ---
 

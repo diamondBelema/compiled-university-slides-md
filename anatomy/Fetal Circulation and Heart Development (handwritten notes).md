@@ -1,12 +1,11 @@
 # Fetal Circulation and Heart Development (handwritten notes)
 
-> Source: handwritten note images (WhatsApp, IMG-20261226-WA0012–WA0027) · 16 images · transcribed
+> Source: handwritten note images (WhatsApp, IMG-20261226-WA0012–WA0027) · 16 pages · text 16 · OCR 0
 
-## IMG-20261226-WA0012.jpg
+## Page 1
 
+**Image:** `IMG-20261226-WA0012.jpg`  **Original note page:** 17
 ![IMG-20261226-WA0012.jpg](IMG-20261226-WA0012.jpg)
-
-**Page 17**
 
 d bulbus cordis is represented by d infundibulum (Conus arteriosus) which continues into d pulmonary trunk. In d lf. ventricle d B.C forms d walls of d aortic vestibule, that continue into d ascending aorta.
 
@@ -24,11 +23,10 @@ The interventricular septum is a musculo-membranous which partitions d primitive
 
 ---
 
-## IMG-20261226-WA0013.jpg
+## Page 2
 
+**Image:** `IMG-20261226-WA0013.jpg`  **Original note page:** 22
 ![IMG-20261226-WA0013.jpg](IMG-20261226-WA0013.jpg)
-
-**Page 22**
 
 ii) D pressure in d Left atrium is lower than that of d Right atrium.
 
@@ -50,11 +48,10 @@ ii) D pressure in d Left atrium is lower than that of d Right atrium.
 
 ---
 
-## IMG-20261226-WA0014.jpg
+## Page 3
 
+**Image:** `IMG-20261226-WA0014.jpg`  **Original note page:** 24
 ![IMG-20261226-WA0014.jpg](IMG-20261226-WA0014.jpg)
-
-**Page 24**
 
 ### CHANGES IN THE CIRCULATION AFTER BIRTH
 
@@ -72,11 +69,10 @@ larger volume of blood reaches d left atrium from d lungs. As a result pressure 
 
 ---
 
-## IMG-20261226-WA0015.jpg
+## Page 4
 
+**Image:** `IMG-20261226-WA0015.jpg`  **Original note page:** 15
 ![IMG-20261226-WA0015.jpg](IMG-20261226-WA0015.jpg)
-
-**Page 15**
 
 ### FATE OF THE BULBUS CORDIS
 
@@ -93,11 +89,10 @@ D interventricular septum [crossed out: has] separates the primitive ventricle i
 
 ---
 
-## IMG-20261226-WA0016.jpg
+## Page 5
 
+**Image:** `IMG-20261226-WA0016.jpg`  **Original note page:** 23
 ![IMG-20261226-WA0016.jpg](IMG-20261226-WA0016.jpg)
-
-**Page 23**
 
 carried by d 2 umbilical arteries to d placenta for oxygenation & returned to d embryo heart via d umbilical vein.
 
@@ -107,11 +102,10 @@ carried by d 2 umbilical arteries to d placenta for oxygenation & returned to d 
 
 ---
 
-## IMG-20261226-WA0017.jpg
+## Page 6
 
+**Image:** `IMG-20261226-WA0017.jpg`  **Original note page:** 16
 ![IMG-20261226-WA0017.jpg](IMG-20261226-WA0017.jpg)
-
-**Page 16**
 
 By d 5th week bulbar ridge bulges out of d opposite walls of d bulbus cordis into d lumen. At d same time a similar ridge called truncal ridges are formed in d truncus arteriosus. Both ridges are derived largely from d neural crest cell that migrate from d primordial pharynx & pharyngeal arches. Both ridges undergo a 180° spiral course & later fuse to form d Aortico-pulmonary septum
 
@@ -129,11 +123,10 @@ This septum subdivides d bulbus cordis & Truncus arteriosus into 2 arterial chan
 
 ---
 
-## IMG-20261226-WA0018.jpg
+## Page 7
 
+**Image:** `IMG-20261226-WA0018.jpg`  **Original note page:** 25
 ![IMG-20261226-WA0018.jpg](IMG-20261226-WA0018.jpg)
-
-**Page 25**
 
 **(ii) Functional closure of the Foramen ovale**
 - D increased pressure inside d Left atrium (due to d establishment of d pulmonary circulation) & d decreased pressure inside d right atrium (due to d stoppage of d placental blood flow) causes firm apposition of d Septum primum to d Septum secondum leading to closure of foramen ovale
@@ -153,11 +146,10 @@ During d 1st year of post natal life some of d vessels become fibrosed and chang
 
 ---
 
-## IMG-20261226-WA0019.jpg
+## Page 8
 
+**Image:** `IMG-20261226-WA0019.jpg`  **Original note page:** 20
 ![IMG-20261226-WA0019.jpg](IMG-20261226-WA0019.jpg)
-
-**Page 20**
 
 Ventricular wall cavitation is d process where d initially smooth, thick myocardium of d embryonic heart becomes a sponge-like network of muscular bundle (trabeculae). This localized erosion & remodeling is driven by blood flow, apoptosis & rapid cellular growth
 
@@ -170,11 +162,10 @@ The pericardial cavity is derived from d intra-embryonic coelom that lies in d m
 
 ---
 
-## IMG-20261226-WA0020.jpg
+## Page 9
 
+**Image:** `IMG-20261226-WA0020.jpg`  **Original note page:** 27
 ![IMG-20261226-WA0020.jpg](IMG-20261226-WA0020.jpg)
-
-**Page 27**
 
 iii) In d Left atrium, d bld reaching it mixes with little amount of venous bld returning from d lung buds
 
@@ -195,11 +186,10 @@ Heart malformations are relatively common to as high as 25% of all congenital ma
 
 ---
 
-## IMG-20261226-WA0021.jpg
+## Page 10
 
+**Image:** `IMG-20261226-WA0021.jpg`  **Original note page:** 19
 ![IMG-20261226-WA0021.jpg](IMG-20261226-WA0021.jpg)
-
-**Page 19**
 
 septum but do not reach it. This gap below is the inter-ventricular foramen usually close by d end of d 7th week by the membranous part of d interventricular septum. This membranous part is formed by proliferation of all cushions surrounding d gap i.e
 - (a) right & left bulbar ridges that form d Aortico-pulmonary septum
@@ -212,11 +202,10 @@ septum but do not reach it. This gap below is the inter-ventricular foramen usua
 
 ---
 
-## IMG-20261226-WA0022.jpg
+## Page 11
 
+**Image:** `IMG-20261226-WA0022.jpg`  **Original note page:** 26
 ![IMG-20261226-WA0022.jpg](IMG-20261226-WA0022.jpg)
-
-**Page 26**
 
 - (a) D Left umbilical vein becomes d Ligamentum teres of the Liver (Hepatis) which extends from d umbilicus to d left branch of portal vein
 - (b) Ductus venosus becomes d Ligamentum venosum of d Liver which extends from d left branch of d portal vein to d IVC
@@ -229,11 +218,10 @@ septum but do not reach it. This gap below is the inter-ventricular foramen usua
 
 ---
 
-## IMG-20261226-WA0023.jpg
+## Page 12
 
+**Image:** `IMG-20261226-WA0023.jpg`  **Original note page:** 14
 ![IMG-20261226-WA0023.jpg](IMG-20261226-WA0023.jpg)
-
-**Page 14**
 
 ### Tricuspid Atresia
 
@@ -258,11 +246,10 @@ Remember d bulbus cordis is divisible into 3 parts: proximal, middle (Conus) and
 
 ---
 
-## IMG-20261226-WA0024.jpg
+## Page 13
 
+**Image:** `IMG-20261226-WA0024.jpg`  **Original note page:** 29
 ![IMG-20261226-WA0024.jpg](IMG-20261226-WA0024.jpg)
-
-**Page 29**
 
 2. **Persistent Truncus Arteriosus**
    - This is due to failure of fusion of d 2 spiral ridges to form d aortico-pulmonary septum.
@@ -291,11 +278,10 @@ Remember d bulbus cordis is divisible into 3 parts: proximal, middle (Conus) and
 
 ---
 
-## IMG-20261226-WA0025.jpg
+## Page 14
 
+**Image:** `IMG-20261226-WA0025.jpg`  **Original note page:** 21
 ![IMG-20261226-WA0025.jpg](IMG-20261226-WA0025.jpg)
-
-**Page 21**
 
 ### FOETAL CIRCULATION
 
@@ -311,11 +297,10 @@ Remember d bulbus cordis is divisible into 3 parts: proximal, middle (Conus) and
 
 ---
 
-## IMG-20261226-WA0026.jpg
+## Page 15
 
+**Image:** `IMG-20261226-WA0026.jpg`  **Original note page:** 28
 ![IMG-20261226-WA0026.jpg](IMG-20261226-WA0026.jpg)
-
-**Page 28**
 
 - The heart & its great vss lie as a mirror image to their normal position
 - In dextrocardia with situs inversus, its effect is low & as such d heart fxns normal unlike d isolated dextrocardia that is usually complicated with several cardiac abnormalities
@@ -336,11 +321,10 @@ ii. **Ectopia cordis** - Is a rare condition in which d heart is exposed to d su
 
 ---
 
-## IMG-20261226-WA0027.jpg
+## Page 16
 
+**Image:** `IMG-20261226-WA0027.jpg`  **Original note page:** 18
 ![IMG-20261226-WA0027.jpg](IMG-20261226-WA0027.jpg)
-
-**Page 18**
 
 D muscular part of d septum grows upwards [crossed out: upwards] from d floor of d bulbo-ventricular cavity (near its apex) and divides d lower dilated part of d cavity into right & left halves
 

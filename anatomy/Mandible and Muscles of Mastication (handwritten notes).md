@@ -1,12 +1,11 @@
 # Mandible and Muscles of Mastication (handwritten notes)
 
-> Source: handwritten note images (WhatsApp, IMG-20261226-WA0004–WA0010) · 7 images · transcribed
+> Source: handwritten note images (WhatsApp, IMG-20261226-WA0004–WA0010) · 7 pages · text 7 · OCR 0
 
-## IMG-20261226-WA0004.jpg
+## Page 1
 
+**Image:** `IMG-20261226-WA0004.jpg`  **Original note page:** 1
 ![IMG-20261226-WA0004.jpg](IMG-20261226-WA0004.jpg)
-
-**Page [1]**
 
 *(Top note: `I 2/2 C 1/1 P 2/2 M 3/3`)*
 
@@ -24,11 +23,10 @@ The mandible ossifies partly in membrane and partly in cartilage (from d 1st pha
 
 ---
 
-## IMG-20261226-WA0005.jpg
+## Page 2
 
+**Image:** `IMG-20261226-WA0005.jpg`  **Original note page:** 5
 ![IMG-20261226-WA0005.jpg](IMG-20261226-WA0005.jpg)
-
-**Page [5]**
 
 The articular disc is completely attached to d capsule of d joint throughout its periphery. The capsule attaches to d margin of d articular area of d temporal bone and around d neck of mandible.
 
@@ -48,11 +46,10 @@ These ligaments play a minor role in d stability and support of d joint. The maj
 
 ---
 
-## IMG-20261226-WA0006.jpg
+## Page 3
 
+**Image:** `IMG-20261226-WA0006.jpg`  **Original note page:** 2
 ![IMG-20261226-WA0006.jpg](IMG-20261226-WA0006.jpg)
-
-**Page [2]**
 
 Anterior-medial to d oblique line is [unreadable] tuberance which form d point of d chin.
 
@@ -68,11 +65,10 @@ On d medial surface of d ramus is d mandibular foramen which opens into d mandib
 
 ---
 
-## IMG-20261226-WA0007.jpg
+## Page 4
 
+**Image:** `IMG-20261226-WA0007.jpg`  **Original note page:** 6
 ![IMG-20261226-WA0007.jpg](IMG-20261226-WA0007.jpg)
-
-**Page [6]**
 
 and d temporal bone.
 
@@ -106,11 +102,10 @@ and d temporal bone.
 
 ---
 
-## IMG-20261226-WA0008.jpg
+## Page 5
 
+**Image:** `IMG-20261226-WA0008.jpg`  **Original note page:** 4
 ![IMG-20261226-WA0008.jpg](IMG-20261226-WA0008.jpg)
-
-**Page [4]**
 
 It occurs b/w d head of d mandible and d mandibular fossa & d articular tubercle of d temporal bone. Covering these bony surfaces are cartilage; while within d joint is an intra-articular disc. [crossed out]
 
@@ -125,11 +120,10 @@ The circumference of d disc is connected externally to the lateral temporomandib
 
 ---
 
-## IMG-20261226-WA0009.jpg
+## Page 6
 
+**Image:** `IMG-20261226-WA0009.jpg`  **Original note page:** 7
 ![IMG-20261226-WA0009.jpg](IMG-20261226-WA0009.jpg)
-
-**Page [7]**
 
 ### MOVEMENTS OF THE MANDIBLE AT TMJ
 
@@ -152,11 +146,10 @@ It is a condition where d head of d mandible rides over d crest of d articular t
 
 ---
 
-## IMG-20261226-WA0010.jpg
+## Page 7
 
+**Image:** `IMG-20261226-WA0010.jpg`  **Original note page:** 3
 ![IMG-20261226-WA0010.jpg](IMG-20261226-WA0010.jpg)
-
-**Page [3]**
 
 The mylohyoid groove passes from behind d ramus of d mandible downwards and runs below d posterior end of d mylohyoid line, which divides the medial surface of d body into the sublingual fossa (above d line) and submandibular fossa (below d line). The mylohyoid line is for d attachment of d mylohyoid muscle. The body of d mandible is smooth on its medial aspect above and below d mylohyoid line. The sublingual fossa is a triangular depression for d sublingual gland and d deep submandibular gland. The submandibular fossa is a concave hollow area for d submandibular gland (superficial part). Below the mylohyoid line anteriorly, at d inferior margin of d mandible is the digastric fossa for d attachment of d anterior belly of d digastric muscle. Superior to d digastric fossa and above d anterior ends of d mylohyoid line and posterior to the posterior surface of d symphysis menti are the superior and inferior genial or mental spines for d attachment of genioglossus and geniohyoid muscles respectively.
 
