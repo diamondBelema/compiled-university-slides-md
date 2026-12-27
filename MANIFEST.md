@@ -317,16 +317,16 @@
 | Path | Area | Region / Topic | Level | Sem | Pages | ~Tokens | OCR conf | Topics |
 |---|---|---|---:|---:|---:|---:|---:|---|
 | `anatomy/ABSORPTION IN THE SMALL INTESTINE.md` |  |  | 300 |  | 11 | 1,076 | — | abdomen, anatomy, digestive, gastrointestinal physiology |
-| `anatomy/ANATOMY OF THE EXTERNAL EAR AND AUDITORY TUBE.md` |  |  |  |  | 31 | 3,608 | — | anatomy, special senses |
-| `anatomy/anatomy of the middle ear.md` |  |  |  |  | 12 | 1,561 | — | anatomy, special senses |
+| `anatomy/ANATOMY OF THE EXTERNAL EAR AND AUDITORY TUBE.md` |  | ANA 301 | 300 | 1 | 31 | 3,608 | — | anatomy, special senses |
+| `anatomy/anatomy of the middle ear.md` |  | ANA 301 | 300 | 1 | 12 | 1,561 | — | anatomy, special senses |
 | `anatomy/Fetal Circulation and Heart Development (handwritten notes).md` |  | ANA 205 | 200 | 1 | 16 | 4,484 | — | anatomy, cardiovascular, thorax |
-| `anatomy/GROUP_20_INNER EAR.md` |  |  |  |  | 36 | 3,355 | — | anatomy, special senses |
+| `anatomy/GROUP_20_INNER EAR.md` |  | ANA 301 | 300 | 1 | 36 | 3,355 | — | anatomy, special senses |
 | `anatomy/Introduction of the small intestine.md` |  |  | 300 |  | 4 | 448 | — | abdomen, anatomy, digestive |
 | `anatomy/Kidney, Ureter and Suprarenal Glands (handwritten notes).md` |  |  |  |  | 3 | 3,085 | human | abdomen, anatomy, renal/urinary |
-| `anatomy/PTERYGOPALATINE FOSSA & PTERYGOID CANAL.md` |  |  |  |  | 22 | 2,226 | — | anatomy |
+| `anatomy/PTERYGOPALATINE FOSSA & PTERYGOID CANAL.md` |  | ANA 301 | 300 | 1 | 22 | 2,226 | — | anatomy |
 | `anatomy/ANATOMY OF THE MANDIBULE.md` |  |  | 300 |  | 24 | 2,516 | — | anatomy |
-| `anatomy/THE ANATOMY OF THE PAROTID GLAND.md` |  |  |  |  | 26 | 1,722 | — | anatomy |
-| `anatomy/The Infratemporal FOSSA (87 & 88).md` |  |  |  |  | 13 | 2,042 | — | anatomy, head & neck |
+| `anatomy/THE ANATOMY OF THE PAROTID GLAND.md` |  | ANA 301 | 300 | 1 | 26 | 1,722 | — | anatomy |
+| `anatomy/The Infratemporal FOSSA (87 & 88).md` |  | ANA 301 | 300 | 1 | 13 | 2,042 | — | anatomy, head & neck |
 | `anatomy/CRANIAL FOSSA.md` |  | Head & Neck | 300 |  | 53 | 2,231 | — | anatomy, head & neck |
 | `anatomy/Mandible and Muscles of Mastication (handwritten notes).md` |  | Head & Neck | 300 | 1 | 7 | 2,557 | — | anatomy, head & neck, musculoskeletal |
 | `anatomy/Surface Anatomy of the Neck (handwritten notes).md` |  | Head & Neck |  |  | 4 | 3,545 | human | anatomy, head & neck |
@@ -351,7 +351,7 @@
 | `anatomy/ANA 310 CYTOGENETICS AND CHROMOSOMAL ABBERATION.md` | Genetics | ANA 310 | 300 |  | 96 | 7,586 | 61% | genetics |
 | `anatomy/INTRODUCTION ,HISTORICAL AND MEDICAL IMPORTANCE OF GENETICS IJEOMA.md` | Genetics |  | 300 |  | 48 | 5,445 | 53% | genetics |
 | `anatomy/ANATOMY OF D TRACHEA.md` | Gross Anatomy |  | 300 |  | 23 | 2,643 | 0% | gross anatomy, head & neck, respiratory |
-| `anatomy/INFRATEMPORAL FOSSA 2.md` | Gross Anatomy |  | 300 |  | 28 | 2,444 | 42% | gross anatomy, head & neck |
+| `anatomy/INFRATEMPORAL FOSSA 2.md` | Gross Anatomy | ANA 301 | 300 | 1 | 28 | 2,444 | 42% | gross anatomy, head & neck |
 | `anatomy/ANA 311 ORAL CAVITY [Autosaved].md` | Gross Anatomy | Head & Neck | 300 | 1 | 65 | 7,286 | 75% | digestive, gross anatomy, head & neck |
 | `anatomy/ANATOMY OF THE HYOID BONE  (1).md` | Gross Anatomy | Head & Neck | 300 | 1 | 32 | 2,376 | 69% | gross anatomy, head & neck, musculoskeletal |
 | `anatomy/ANTERIOR TRIANGLE OF THE NECK.md` | Gross Anatomy | Head & Neck | 300 |  | 27 | 3,267 | 27% | gross anatomy, head & neck |
