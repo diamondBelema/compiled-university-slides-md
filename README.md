@@ -2,7 +2,7 @@
 
 [![M8ven Score](https://m8ven.ai/badge/mcp/diamondbelema/compiled-university-slides-md)](https://m8ven.ai/mcp/diamondbelema/compiled-university-slides-md?s=readme)
 
-Text-only Markdown notes from **572 lecture documents** (17,414 slides/pages, about 2.01M tokens)
+Text-only Markdown notes from **667 lecture documents** (20,247 slides/pages, about 4.40M tokens)
 for a Nigerian medical degree (100–300 level): anatomy, biochemistry, physiology, community
 medicine, 100-level basic sciences, plus a bank of past exam questions. Page markers are kept,
 and text baked into slide images was OCR'd.
@@ -14,12 +14,13 @@ and text baked into slide images was OCR'd.
 
 | Folder | Documents | Contents |
 |---|---:|---|
-| `anatomy/` | 124 | Gross anatomy, histology, embryology, genetics, neuroanatomy (200 and 300 level) |
+| `anatomy/` | 163 | Gross anatomy, histology, embryology, genetics, neuroanatomy (200 and 300 level) |
 | `biochemistry/` | 58 | Amino acids, carbohydrates, lipids, nucleic acids, nutrition, 300-level special topics |
-| `physiology/` | 65 | Blood, cardiovascular, respiratory, renal, GIT, neuro, endocrine, pathophysiology |
+| `physiology/` | 119 | Blood, cardiovascular, respiratory, renal, GIT, neuro, endocrine, pathophysiology |
 | `community-medicine/` | 19 | Epidemiology, demography, environmental health, research methods |
 | `exam-questions/` | 43 | Past papers (photos, OCR'd) and MCQ collections |
 | `100-level/` | 261 | BIO, CHM, PHY, MTH, COS, GST, MED, LSI — lecture slides, handouts, past questions |
+| `course-outlines/` | 2 | CCMAS Medicine and Dentistry outline and 2026–2027 course allocation |
 | `misc/` | 2 | Mixed 300-level talks that fit no course folder |
 
 Other files:
@@ -50,7 +51,7 @@ Every OCR page was scored with Tesseract confidence. `manifest.json` carries `oc
 the worst pages. Low confidence usually means a figure-heavy typed slide, not a broken page;
 handwriting was removed instead of guessed at (see [`HANDWRITTEN.md`](HANDWRITTEN.md)).
 
-Thirty documents are human-verified transcriptions (handwritten notes and vision-transcribed
+Forty-three documents are human-verified transcriptions (handwritten notes and vision-transcribed
 photos), marked `verified_transcription` in the manifest.
 
 ## Reproducing
@@ -68,14 +69,17 @@ photos), marked `verified_transcription` in the manifest.
 | `tools/patch_md.py` | Applies page-level corrections from JSONL |
 
 Sources live in `~/Documents/anatomy-needom-pdfs` (anatomy originals), `~/Documents/PHS-and-BCH`
-(physio/biochem originals) and `~/Documents/Slidraa/100 Level` (100-level originals).
-`source_file` in the manifest points at one of them.
+(physio/biochem originals), `~/Documents/Slidraa/100 Level` (100-level originals) and
+`~/Documents/Downloads` (textbooks). `source_file` in the manifest points at one of them;
+handwritten transcripts also reference their staging folders.
 
 ## Caveats
 
 - Images are intentionally omitted; this corpus is for AI context and retrieval, not for reading diagrams.
 - OCR text may contain errors, especially on low-confidence pages.
 - Past-paper photos are OCR'd from phone pictures, so expect the most noise there.
-- Slides are the lecturers' work. See [NOTICE.md](NOTICE.md).
+- Slides and textbook extracts are the authors' work. See [NOTICE.md](NOTICE.md).
+- The Porth pathophysiology PDF supplied for extraction lacks Chapter 32 (Diabetes Mellitus,
+  pp. 560–580), p. 458 and p. 778; those pages are absent from the corpus.
 
 Companion PDFs: [university-slides](https://github.com/diamondBelema/university-slides).

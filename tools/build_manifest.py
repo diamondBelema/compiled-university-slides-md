@@ -274,6 +274,13 @@ for path in sorted(glob.glob(os.path.join(ROOT, '**', '*.md'), recursive=True)):
             src = os.path.join(DL_SRC, 'course-outlines/course allocation 2026-2027 1st semester_261215_130458.pdf')
             source_root = 'Downloads'
 
+    if not src and 'vishram singh textbook of anatomy' in name.lower():
+        src = os.path.join(DL_SRC, 'Vishram Singh Textbook of Anatomy  Head, Neck, and Brain.pdf')
+        source_root = 'Downloads'
+    if not src and 'essentials of pathophysiology' in name.lower():
+        src = os.path.join(DL_SRC, 'Essentials-of-Pathophysiology-8th-ed.-Carol-Porth-Dr.Murtadh.pdf')
+        source_root = 'Downloads'
+
     if course == 'Anatomy':
         area, region, level, semester = classify_anatomy(src) if src and src.startswith(ANAT_SRC) else (None, None, None, None)
     else:
@@ -372,9 +379,18 @@ for path in sorted(glob.glob(os.path.join(ROOT, '**', '*.md'), recursive=True)):
                               else 'Biochemistry_Notes_Batch3.docx' if 'nitrogen metabolism' in name.lower()
                               else 'Kidney and ureter note.pdf' if 'kidney' in name.lower()
                               else 'DNA_RNA_by_DVC.docx' if 'dna' in name.lower()
+                              else 'IMG-20261226-WA0012–WA0027 + IMG-20261228-WA0092–WA0105'
+                              if 'handwritten notes' in name.lower() and 'heart development' in name.lower()
+                              else 'IMG-20261226-WA0004–WA0010'
+                              if 'handwritten notes' in name.lower() and 'mandible' in name.lower()
                               else 'Biochemistry_Notes_Batch3.docx + Biochemistry_Notes_Final.docx'
                               if 'handwritten notes' in name.lower() else None)),
-        'source_root': source_root or ('anatomy-handwritten' if 'handwritten notes' in name.lower() else None),
+        'source_root': source_root or (
+            'vision-queue/ana-handwritten-embryology-fetal-circulation'
+            if 'handwritten notes' in name.lower() and 'heart development' in name.lower()
+            else 'vision-queue/ana-handwritten-mandible-mastication'
+            if 'handwritten notes' in name.lower() and 'mandible' in name.lower()
+            else 'anatomy-handwritten' if 'handwritten notes' in name.lower() else None),
         'split_part': f'{split.group(1)}/{split.group(2)}' if split else None,
         'ocr_confidence': None if verified else (round(sum(x['conf'] for x in sc) / len(sc), 2) if sc else None),
         'low_confidence_pages': 0 if verified else sum(1 for x in sc if x['conf'] < 0.5),

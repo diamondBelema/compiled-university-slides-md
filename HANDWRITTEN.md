@@ -1,9 +1,10 @@
 # Handwritten and scanned documents (all transcribed)
 
-All five handwritten/scanned sources that OCR could not handle reliably have now been
+All eight handwritten/scanned sources that OCR could not handle reliably have now been
 transcribed by hand and are back in the corpus (below). Their source scans remain outside
-the repo in `~/Documents/anatomy-handwritten/` (with page images in `scanned-pages/`) for
-provenance; nothing is currently staged awaiting transcription.
+the repo in `~/Documents/anatomy-handwritten/` (with page images in `scanned-pages/`), and
+the two WhatsApp photo sets in `~/Documents/vision-queue/`; nothing is currently staged
+awaiting transcription.
 
 These documents have been transcribed by hand and are back in the corpus, marked
 `human-verified` in the manifest:
@@ -21,6 +22,13 @@ These documents have been transcribed by hand and are back in the corpus, marked
 - `anatomy/Surface Anatomy of the Neck (handwritten notes).md`
   (transcription of the handwritten anatomy lecturer note, 14 pages, 2,403 words;
   split into 4 sections at the surface-marking/fascial-planes/superficial-muscles headings)
+- `anatomy/Mandible and Muscles of Mastication (handwritten notes).md`
+  (transcription of the 7 WhatsApp note photos IMG-20261226-WA0004–WA0010, in original
+  note order)
+- `anatomy/Fetal Circulation and Heart Development (handwritten notes).md`
+  (29-page transcription in original note order from two WhatsApp batches:
+  IMG-20261228-WA0092–WA0105 except the WA0104 duplicate of original p14 supplies pages
+  1–13, and IMG-20261226-WA0012–WA0027 supplies pages 14–29)
 
 Everything else that scored low (e.g. `Histology of Trachea and Lungs`, `PHALLUS ANATOMY`,
 `ANTERIOR TRIANGLE OF THE NECK`) was checked visually and is ordinary typed slides with large

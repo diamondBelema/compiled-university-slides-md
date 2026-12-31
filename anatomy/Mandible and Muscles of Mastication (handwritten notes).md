@@ -1,6 +1,6 @@
 # Mandible and Muscles of Mastication (handwritten notes)
 
-> Source: handwritten note images (WhatsApp, IMG-20261226-WA0004–WA0010) · 7 pages · text 7 · OCR 0
+> Source: handwritten note images (WhatsApp, IMG-20261226-WA0004–WA0010) · 7 pages · text 7 · OCR 0 · human-verified transcription
 
 ## Page 1
 

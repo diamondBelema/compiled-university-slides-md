@@ -1,6 +1,6 @@
 # Manifest
 
-593 lecture documents across 8 courses: text-only, page-aligned to the sources.
+667 lecture documents across 8 courses: text-only, page-aligned to the sources.
 
 ## How an agent should use this
 
@@ -37,14 +37,14 @@
 | Course | Files | Pages | ~Tokens |
 |---|---:|---:|---:|
 | 100 Level | 261 | 4,955 | 679,229 |
-| Anatomy | 132 | 6,937 | 633,874 |
+| Anatomy | 163 | 7,395 | 984,563 |
 | Biochemistry | 58 | 2,434 | 290,303 |
 | Community Medicine | 19 | 677 | 81,723 |
 | Course Outlines | 2 | 285 | 188,612 |
 | Exam Questions | 43 | 321 | 95,616 |
 | Misc | 2 | 67 | 5,896 |
-| Physiology | 76 | 3,275 | 1,006,075 |
-| **All** | **593** | **18,951** | **2,981,328** |
+| Physiology | 119 | 4,113 | 2,072,624 |
+| **All** | **667** | **20,247** | **4,398,566** |
 
 ## 100 Level (261 files)
 
@@ -68,7 +68,7 @@
 | `100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/BL 3 HEREDITY AND EVOLUTION 091915.md` |  | First Semester | 100 | 1 | 41 | 2,851 | — | general |
 | `100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/BL 3a Cell.md` |  | First Semester | 100 | 1 | 20 | 1,338 | — | general |
 | `100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/BL 3b Cell Str And Fxn 2.md` |  | First Semester | 100 | 1 | 34 | 2,284 | — | general |
-| `100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/BL 3c Cell Str And Fxn 1.md` |  | First Semester | 100 | 1 | 39 | 2,259 | — | general ⧉ `100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/1c Cell Str And Fxn 1.md` |
+| `100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/BL 3c Cell Str And Fxn 1.md` |  | First Semester | 100 | 1 | 39 | 2,259 | — | general |
 | `100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/BL 4 Cell Interations.md` |  | First Semester | 100 | 1 | 16 | 1,128 | — | general |
 | `100-level/1-first-semester/CHM 101 - General Chemistry/Past Questions/Chem C.A 1 And 2 Questions.md` |  | First Semester | 100 | 1 | 1 | 146 | — | general |
 | `100-level/1-first-semester/CHM 101 - General Chemistry/Past Questions/Chemistry QA SamuelSunny.md` |  | First Semester | 100 | 1 | 19 | 14,981 | — | general |
@@ -158,7 +158,7 @@
 | `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL2 Ani Diver 1.md` |  | Second Semester | 100 | 2 | 26 | 1,998 | — | general |
 | `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL3 Diversity In Plants 1.md` |  | Second Semester | 100 | 2 | 36 | 2,390 | — | general |
 | `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL9 Chordate Fish Amphibians.md` |  | Second Semester | 100 | 2 | 21 | 1,808 | — | general |
-| `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/Bryophytes.md` |  | Second Semester | 100 | 2 | 24 | 1,617 | — | general ⧉ `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 7 Bryophytes.md` |
+| `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/Bryophytes.md` |  | Second Semester | 100 | 2 | 24 | 1,617 | — | general |
 | `100-level/2-second-semester/CHM 102 - General Chemistry II/Lecture Slides/CHEM 102 MADE EASY.md` |  | Second Semester | 100 | 2 | 5 | 854 | — | general |
 | `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/Chisegum Owhoeli MTH 102 Slides.md` |  | Second Semester | 100 | 2 | 21 | 1,824 | — | general |
 | `100-level/2-second-semester/CHM 102 - General Chemistry II/Handouts/CHM Answers.md` |  | Second Semester | 100 | 2 | 8 | 2,896 | — | general |
@@ -177,7 +177,7 @@
 | `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0112.md` |  | Second Semester | 100 | 2 | 1 | 117 | — | general |
 | `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0113.md` |  | Second Semester | 100 | 2 | 1 | 116 | — | general |
 | `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0114.md` |  | Second Semester | 100 | 2 | 1 | 103 | — | general ⧉ `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0015.md` |
-| `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0115.md` |  | Second Semester | 100 | 2 | 1 | 131 | — | general ⧉ `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0023.md` |
+| `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0115.md` |  | Second Semester | 100 | 2 | 1 | 131 | — | general |
 | `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0116.md` |  | Second Semester | 100 | 2 | 1 | 116 | — | general |
 | `100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/IMG 20200602 WA0354.md` |  | Second Semester | 100 | 2 | 1 | 334 | — | general ⧉ `100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/IMG 4470.md` |
 | `100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/IMG 20200602 WA0355.md` |  | Second Semester | 100 | 2 | 1 | 260 | — | general |
@@ -186,7 +186,7 @@
 | `100-level/2-second-semester/CHM 102 - General Chemistry II/Past Questions/IMG 20201122 WA0005.md` |  | Second Semester | 100 | 2 | 1 | 174 | — | general |
 | `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0015.md` |  | Second Semester | 100 | 2 | 1 | 105 | — | general |
 | `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0019.md` |  | Second Semester | 100 | 2 | 1 | 84 | — | general ⧉ `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0098.md` |
-| `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0020.md` |  | Second Semester | 100 | 2 | 1 | 129 | — | general ⧉ `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0023.md` |
+| `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0020.md` |  | Second Semester | 100 | 2 | 1 | 129 | — | general ⧉ `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0115.md` |
 | `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0021.md` |  | Second Semester | 100 | 2 | 1 | 116 | — | general ⧉ `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0113.md` |
 | `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0022.md` |  | Second Semester | 100 | 2 | 1 | 416 | human | general |
 | `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0023.md` |  | Second Semester | 100 | 2 | 1 | 134 | — | general |
@@ -222,7 +222,7 @@
 | `100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/Med Question 1.md` |  | Second Semester | 100 | 2 | 1 | 449 | — | general |
 | `100-level/2-second-semester/MED 112 - Medical Sociology/Handouts/MED112 Medical Sociology CA With Answers.md` |  | Second Semester | 100 | 2 | 8 | 4,114 | — | general |
 | `100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/MEDICAL SOCIOLOGY 2020 E LEARNING.md` |  | Second Semester | 100 | 2 | 69 | 7,182 | — | general |
-| `100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/MEDICAL SOCIOLOGY 2021 YEAR 2.md` |  | Second Semester | 100 | 2 | 67 | 6,314 | — | general ⧉ `100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/MEDICAL SOCIOLOGY 2020 E LEARNING.md` |
+| `100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/MEDICAL SOCIOLOGY 2021 YEAR 2.md` |  | Second Semester | 100 | 2 | 67 | 6,314 | — | general |
 | `100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/MEDICAL SOCIOLOGY 2025-26.md` |  | Second Semester | 100 | 2 | 69 | 7,063 | — | general ⧉ `100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/MEDICAL SOCIOLOGY 2020 E LEARNING.md` |
 | `100-level/2-second-semester/MED 112 - Medical Sociology/Handouts/Medical Sociology QA Samuell Sunny.md` |  | Second Semester | 100 | 2 | 15 | 8,758 | — | general |
 | `100-level/2-second-semester/MED 112 - Medical Sociology/Handouts/Medical Sociology QA SamuelSunny.md` |  | Second Semester | 100 | 2 | 19 | 6,107 | — | general |
@@ -238,11 +238,11 @@
 | `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.2pptx (2).md` |  | Second Semester | 100 | 2 | 35 | 2,327 | — | general |
 | `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.2pptx 1.md` |  | Second Semester | 100 | 2 | 40 | 1,658 | — | general |
 | `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.3 PDFpptx.md` |  | Second Semester | 100 | 2 | 133 | 7,065 | — | general |
-| `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.3pptx (1).md` |  | Second Semester | 100 | 2 | 133 | 2,968 | — | general ⧉ `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.3pptx Comprehensive.md` |
+| `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.3pptx (1).md` |  | Second Semester | 100 | 2 | 133 | 2,968 | — | general |
 | `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.3pptx Comprehensive.md` |  | Second Semester | 100 | 2 | 133 | 4,572 | — | general |
 | `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.6 Pptx Int 1.md` |  | Second Semester | 100 | 2 | 35 | 604 | — | general |
 | `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.7 Ppt Int 2.md` |  | Second Semester | 100 | 2 | 27 | 418 | — | general |
-| `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.9 APPLICATIONS.md` |  | Second Semester | 100 | 2 | 34 | 751 | — | general ⧉ `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides. INT APPLICATIONS.md` |
+| `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.9 APPLICATIONS.md` |  | Second Semester | 100 | 2 | 34 | 751 | — | general |
 | `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.Integration.md` |  | Second Semester | 100 | 2 | 130 | 2,746 | — | general |
 | `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.Integration 1ptx.md` |  | Second Semester | 100 | 2 | 35 | 2,640 | — | general |
 | `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Tutorial Slides....X.md` |  | Second Semester | 100 | 2 | 58 | 849 | — | general |
@@ -312,14 +312,14 @@
 | `100-level/2-second-semester/CHM 102 - General Chemistry II/Past Questions/WhatsApp Image 2023 06 29 At 18.04.24.md` |  | Second Semester | 100 | 2 | 1 | 180 | — | general |
 | `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/Functions  Limits and continuity - Slidra.md` |  | Second Semester | 100 | 2 | 20 | 2,295 | — | general |
 
-## Anatomy (132 files)
+## Anatomy (163 files)
 
 | Path | Area | Region / Topic | Level | Sem | Pages | ~Tokens | OCR conf | Topics |
 |---|---|---|---:|---:|---:|---:|---:|---|
 | `anatomy/ABSORPTION IN THE SMALL INTESTINE.md` |  |  | 300 |  | 11 | 1,076 | — | abdomen, anatomy, digestive, gastrointestinal physiology |
 | `anatomy/ANATOMY OF THE EXTERNAL EAR AND AUDITORY TUBE.md` |  | ANA 301 | 300 | 1 | 31 | 3,608 | — | anatomy, special senses |
 | `anatomy/anatomy of the middle ear.md` |  | ANA 301 | 300 | 1 | 12 | 1,561 | — | anatomy, special senses |
-| `anatomy/Fetal Circulation and Heart Development (handwritten notes).md` |  | ANA 205 | 200 | 1 | 16 | 4,484 | — | anatomy, cardiovascular, thorax |
+| `anatomy/Fetal Circulation and Heart Development (handwritten notes).md` |  | ANA 205 | 200 | 1 | 29 | 7,783 | human | anatomy, cardiovascular, thorax |
 | `anatomy/GROUP_20_INNER EAR.md` |  | ANA 301 | 300 | 1 | 36 | 3,355 | — | anatomy, special senses |
 | `anatomy/Introduction of the small intestine.md` |  |  | 300 |  | 4 | 448 | — | abdomen, anatomy, digestive |
 | `anatomy/Kidney, Ureter and Suprarenal Glands (handwritten notes).md` |  |  |  |  | 3 | 3,085 | human | abdomen, anatomy, renal/urinary |
@@ -327,10 +327,41 @@
 | `anatomy/ANATOMY OF THE MANDIBULE.md` |  |  | 300 |  | 24 | 2,516 | — | anatomy |
 | `anatomy/THE ANATOMY OF THE PAROTID GLAND.md` |  | ANA 301 | 300 | 1 | 26 | 1,722 | — | anatomy |
 | `anatomy/The Infratemporal FOSSA (87 & 88).md` |  | ANA 301 | 300 | 1 | 13 | 2,042 | — | anatomy, head & neck |
+| `anatomy/Vishram Singh Textbook of Anatomy - Chapter 10 Infratemporal Fossa, Temporomandibular Joint, and Pterygopalatine Fossa.md` |  | ANA 301 | 300 | 1 | 23 | 17,917 | — | anatomy, head & neck, musculoskeletal |
+| `anatomy/Vishram Singh Textbook of Anatomy - Chapter 11 Thyroid and Parathyroid Glands, Trachea, and Esophagus.md` |  | ANA 301 | 300 | 1 | 12 | 8,713 | — | anatomy, digestive, endocrine, head & neck, respiratory |
+| `anatomy/Vishram Singh Textbook of Anatomy - Chapter 17 Nose and Paranasal Air Sinuses.md` |  | ANA 301 | 300 | 1 | 14 | 9,485 | — | anatomy |
+| `anatomy/Vishram Singh Textbook of Anatomy - Chapter 18 Ear.md` |  | ANA 301 | 300 | 1 | 17 | 13,958 | — | anatomy, special senses |
+| `anatomy/Vishram Singh Textbook of Anatomy - Chapter 21 Cranial Cavity.md` |  | ANA 301 | 300 | 1 | 18 | 14,773 | — | anatomy |
+| `anatomy/Vishram Singh Textbook of Anatomy - Chapter 22 Cranial Nerves.md` |  | ANA 301 | 300 | 1 | 20 | 17,304 | — | anatomy, neuroanatomy |
+| `anatomy/Vishram Singh Textbook of Anatomy - Chapter 23 General Plan and Membranes of the Brain.md` |  | ANA 301 | 300 | 1 | 10 | 8,118 | — | anatomy, neuroanatomy |
+| `anatomy/Vishram Singh Textbook of Anatomy - Chapter 24 Brainstem.md` |  | ANA 301 | 300 | 1 | 12 | 10,185 | — | anatomy |
+| `anatomy/Vishram Singh Textbook of Anatomy - Chapter 25 Cerebellum and Fourth Ventricle.md` |  | ANA 301 | 300 | 1 | 7 | 5,764 | — | anatomy, neuroanatomy |
+| `anatomy/Vishram Singh Textbook of Anatomy - Chapter 26 Diencephalon and Third Ventricle.md` |  | ANA 301 | 300 | 1 | 7 | 6,416 | — | anatomy |
+| `anatomy/Vishram Singh Textbook of Anatomy - Chapter 27 Cerebrum.md` |  | ANA 301 | 300 | 1 | 10 | 9,343 | — | anatomy, neuroanatomy |
+| `anatomy/Vishram Singh Textbook of Anatomy - Chapter 28 Basal Nuclei and Limbic System.md` |  | ANA 301 | 300 | 1 | 6 | 4,746 | — | anatomy, neuroanatomy |
+| `anatomy/Vishram Singh Textbook of Anatomy - Chapter 29 Blood Supply of the Brain.md` |  | ANA 301 | 300 | 1 | 8 | 6,555 | — | anatomy, blood physiology, cardiovascular, neuroanatomy |
+| `anatomy/Vishram Singh Textbook of Anatomy - Chapter 8 Parotid Region.md` |  | ANA 301 | 300 | 1 | 8 | 6,344 | — | anatomy |
+| `anatomy/Vishram Singh Textbook of Anatomy - Chapter 9 Submandibular Region.md` |  | ANA 301 | 300 | 1 | 14 | 10,438 | — | anatomy |
+| `anatomy/Vishram Singh Textbook of Anatomy - Multiple Choice Questions.md` |  | ANA 301 | 300 | 1 | 22 | 16,310 | — | anatomy |
 | `anatomy/CRANIAL FOSSA.md` |  | Head & Neck | 300 |  | 53 | 2,231 | — | anatomy, head & neck |
-| `anatomy/Mandible and Muscles of Mastication (handwritten notes).md` |  | Head & Neck | 300 | 1 | 7 | 2,557 | — | anatomy, head & neck, musculoskeletal |
+| `anatomy/Mandible and Muscles of Mastication (handwritten notes).md` |  | Head & Neck | 300 | 1 | 7 | 2,557 | human | anatomy, head & neck, musculoskeletal |
 | `anatomy/Surface Anatomy of the Neck (handwritten notes).md` |  | Head & Neck |  |  | 4 | 3,545 | human | anatomy, head & neck |
+| `anatomy/Vishram Singh Textbook of Anatomy - Index.md` |  | Head & Neck | 300 | 1 | 11 | 7,189 | — | anatomy, head & neck, neuroanatomy |
 | `anatomy/THE SKULL.md` |  | Head & Neck | 300 |  | 90 | 4,304 | — | anatomy, head & neck |
+| `anatomy/Vishram Singh Textbook of Anatomy - Chapter 1 Living Anatomy of the Head and Neck.md` |  | Head & Neck | 300 | 1 | 11 | 8,655 | — | anatomy, head & neck |
+| `anatomy/Vishram Singh Textbook of Anatomy - Chapter 12 Pre- and Paravertebral Regions and Root of the Neck.md` |  | Head & Neck | 300 | 1 | 12 | 8,422 | — | anatomy, head & neck |
+| `anatomy/Vishram Singh Textbook of Anatomy - Chapter 13 Oral Cavity.md` |  | Head & Neck | 300 | 1 | 19 | 13,654 | — | anatomy, digestive, head & neck |
+| `anatomy/Vishram Singh Textbook of Anatomy - Chapter 14 Pharynx and Palate.md` |  | Head & Neck | 300 | 1 | 19 | 13,900 | — | anatomy, head & neck |
+| `anatomy/Vishram Singh Textbook of Anatomy - Chapter 15 Larynx.md` |  | Head & Neck | 300 | 1 | 13 | 9,458 | — | anatomy, head & neck, respiratory |
+| `anatomy/Vishram Singh Textbook of Anatomy - Chapter 16 Blood Supply and Lymphatic Drainage of the Head and Neck.md` |  | Head & Neck | 300 | 1 | 20 | 15,572 | — | anatomy, blood physiology, cardiovascular, head & neck |
+| `anatomy/Vishram Singh Textbook of Anatomy - Chapter 19 Orbit and Eyeball.md` |  | Head & Neck | 300 | 1 | 20 | 14,800 | — | anatomy, head & neck, special senses |
+| `anatomy/Vishram Singh Textbook of Anatomy - Chapter 2 Osteology of the Head and Neck.md` |  | Head & Neck | 300 | 1 | 34 | 26,512 | — | anatomy, head & neck, musculoskeletal |
+| `anatomy/Vishram Singh Textbook of Anatomy - Chapter 3 Scalp, Temple, and Face.md` |  | Head & Neck | 300 | 1 | 22 | 18,378 | — | anatomy, head & neck, musculoskeletal |
+| `anatomy/Vishram Singh Textbook of Anatomy - Chapter 4 Skin, Superficial Fascia, and Deep Fascia of the Neck.md` |  | Head & Neck | 300 | 1 | 9 | 7,216 | — | anatomy, head & neck, integumentary |
+| `anatomy/Vishram Singh Textbook of Anatomy - Chapter 5 Side of the Neck.md` |  | Head & Neck | 300 | 1 | 9 | 6,261 | — | anatomy, head & neck |
+| `anatomy/Vishram Singh Textbook of Anatomy - Chapter 6 Anterior Region of the Neck.md` |  | Head & Neck | 300 | 1 | 10 | 7,887 | — | anatomy, head & neck |
+| `anatomy/Vishram Singh Textbook of Anatomy - Chapter 20 Vertebral Canal and Its Contents.md` |  | Vertebral Column | 300 | 1 | 13 | 12,032 | — | anatomy, musculoskeletal |
+| `anatomy/Vishram Singh Textbook of Anatomy - Chapter 7 Back of the Neck and Cervical Spinal Column.md` |  | Vertebral Column | 300 | 1 | 15 | 11,085 | — | anatomy, head & neck, musculoskeletal |
 | `anatomy/5. OVERVIEW OF MALE & FEMALE REPRODUCTIVE SYSTEM - Copy.md` | Embryology |  | 200 | 1 | 50 | 4,841 | 47% | embryology, reproductive |
 | `anatomy/8. THIRD WEEK OF DEVELOPMENT.md` | Embryology | ANA 305 | 300 | 1 | 9 | 1,079 | 63% | embryology |
 | `anatomy/ANA 222 Musculoskeletal system 2023.md` | Embryology | ANA 222 | 200 | 2 | 138 | 9,018 | 77% | embryology, musculoskeletal |
@@ -434,7 +465,7 @@
 | `anatomy/Overview of the Histology of the CNS.md` | Histology | ANA 303 | 300 | 1 | 30 | 2,262 | 52% | histology, neuroanatomy |
 | `anatomy/The Lymphoid tissue.md` | Histology | ANA 204 | 200 | 2 | 70 | 6,616 | 74% | histology, histology basics |
 | `anatomy/Urinary System.md` | Histology |  | 200 | 2 | 94 | 7,955 | 68% | histology, renal/urinary |
-| `anatomy/URINARY SYSTEM '25.md` | Histology |  | 300 |  | 93 | 7,894 | 64% | histology, renal/urinary ⧉ `anatomy/Urinary System.md` |
+| `anatomy/URINARY SYSTEM '25.md` | Histology |  | 300 |  | 93 | 7,894 | 64% | histology, renal/urinary |
 | `anatomy/ASC_DESC PATHWAYS.md` | Neuroanatomy | ANA 301 | 300 | 1 | 152 | 15,404 | 73% | neuroanatomy |
 | `anatomy/Autonomic Nervous System.md` | Neuroanatomy |  | 300 |  | 43 | 5,619 | 47% | neuroanatomy, neurophysiology |
 | `anatomy/Blood Supply of the Brain. 2526.md` | Neuroanatomy |  | 300 |  | 33 | 3,048 | 56% | blood physiology, cardiovascular, neuroanatomy |
@@ -556,7 +587,7 @@
 | `exam-questions/mb-300/1000307095.md` |  | MB past papers (300L) | 300 |  | 1 | 248 | — | past questions |
 | `exam-questions/mb-300/1000307307.md` |  | MB past papers (300L) | 300 |  | 1 | 268 | — | past questions |
 | `exam-questions/mb-300/1000307799.md` |  | MB past papers (300L) | 300 |  | 1 | 378 | — | past questions |
-| `exam-questions/mb-300/1000307802.md` |  | MB past papers (300L) | 300 |  | 1 | 504 | — | past questions ⧉ `exam-questions/mb-300/1000307823.md` |
+| `exam-questions/mb-300/1000307802.md` |  | MB past papers (300L) | 300 |  | 1 | 504 | — | past questions |
 | `exam-questions/mb-300/1000307805.md` |  | MB past papers (300L) | 300 |  | 1 | 404 | — | past questions |
 | `exam-questions/mb-300/1000307808.md` |  | MB past papers (300L) | 300 |  | 1 | 645 | — | past questions |
 | `exam-questions/mb-300/1000307811.md` |  | MB past papers (300L) | 300 |  | 1 | 485 | — | past questions |
@@ -598,12 +629,55 @@
 | `misc/300-level/DISORDERS.md` |  | 300 Level | 300 |  | 4 | 211 | — | general |
 | `misc/300-level/INTRODUCTION TO MLS 212 NEW.md` |  | 300 Level | 300 |  | 63 | 5,685 | — | general |
 
-## Physiology (76 files)
+## Physiology (119 files)
 
 | Path | Area | Region / Topic | Level | Sem | Pages | ~Tokens | OCR conf | Topics |
 |---|---|---|---:|---:|---:|---:|---:|---|
 | `physiology/300-level/git-physiology/GIT GROUP 12 - The Stomach.pptx.md` |  | 300 Level | 300 | 1 | 64 | 5,194 | — | abdomen, digestive, gastrointestinal physiology |
 | `physiology/300-level/git-physiology/GIT GROUP 4.md` |  | 300 Level | 300 |  | 22 | 2,550 | — | carbohydrate metabolism |
+| `physiology/300-level/pathophysiology/Essentials of Pathophysiology - Chapter 1 Cell Structure and Function.md` |  | 300 Level | 300 | 1 | 23 | 26,489 | — | general |
+| `physiology/300-level/pathophysiology/Essentials of Pathophysiology - Chapter 10 Alterations in the Immune Response.md` |  | 300 Level | 300 | 1 | 23 | 31,669 | — | general |
+| `physiology/300-level/pathophysiology/Essentials of Pathophysiology - Chapter 11 Alterations in White Blood Cells.md` |  | 300 Level | 300 | 1 | 14 | 17,402 | — | blood physiology |
+| `physiology/300-level/pathophysiology/Essentials of Pathophysiology - Chapter 12 Alterations in Hemostasis and Blood Coagulation.md` |  | 300 Level | 300 | 1 | 11 | 12,737 | — | blood physiology |
+| `physiology/300-level/pathophysiology/Essentials of Pathophysiology - Chapter 13 Alterations in Red Blood Cells.md` |  | 300 Level | 300 | 1 | 15 | 20,192 | — | blood physiology |
+| `physiology/300-level/pathophysiology/Essentials of Pathophysiology - Chapter 14 Structure and Function of the Cardiovascular System.md` |  | 300 Level | 300 | 1 | 23 | 25,597 | — | cardiovascular |
+| `physiology/300-level/pathophysiology/Essentials of Pathophysiology - Chapter 15 Alterations in Blood Flow.md` |  | 300 Level | 300 | 1 | 20 | 24,678 | — | blood physiology |
+| `physiology/300-level/pathophysiology/Essentials of Pathophysiology - Chapter 16 Alterations in Blood Pressure.md` |  | 300 Level | 300 | 1 | 17 | 22,964 | — | blood physiology, cardiovascular, cardiovascular physiology |
+| `physiology/300-level/pathophysiology/Essentials of Pathophysiology - Chapter 17 Alterations in Cardiac Function.md` |  | 300 Level | 300 | 1 | 29 | 38,267 | — | cardiovascular |
+| `physiology/300-level/pathophysiology/Essentials of Pathophysiology - Chapter 18 Heart Failure and Circulatory Shock.md` |  | 300 Level | 300 | 1 | 19 | 25,773 | — | cardiovascular, thorax |
+| `physiology/300-level/pathophysiology/Essentials of Pathophysiology - Chapter 19 Structure and Function of the Respiratory System.md` |  | 300 Level | 300 | 1 | 20 | 23,643 | — | respiratory, respiratory physiology |
+| `physiology/300-level/pathophysiology/Essentials of Pathophysiology - Chapter 2 Tissue Adaptation and Injury.md` |  | 300 Level | 300 | 1 | 12 | 15,590 | — | general |
+| `physiology/300-level/pathophysiology/Essentials of Pathophysiology - Chapter 20 Alterations in Respiratory Function - Infectious Disorders and Neoplasia.md` |  | 300 Level | 300 | 1 | 17 | 23,341 | — | respiratory, respiratory physiology |
+| `physiology/300-level/pathophysiology/Essentials of Pathophysiology - Chapter 21 Alterations in Respiratory Function - Disorders of Gas Exchange.md` |  | 300 Level | 300 | 1 | 25 | 32,367 | — | respiratory, respiratory physiology |
+| `physiology/300-level/pathophysiology/Essentials of Pathophysiology - Chapter 22 Control of Kidney Function.md` |  | 300 Level | 300 | 1 | 14 | 16,199 | — | abdomen, renal/urinary |
+| `physiology/300-level/pathophysiology/Essentials of Pathophysiology - Chapter 23 Alterations in Renal Function.md` |  | 300 Level | 300 | 1 | 18 | 24,843 | — | renal/urinary |
+| `physiology/300-level/pathophysiology/Essentials of Pathophysiology - Chapter 24 Renal Failure.md` |  | 300 Level | 300 | 1 | 13 | 17,864 | — | renal/urinary |
+| `physiology/300-level/pathophysiology/Essentials of Pathophysiology - Chapter 25 Alterations in Urine Elimination.md` |  | 300 Level | 300 | 1 | 12 | 16,107 | — | general |
+| `physiology/300-level/pathophysiology/Essentials of Pathophysiology - Chapter 26 Structure and Function of the Gastrointestinal System.md` |  | 300 Level | 300 | 1 | 14 | 15,660 | — | gastrointestinal physiology |
+| `physiology/300-level/pathophysiology/Essentials of Pathophysiology - Chapter 27 Alterations in Gastrointestinal Function.md` |  | 300 Level | 300 | 1 | 21 | 27,873 | — | gastrointestinal physiology |
+| `physiology/300-level/pathophysiology/Essentials of Pathophysiology - Chapter 28 Alterations in Hepatobiliary Function.md` |  | 300 Level | 300 | 1 | 23 | 29,434 | — | general |
+| `physiology/300-level/pathophysiology/Essentials of Pathophysiology - Chapter 29 Alterations in Body Nutrition.md` |  | 300 Level | 300 | 1 | 12 | 16,810 | — | nutrition & vitamins |
+| `physiology/300-level/pathophysiology/Essentials of Pathophysiology - Chapter 3 Genetic Control of Cell Function.md` |  | 300 Level | 300 | 1 | 14 | 16,026 | — | genetics |
+| `physiology/300-level/pathophysiology/Essentials of Pathophysiology - Chapter 30 Organization and Control of the Endocrine System.md` |  | 300 Level | 300 | 1 | 9 | 9,638 | — | endocrine |
+| `physiology/300-level/pathophysiology/Essentials of Pathophysiology - Chapter 31 Alterations in Pituitary, Thyroid, Parathyroid, and Adrenal Function.md` |  | 300 Level | 300 | 1 | 22 | 27,092 | — | endocrine |
+| `physiology/300-level/pathophysiology/Essentials of Pathophysiology - Chapter 33 Alterations in the Male Reproductive System.md` |  | 300 Level | 300 | 1 | 21 | 27,846 | — | reproductive |
+| `physiology/300-level/pathophysiology/Essentials of Pathophysiology - Chapter 34 Alterations in the Female Reproductive System.md` |  | 300 Level | 300 | 1 | 25 | 33,706 | — | reproductive |
+| `physiology/300-level/pathophysiology/Essentials of Pathophysiology - Chapter 35 Sexually Transmitted Diseases.md` |  | 300 Level | 300 | 1 | 10 | 13,539 | — | general |
+| `physiology/300-level/pathophysiology/Essentials of Pathophysiology - Chapter 36 Organization and Control of the Nervous System.md` |  | 300 Level | 300 | 1 | 30 | 33,575 | — | neuroanatomy |
+| `physiology/300-level/pathophysiology/Essentials of Pathophysiology - Chapter 37 Alterations in Brain Function.md` |  | 300 Level | 300 | 1 | 29 | 38,306 | — | neuroanatomy |
+| `physiology/300-level/pathophysiology/Essentials of Pathophysiology - Chapter 38 Alterations in Neuromuscular Function.md` |  | 300 Level | 300 | 1 | 29 | 37,116 | — | general |
+| `physiology/300-level/pathophysiology/Essentials of Pathophysiology - Chapter 39 Pain.md` |  | 300 Level | 300 | 1 | 22 | 30,087 | — | general |
+| `physiology/300-level/pathophysiology/Essentials of Pathophysiology - Chapter 4 Genetic and Congenital Disorders.md` |  | 300 Level | 300 | 1 | 14 | 17,986 | — | genetics |
+| `physiology/300-level/pathophysiology/Essentials of Pathophysiology - Chapter 40 Alterations in Special Sensory Function.md` |  | 300 Level | 300 | 1 | 31 | 39,494 | — | neurophysiology |
+| `physiology/300-level/pathophysiology/Essentials of Pathophysiology - Chapter 41 Structure and Function of the Skeletal System.md` |  | 300 Level | 300 | 1 | 10 | 11,248 | — | musculoskeletal |
+| `physiology/300-level/pathophysiology/Essentials of Pathophysiology - Chapter 42 Alterations in the Skeletal System - Trauma, Infection, and Developmental Disorders.md` |  | 300 Level | 300 | 1 | 25 | 32,275 | — | musculoskeletal |
+| `physiology/300-level/pathophysiology/Essentials of Pathophysiology - Chapter 43 Alterations in the Skeletal System - Metabolic and Rheumatoid Disorders.md` |  | 300 Level | 300 | 1 | 21 | 28,682 | — | musculoskeletal |
+| `physiology/300-level/pathophysiology/Essentials of Pathophysiology - Chapter 44 Alterations in Skin Function and Integrity.md` |  | 300 Level | 300 | 1 | 27 | 32,042 | — | integumentary |
+| `physiology/300-level/pathophysiology/Essentials of Pathophysiology - Chapter 5 Alterations in Cell Growth and Replication - Neoplasia.md` |  | 300 Level | 300 | 1 | 20 | 27,756 | — | nucleic acids |
+| `physiology/300-level/pathophysiology/Essentials of Pathophysiology - Chapter 6 Alterations in Fluids, Electrolytes, and Acid-Base Balance.md` |  | 300 Level | 300 | 1 | 37 | 46,887 | — | renal physiology, respiratory physiology |
+| `physiology/300-level/pathophysiology/Essentials of Pathophysiology - Chapter 7 Stress and Adaptation.md` |  | 300 Level | 300 | 1 | 13 | 17,041 | — | general |
+| `physiology/300-level/pathophysiology/Essentials of Pathophysiology - Chapter 8 The Immune Response.md` |  | 300 Level | 300 | 1 | 16 | 18,034 | — | general |
+| `physiology/300-level/pathophysiology/Essentials of Pathophysiology - Chapter 9 Inflammation, Tissue Repair, and Fever.md` |  | 300 Level | 300 | 1 | 18 | 22,674 | — | general |
 | `physiology/300-level/Feedback Mechanisms in Neuroendocrinology.md` |  | 300 Level | 300 |  | 1 | 660 | — | homeostasis |
 | `physiology/300-level/git-physiology/INTRODUCTION TO GIT.md` |  | 300 Level | 300 | 1 | 25 | 4,920 | — | gastrointestinal physiology |
 | `physiology/300-level/git-physiology/GIT GROUP 2.md` |  | 300 Level | 300 |  | 120 | 16,882 | — | gastrointestinal physiology |
@@ -683,51 +757,37 @@
 
 Canonical file first (most complete by page count).
 
-- **`100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/1c Cell Str And Fxn 1.md`**
-  - `100-level/1-first-semester/BIO 101 - General Biology/Lecture Slides/BL 3c Cell Str And Fxn 1.md` (50% vocabulary overlap)
 - **`100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 6 Thallophytes (1).md`**
-  - `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 4 Thallophytes (1).md` (55% vocabulary overlap)
-  - `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 6 Thallophytes (1) 1749228695960.md` (55% vocabulary overlap)
-- **`100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 7 Bryophytes.md`**
-  - `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/Bryophytes.md` (49% vocabulary overlap)
+  - `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 4 Thallophytes (1).md` (49% vocabulary overlap)
+  - `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 6 Thallophytes (1) 1749228695960.md` (49% vocabulary overlap)
 - **`100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 9 Spermetophyte.md`**
-  - `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 9 Spermetophyte 2.md` (55% vocabulary overlap)
+  - `100-level/2-second-semester/BIO 102 - General Biology II/Lecture Slides/BL 9 Spermetophyte 2.md` (51% vocabulary overlap)
 - **`100-level/2-second-semester/GST 112 - Nigerian People and Culture/Lecture Slides/NPC 101 (25 26) Study Guide Updated.md`**
-  - `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Lecture Slides/NPC 26 STUDY NOTE.md` (59% vocabulary overlap)
+  - `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Lecture Slides/NPC 26 STUDY NOTE.md` (55% vocabulary overlap)
 - **`100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0098.md`**
-  - `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0019.md` (71% vocabulary overlap)
+  - `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0019.md` (67% vocabulary overlap)
 - **`100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0111.md`**
-  - `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0024.md` (71% vocabulary overlap)
+  - `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0024.md` (67% vocabulary overlap)
 - **`100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0112.md`**
-  - `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0026.md` (62% vocabulary overlap)
+  - `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0026.md` (59% vocabulary overlap)
 - **`100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0113.md`**
-  - `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0021.md` (73% vocabulary overlap)
+  - `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0021.md` (70% vocabulary overlap)
+- **`100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0115.md`**
+  - `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0020.md` (62% vocabulary overlap)
 - **`100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0015.md`**
-  - `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0114.md` (61% vocabulary overlap)
-- **`100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0023.md`**
-  - `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0115.md` (69% vocabulary overlap)
-  - `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0020.md` (69% vocabulary overlap)
+  - `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0114.md` (53% vocabulary overlap)
 - **`100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0028.md`**
-  - `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0098.md` (71% vocabulary overlap)
-  - `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0110.md` (71% vocabulary overlap)
-  - `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0019.md` (71% vocabulary overlap)
+  - `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0098.md` (67% vocabulary overlap)
+  - `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20200601 WA0110.md` (67% vocabulary overlap)
+  - `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/IMG 20210913 WA0019.md` (67% vocabulary overlap)
 - **`100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/Npc 2.md`**
-  - `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/Npc Past Question.md` (62% vocabulary overlap)
+  - `100-level/2-second-semester/GST 112 - Nigerian People and Culture/Past Questions/Npc Past Question.md` (59% vocabulary overlap)
 - **`100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/MEDICAL SOCIOLOGY 2020 E LEARNING.md`**
-  - `100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/MEDICAL SOCIOLOGY 2021 YEAR 2.md` (70% vocabulary overlap)
-  - `100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/MEDICAL SOCIOLOGY 2025-26.md` (70% vocabulary overlap)
+  - `100-level/2-second-semester/MED 112 - Medical Sociology/Lecture Slides/MEDICAL SOCIOLOGY 2025-26.md` (62% vocabulary overlap)
 - **`100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/IMG 4469.md`**
-  - `100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/IMG 20200602 WA0356.md` (59% vocabulary overlap)
+  - `100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/IMG 20200602 WA0356.md` (49% vocabulary overlap)
 - **`100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/IMG 4470.md`**
-  - `100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/IMG 20200602 WA0354.md` (51% vocabulary overlap)
-- **`100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides. INT APPLICATIONS.md`**
-  - `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.9 APPLICATIONS.md` (47% vocabulary overlap)
-- **`100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.3pptx Comprehensive.md`**
-  - `100-level/2-second-semester/MTH 102 - Elementary Mathematics II/Lecture Slides/MTH 102 Slides.3pptx (1).md` (46% vocabulary overlap)
-- **`anatomy/Urinary System.md`**
-  - `anatomy/URINARY SYSTEM '25.md` (49% vocabulary overlap)
-- **`exam-questions/mb-300/1000307823.md`**
-  - `exam-questions/mb-300/1000307802.md` (48% vocabulary overlap)
+  - `100-level/2-second-semester/MED 112 - Medical Sociology/Past Questions/IMG 20200602 WA0354.md` (46% vocabulary overlap)
 
 ## OCR quality
 
